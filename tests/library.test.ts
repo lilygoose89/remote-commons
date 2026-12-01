@@ -27,6 +27,7 @@ const fixture = {
   year: 2020,
   pub_date: "2020-01",
   official_url: "https://example.invalid/xx",
+  free_url: null,
   access: "free" as const,
   topics: ["policy"],
   last_checked: "2020-01-01",
@@ -50,6 +51,7 @@ describe("library schema", () => {
         "access",
         "authors",
         "id",
+        "free_url",
         "last_checked",
         "official_url",
         "organization",
@@ -79,6 +81,13 @@ describe("library schema", () => {
     expect(
       libraryItemRecordSchema.safeParse({ ...fixture, access: "open" }).success,
     ).toBe(false);
+    expect(
+      libraryItemRecordSchema.safeParse({
+        ...fixture,
+        access: "paid",
+        free_url: "https://example.invalid/xx-free",
+      }).success,
+    ).toBe(false);
   });
 
   it("reads topic, year, and access filters", () => {
@@ -102,12 +111,12 @@ describe("library catalogue", () => {
   it("keeps the attached public seed and the generated sql in step", () => {
     expect(rows).toHaveLength(LIBRARY_ROW_COUNT);
     expect(new Set(rows.map((row) => row.id)).size).toBe(LIBRARY_ROW_COUNT);
-    expect(csv.split("\n")[0]).toBe(
-      "id,title,authors,organization,year,pub_date,official_url,access,topics,last_checked",
+    expect(csv.split("\n")[0].replace(/\r$/, "")).toBe(
+      "id,title,authors,organization,year,pub_date,official_url,free_url,access,topics,last_checked",
     );
     expect(readFileSync("seeds/library.sql", "utf8")).toBe(librarySeedSql(csv));
     const lower =
-      `${csv}\n${readFileSync("seeds/library.sql", "utf8")}\n${readFileSync("migrations/0002_library.sql", "utf8")}`.toLowerCase();
+      `${csv}\n${readFileSync("seeds/library.sql", "utf8")}\n${readFileSync("migrations/0002_library.sql", "utf8")}\n${readFileSync("migrations/0003_library_free_url.sql", "utf8")}`.toLowerCase();
     expect(lower).not.toContain("summary");
     expect(lower).not.toContain("notes");
     expect(lower).not.toContain("drive_file");
@@ -136,6 +145,28 @@ describe("library catalogue", () => {
       expect(byId.get(id)?.official_url).toBe("");
     }
     expect(byId.get("fragomen-digital-nomads-and-hybrid-work")?.year).toBe("");
+    const withFreeUrl = rows.filter((row) => row.free_url !== "");
+    expect(withFreeUrl.map((row) => row.id).sort()).toEqual([
+      "aroles-becoming-mainstream-2020",
+      "hermann-paris-digital-nomadism-nexus-2020",
+      "sanchez-vergara-home-office-here-and-now-2023",
+    ]);
+    for (const row of withFreeUrl) {
+      expect(row.access).toBe("free");
+      expect(row.official_url.startsWith("https://doi.org/")).toBe(true);
+    }
+    const counts = Object.fromEntries(
+      ["free", "paid", "registration", "not_found"].map((access) => [
+        access,
+        rows.filter((row) => row.access === access).length,
+      ]),
+    );
+    expect(counts).toEqual({
+      free: 54,
+      paid: 11,
+      registration: 4,
+      not_found: 2,
+    });
     expect(byId.get("statista-digital-nomads-dossier")?.year).toBe("");
     expect(byId.get("zhou-attracting-digital-nomads-2024")?.title).toBe(
       "Attracting digital nomads: Smart destination strategies, innovation and competitiveness",

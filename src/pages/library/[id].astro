@@ -2,7 +2,7 @@
 import NotFound from "../../components/NotFound.astro";
 import Base from "../../layouts/Base.astro";
 import { getLibraryItem } from "../../lib/db";
-import { NOT_FOUND_STATUS } from "../../lib/library";
+import { NOT_FOUND_STATUS, RECORD_LABEL } from "../../lib/library";
 import { requireDb } from "../../lib/runtime";
 
 export const prerender = false;
@@ -17,7 +17,15 @@ if (!item) Astro.response.status = 404;
       <p>
         <a href="/library">Library</a>
       </p>
-      <h1>{item.title}</h1>
+      {item.free_url ? (
+        <h1>
+          <a href={item.free_url} target="_blank" rel="noopener noreferrer">
+            {item.title}
+          </a>
+        </h1>
+      ) : (
+        <h1>{item.title}</h1>
+      )}
       <p>
         <a href={`/api/v1/library/${item.id}`}>{`/api/v1/library/${item.id}`}</a>
       </p>
@@ -57,12 +65,27 @@ if (!item) Astro.response.status = 404;
           </dd>
         </div>
         <div>
+          <dt>free_url</dt>
+          <dd class="url">
+            {item.free_url ? (
+              <a href={item.free_url} target="_blank" rel="noopener noreferrer">
+                {item.free_url}
+              </a>
+            ) : (
+              ""
+            )}
+          </dd>
+        </div>
+        <div>
           <dt>official_url</dt>
           <dd class="url">
             {item.official_url ? (
-              <a href={item.official_url} target="_blank" rel="noopener noreferrer">
-                {item.official_url}
-              </a>
+              <>
+                <a href={item.official_url} target="_blank" rel="noopener noreferrer">
+                  {item.official_url}
+                </a>
+                <span class="record-label">{RECORD_LABEL}</span>
+              </>
             ) : (
               <span class="missing">{NOT_FOUND_STATUS}</span>
             )}

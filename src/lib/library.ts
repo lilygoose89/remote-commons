@@ -12,6 +12,7 @@ export const LIBRARY_CSV_COLUMNS = [
   "year",
   "pub_date",
   "official_url",
+  "free_url",
   "access",
   "topics",
   "last_checked",
@@ -21,6 +22,11 @@ export const LIBRARY_ACCESS = libraryAccessSchema.options;
 
 export const NOT_FOUND_STATUS =
   "DRAFT: copy pending approval. No official source URL has been found.";
+
+export const RECORD_LABEL =
+  "DRAFT: copy pending approval. Publisher or DOI record";
+
+export const CATALOGUE_ENTRY = "DRAFT: copy pending approval. Catalogue entry";
 
 type LibraryPatch = {
   topic?: string | null;

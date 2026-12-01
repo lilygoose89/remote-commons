@@ -34,8 +34,10 @@ Research site. Not legal or immigration advice.
 ## Data rules
 
 - The repository ships no country, visa, fee, or date records.
-- The library seed is the public catalogue only: id, title, authors, organization, year, pub_date, official_url, access, topics, last_checked.
-- official_url is empty only when access is not_found. Pages link to that URL and do not host the file.
+- The library seed is the public catalogue only: id, title, authors, organization, year, pub_date, official_url, free_url, access, topics, last_checked.
+- access is whether a reader can open the work without paying, from an official source.
+- official_url is the publisher or DOI record. It is empty only when access is not_found.
+- free_url, when set, is the copy the title opens. Pages link out and do not host the file.
 - Every published figure has source_id and last_checked.
 - dataset_version 2023 is historical until re-verified, and verified cannot be set while it is 2023.
 - Scores are derived from a method version. They are not a separate sourced figure.

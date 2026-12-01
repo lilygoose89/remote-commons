@@ -52,7 +52,7 @@ An empty database returns empty arrays and CSV files that contain only the heade
 
 `/`, `/index`, `/library`, `/library/:id`, `/whitepaper`, `/methodology`, `/about`, `/contribute`.
 
-`/library` lists the catalogue. Each row links to its item page and, when `official_url` is present, to that URL in a new tab. Rows with `access` `not_found` have no official URL. The site does not host or embed the source files.
+`/library` lists the catalogue. `access` is whether a reader can open the work without paying, from an official source. When `free_url` is set, the title opens that copy. `official_url` stays the publisher or DOI record. Rows with `access` `not_found` have no official URL. The site does not host or embed the source files.
 
 `/index` is the countries index. It fetches `/api/v1/countries` and `/api/v1/visas` once and renders a policymaker view (one row per programme) and a nomad view (one row per country). No score is calculated.
 
@@ -79,7 +79,7 @@ Both default to off. `wrangler.jsonc` sets `INDEXABLE` to `false` for the defaul
 - `json_valid` on `methods.weights_json`.
 - Indexes for the visa filters and contribution status.
 
-`migrations/0002_library.sql` adds `library_items`. SQLite rejects subqueries inside `CHECK`, so the topics array is checked with `json_type` and `json_array_length`, and each topic string is checked by a trigger. `official_url` may be null only when `access` is `not_found`.
+`migrations/0002_library.sql` adds `library_items`. SQLite rejects subqueries inside `CHECK`, so the topics array is checked with `json_type` and `json_array_length`, and each topic string is checked by a trigger. `official_url` may be null only when `access` is `not_found`. `migrations/0003_library_free_url.sql` adds optional `free_url`.
 
 `seeds/library-public-seed.csv` is the public catalogue. `seeds/library.sql` loads those 71 rows and no others. Country, visa, and source tables stay empty.
 

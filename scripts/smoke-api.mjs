@@ -257,6 +257,8 @@ async function checkLibrary() {
   const listed = await getJson("/api/v1/library");
   assert.equal(listed.meta.count, 71);
   assert.equal(listed.data.length, 71);
+  assert.equal(listed.data.filter((item) => item.access === "free").length, 54);
+  assert.equal(listed.data.filter((item) => item.free_url).length, 3);
   const keys = publicKeys(listed);
   for (const forbidden of ["summary", "notes", "drive_file_name"]) {
     assert.equal(keys.has(forbidden), false, forbidden);
@@ -367,8 +369,45 @@ async function checkPages() {
   assert.match(library.html, /target="_blank"/);
   assert.match(library.html, /research, not legal or immigration advice/);
   const paidOnly = await text("/library?access=paid");
-  assert.match(paidOnly.html, /14 entries/);
+  assert.match(paidOnly.html, /11 entries/);
   assert.equal(paidOnly.html.includes("Breaking the Contract"), false);
+  const freeOnly = await text("/library?access=free");
+  assert.match(freeOnly.html, /54 entries/);
+
+  const copies = [
+    {
+      id: "sanchez-vergara-home-office-here-and-now-2023",
+      freeUrl: "https://hdl.handle.net/20.500.11797/imarina9290331",
+      officialUrl: "https://doi.org/10.1080/16078055.2023.2165142",
+    },
+    {
+      id: "hermann-paris-digital-nomadism-nexus-2020",
+      freeUrl: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7561234/",
+      officialUrl: "https://doi.org/10.1007/s40558-020-00188-w",
+    },
+    {
+      id: "aroles-becoming-mainstream-2020",
+      freeUrl:
+        "https://research.birmingham.ac.uk/en/publications/becoming-mainstream-the-professionalisation-and-corporatisation-o/",
+      officialUrl: "https://doi.org/10.1111/ntwe.12158",
+    },
+  ];
+  for (const copy of copies) {
+    const body = await getJson(`/api/v1/library/${copy.id}`);
+    assert.equal(body.data.access, "free");
+    assert.equal(body.data.free_url, copy.freeUrl);
+    assert.equal(body.data.official_url, copy.officialUrl);
+    const page = await text(`/library/${copy.id}`);
+    assert.match(page.html, /class="access access-free">free/);
+    assert.match(page.html, /Publisher or DOI record/);
+    const heading = page.html.slice(
+      page.html.indexOf("<h1"),
+      page.html.indexOf("</h1>"),
+    );
+    assert.ok(heading.includes(`href="${copy.freeUrl}"`), copy.id);
+    assert.ok(heading.includes('target="_blank"'), copy.id);
+    assert.ok(page.html.includes(copy.officialUrl), copy.id);
+  }
 
   const cook = await text("/library/cook-breaking-the-contract-2022");
   assert.match(cook.html, /class="access access-free">free/);

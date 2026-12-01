@@ -193,5 +193,21 @@ describe("local D1 migrations", () => {
       ) AND official_url IS NULL AND access = 'not_found';
     `);
     expect(missing.stdout).toMatch(/"n":\s*2/);
+    const free = execute(
+      "SELECT COUNT(*) AS n FROM library_items WHERE access = 'free';",
+    );
+    expect(free.stdout).toMatch(/"n":\s*54/);
+    const copies = execute(
+      "SELECT COUNT(*) AS n FROM library_items WHERE free_url IS NOT NULL;",
+    );
+    expect(copies.stdout).toMatch(/"n":\s*3/);
+    const aroles = execute(
+      "SELECT access, free_url, official_url FROM library_items WHERE id = 'aroles-becoming-mainstream-2020';",
+    );
+    expect(aroles.stdout).toContain("free");
+    expect(aroles.stdout).toContain(
+      "https://research.birmingham.ac.uk/en/publications/becoming-mainstream-the-professionalisation-and-corporatisation-o/",
+    );
+    expect(aroles.stdout).toContain("https://doi.org/10.1111/ntwe.12158");
   });
 });

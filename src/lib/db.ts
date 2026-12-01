@@ -94,6 +94,7 @@ interface LibraryRow {
   year: number | null;
   pub_date: string | null;
   official_url: string | null;
+  free_url: string | null;
   access: LibraryItem["access"];
   topics: string;
   last_checked: string;
@@ -119,7 +120,7 @@ export const VISA_COLUMNS = `id, country_iso2, name, category, status, duration_
 export const SOURCE_SELECT = `SELECT id, url, title, publisher, kind, accessed_on, archive_url, licence
   FROM sources ORDER BY id`;
 
-export const LIBRARY_COLUMNS = `id, title, authors, organization, year, pub_date, official_url, access, topics, last_checked`;
+export const LIBRARY_COLUMNS = `id, title, authors, organization, year, pub_date, official_url, free_url, access, topics, last_checked`;
 
 /** Free rows first, then year descending. Null years stay in the list, after dated rows. */
 export const LIBRARY_ORDER = `CASE access WHEN 'free' THEN 0 ELSE 1 END, CASE WHEN year IS NULL THEN 1 ELSE 0 END, year DESC, id ASC`;

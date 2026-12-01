@@ -6,6 +6,7 @@ export const LIBRARY_COLUMNS = [
   "year",
   "pub_date",
   "official_url",
+  "free_url",
   "access",
   "topics",
   "last_checked",
@@ -110,6 +111,14 @@ function requireRow(row) {
   } else if (!/^https?:\/\//.test(row.official_url)) {
     throw new Error(`invalid official_url for ${row.id}`);
   }
+  if (row.free_url !== "") {
+    if (!/^https?:\/\//.test(row.free_url) || row.free_url.length > 500) {
+      throw new Error(`invalid free_url for ${row.id}`);
+    }
+    if (row.access !== "free") {
+      throw new Error(`free_url set while access is not free for ${row.id}`);
+    }
+  }
   const topics = row.topics.split(";");
   if (
     topics.length < 1 ||
@@ -145,6 +154,7 @@ export function librarySeedSql(text) {
       year,
       sqlNullable(row.pub_date),
       sqlNullable(row.official_url),
+      sqlNullable(row.free_url),
       sqlString(row.access),
       sqlString(topics),
       sqlString(row.last_checked),
@@ -154,7 +164,7 @@ export function librarySeedSql(text) {
 DELETE FROM library_items;
 
 INSERT INTO library_items (
-  id, title, authors, organization, year, pub_date, official_url, access, topics, last_checked
+  id, title, authors, organization, year, pub_date, official_url, free_url, access, topics, last_checked
 ) VALUES
 ${values.join(",\n")};
 `;

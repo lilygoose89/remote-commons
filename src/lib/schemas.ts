@@ -241,6 +241,7 @@ export const libraryItemSchema = z
     year: z.number().int().min(1900).max(2100).nullable(),
     pub_date: libraryPubDateSchema.nullable(),
     official_url: z.string().min(8).max(500).nullable(),
+    free_url: z.string().min(8).max(500).nullable(),
     access: libraryAccessSchema,
     topics: z.array(librarySlugSchema).min(1).max(8),
     last_checked: isoDateSchema,
@@ -261,6 +262,20 @@ export const libraryItemRecordSchema = libraryItemSchema.superRefine(
         code: z.ZodIssueCode.custom,
         path: ["official_url"],
         message: "url",
+      });
+    }
+    if (item.free_url !== null && !/^https?:\/\//.test(item.free_url)) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["free_url"],
+        message: "url",
+      });
+    }
+    if (item.free_url !== null && item.access !== "free") {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["free_url"],
+        message: "access",
       });
     }
   },

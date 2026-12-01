@@ -294,6 +294,16 @@ td.topics .chip {
   overflow-wrap: anywhere;
 }
 
+.col-note,
+a.catalogue,
+.record-label {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
 .record {
   display: grid;
   margin: 0;

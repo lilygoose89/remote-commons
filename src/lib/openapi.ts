@@ -371,6 +371,7 @@ export function openApiSpec() {
             "year",
             "pub_date",
             "official_url",
+            "free_url",
             "access",
             "topics",
             "last_checked",
@@ -386,6 +387,7 @@ export function openApiSpec() {
               pattern: "^(?:\\d{4}|\\d{4}-\\d{2}|\\d{4}-\\d{2}-\\d{2})$",
             },
             official_url: { type: ["string", "null"] },
+            free_url: { type: ["string", "null"] },
             access: {
               type: "string",
               enum: ["free", "registration", "paid", "not_found"],

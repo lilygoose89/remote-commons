@@ -189,6 +189,7 @@ export async function libraryCsv(db: SqlDatabase, url: URL): Promise<Response> {
     year: item.year,
     pub_date: item.pub_date,
     official_url: item.official_url,
+    free_url: item.free_url,
     access: item.access,
     topics: item.topics.join(";"),
     last_checked: item.last_checked,

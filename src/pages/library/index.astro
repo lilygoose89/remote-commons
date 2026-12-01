@@ -5,7 +5,9 @@ import {
   LIBRARY_ACCESS,
   libraryFacets,
   libraryHref,
+  CATALOGUE_ENTRY,
   NOT_FOUND_STATUS,
+  RECORD_LABEL,
 } from "../../lib/library";
 import { requireDb } from "../../lib/runtime";
 import { type LibraryQuery, libraryQuerySchema } from "../../lib/schemas";
@@ -34,7 +36,8 @@ const columns = [
   { key: "pub", label: "pub_date" },
   { key: "access", label: "access" },
   { key: "topics", label: "topics" },
-  { key: "url", label: "official_url" },
+  { key: "free", label: "free_url" },
+  { key: "url", label: "official_url", note: RECORD_LABEL },
   { key: "checked", label: "last_checked" },
 ] as const;
 ---
@@ -48,7 +51,7 @@ const columns = [
   {
     parsed.success ? (
       <p id="library-note">
-        DRAFT: copy pending approval. {items.length} entries. Filters select topic, year, and access.
+        DRAFT: copy pending approval. {items.length} entries. Filters select topic, year, and access. A title opens the free copy when one is listed.
       </p>
     ) : (
       <p id="library-note">DRAFT: copy pending approval. Those filters are not valid.</p>
@@ -145,6 +148,9 @@ const columns = [
                     aria-sort="none"
                   >
                     <button type="button">{column.label}</button>
+                    {"note" in column && column.note ? (
+                      <span class="col-note">{column.note}</span>
+                    ) : null}
                   </th>
                 ))
               }
@@ -161,11 +167,23 @@ const columns = [
                   data-pub={item.pub_date ?? ""}
                   data-access={item.access}
                   data-topics={item.topics.join(";")}
+                  data-free={item.free_url ?? ""}
                   data-url={item.official_url ?? ""}
                   data-checked={item.last_checked}
                 >
                   <td>
-                    <a href={`/library/${item.id}`}>{item.title}</a>
+                    {item.free_url ? (
+                      <>
+                        <a href={item.free_url} target="_blank" rel="noopener noreferrer">
+                          {item.title}
+                        </a>
+                        <a class="catalogue" href={`/library/${item.id}`}>
+                          {CATALOGUE_ENTRY}
+                        </a>
+                      </>
+                    ) : (
+                      <a href={`/library/${item.id}`}>{item.title}</a>
+                    )}
                   </td>
                   <td>{item.authors ?? ""}</td>
                   <td>{item.organization ?? ""}</td>
@@ -178,6 +196,15 @@ const columns = [
                         {topic}
                       </a>
                     ))}
+                  </td>
+                  <td class="url">
+                    {item.free_url ? (
+                      <a href={item.free_url} target="_blank" rel="noopener noreferrer">
+                        {item.free_url}
+                      </a>
+                    ) : (
+                      ""
+                    )}
                   </td>
                   <td class="url">
                     {item.official_url ? (
