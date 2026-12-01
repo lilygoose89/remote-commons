@@ -1,12 +1,13 @@
 :root {
   color-scheme: light;
-  --paper: #f6f4f0;
-  --ink: #1c1917;
-  --muted: #5c564e;
-  --line: #e3dbd1;
-  --accent: #1f3a2e;
-  --banner: #f3ead7;
-  --max: 72rem;
+  --paper: #f3f6f6;
+  --ink: #00272b;
+  --muted: #3e5559;
+  --line: #d3e0e2;
+  --accent: #00272b;
+  --pop: #9a3412;
+  --banner: #e6eeee;
+  --max: 80rem;
 }
 
 * {
@@ -15,19 +16,25 @@
 
 body {
   margin: 0;
-  font-family: "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  border-top: 3px solid var(--ink);
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   background: var(--paper);
   color: var(--ink);
-  line-height: 1.55;
-  font-size: 1.05rem;
+  line-height: 1.5;
+  font-size: 1rem;
 }
 
 a {
-  color: var(--accent);
+  color: var(--ink);
 }
 
 a:hover {
-  text-decoration-thickness: 2px;
+  color: var(--pop);
+}
+
+:focus-visible {
+  outline: 2px solid var(--pop);
+  outline-offset: 2px;
 }
 
 .skip {
@@ -74,8 +81,12 @@ nav {
   display: flex;
   flex-wrap: wrap;
   gap: 0.35rem 0.9rem;
-  font-family: "Segoe UI", system-ui, sans-serif;
   font-size: 0.92rem;
+}
+
+nav a[aria-current="page"] {
+  font-weight: 650;
+  text-decoration-thickness: 2px;
 }
 
 main {
@@ -103,8 +114,7 @@ h2 {
   margin: 0 0 1rem;
   padding: 0.45rem 0.7rem;
   background: var(--banner);
-  border-left: 3px solid #8a6a2f;
-  font-family: "Segoe UI", system-ui, sans-serif;
+  border-left: 3px solid var(--ink);
   font-size: 0.92rem;
 }
 
@@ -122,7 +132,6 @@ footer p {
 table {
   width: 100%;
   border-collapse: collapse;
-  font-family: "Segoe UI", system-ui, sans-serif;
   font-size: 0.88rem;
 }
 
@@ -147,7 +156,6 @@ form {
   display: grid;
   gap: 0.8rem;
   max-width: 36rem;
-  font-family: "Segoe UI", system-ui, sans-serif;
 }
 
 label {
@@ -182,10 +190,144 @@ button {
 }
 
 #result {
-  font-family: "Segoe UI", system-ui, sans-serif;
   font-size: 0.95rem;
 }
 
 ul {
   padding-left: 1.2rem;
+}
+
+caption {
+  caption-side: bottom;
+  padding-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  text-align: left;
+}
+
+th button {
+  width: auto;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  border: 0;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+  text-align: left;
+}
+
+th[aria-sort="ascending"] button::after {
+  content: " \2191";
+}
+
+th[aria-sort="descending"] button::after {
+  content: " \2193";
+}
+
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+.filters fieldset {
+  margin: 0 0 0.75rem;
+  padding: 0;
+  border: 0;
+}
+
+.filters legend {
+  margin-bottom: 0.3rem;
+  padding: 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.chip {
+  display: inline-block;
+  padding: 0.12rem 0.5rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: white;
+  color: var(--ink);
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.chip:hover {
+  border-color: var(--ink);
+  color: var(--ink);
+}
+
+.chip[aria-current="true"] {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.chip[aria-current="true"]:hover {
+  color: var(--paper);
+}
+
+td.topics .chip {
+  margin: 0 0.15rem 0.15rem 0;
+}
+
+.access-free {
+  color: var(--pop);
+  font-weight: 650;
+}
+
+.access-not_found,
+.missing {
+  color: var(--muted);
+}
+
+.url {
+  overflow-wrap: anywhere;
+}
+
+.record {
+  display: grid;
+  margin: 0;
+}
+
+.record div {
+  display: grid;
+  grid-template-columns: 9rem 1fr;
+  gap: 0.4rem 0.8rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid var(--line);
+}
+
+.record dt {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.record dd {
+  margin: 0;
+}
+
+.record dd .chip {
+  margin: 0 0.35rem 0.35rem 0;
+}
+
+tbody tr:hover {
+  background: #e7f0ef;
+}
+
+@media (max-width: 40rem) {
+  .record div {
+    grid-template-columns: 1fr;
+    gap: 0.15rem;
+  }
 }

@@ -29,6 +29,11 @@ jobs:
         env:
           CI: "true"
           WRANGLER_SEND_METRICS: "false"
+      - name: Seed the local library
+        run: npm run db:seed:local
+        env:
+          CI: "true"
+          WRANGLER_SEND_METRICS: "false"
       - name: Smoke the local API
         run: npm run smoke
         env:

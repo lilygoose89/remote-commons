@@ -14,6 +14,11 @@ const { title, creditPlumia = false, datasetJsonLd = false } = Astro.props;
 const robots = metaRobots(import.meta.env.PUBLIC_INDEXABLE, Astro.locals.runtime?.env?.INDEXABLE);
 const canonicalPath = Astro.url.pathname === "/" ? "/" : Astro.url.pathname.replace(/\/$/, "");
 const canonical = new URL(canonicalPath, SITE_ORIGIN).href;
+const path = canonicalPath;
+function navCurrent(href: string): "page" | undefined {
+  if (href === "/") return path === "/" ? "page" : undefined;
+  return path === href || path.startsWith(`${href}/`) ? "page" : undefined;
+}
 ---
 
 <!doctype html>
@@ -32,13 +37,14 @@ const canonical = new URL(canonicalPath, SITE_ORIGIN).href;
     <header>
       <p class="mark"><a href="/">Remote Commons</a></p>
       <nav aria-label="Primary">
-        <a href="/">Home</a>
-        <a href="/index">Index</a>
-        <a href="/whitepaper">Whitepaper</a>
-        <a href="/methodology">Methodology</a>
-        <a href="/about">About</a>
-        <a href="/contribute">Contribute</a>
-        <a href="/api/openapi.json">API</a>
+        <a href="/" aria-current={navCurrent("/")}>Home</a>
+        <a href="/index" aria-current={navCurrent("/index")}>Index</a>
+        <a href="/library" aria-current={navCurrent("/library")}>Library</a>
+        <a href="/whitepaper" aria-current={navCurrent("/whitepaper")}>Whitepaper</a>
+        <a href="/methodology" aria-current={navCurrent("/methodology")}>Methodology</a>
+        <a href="/about" aria-current={navCurrent("/about")}>About</a>
+        <a href="/contribute" aria-current={navCurrent("/contribute")}>Contribute</a>
+        <a href="/api/openapi.json" aria-current={navCurrent("/api/openapi.json")}>API</a>
       </nav>
     </header>
     <main id="content">

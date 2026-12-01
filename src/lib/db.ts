@@ -6,6 +6,9 @@ import {
   contributionResultSchema,
   countryDetailSchema,
   countrySchema,
+  type LibraryItem,
+  type LibraryQuery,
+  libraryItemRecordSchema,
   type Source,
   sourceSchema,
   type Visa,
@@ -83,6 +86,19 @@ interface SourceRow {
   licence: string | null;
 }
 
+interface LibraryRow {
+  id: string;
+  title: string;
+  authors: string | null;
+  organization: string | null;
+  year: number | null;
+  pub_date: string | null;
+  official_url: string | null;
+  access: LibraryItem["access"];
+  topics: string;
+  last_checked: string;
+}
+
 const COUNTRY_FIELDS = `iso2, name, region, currency,
   tax_residency_days, tax_residency_source_id, tax_residency_last_checked,
   tax_residency_dataset_version, tax_residency_verified, notes`;
@@ -103,6 +119,17 @@ export const VISA_COLUMNS = `id, country_iso2, name, category, status, duration_
 export const SOURCE_SELECT = `SELECT id, url, title, publisher, kind, accessed_on, archive_url, licence
   FROM sources ORDER BY id`;
 
+export const LIBRARY_COLUMNS = `id, title, authors, organization, year, pub_date, official_url, access, topics, last_checked`;
+
+/** Free rows first, then year descending. Null years stay in the list, after dated rows. */
+export const LIBRARY_ORDER = `CASE access WHEN 'free' THEN 0 ELSE 1 END, CASE WHEN year IS NULL THEN 1 ELSE 0 END, year DESC, id ASC`;
+
+export const LIBRARY_SELECT = `SELECT ${LIBRARY_COLUMNS} FROM library_items ORDER BY ${LIBRARY_ORDER}`;
+
+export const LIBRARY_BY_ID = `SELECT ${LIBRARY_COLUMNS} FROM library_items WHERE id = ?`;
+
+export const LIBRARY_IDS = `SELECT id FROM library_items ORDER BY id`;
+
 /** Read queries. None of them may name contact_email. */
 export const READ_SQL = [
   COUNTRY_SELECT,
@@ -110,6 +137,9 @@ export const READ_SQL = [
   METRIC_SELECT,
   METRIC_BY_ISO,
   SOURCE_SELECT,
+  LIBRARY_SELECT,
+  LIBRARY_BY_ID,
+  LIBRARY_IDS,
 ];
 
 export const CONTRIBUTION_INSERT = `INSERT INTO contributions
@@ -271,6 +301,65 @@ export async function listVisas(
 export async function listSources(db: SqlDatabase): Promise<Source[]> {
   const rows = await db.prepare(SOURCE_SELECT).all<SourceRow>();
   return rows.results.map((row) => sourceSchema.parse(row));
+}
+
+export function buildLibraryQuery(filter: LibraryQuery): {
+  sql: string;
+  params: Array<string | number>;
+} {
+  const clauses: string[] = [];
+  const params: Array<string | number> = [];
+  if (filter.topic) {
+    clauses.push(
+      "EXISTS (SELECT 1 FROM json_each(library_items.topics) WHERE json_each.value = ?)",
+    );
+    params.push(filter.topic);
+  }
+  if (filter.year !== undefined) {
+    clauses.push("year = ?");
+    params.push(filter.year);
+  }
+  if (filter.access) {
+    clauses.push("access = ?");
+    params.push(filter.access);
+  }
+  const where = clauses.length > 0 ? ` WHERE ${clauses.join(" AND ")}` : "";
+  return {
+    sql: `SELECT ${LIBRARY_COLUMNS} FROM library_items${where} ORDER BY ${LIBRARY_ORDER}`,
+    params,
+  };
+}
+
+function toLibrary(row: LibraryRow): LibraryItem {
+  const topics: unknown =
+    typeof row.topics === "string" ? JSON.parse(row.topics) : row.topics;
+  return libraryItemRecordSchema.parse({ ...row, topics });
+}
+
+export async function listLibraryItems(
+  db: SqlDatabase,
+  filter: LibraryQuery,
+): Promise<LibraryItem[]> {
+  const query = buildLibraryQuery(filter);
+  const statement = db.prepare(query.sql);
+  const bound =
+    query.params.length > 0 ? statement.bind(...query.params) : statement;
+  const rows = await bound.all<LibraryRow>();
+  return rows.results.map(toLibrary);
+}
+
+export async function getLibraryItem(
+  db: SqlDatabase,
+  id: string,
+): Promise<LibraryItem | null> {
+  const row = await db.prepare(LIBRARY_BY_ID).bind(id).first<LibraryRow>();
+  if (!row) return null;
+  return toLibrary(row);
+}
+
+export async function listLibraryIds(db: SqlDatabase): Promise<string[]> {
+  const rows = await db.prepare(LIBRARY_IDS).all<{ id: string }>();
+  return rows.results.map((row) => row.id);
 }
 
 export async function insertContribution(

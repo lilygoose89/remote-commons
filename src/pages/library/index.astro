@@ -1,0 +1,206 @@
+---
+import Base from "../../layouts/Base.astro";
+import { listLibraryItems } from "../../lib/db";
+import {
+  LIBRARY_ACCESS,
+  libraryFacets,
+  libraryHref,
+  NOT_FOUND_STATUS,
+} from "../../lib/library";
+import { requireDb } from "../../lib/runtime";
+import { type LibraryQuery, libraryQuerySchema } from "../../lib/schemas";
+
+export const prerender = false;
+
+const parsed = libraryQuerySchema.safeParse({
+  topic: Astro.url.searchParams.get("topic"),
+  year: Astro.url.searchParams.get("year"),
+  access: Astro.url.searchParams.get("access"),
+});
+if (!parsed.success) Astro.response.status = 400;
+
+const filter: LibraryQuery = parsed.success ? parsed.data : {};
+const db = requireDb(Astro.locals);
+const all = await listLibraryItems(db, {});
+const facets = libraryFacets(all);
+const items = parsed.success ? await listLibraryItems(db, parsed.data) : [];
+const search = libraryHref(filter).slice("/library".length);
+
+const columns = [
+  { key: "title", label: "title" },
+  { key: "authors", label: "authors" },
+  { key: "organization", label: "organization" },
+  { key: "year", label: "year", kind: "number" },
+  { key: "pub", label: "pub_date" },
+  { key: "access", label: "access" },
+  { key: "topics", label: "topics" },
+  { key: "url", label: "official_url" },
+  { key: "checked", label: "last_checked" },
+] as const;
+---
+
+<Base title="Library — Remote Commons">
+  <h1>Library</h1>
+  <p>
+    <a href={`/api/v1/library${search}`}>/api/v1/library</a>
+    · <a href={`/api/v1/library.csv${search}`}>/api/v1/library.csv</a>
+  </p>
+  {
+    parsed.success ? (
+      <p id="library-note">
+        DRAFT: copy pending approval. {items.length} entries. Filters select topic, year, and access.
+      </p>
+    ) : (
+      <p id="library-note">DRAFT: copy pending approval. Those filters are not valid.</p>
+    )
+  }
+  <div class="filters" aria-describedby="library-note">
+    <fieldset>
+      <legend>access</legend>
+      <div class="chips">
+        <a
+          class="chip"
+          href={libraryHref(filter, { access: null })}
+          aria-current={filter.access ? undefined : "true"}
+        >
+          all
+        </a>
+        {
+          LIBRARY_ACCESS.map((access) => (
+            <a
+              class="chip"
+              href={libraryHref(filter, {
+                access: filter.access === access ? null : access,
+              })}
+              aria-current={filter.access === access ? "true" : undefined}
+            >
+              {access}
+            </a>
+          ))
+        }
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>year</legend>
+      <div class="chips">
+        <a
+          class="chip"
+          href={libraryHref(filter, { year: null })}
+          aria-current={filter.year === undefined ? "true" : undefined}
+        >
+          all
+        </a>
+        {
+          facets.years.map((year) => (
+            <a
+              class="chip"
+              href={libraryHref(filter, { year: filter.year === year ? null : year })}
+              aria-current={filter.year === year ? "true" : undefined}
+            >
+              {year}
+            </a>
+          ))
+        }
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend>topic</legend>
+      <div class="chips">
+        <a
+          class="chip"
+          href={libraryHref(filter, { topic: null })}
+          aria-current={filter.topic ? undefined : "true"}
+        >
+          all
+        </a>
+        {
+          facets.topics.map((topic) => (
+            <a
+              class="chip"
+              href={libraryHref(filter, { topic: filter.topic === topic ? null : topic })}
+              aria-current={filter.topic === topic ? "true" : undefined}
+            >
+              {topic}
+            </a>
+          ))
+        }
+      </div>
+    </fieldset>
+  </div>
+  {
+    !parsed.success ? null : items.length === 0 ? (
+      <p>DRAFT: copy pending approval. No entries match these filters.</p>
+    ) : (
+      <div class="table-wrap">
+        <table data-library>
+          <caption>DRAFT: copy pending approval. Free entries are listed first, then by year.</caption>
+          <thead>
+            <tr>
+              {
+                columns.map((column) => (
+                  <th
+                    scope="col"
+                    data-sort={column.key}
+                    data-kind={"kind" in column ? column.kind : undefined}
+                    aria-sort="none"
+                  >
+                    <button type="button">{column.label}</button>
+                  </th>
+                ))
+              }
+            </tr>
+          </thead>
+          <tbody>
+            {
+              items.map((item) => (
+                <tr
+                  data-title={item.title}
+                  data-authors={item.authors ?? ""}
+                  data-organization={item.organization ?? ""}
+                  data-year={item.year ?? ""}
+                  data-pub={item.pub_date ?? ""}
+                  data-access={item.access}
+                  data-topics={item.topics.join(";")}
+                  data-url={item.official_url ?? ""}
+                  data-checked={item.last_checked}
+                >
+                  <td>
+                    <a href={`/library/${item.id}`}>{item.title}</a>
+                  </td>
+                  <td>{item.authors ?? ""}</td>
+                  <td>{item.organization ?? ""}</td>
+                  <td class="num">{item.year ?? ""}</td>
+                  <td>{item.pub_date ?? ""}</td>
+                  <td class={`access access-${item.access}`}>{item.access}</td>
+                  <td class="topics">
+                    {item.topics.map((topic) => (
+                      <a class="chip" href={libraryHref(filter, { topic })}>
+                        {topic}
+                      </a>
+                    ))}
+                  </td>
+                  <td class="url">
+                    {item.official_url ? (
+                      <a href={item.official_url} target="_blank" rel="noopener noreferrer">
+                        {item.official_url}
+                      </a>
+                    ) : (
+                      <span class="missing">{NOT_FOUND_STATUS}</span>
+                    )}
+                  </td>
+                  <td>
+                    <time datetime={item.last_checked}>{item.last_checked}</time>
+                  </td>
+                </tr>
+              ))
+            }
+          </tbody>
+        </table>
+      </div>
+    )
+  }
+</Base>
+<script>
+  import { mountLibrary } from "../../scripts/library-page";
+  mountLibrary(document);
+</script>

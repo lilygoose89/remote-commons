@@ -14,6 +14,7 @@
     "lint": "biome check .",
     "test": "vitest run",
     "db:migrate:local": "wrangler d1 migrations apply remote-commons --local",
+    "db:seed:local": "wrangler d1 execute remote-commons --local --yes --file=seeds/library.sql",
     "scan-secrets": "node scripts/scan-secrets.mjs",
     "smoke": "node scripts/smoke-api.mjs"
   },

@@ -1,9 +1,11 @@
 import assert from "node:assert/strict";
 import { spawn } from "node:child_process";
+import { readFileSync } from "node:fs";
 import { mkdtemp, rm } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseLibraryCsv } from "./library-csv.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const PORT = 8787;
@@ -54,6 +56,17 @@ try {
     "--local",
     "--persist-to",
     persist,
+  ]);
+  await run([
+    "d1",
+    "execute",
+    "remote-commons",
+    "--local",
+    "--yes",
+    "--persist-to",
+    persist,
+    "--file",
+    "seeds/library.sql",
   ]);
 
   child = spawn(
@@ -156,9 +169,17 @@ async function checkApi() {
     "/api/v1/countries/{iso2}",
     "/api/v1/visas",
     "/api/v1/sources",
+    "/api/v1/library",
+    "/api/v1/library/{id}",
     "/api/v1/contributions",
   ]) {
     assert.ok(spec.paths[path], path);
+  }
+  const libraryKeys = Object.keys(
+    spec.components.schemas.LibraryItem.properties,
+  );
+  for (const forbidden of ["summary", "notes", "drive_file_name"]) {
+    assert.equal(libraryKeys.includes(forbidden), false, forbidden);
   }
   assert.equal(
     JSON.stringify(spec.paths["/api/v1/contributions"].post.responses).includes(
@@ -191,6 +212,101 @@ async function checkApi() {
 
   const robots = await fetch(`${BASE}/api/v1/countries`);
   assert.match(robots.headers.get("x-robots-tag") ?? "", /noindex/);
+
+  await checkLibrary();
+}
+
+function publicKeys(value, found = new Set()) {
+  if (Array.isArray(value)) {
+    for (const item of value) publicKeys(item, found);
+  } else if (value && typeof value === "object") {
+    for (const [key, child] of Object.entries(value)) {
+      found.add(key);
+      publicKeys(child, found);
+    }
+  }
+  return found;
+}
+
+function assertFreeFirst(rows) {
+  let phase = "free";
+  let lastYear = Number.POSITIVE_INFINITY;
+  let sawEmptyYear = false;
+  for (const row of rows) {
+    if (phase === "free" && row.access !== "free") {
+      phase = "rest";
+      lastYear = Number.POSITIVE_INFINITY;
+      sawEmptyYear = false;
+    }
+    if (phase === "free") assert.equal(row.access, "free");
+    if (row.year === "") {
+      sawEmptyYear = true;
+      continue;
+    }
+    assert.equal(sawEmptyYear, false);
+    const year = Number(row.year);
+    assert.ok(year <= lastYear);
+    lastYear = year;
+  }
+}
+
+async function checkLibrary() {
+  const seed = parseLibraryCsv(
+    readFileSync(path.join(ROOT, "seeds", "library-public-seed.csv"), "utf8"),
+  );
+  const listed = await getJson("/api/v1/library");
+  assert.equal(listed.meta.count, 71);
+  assert.equal(listed.data.length, 71);
+  const keys = publicKeys(listed);
+  for (const forbidden of ["summary", "notes", "drive_file_name"]) {
+    assert.equal(keys.has(forbidden), false, forbidden);
+  }
+
+  const csvResponse = await fetch(`${BASE}/api/v1/library.csv`);
+  assert.equal(csvResponse.status, 200);
+  assert.match(csvResponse.headers.get("content-type") ?? "", /text\/csv/);
+  const csvText = await csvResponse.text();
+  const exported = parseLibraryCsv(csvText);
+  assert.equal(exported.length, 71);
+  assert.deepEqual(
+    Object.fromEntries(exported.map((row) => [row.id, row])),
+    Object.fromEntries(seed.map((row) => [row.id, row])),
+  );
+  assertFreeFirst(exported);
+
+  const free = await getJson(
+    "/api/v1/library?access=free&year=2022&topic=visas",
+  );
+  assert.ok(free.data.length > 0);
+  assert.ok(free.data.length < 71);
+  for (const item of free.data) {
+    assert.equal(item.access, "free");
+    assert.equal(item.year, 2022);
+    assert.ok(item.topics.includes("visas"));
+  }
+  const missing = await getJson("/api/v1/library?access=not_found");
+  assert.equal(missing.data.length, 2);
+  for (const item of missing.data) assert.equal(item.official_url, null);
+
+  const bad = await fetch(`${BASE}/api/v1/library?access=open`);
+  assert.equal(bad.status, 400);
+  const unknown = await fetch(`${BASE}/api/v1/library/xx-no-such-item`);
+  assert.equal(unknown.status, 404);
+  const invalid = await fetch(`${BASE}/api/v1/library/NOT-A-SLUG`);
+  assert.equal(invalid.status, 400);
+
+  const cook = await getJson("/api/v1/library/cook-breaking-the-contract-2022");
+  assert.equal(cook.data.access, "free");
+  assert.equal(
+    cook.data.official_url,
+    "https://doi.org/10.1177/0308275X221120172",
+  );
+  assert.equal(cook.data.last_checked, "2026-12-01");
+  const floerke = await getJson(
+    "/api/v1/library/floerke-successful-destinations-madeira-2025",
+  );
+  assert.equal(floerke.data.access, "not_found");
+  assert.equal(floerke.data.official_url, null);
 }
 
 async function checkPages() {
@@ -232,9 +348,43 @@ async function checkPages() {
   assert.match(robots, /Disallow: \//);
   const sitemap = await (await fetch(`${BASE}/sitemap.xml`)).text();
   assert.match(sitemap, /https:\/\/remotecommons\.org\/index/);
+  assert.match(sitemap, /https:\/\/remotecommons\.org\/library</);
+  assert.match(
+    sitemap,
+    /https:\/\/remotecommons\.org\/library\/cook-breaking-the-contract-2022/,
+  );
   const llms = await (await fetch(`${BASE}/llms.txt`)).text();
   assert.match(llms, /DRAFT: copy pending approval/);
   assert.match(llms, /contact_email is write-only/);
+  assert.match(llms, /\/api\/v1\/library/);
+
+  const library = await text("/library");
+  assert.match(library.html, /DRAFT: copy pending approval/);
+  assert.match(library.html, /71 entries/);
+  assert.match(library.html, /Breaking the Contract/);
+  assert.match(library.html, /href="\/library"/);
+  assert.match(library.html, /https:\/\/doi\.org\/10\.1177\/0308275X221120172/);
+  assert.match(library.html, /target="_blank"/);
+  assert.match(library.html, /research, not legal or immigration advice/);
+  const paidOnly = await text("/library?access=paid");
+  assert.match(paidOnly.html, /14 entries/);
+  assert.equal(paidOnly.html.includes("Breaking the Contract"), false);
+
+  const cook = await text("/library/cook-breaking-the-contract-2022");
+  assert.match(cook.html, /class="access access-free">free/);
+  assert.match(cook.html, /target="_blank"/);
+  assert.match(cook.html, /2026-12-01/);
+  assert.match(cook.html, /https:\/\/doi\.org\/10\.1177\/0308275X221120172/);
+
+  for (const id of [
+    "floerke-successful-destinations-madeira-2025",
+    "sherstneva-typology-digital-nomad-hubs-southeast-asia-2023",
+  ]) {
+    const page = await text(`/library/${id}`);
+    assert.match(page.html, /No official source URL has been found/);
+    assert.equal(page.html.includes('target="_blank"'), false);
+    assert.equal(page.html.includes('rel="noopener noreferrer"'), false);
+  }
 }
 
 async function getJson(pathname) {

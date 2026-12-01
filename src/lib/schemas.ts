@@ -217,6 +217,78 @@ export const contributionResponseSchema = z
   })
   .strict();
 
+export const libraryAccessSchema = z.enum([
+  "free",
+  "registration",
+  "paid",
+  "not_found",
+]);
+
+export const librarySlugSchema = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+
+export const libraryPubDateSchema = z
+  .string()
+  .regex(/^(?:\d{4}|\d{4}-\d{2}|\d{4}-\d{2}-\d{2})$/);
+
+export const libraryIdSchema = librarySlugSchema.max(80);
+
+export const libraryItemSchema = z
+  .object({
+    id: libraryIdSchema,
+    title: z.string().min(1).max(400),
+    authors: z.string().min(1).max(400).nullable(),
+    organization: z.string().min(1).max(400).nullable(),
+    year: z.number().int().min(1900).max(2100).nullable(),
+    pub_date: libraryPubDateSchema.nullable(),
+    official_url: z.string().min(8).max(500).nullable(),
+    access: libraryAccessSchema,
+    topics: z.array(librarySlugSchema).min(1).max(8),
+    last_checked: isoDateSchema,
+  })
+  .strict();
+
+export const libraryItemRecordSchema = libraryItemSchema.superRefine(
+  (item, ctx) => {
+    if (item.official_url === null && item.access !== "not_found") {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["official_url"],
+        message: "required",
+      });
+    }
+    if (item.official_url !== null && !/^https?:\/\//.test(item.official_url)) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["official_url"],
+        message: "url",
+      });
+    }
+  },
+);
+
+export const libraryListSchema = listResponseSchema(libraryItemRecordSchema);
+
+export const libraryItemResponseSchema = z
+  .object({
+    data: libraryItemRecordSchema,
+  })
+  .strict();
+
+export const libraryQuerySchema = z
+  .object({
+    topic: z.preprocess(blankToUndefined, librarySlugSchema.optional()),
+    year: z.preprocess(
+      blankToUndefined,
+      z
+        .string()
+        .regex(/^\d{4}$/)
+        .transform((value) => Number(value))
+        .optional(),
+    ),
+    access: z.preprocess(blankToUndefined, libraryAccessSchema.optional()),
+  })
+  .strict();
+
 export type Country = z.infer<typeof countrySchema>;
 export type CountryDetail = z.infer<typeof countryDetailSchema>;
 export type Visa = z.infer<typeof visaSchema>;
@@ -225,3 +297,5 @@ export type Metric = z.infer<typeof metricSchema>;
 export type ContributionInput = z.infer<typeof contributionInputSchema>;
 export type ContributionResult = z.infer<typeof contributionResultSchema>;
 export type VisaQuery = z.infer<typeof visaQuerySchema>;
+export type LibraryItem = z.infer<typeof libraryItemSchema>;
+export type LibraryQuery = z.infer<typeof libraryQuerySchema>;

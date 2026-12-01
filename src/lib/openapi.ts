@@ -100,6 +100,44 @@ export function openApiSpec() {
           responses: { "200": csvResponse() },
         },
       },
+      "/api/v1/library": {
+        get: {
+          operationId: "listLibrary",
+          summary: "List library items",
+          description:
+            "Filters: topic, year, access. Ordered with access free first, then year descending. Every matching row is returned.",
+          parameters: [topicQuery(), yearQuery(), accessQuery()],
+          responses: {
+            "200": jsonResponse("LibraryList"),
+            "400": jsonResponse("Error"),
+          },
+        },
+      },
+      "/api/v1/library.csv": {
+        get: {
+          operationId: "listLibraryCsv",
+          summary: "List library items as CSV",
+          description:
+            "Same filters and order as the JSON list. Columns match the public catalogue.",
+          parameters: [topicQuery(), yearQuery(), accessQuery()],
+          responses: {
+            "200": csvResponse(),
+            "400": jsonResponse("Error"),
+          },
+        },
+      },
+      "/api/v1/library/{id}": {
+        get: {
+          operationId: "getLibraryItem",
+          summary: "One library item",
+          parameters: [libraryIdParam()],
+          responses: {
+            "200": jsonResponse("LibraryItemResponse"),
+            "400": jsonResponse("Error"),
+            "404": jsonResponse("Error"),
+          },
+        },
+      },
       "/api/v1/contributions": {
         post: {
           operationId: "createContribution",
@@ -322,6 +360,48 @@ export function openApiSpec() {
             licence: { type: ["string", "null"] },
           },
         },
+        LibraryItem: {
+          type: "object",
+          additionalProperties: false,
+          required: [
+            "id",
+            "title",
+            "authors",
+            "organization",
+            "year",
+            "pub_date",
+            "official_url",
+            "access",
+            "topics",
+            "last_checked",
+          ],
+          properties: {
+            id: { type: "string", pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+            title: { type: "string" },
+            authors: { type: ["string", "null"] },
+            organization: { type: ["string", "null"] },
+            year: { type: ["integer", "null"], minimum: 1900, maximum: 2100 },
+            pub_date: {
+              type: ["string", "null"],
+              pattern: "^(?:\\d{4}|\\d{4}-\\d{2}|\\d{4}-\\d{2}-\\d{2})$",
+            },
+            official_url: { type: ["string", "null"] },
+            access: {
+              type: "string",
+              enum: ["free", "registration", "paid", "not_found"],
+            },
+            topics: {
+              type: "array",
+              minItems: 1,
+              maxItems: 8,
+              items: {
+                type: "string",
+                pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+              },
+            },
+            last_checked: isoDate,
+          },
+        },
         ListMeta: {
           type: "object",
           additionalProperties: false,
@@ -331,6 +411,13 @@ export function openApiSpec() {
         CountryList: listOf("Country"),
         VisaList: listOf("Visa"),
         SourceList: listOf("Source"),
+        LibraryList: listOf("LibraryItem"),
+        LibraryItemResponse: {
+          type: "object",
+          additionalProperties: false,
+          required: ["data"],
+          properties: { data: { $ref: "#/components/schemas/LibraryItem" } },
+        },
         CountryDetailResponse: {
           type: "object",
           additionalProperties: false,
@@ -454,6 +541,45 @@ function categoryQuery() {
         "youth",
         "other",
       ],
+    },
+  };
+}
+
+function libraryIdParam() {
+  return {
+    name: "id",
+    in: "path",
+    required: true,
+    schema: { type: "string", pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+  };
+}
+
+function topicQuery() {
+  return {
+    name: "topic",
+    in: "query",
+    required: false,
+    schema: { type: "string", pattern: "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+  };
+}
+
+function yearQuery() {
+  return {
+    name: "year",
+    in: "query",
+    required: false,
+    schema: { type: "string", pattern: "^\\d{4}$" },
+  };
+}
+
+function accessQuery() {
+  return {
+    name: "access",
+    in: "query",
+    required: false,
+    schema: {
+      type: "string",
+      enum: ["free", "registration", "paid", "not_found"],
     },
   };
 }

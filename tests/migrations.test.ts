@@ -35,6 +35,22 @@ function execute(sql: string) {
     "execute",
     "remote-commons",
     "--local",
+    "--yes",
+    "--json",
+    "--persist-to",
+    persist,
+    "--file",
+    file,
+  ]);
+}
+
+function executeFile(file: string) {
+  return wrangler([
+    "d1",
+    "execute",
+    "remote-commons",
+    "--local",
+    "--yes",
     "--json",
     "--persist-to",
     persist,
@@ -70,12 +86,16 @@ describe("local D1 migrations", () => {
       "scores",
       "changelog",
       "contributions",
+      "library_items",
     ]) {
       expect(names).toContain(table);
     }
     const count = execute("SELECT COUNT(*) AS n FROM countries;");
     expect(count.status, count.stderr || count.stdout).toBe(0);
     expect(count.stdout).toMatch(/"n":\s*0/);
+    const library = execute("SELECT COUNT(*) AS n FROM library_items;");
+    expect(library.status, library.stderr || library.stdout).toBe(0);
+    expect(library.stdout).toMatch(/"n":\s*0/);
   });
 
   it("rejects a published figure without a source and a verified 2023 row", () => {
@@ -105,5 +125,73 @@ describe("local D1 migrations", () => {
       UPDATE countries SET tax_residency_days = 1 WHERE iso2 = 'XX';
     `);
     expect(taxWithoutSource.status).not.toBe(0);
+  });
+
+  it("rejects a topics CHECK that subqueries json_each", () => {
+    const probe = execute(`
+      CREATE TABLE library_topics_check_probe (
+        topics TEXT NOT NULL CHECK ((SELECT count(*) FROM json_each(topics)) >= 0)
+      );
+    `);
+    expect(probe.status).not.toBe(0);
+    expect(probe.stderr || probe.stdout).toMatch(
+      /subqueries prohibited in CHECK/i,
+    );
+  });
+
+  it("seeds 71 library rows and enforces the catalogue checks", () => {
+    const seeded = executeFile("seeds/library.sql");
+    expect(seeded.status, seeded.stderr || seeded.stdout).toBe(0);
+    const again = executeFile("seeds/library.sql");
+    expect(again.status, again.stderr || again.stdout).toBe(0);
+    const count = execute("SELECT COUNT(*) AS n FROM library_items;");
+    expect(count.status, count.stderr || count.stdout).toBe(0);
+    expect(count.stdout).toMatch(/"n":\s*71/);
+
+    const missingUrl = execute(`
+      INSERT INTO library_items (id, title, access, topics, last_checked)
+      VALUES ('xx-free-null', 'XX Testland library fixture', 'free', '["policy"]', '2020-01-01');
+    `);
+    expect(missingUrl.status).not.toBe(0);
+
+    const badTopic = execute(`
+      INSERT INTO library_items (id, title, official_url, access, topics, last_checked)
+      VALUES ('xx-bad-topic', 'XX Testland library fixture', 'https://example.invalid/xx', 'free', '["Bad"]', '2020-01-01');
+    `);
+    expect(badTopic.status).not.toBe(0);
+
+    const ok = execute(`
+      INSERT INTO library_items (id, title, official_url, access, topics, last_checked)
+      VALUES ('xx-library-free', 'XX Testland library fixture', 'https://example.invalid/xx', 'free', '["visas","tax"]', '2020-01-01');
+      INSERT INTO library_items (id, title, access, topics, last_checked)
+      VALUES ('xx-library-missing', 'XX Testland library fixture', 'not_found', '["policy"]', '2020-01-01');
+    `);
+    expect(ok.status, ok.stderr || ok.stdout).toBe(0);
+
+    const badUpdate = execute(`
+      UPDATE library_items SET topics = '["Bad"]' WHERE id = 'xx-library-free';
+    `);
+    expect(badUpdate.status).not.toBe(0);
+
+    const cleanup = execute(`
+      DELETE FROM library_items WHERE id LIKE 'xx-library-%';
+    `);
+    expect(cleanup.status, cleanup.stderr || cleanup.stdout).toBe(0);
+    const after = execute("SELECT COUNT(*) AS n FROM library_items;");
+    expect(after.stdout).toMatch(/"n":\s*71/);
+
+    const cook = execute(`
+      SELECT access, official_url FROM library_items WHERE id = 'cook-breaking-the-contract-2022';
+    `);
+    expect(cook.stdout).toContain("free");
+    expect(cook.stdout).toContain("https://doi.org/10.1177/0308275X221120172");
+    const missing = execute(`
+      SELECT count(*) AS n FROM library_items
+      WHERE id IN (
+        'floerke-successful-destinations-madeira-2025',
+        'sherstneva-typology-digital-nomad-hubs-southeast-asia-2023'
+      ) AND official_url IS NULL AND access = 'not_found';
+    `);
+    expect(missing.stdout).toMatch(/"n":\s*2/);
   });
 });

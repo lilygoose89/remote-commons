@@ -3,6 +3,7 @@ import { openApiSpec } from "../src/lib/openapi";
 import {
   contributionResultSchema,
   countrySchema,
+  libraryItemSchema,
   metricSchema,
   sourceSchema,
   taxResidencySchema,
@@ -20,6 +21,9 @@ describe("openapi", () => {
         "/api/v1/countries",
         "/api/v1/countries.csv",
         "/api/v1/countries/{iso2}",
+        "/api/v1/library",
+        "/api/v1/library.csv",
+        "/api/v1/library/{id}",
         "/api/v1/sources",
         "/api/v1/sources.csv",
         "/api/v1/visas",
@@ -41,6 +45,9 @@ describe("openapi", () => {
     );
     expect(Object.keys(schemas.Source?.properties ?? {}).sort()).toEqual(
       Object.keys(sourceSchema.shape).sort(),
+    );
+    expect(Object.keys(schemas.LibraryItem?.properties ?? {}).sort()).toEqual(
+      Object.keys(libraryItemSchema.shape).sort(),
     );
     expect(Object.keys(schemas.Metric?.properties ?? {}).sort()).toEqual(
       Object.keys(metricSchema.shape).sort(),

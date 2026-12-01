@@ -1,0 +1,82 @@
+---
+import NotFound from "../../components/NotFound.astro";
+import Base from "../../layouts/Base.astro";
+import { getLibraryItem } from "../../lib/db";
+import { NOT_FOUND_STATUS } from "../../lib/library";
+import { requireDb } from "../../lib/runtime";
+
+export const prerender = false;
+
+const item = await getLibraryItem(requireDb(Astro.locals), Astro.params.id ?? "");
+if (!item) Astro.response.status = 404;
+---
+
+{
+  item ? (
+    <Base title={`${item.title} — Remote Commons`}>
+      <p>
+        <a href="/library">Library</a>
+      </p>
+      <h1>{item.title}</h1>
+      <p>
+        <a href={`/api/v1/library/${item.id}`}>{`/api/v1/library/${item.id}`}</a>
+      </p>
+      <dl class="record">
+        <div>
+          <dt>id</dt>
+          <dd>{item.id}</dd>
+        </div>
+        <div>
+          <dt>authors</dt>
+          <dd>{item.authors ?? ""}</dd>
+        </div>
+        <div>
+          <dt>organization</dt>
+          <dd>{item.organization ?? ""}</dd>
+        </div>
+        <div>
+          <dt>year</dt>
+          <dd>{item.year ?? ""}</dd>
+        </div>
+        <div>
+          <dt>pub_date</dt>
+          <dd>{item.pub_date ?? ""}</dd>
+        </div>
+        <div>
+          <dt>access</dt>
+          <dd class={`access access-${item.access}`}>{item.access}</dd>
+        </div>
+        <div>
+          <dt>topics</dt>
+          <dd class="topics">
+            {item.topics.map((topic) => (
+              <a class="chip" href={`/library?topic=${topic}`}>
+                {topic}
+              </a>
+            ))}
+          </dd>
+        </div>
+        <div>
+          <dt>official_url</dt>
+          <dd class="url">
+            {item.official_url ? (
+              <a href={item.official_url} target="_blank" rel="noopener noreferrer">
+                {item.official_url}
+              </a>
+            ) : (
+              <span class="missing">{NOT_FOUND_STATUS}</span>
+            )}
+          </dd>
+        </div>
+        <div>
+          <dt>last_checked</dt>
+          <dd>
+            <time datetime={item.last_checked}>{item.last_checked}</time>
+          </dd>
+        </div>
+      </dl>
+    </Base>
+  ) : (
+    <NotFound />
+  )
+}

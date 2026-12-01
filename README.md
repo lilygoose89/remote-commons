@@ -2,9 +2,9 @@
 
 DRAFT skeleton for [remotecommons.org](https://remotecommons.org). Research site. Not legal or immigration advice.
 
-Astro 5 on Cloudflare Workers (not Pages), with Cloudflare D1 as the store for countries, visas, and sources. Pages are server-rendered by the Worker. The read API is JSON, validated with Zod on the way in and out.
+Astro 5 on Cloudflare Workers (not Pages), with Cloudflare D1 as the store for countries, visas, sources, and the research library. Pages are server-rendered by the Worker. The read API is JSON, validated with Zod on the way in and out.
 
-No country, visa, fee, or date rows are shipped. `wrangler.jsonc` uses placeholder account and database ids. Do not deploy it, do not create Cloudflare resources, and do not change DNS.
+No country, visa, fee, or date rows are shipped. The library seed is 71 public catalogue rows. `wrangler.jsonc` uses placeholder account and database ids. Do not deploy it, do not create Cloudflare resources, and do not change DNS.
 
 ## Run locally
 
@@ -13,11 +13,12 @@ Node 22.
 ```sh
 npm ci
 npm run db:migrate:local
+npm run db:seed:local
 npm run build
 npm run dev
 ```
 
-`npm run dev` is `wrangler dev`. It serves the built Worker and a local D1 at <http://127.0.0.1:8787>. Apply migrations before the first boot so the tables exist. The local database lives under `.wrangler/` and is gitignored.
+`npm run dev` is `wrangler dev`. It serves the built Worker and a local D1 at <http://127.0.0.1:8787>. Apply migrations, then seed the library, before the first boot so the tables and catalogue exist. The local database lives under `.wrangler/` and is gitignored.
 
 Copy `.env.example` to `.env` only if you need a local override. Do not commit `.env`.
 
@@ -33,21 +34,25 @@ Copy `.env.example` to `.env` only if you need a local override. Do not commit `
 
 ## API
 
-| Method | Path                                                                | Notes                                     |
-| ------ | ------------------------------------------------------------------- | ----------------------------------------- |
-| GET    | `/api/v1/countries`                                                 | `{ data: [], meta: { count } }`           |
-| GET    | `/api/v1/countries/:iso2`                                           | Country plus its visas. 404 when missing. |
-| GET    | `/api/v1/visas`                                                     | Filters: `country`, `category`, `status`. |
-| GET    | `/api/v1/sources`                                                   | Sources used by published figures.        |
-| GET    | `/api/v1/countries.csv`, `/api/v1/visas.csv`, `/api/v1/sources.csv` | CSV variants.                             |
-| GET    | `/api/openapi.json`                                                 | OpenAPI 3.1.                              |
-| POST   | `/api/v1/contributions`                                             | Pending review only. JSON or a form body. |
+| Method | Path                                                                                       | Notes                                                                      |
+| ------ | ------------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- |
+| GET    | `/api/v1/countries`                                                                        | `{ data: [], meta: { count } }`                                            |
+| GET    | `/api/v1/countries/:iso2`                                                                  | Country plus its visas. 404 when missing.                                  |
+| GET    | `/api/v1/visas`                                                                            | Filters: `country`, `category`, `status`.                                  |
+| GET    | `/api/v1/sources`                                                                          | Sources used by published figures.                                         |
+| GET    | `/api/v1/library`                                                                          | Filters: `topic`, `year`, `access`. Free rows first, then year descending. |
+| GET    | `/api/v1/library/:id`                                                                      | One catalogue item. 404 when missing.                                      |
+| GET    | `/api/v1/countries.csv`, `/api/v1/visas.csv`, `/api/v1/sources.csv`, `/api/v1/library.csv` | CSV variants. The library CSV uses the public catalogue columns.           |
+| GET    | `/api/openapi.json`                                                                        | OpenAPI 3.1.                                                               |
+| POST   | `/api/v1/contributions`                                                                    | Pending review only. JSON or a form body.                                  |
 
-An empty database returns empty arrays and CSV files that contain only the header row.
+An empty database returns empty arrays and CSV files that contain only the header row. After the library seed, `/api/v1/library` returns the 71 catalogue rows. Country, visa, and source lists stay empty.
 
 ## Pages
 
-`/`, `/index`, `/whitepaper`, `/methodology`, `/about`, `/contribute`.
+`/`, `/index`, `/library`, `/library/:id`, `/whitepaper`, `/methodology`, `/about`, `/contribute`.
+
+`/library` lists the catalogue. Each row links to its item page and, when `official_url` is present, to that URL in a new tab. Rows with `access` `not_found` have no official URL. The site does not host or embed the source files.
 
 `/index` is the countries index. It fetches `/api/v1/countries` and `/api/v1/visas` once and renders a policymaker view (one row per programme) and a nomad view (one row per country). No score is calculated.
 
@@ -74,7 +79,9 @@ Both default to off. `wrangler.jsonc` sets `INDEXABLE` to `false` for the defaul
 - `json_valid` on `methods.weights_json`.
 - Indexes for the visa filters and contribution status.
 
-There is no seed file.
+`migrations/0002_library.sql` adds `library_items`. SQLite rejects subqueries inside `CHECK`, so the topics array is checked with `json_type` and `json_array_length`, and each topic string is checked by a trigger. `official_url` may be null only when `access` is `not_found`.
+
+`seeds/library-public-seed.csv` is the public catalogue. `seeds/library.sql` loads those 71 rows and no others. Country, visa, and source tables stay empty.
 
 ## Checks
 
@@ -85,10 +92,11 @@ npm test
 npm run scan-secrets
 npm run build
 npm run db:migrate:local
+npm run db:seed:local
 npm run smoke
 ```
 
-`npm test` includes a local D1 migration check with an `XX` / Testland fixture that stays in the test process. `npm run smoke` boots `wrangler dev` and checks that the API returns empty arrays and a valid OpenAPI document.
+`npm test` includes a local D1 migration check with an `XX` / Testland fixture that stays in the test process, and checks that the library seed loads 71 rows. `npm run smoke` boots `wrangler dev` and checks the API, including the library catalogue.
 
 GitHub Actions runs those checks. The deploy job is commented out.
 

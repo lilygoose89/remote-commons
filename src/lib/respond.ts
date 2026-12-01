@@ -1,13 +1,16 @@
 import { toCsv } from "./csv";
 import {
   getCountry,
+  getLibraryItem,
   insertContribution,
   listCountries,
+  listLibraryItems,
   listSources,
   listVisas,
   type SqlDatabase,
 } from "./db";
 import { csvResponse, HttpError, json, jsonError } from "./http";
+import { LIBRARY_CSV_COLUMNS } from "./library";
 import {
   type ContributionInput,
   contributionInputSchema,
@@ -15,6 +18,10 @@ import {
   countryDetailResponseSchema,
   countryListSchema,
   iso2Schema,
+  libraryIdSchema,
+  libraryItemResponseSchema,
+  libraryListSchema,
+  libraryQuerySchema,
   sourceListSchema,
   visaListSchema,
   visaQuerySchema,
@@ -162,6 +169,52 @@ export async function sourcesCsv(db: SqlDatabase): Promise<Response> {
   return csvResponse(toCsv(columns, data), "sources.csv");
 }
 
+export async function libraryJson(
+  db: SqlDatabase,
+  url: URL,
+): Promise<Response> {
+  const filter = readLibraryQuery(url);
+  const data = await listLibraryItems(db, filter);
+  return json(libraryListSchema.parse({ data, meta: { count: data.length } }));
+}
+
+export async function libraryCsv(db: SqlDatabase, url: URL): Promise<Response> {
+  const filter = readLibraryQuery(url);
+  const data = await listLibraryItems(db, filter);
+  const rows = data.map((item) => ({
+    id: item.id,
+    title: item.title,
+    authors: item.authors,
+    organization: item.organization,
+    year: item.year,
+    pub_date: item.pub_date,
+    official_url: item.official_url,
+    access: item.access,
+    topics: item.topics.join(";"),
+    last_checked: item.last_checked,
+  }));
+  return csvResponse(toCsv(LIBRARY_CSV_COLUMNS, rows), "library.csv");
+}
+
+export async function libraryItemJson(
+  db: SqlDatabase,
+  id: string | undefined,
+): Promise<Response> {
+  const parsed = libraryIdSchema.safeParse(id ?? "");
+  if (!parsed.success) {
+    throw new HttpError(400, "invalid_id", "id must be a lowercase slug.");
+  }
+  const item = await getLibraryItem(db, parsed.data);
+  if (!item) {
+    throw new HttpError(
+      404,
+      "not_found",
+      "No library item is published for that id.",
+    );
+  }
+  return json(libraryItemResponseSchema.parse({ data: item }));
+}
+
 export async function createContribution(
   db: SqlDatabase,
   request: Request,
@@ -201,6 +254,23 @@ export async function createContribution(
     parsed.data satisfies ContributionInput,
   );
   return json(contributionResponseSchema.parse({ data: result }), 201);
+}
+
+function readLibraryQuery(url: URL) {
+  const parsed = libraryQuerySchema.safeParse({
+    topic: url.searchParams.get("topic"),
+    year: url.searchParams.get("year"),
+    access: url.searchParams.get("access"),
+  });
+  if (!parsed.success) {
+    throw new HttpError(
+      400,
+      "invalid_query",
+      "One or more query parameters are invalid.",
+      parsed.error.issues.map((issue) => issue.path.join(".")),
+    );
+  }
+  return parsed.data;
 }
 
 function readVisaQuery(url: URL) {
