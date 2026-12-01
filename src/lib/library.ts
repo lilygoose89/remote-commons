@@ -52,6 +52,21 @@ export function libraryHref(
   return query ? `/library?${query}` : "/library";
 }
 
+/** Free copy when listed, otherwise the official PDF when that file is already free. */
+export function primaryReadingUrl(
+  item: Pick<LibraryItem, "access" | "free_url" | "official_url">,
+): string | null {
+  if (item.free_url) return item.free_url;
+  if (
+    item.access === "free" &&
+    item.official_url &&
+    /\.pdf(?:$|[?#])/i.test(item.official_url)
+  ) {
+    return item.official_url;
+  }
+  return null;
+}
+
 export function libraryFacets(
   items: readonly Pick<LibraryItem, "topics" | "year">[],
 ): { topics: string[]; years: number[] } {

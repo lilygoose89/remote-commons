@@ -7,7 +7,11 @@ import {
 } from "../scripts/library-csv.mjs";
 import { trackedFiles } from "../scripts/scan-secrets.mjs";
 import { LIBRARY_ORDER } from "../src/lib/db";
-import { libraryFacets, libraryHref } from "../src/lib/library";
+import {
+  libraryFacets,
+  libraryHref,
+  primaryReadingUrl,
+} from "../src/lib/library";
 import { llmsTxt } from "../src/lib/llms";
 import {
   libraryItemRecordSchema,
@@ -148,9 +152,25 @@ describe("library catalogue", () => {
     const withFreeUrl = rows.filter((row) => row.free_url !== "");
     expect(withFreeUrl.map((row) => row.id).sort()).toEqual([
       "aroles-becoming-mainstream-2020",
+      "arslan-from-tourists-to-nomads-2024",
+      "bednorz-orel-solvak-digital-nomad-destination-small-states-2026",
       "hermann-paris-digital-nomadism-nexus-2020",
+      "orel-divergent-temporalities-belonging-2026",
       "sanchez-vergara-home-office-here-and-now-2023",
     ]);
+    expect(withFreeUrl.map((row) => row.free_url).sort()).toEqual(
+      [
+        "https://d.cobiss.net/repository/si/files/257872131/169468/What-makes-a-digital-nomad-destination-The-case-of-small-sta.pdf",
+        "https://hdl.handle.net/20.500.11797/imarina9290331",
+        "https://journals.sagepub.com/eprint/7ZKS7X6R5XWT4FGVS25W/full",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7561234/",
+        "https://research.birmingham.ac.uk/en/publications/becoming-mainstream-the-professionalisation-and-corporatisation-o/",
+        "https://www.emerald.com/whatt/article-pdf/16/3/269/9573390/whatt-03-2024-0046.pdf",
+      ].sort(),
+    );
+    expect(withFreeUrl.some((row) => row.free_url.includes("?ft="))).toBe(
+      false,
+    );
     for (const row of withFreeUrl) {
       expect(row.access).toBe("free");
       expect(row.official_url.startsWith("https://doi.org/")).toBe(true);
@@ -162,11 +182,24 @@ describe("library catalogue", () => {
       ]),
     );
     expect(counts).toEqual({
-      free: 54,
-      paid: 11,
-      registration: 4,
+      free: 58,
+      paid: 8,
+      registration: 3,
       not_found: 2,
     });
+    const remote = byId.get("remote-best-destinations-for-remote-work-2024");
+    expect(remote?.access).toBe("free");
+    expect(remote?.free_url).toBe("");
+    expect(remote?.official_url).toBe(
+      "https://go.remote.com/hubfs/email%20marketing/Gated%20Content/Best%20Destinations%202024/Best_Destinations_for_Remote_Work_2024.pdf",
+    );
+    expect(
+      primaryReadingUrl({
+        access: "free",
+        free_url: null,
+        official_url: remote?.official_url ?? null,
+      }),
+    ).toBe(remote?.official_url);
     expect(byId.get("statista-digital-nomads-dossier")?.year).toBe("");
     expect(byId.get("zhou-attracting-digital-nomads-2024")?.title).toBe(
       "Attracting digital nomads: Smart destination strategies, innovation and competitiveness",

@@ -257,8 +257,13 @@ async function checkLibrary() {
   const listed = await getJson("/api/v1/library");
   assert.equal(listed.meta.count, 71);
   assert.equal(listed.data.length, 71);
-  assert.equal(listed.data.filter((item) => item.access === "free").length, 54);
-  assert.equal(listed.data.filter((item) => item.free_url).length, 3);
+  assert.equal(listed.data.filter((item) => item.access === "free").length, 58);
+  assert.equal(listed.data.filter((item) => item.access === "paid").length, 8);
+  assert.equal(
+    listed.data.filter((item) => item.access === "registration").length,
+    3,
+  );
+  assert.equal(listed.data.filter((item) => item.free_url).length, 6);
   const keys = publicKeys(listed);
   for (const forbidden of ["summary", "notes", "drive_file_name"]) {
     assert.equal(keys.has(forbidden), false, forbidden);
@@ -369,10 +374,10 @@ async function checkPages() {
   assert.match(library.html, /target="_blank"/);
   assert.match(library.html, /research, not legal or immigration advice/);
   const paidOnly = await text("/library?access=paid");
-  assert.match(paidOnly.html, /11 entries/);
+  assert.match(paidOnly.html, /8 entries/);
   assert.equal(paidOnly.html.includes("Breaking the Contract"), false);
   const freeOnly = await text("/library?access=free");
-  assert.match(freeOnly.html, /54 entries/);
+  assert.match(freeOnly.html, /58 entries/);
 
   const copies = [
     {
@@ -391,6 +396,23 @@ async function checkPages() {
         "https://research.birmingham.ac.uk/en/publications/becoming-mainstream-the-professionalisation-and-corporatisation-o/",
       officialUrl: "https://doi.org/10.1111/ntwe.12158",
     },
+    {
+      id: "bednorz-orel-solvak-digital-nomad-destination-small-states-2026",
+      freeUrl:
+        "https://d.cobiss.net/repository/si/files/257872131/169468/What-makes-a-digital-nomad-destination-The-case-of-small-sta.pdf",
+      officialUrl: "https://doi.org/10.1080/14616688.2025.2586685",
+    },
+    {
+      id: "orel-divergent-temporalities-belonging-2026",
+      freeUrl: "https://journals.sagepub.com/eprint/7ZKS7X6R5XWT4FGVS25W/full",
+      officialUrl: "https://doi.org/10.1177/19427786251374144",
+    },
+    {
+      id: "arslan-from-tourists-to-nomads-2024",
+      freeUrl:
+        "https://www.emerald.com/whatt/article-pdf/16/3/269/9573390/whatt-03-2024-0046.pdf",
+      officialUrl: "https://doi.org/10.1108/WHATT-03-2024-0046",
+    },
   ];
   for (const copy of copies) {
     const body = await getJson(`/api/v1/library/${copy.id}`);
@@ -407,7 +429,27 @@ async function checkPages() {
     assert.ok(heading.includes(`href="${copy.freeUrl}"`), copy.id);
     assert.ok(heading.includes('target="_blank"'), copy.id);
     assert.ok(page.html.includes(copy.officialUrl), copy.id);
+    assert.equal(page.html.includes("?ft="), false, copy.id);
   }
+
+  const remotePdf =
+    "https://go.remote.com/hubfs/email%20marketing/Gated%20Content/Best%20Destinations%202024/Best_Destinations_for_Remote_Work_2024.pdf";
+  const remoteBody = await getJson(
+    "/api/v1/library/remote-best-destinations-for-remote-work-2024",
+  );
+  assert.equal(remoteBody.data.access, "free");
+  assert.equal(remoteBody.data.free_url, null);
+  assert.equal(remoteBody.data.official_url, remotePdf);
+  const remotePage = await text(
+    "/library/remote-best-destinations-for-remote-work-2024",
+  );
+  const remoteHeading = remotePage.html.slice(
+    remotePage.html.indexOf("<h1"),
+    remotePage.html.indexOf("</h1>"),
+  );
+  assert.ok(remoteHeading.includes(`href="${remotePdf}"`));
+  assert.match(remotePage.html, /class="access access-free">free/);
+  assert.ok(remotePage.html.includes(remotePdf));
 
   const cook = await text("/library/cook-breaking-the-contract-2022");
   assert.match(cook.html, /class="access access-free">free/);

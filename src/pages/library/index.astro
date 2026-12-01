@@ -7,6 +7,7 @@ import {
   libraryHref,
   CATALOGUE_ENTRY,
   NOT_FOUND_STATUS,
+  primaryReadingUrl,
   RECORD_LABEL,
 } from "../../lib/library";
 import { requireDb } from "../../lib/runtime";
@@ -51,7 +52,7 @@ const columns = [
   {
     parsed.success ? (
       <p id="library-note">
-        DRAFT: copy pending approval. {items.length} entries. Filters select topic, year, and access. A title opens the free copy when one is listed.
+        DRAFT: copy pending approval. {items.length} entries. Filters select topic, year, and access. A title opens the free copy when one is listed. If there is no separate free copy and the official file is a PDF, the title opens that file.
       </p>
     ) : (
       <p id="library-note">DRAFT: copy pending approval. Those filters are not valid.</p>
@@ -172,9 +173,13 @@ const columns = [
                   data-checked={item.last_checked}
                 >
                   <td>
-                    {item.free_url ? (
+                    {primaryReadingUrl(item) ? (
                       <>
-                        <a href={item.free_url} target="_blank" rel="noopener noreferrer">
+                        <a
+                          href={primaryReadingUrl(item)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                        >
                           {item.title}
                         </a>
                         <a class="catalogue" href={`/library/${item.id}`}>

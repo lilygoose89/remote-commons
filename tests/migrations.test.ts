@@ -196,11 +196,19 @@ describe("local D1 migrations", () => {
     const free = execute(
       "SELECT COUNT(*) AS n FROM library_items WHERE access = 'free';",
     );
-    expect(free.stdout).toMatch(/"n":\s*54/);
+    expect(free.stdout).toMatch(/"n":\s*58/);
     const copies = execute(
       "SELECT COUNT(*) AS n FROM library_items WHERE free_url IS NOT NULL;",
     );
-    expect(copies.stdout).toMatch(/"n":\s*3/);
+    expect(copies.stdout).toMatch(/"n":\s*6/);
+    const paid = execute(
+      "SELECT COUNT(*) AS n FROM library_items WHERE access = 'paid';",
+    );
+    expect(paid.stdout).toMatch(/"n":\s*8/);
+    const registration = execute(
+      "SELECT COUNT(*) AS n FROM library_items WHERE access = 'registration';",
+    );
+    expect(registration.stdout).toMatch(/"n":\s*3/);
     const aroles = execute(
       "SELECT access, free_url, official_url FROM library_items WHERE id = 'aroles-becoming-mainstream-2020';",
     );

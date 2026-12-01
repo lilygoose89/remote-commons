@@ -2,13 +2,18 @@
 import NotFound from "../../components/NotFound.astro";
 import Base from "../../layouts/Base.astro";
 import { getLibraryItem } from "../../lib/db";
-import { NOT_FOUND_STATUS, RECORD_LABEL } from "../../lib/library";
+import {
+  NOT_FOUND_STATUS,
+  primaryReadingUrl,
+  RECORD_LABEL,
+} from "../../lib/library";
 import { requireDb } from "../../lib/runtime";
 
 export const prerender = false;
 
 const item = await getLibraryItem(requireDb(Astro.locals), Astro.params.id ?? "");
 if (!item) Astro.response.status = 404;
+const reading = item ? primaryReadingUrl(item) : null;
 ---
 
 {
@@ -17,9 +22,9 @@ if (!item) Astro.response.status = 404;
       <p>
         <a href="/library">Library</a>
       </p>
-      {item.free_url ? (
+      {reading ? (
         <h1>
-          <a href={item.free_url} target="_blank" rel="noopener noreferrer">
+          <a href={reading} target="_blank" rel="noopener noreferrer">
             {item.title}
           </a>
         </h1>
