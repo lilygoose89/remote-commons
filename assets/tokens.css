@@ -1,0 +1,30 @@
+/* Remote Commons design tokens. DRAFT, not sealed. Only file with raw colour values. */
+:root{
+  /* colour: ink, parchment, teal, coral. Nothing else. */
+  --ink:#00272b;          /* CNXlocal ink: headings, links, rules, UI */
+  --text:#193c3e;         /* body: 90% ink into parchment, 11.5:1 */
+  --meta:#476260;         /* dates, labels, metadata: 72% ink, 6.35:1 (AA) */
+  --rule:#dbddce;         /* hairlines (non-text) */
+  --rule-strong:#b2bbb0;  /* dashed slots, input edges (non-text) */
+  --parchment:#fffbe9;    /* warm ground, never #fff */
+  --raised:#fffdf4;       /* raised surfaces: menus, panel, cite */
+  --teal:#1e3231;         /* whitepaper field: dark band, publication frame */
+  --on-teal:#fffbe9;      /* text on teal, 13:1 */
+  --on-teal-muted:#c7c9bb;/* secondary text on teal, 8:1 */
+  --coral:#fe5f54;        /* pops only: marks, rules, focus. Never body text */
+  --coral-text:#c52b20;   /* reserved: small coral text if ever needed, 5.4:1 */
+  --scrim:rgb(0 39 43 / .2);
+  /* type: pairing set per html[data-type]; default Newsreader + Instrument Sans */
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --serif-w:500;          /* display/heading weight */
+  --serif-track:-0.012em;
+  /* scale (rem) */
+  --t-hero:3.4rem;--t-h1:2.5rem;--t-h2:1.6rem;--t-h3:1.2rem;--t-pub:1.06rem;
+  --t-body:1rem;--t-intro:1.2rem;--t-meta:.875rem;--t-label:.72rem;
+  /* space + layout */
+  --s1:.25rem;--s2:.5rem;--s3:.75rem;--s4:1rem;--s5:1.5rem;--s6:2rem;--s7:3rem;--s8:4.5rem;
+  --w:68rem;--w-read:44rem;--radius:2px;--hair:1px;
+}
+html[data-type="literata"]{--serif:"Literata",Georgia,serif;--sans:"Geist",system-ui,sans-serif;--serif-w:500;--serif-track:-0.015em}
+html[data-type="fraunces"]{--serif:"Fraunces",Georgia,serif;--sans:"IBM Plex Sans",system-ui,sans-serif;--serif-w:450;--serif-track:-0.01em}
