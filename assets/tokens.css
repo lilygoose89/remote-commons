@@ -27,6 +27,7 @@
   /* scale (rem) */
   --t-hero:3.4rem;--t-h1:2.5rem;--t-h2:1.6rem;--t-h3:1.2rem;--t-pub:1.06rem;
   --t-body:1rem;--t-intro:1.2rem;--t-meta:.875rem;--t-label:.72rem;
+  --t-expert-name:2rem; /* expert card display name */
   /* space + layout */
   --s1:.25rem;--s2:.5rem;--s3:.75rem;--s4:1rem;--s5:1.5rem;--s6:2rem;--s7:3rem;--s8:4.5rem;
   --w:68rem;--w-read:44rem;--radius:2px;--hair:1px;
