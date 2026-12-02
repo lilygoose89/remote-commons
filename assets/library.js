@@ -2,6 +2,7 @@
 (function(){
 const D=window.RC_DATA,START=window.RC_START;
 const AM={free:'Free',registration:'Free after sign-up',paid:'Paid',not_found:'No copy found'};
+const amchip=d=>d.access==='free'?'':`<span class="am ${d.access}">${AM[d.access]}</span>`;
 const AO={free:0,registration:1,paid:2,not_found:3};
 const TYPES=['Journal article','Policy institute','Advisory / law firm','Industry report','Book / chapter','Thesis','Dataset'];
 const TOPICS=['policy','visas','tax','legal','citizenship','remote-work','economics','demographics','tourism','destinations','community-impacts'];
@@ -33,18 +34,17 @@ function items(){let rs=D.filter(d=>ok(d)).sort(cmp);if(!fil())rs=rs.filter(d=>!
 const span=all=>{const y=all.map(x=>+x.year).filter(Boolean);return Math.min(...y)+'–'+Math.max(...y)};
 const go=d=>d.go?`href="${e(d.go)}" rel="noopener" target="_blank"`:`href="${d.id}/"`;
 function card(it){const d=it.d;
- if(it.s)return `<article class="card"><span class="ty">Report series</span><a class="ttl" href="#" data-series="${e(it.s)}">${e(it.s)}</a><div class="sub">${it.all.length} editions · ${span(it.all)}</div><div class="foot"><span class="am ${d.access}">${AM[d.access]}</span><a href="#" data-series="${e(it.s)}">Editions</a></div></article>`;
- return `<article class="card"><span class="ty">${e(d.type)}</span><a class="ttl" ${go(d)} title="${e(d.where?'Opens at '+d.where:'Details')}">${e(d.title)}</a><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div><div class="foot"><span class="am ${d.access}">${AM[d.access]}</span><a href="${d.id}/">Details</a></div></article>`}
-function row(d){return `<tr><td><a class="t" ${go(d)}>${e(d.title)}</a><div class="by">${e([au(d.authors),org(d.org)].filter(Boolean).join(' · '))}</div></td><td>${e(d.year||'–')}</td><td class="nw"><span class="am ${d.access}">${AM[d.access]}</span></td><td class="d"><a href="${d.id}/">Details</a></td></tr>`}
+ if(it.s)return `<article class="card"><span class="ty">Report series</span><a class="ttl" href="#" data-series="${e(it.s)}">${e(it.s)}</a><div class="sub">${it.all.length} editions · ${span(it.all)}</div><div class="foot">${amchip(d)}<a href="#" data-series="${e(it.s)}">Editions</a></div></article>`;
+ return `<article class="card"><span class="ty">${e(d.type)}</span><a class="ttl" ${go(d)} title="${e(d.where?'Opens at '+d.where:'Details')}">${e(d.title)}</a><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div><div class="foot">${amchip(d)}<a href="${d.id}/">Details</a></div></article>`}
+function row(d){return `<tr><td><a class="t" ${go(d)}>${e(d.title)}</a><div class="by">${e([au(d.authors),org(d.org)].filter(Boolean).join(' · '))}</div></td><td>${e(d.year||'–')}</td><td class="nw">${amchip(d)}</td><td class="d"><a href="${d.id}/">Details</a></td></tr>`}
 function th(k,t){const on=S.sort==k||(k=='year'&&['new','old'].includes(S.sort));const a=on?(k=='year'?(S.sort=='new'?' ↓':' ↑'):(S.dir>0?' ↑':' ↓')):'';return `<th class="${on?'on':''}" data-sort="${k}">${t}${a}</th>`}
 function draw(){const its=items(),n=its.reduce((s,i)=>s+(i.s?i.all.length:1),0);let h='';
- const feat=d=>`<a class="card" href="${d.id}/"><span class="ty">${e(d.type)}</span><span class="ttl">${e(d.title)}</span><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div><div class="foot"><span class="am ${d.access}">${AM[d.access]}</span></div></a>`;
- if(!fil())h+=`<section class="start" aria-labelledby="sh"><h2 id="sh">Start here: mobility and visa policy</h2><div class="grid">${START.map(id=>feat(D.find(x=>x.id==id))).join('')}</div></section>`;
+ const start=document.getElementById('start');if(start)start.hidden=!!fil();
  h+=`<h2 class="allh">${fil()?'Results':'All other works'} <span>${n}${fil()?'':' more · '+D.length+' in total'}</span></h2>`;
  if(!its.length)h+=`<p class="small">Nothing matches. <button class="xs" id="clr2">Clear filters</button></p>`;
  else if(S.view=='grid')h+=`<div class="grid">${its.map(card).join('')}</div>`;
  else{h+=`<table><thead><tr>${th('title','Title')}${th('year','Year')}${th('access','Access')}<th class="nos"><span class="hm">Record</span></th></tr></thead><tbody>`;
-  for(const it of its){if(it.s&&!S.open.has(it.s))h+=`<tr><td><a class="t" href="#" data-series="${e(it.s)}">${e(it.s)}</a><div class="by">${it.all.length} editions · <button class="xs" data-expand="${e(it.s)}">show all</button></div></td><td class="nw">${span(it.all)}</td><td><span class="am ${it.d.access}">${AM[it.d.access]}</span></td><td></td></tr>`;
+  for(const it of its){if(it.s&&!S.open.has(it.s))h+=`<tr><td><a class="t" href="#" data-series="${e(it.s)}">${e(it.s)}</a><div class="by">${it.all.length} editions · <button class="xs" data-expand="${e(it.s)}">show all</button></div></td><td class="nw">${span(it.all)}</td><td>${amchip(it.d)}</td><td></td></tr>`;
    else if(it.s)it.all.forEach(d=>h+=row(d));else h+=row(it.d)}
   h+='</tbody></table>'}
  document.getElementById('out').innerHTML=h}
