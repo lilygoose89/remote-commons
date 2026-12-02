@@ -59,7 +59,7 @@ main>.band{max-width:none;margin-left:calc(-1*var(--s5));margin-right:calc(-1*va
 .band .btn:hover{background:var(--parchment);border-color:var(--parchment);color:var(--ink)}
 .band .btn2{color:var(--on-teal);border-color:var(--on-teal-muted)}
 .band .btn2:hover{border-color:var(--on-teal);color:var(--on-teal)}
-.cov{display:block;width:100%;height:auto;border-radius:0}
+.cov{display:block;width:100%;height:auto;border-radius:0;box-shadow:var(--cov-lift)}
 .wpband{margin-top:var(--s4)}
 .wpband .in{max-width:56rem}
 .wpband h1{font-size:2.6rem}
@@ -161,7 +161,7 @@ body.pk .panel{transform:none}body.pk .scrim{display:block}
  .top{gap:var(--s3) var(--s5);padding:var(--s4)}.top nav{margin-left:0;gap:var(--s4)}
  main{padding:0 var(--s4) var(--s7)}main>.band{margin-left:calc(-1*var(--s4));margin-right:calc(-1*var(--s4))}
  .band{padding:var(--s6) var(--s4)}.band h2{font-size:1.8rem}.wpband h1{font-size:2rem}
- .pub{grid-template-columns:1fr;gap:var(--s5)}.cov{max-width:15rem}
+ .pub{grid-template-columns:1fr;gap:var(--s5)}.cov{max-width:15rem;margin-inline:auto}
  .homegrid{grid-template-columns:1fr;gap:var(--s6)}
  ol.index li{grid-template-columns:3rem 1fr;gap:var(--s3)}.no{width:2.5rem;height:2.5rem;font-size:var(--t-h3)}
  .hero{padding:var(--s6) 0 var(--s5)}.hero .lede{font-size:1.2rem}

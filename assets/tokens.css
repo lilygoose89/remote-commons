@@ -15,6 +15,8 @@
   --coral:#fe5f54;        /* solid fills only: numeral blocks, primary btn, small marks. Never body text, never lines */
   --coral-text:#c52b20;   /* reserved: small coral text if ever needed, 5.2:1 */
   --scrim:rgb(0 39 43 / .2);
+  /* cover-only (whitepaper JPG on the teal band): light edge + lift. Not for UI. */
+  --cov-lift:0 0 0 2px var(--parchment),0 .35rem .7rem rgb(0 39 43 / .35),0 1rem 2rem rgb(0 39 43 / .45);
   /* type: pairing set per html[data-type]; default Newsreader + Instrument Sans */
   --serif:"Newsreader",Georgia,"Times New Roman",serif;
   --sans:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
