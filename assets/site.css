@@ -156,6 +156,22 @@ body.pk .panel{transform:none}body.pk .scrim{display:block}
 .panel .x{position:absolute;top:var(--s3);right:var(--s4);border:0;background:none;font-size:1.4rem;color:var(--meta);cursor:pointer}
 .panel ul{list-style:none;padding:0}.panel li{padding:var(--s2) 0;border-top:var(--hair) solid var(--rule);display:flex;gap:var(--s3);justify-content:space-between}
 .static-list li{margin:var(--s1) 0}
+
+/* expert directory: photo-led person cards */
+.experts{grid-template-columns:repeat(3,1fr);gap:var(--s5);margin-top:var(--s5)}
+.person{padding:0;gap:0;overflow:hidden}
+.person .frame{width:100%;aspect-ratio:4/5;height:auto;background:var(--coral);border-radius:0;box-shadow:none;overflow:hidden;display:block}
+.person .initials{width:100%;height:100%;color:var(--on-teal);background:transparent;border-radius:0;display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-weight:var(--serif-w);font-size:var(--t-h1)}
+.person .portrait{width:100%;height:100%;object-fit:cover;object-position:50% 18%;border-radius:0;display:block}
+.person .copy{padding:var(--s4);display:flex;flex-direction:column;gap:var(--s2);flex:1}
+.person .ttl{margin:0;display:block;-webkit-line-clamp:unset;overflow:visible;text-decoration:none;font-size:var(--t-h2);line-height:1.15}
+.person .ttl:hover{text-decoration:none}
+.person .role{margin:0;color:var(--text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.person .bio{margin:0;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.person .topics{margin:0}
+.person .listed{margin:0;font-size:var(--t-meta);color:var(--meta)}
+.person .label{margin-bottom:0}
+.person .copy .foot{margin-top:auto;padding-top:var(--s3)}
 @media(max-width:48rem){
  :root{--t-hero:2.5rem;--t-h1:2rem;--t-h2:1.35rem}
  .top{gap:var(--s3) var(--s5);padding:var(--s4)}.top nav{margin-left:0;gap:var(--s4)}
@@ -165,6 +181,6 @@ body.pk .panel{transform:none}body.pk .scrim{display:block}
  .homegrid{grid-template-columns:1fr;gap:var(--s6)}
  ol.index li{grid-template-columns:3rem 1fr;gap:var(--s3)}.no{width:2.5rem;height:2.5rem;font-size:var(--t-h3)}
  .hero{padding:var(--s6) 0 var(--s5)}.hero .lede{font-size:1.2rem}
- .search{max-width:none;flex-basis:100%}.hm{display:none}.grid,.start .grid,.starthome .grid{grid-template-columns:1fr}
+ .search{max-width:none;flex-basis:100%}.hm{display:none}.grid,.start .grid,.starthome .grid,.experts{grid-template-columns:1fr}
 }
 .crumb+.label{margin-top:var(--s6)}
