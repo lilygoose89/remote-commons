@@ -8,7 +8,7 @@
   --rule-strong:#aeb7b5;  /* dashed slots, input edges: 30% ink (non-text) */
   --parchment:#f8f5f0;    /* cool warm paper, never #fff, no yellow cast */
   --raised:#fcfaf8;       /* raised surfaces: 50% parchment + white */
-  --card:#ebe9e5;         /* library cards: 6% teal into parchment */
+  --card:#d5d6d1;         /* library cards: 16% teal into parchment, 4.58:1 meta (AA) */
   --teal:#1e3231;         /* whitepaper field: dark band, publication frame */
   --on-teal:#f8f5f0;      /* text on teal, 12.4:1 */
   --on-teal-muted:#c2c4c0;/* secondary text on teal, 7.7:1 */

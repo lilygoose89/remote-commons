@@ -38,7 +38,8 @@ function card(it){const d=it.d;
 function row(d){return `<tr><td><a class="t" ${go(d)}>${e(d.title)}</a><div class="by">${e([au(d.authors),org(d.org)].filter(Boolean).join(' · '))}</div></td><td>${e(d.year||'–')}</td><td class="nw"><span class="am ${d.access}">${AM[d.access]}</span></td><td class="d"><a href="${d.id}/">Details</a></td></tr>`}
 function th(k,t){const on=S.sort==k||(k=='year'&&['new','old'].includes(S.sort));const a=on?(k=='year'?(S.sort=='new'?' ↓':' ↑'):(S.dir>0?' ↑':' ↓')):'';return `<th class="${on?'on':''}" data-sort="${k}">${t}${a}</th>`}
 function draw(){const its=items(),n=its.reduce((s,i)=>s+(i.s?i.all.length:1),0);let h='';
- if(!fil())h+=`<section class="start" aria-labelledby="sh"><h2 id="sh">Start here: mobility and visa policy</h2><ol>${START.map(id=>{const d=D.find(x=>x.id==id);return `<li><a ${go(d)}>${e(d.title)}</a> <span>${e(org(d.org))}, ${d.year} · <a href="${d.id}/">details</a></span></li>`}).join('')}</ol></section>`;
+ const feat=d=>`<a class="card" href="${d.id}/"><span class="ty">${e(d.type)}</span><span class="ttl">${e(d.title)}</span><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div><div class="foot"><span class="am ${d.access}">${AM[d.access]}</span></div></a>`;
+ if(!fil())h+=`<section class="start" aria-labelledby="sh"><h2 id="sh">Start here: mobility and visa policy</h2><div class="grid">${START.map(id=>feat(D.find(x=>x.id==id))).join('')}</div></section>`;
  h+=`<h2 class="allh">${fil()?'Results':'All other works'} <span>${n}${fil()?'':' more · '+D.length+' in total'}</span></h2>`;
  if(!its.length)h+=`<p class="small">Nothing matches. <button class="xs" id="clr2">Clear filters</button></p>`;
  else if(S.view=='grid')h+=`<div class="grid">${its.map(card).join('')}</div>`;
