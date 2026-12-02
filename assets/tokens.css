@@ -2,17 +2,18 @@
 :root{
   /* colour: ink, parchment, teal, coral. Nothing else. */
   --ink:#00272b;          /* CNXlocal ink: headings, links, rules, UI */
-  --text:#193c3e;         /* body: 90% ink into parchment, 11.5:1 */
-  --meta:#476260;         /* dates, labels, metadata: 72% ink, 6.35:1 (AA) */
-  --rule:#dbddce;         /* hairlines (non-text) */
-  --rule-strong:#b2bbb0;  /* dashed slots, input edges (non-text) */
-  --parchment:#fffbe9;    /* warm ground, never #fff */
-  --raised:#fffdf4;       /* raised surfaces: menus, panel, cite */
+  --text:#193c3f;         /* body: 90% ink into parchment, 11.0:1 */
+  --meta:#456162;         /* dates, labels, metadata: 72% ink, 6.15:1 (AA) */
+  --rule:#d5d8d4;         /* hairlines: 14% ink into parchment (non-text) */
+  --rule-strong:#aeb7b5;  /* dashed slots, input edges: 30% ink (non-text) */
+  --parchment:#f8f5f0;    /* cool warm paper, never #fff, no yellow cast */
+  --raised:#fcfaf8;       /* raised surfaces: 50% parchment + white */
+  --card:#ebe9e5;         /* library cards: 6% teal into parchment */
   --teal:#1e3231;         /* whitepaper field: dark band, publication frame */
-  --on-teal:#fffbe9;      /* text on teal, 13:1 */
-  --on-teal-muted:#c7c9bb;/* secondary text on teal, 8:1 */
+  --on-teal:#f8f5f0;      /* text on teal, 12.4:1 */
+  --on-teal-muted:#c2c4c0;/* secondary text on teal, 7.7:1 */
   --coral:#fe5f54;        /* pops only: marks, rules, focus. Never body text */
-  --coral-text:#c52b20;   /* reserved: small coral text if ever needed, 5.4:1 */
+  --coral-text:#c52b20;   /* reserved: small coral text if ever needed, 5.2:1 */
   --scrim:rgb(0 39 43 / .2);
   /* type: pairing set per html[data-type]; default Newsreader + Instrument Sans */
   --serif:"Newsreader",Georgia,"Times New Roman",serif;
