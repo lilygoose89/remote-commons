@@ -12,7 +12,7 @@
   --teal:#1e3231;         /* whitepaper field: dark band, publication frame */
   --on-teal:#f8f5f0;      /* text on teal, 12.4:1 */
   --on-teal-muted:#c2c4c0;/* secondary text on teal, 7.7:1 */
-  --coral:#fe5f54;        /* pops only: marks, rules, focus. Never body text */
+  --coral:#fe5f54;        /* solid fills only: numeral blocks, primary btn, small marks. Never body text, never lines */
   --coral-text:#c52b20;   /* reserved: small coral text if ever needed, 5.2:1 */
   --scrim:rgb(0 39 43 / .2);
   /* type: pairing set per html[data-type]; default Newsreader + Instrument Sans */
