@@ -40,6 +40,7 @@
   /* One content container (CNXlocal default .section-inner --container-1100) and one gutter (.section padding-inline). */
   --container:68.75rem;   /* 1100px */
   --measure:47.5rem;      /* 760px CNXlocal --reading; long-form prose, left-aligned in the container */
+  --home-measure:65ch;    /* Home line length: no text line longer than this, including opener and invite */
   --gutter:1rem;          /* .section padding-inline below md */
   /* One spacing scale: Tailwind default ladder (CNXlocal). */
   --space-1:.25rem;
