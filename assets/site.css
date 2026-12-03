@@ -260,6 +260,25 @@ body.pk .panel{transform:none}body.pk .scrim{display:block}
  .portrait-frame{width:7.5rem}
  .search{max-width:none;flex-basis:100%}.hm{display:none}
 }
-#work-with-me,#contact,#start{scroll-margin-top:5rem}
+#work-with-me,#contact,#start,#form{scroll-margin-top:5rem}
+/* contribute form: sharp corners, ink borders, labels above, measure width on desktop */
+.cform{max-width:var(--measure);margin-top:var(--space-8)}
+.cform h2{margin-top:0}
+.cform .field{margin:0 0 var(--space-4)}
+.cform label{display:block;margin:0 0 var(--space-2);font-family:var(--font-body);font-size:var(--t-body);color:var(--ink)}
+.cform .hint{color:var(--meta);font-size:var(--t-small)}
+.cform input,.cform select,.cform textarea{
+  display:block;width:100%;box-sizing:border-box;margin:0;
+  border:var(--hair) solid var(--ink);border-radius:var(--radius);
+  background:var(--parchment);color:var(--text);
+  font:var(--t-body)/1.5 var(--font-body);
+  padding:var(--space-3) var(--space-4)
+}
+.cform textarea{resize:vertical;min-height:8rem}
+.cform input:focus-visible,.cform select:focus-visible,.cform textarea:focus-visible{
+  outline:.15em solid var(--ink);outline-offset:.15em
+}
+.cform .form-fallback{margin:var(--space-4) 0 0;font-size:var(--t-small);color:var(--meta)}
+
 #start[hidden]{display:none!important}
 .crumb+.label{margin-top:var(--space-6)}
