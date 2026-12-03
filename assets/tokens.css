@@ -1,12 +1,13 @@
 /* Remote Commons design tokens. DRAFT, not sealed. Only file with raw colour values. */
 :root{
-  /* colour: ink, parchment, teal, coral. Nothing else. */
+  /* colour: ink, parchment, teal, coral, plus --white for sketch panels. Nothing else. */
   --ink:#00272b;          /* CNXlocal ink: headings, links, rules, UI */
   --text:#193c3f;         /* body: 90% ink into parchment, 11.0:1 */
   --meta:#456162;         /* dates, labels, metadata: 72% ink, 6.15:1 (AA) */
   --rule:#d5d8d4;         /* hairlines: 14% ink into parchment (non-text) */
   --rule-strong:#aeb7b5;  /* dashed slots, input edges: 30% ink (non-text) */
   --parchment:#f8f5f0;    /* cool warm paper, never #fff, no yellow cast */
+  --white:#ffffff;         /* sketch / wireframe panel only */
   --raised:#fcfaf8;       /* raised surfaces: 50% parchment + white */
   --card:#d5d6d1;         /* library cards: 16% teal into parchment, 4.58:1 meta (AA) */
   --teal:#1e3231;         /* whitepaper field: dark band, publication frame */

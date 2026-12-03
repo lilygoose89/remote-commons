@@ -188,8 +188,13 @@ ol.covers{list-style:none;padding-inline:var(--gutter);padding-block:0;margin-to
 ol.covers li{counter-increment:c;display:grid;grid-template-columns:2.2rem 1fr;gap:var(--s3);align-items:center;padding:var(--s2) 0;border-top:var(--hair) solid var(--rule)}
 ol.covers li::before{content:counter(c,decimal-leading-zero);font-family:var(--font-heading);font-size:var(--t-h2);font-weight:var(--font-heading-weight);font-variant-numeric:lining-nums tabular-nums;color:var(--ink);background:none;border-radius:0;display:inline-flex;align-items:center;justify-content:flex-start;width:auto;height:auto}
 .slot{border:var(--hair) dashed var(--rule-strong);border-radius:var(--radius);padding:var(--s4) var(--gutter);color:var(--meta);background:var(--raised);margin-top:0;margin-bottom:var(--s4);font-size:var(--t-small)}
-figure.sketch{margin:var(--space-8) 0;max-width:var(--container)}
-figure.sketch svg{display:block;width:100%;height:auto;max-width:100%;background:var(--parchment)}
+figure.sketch{
+  margin:var(--space-8) 0;max-width:var(--container);
+  background:var(--white);border-radius:var(--radius);
+  padding:var(--space-4)
+}
+@media(min-width:768px){figure.sketch{padding:var(--space-6)}}
+figure.sketch svg{display:block;width:100%;height:auto;max-width:100%;background:transparent}
 .slot.map{min-height:14rem;display:flex;align-items:center;justify-content:center;background-color:var(--raised);background-image:linear-gradient(var(--rule) var(--hair),transparent var(--hair)),linear-gradient(90deg,var(--rule) var(--hair),transparent var(--hair));background-size:2.5rem 2.5rem}
 .cite{background:var(--raised);padding:var(--s3) var(--gutter);font-family:var(--font-body);font-size:var(--t-small)}
 /* about */
