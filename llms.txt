@@ -10,6 +10,7 @@ This preview is marked noindex, nofollow, and robots.txt disallows crawling. The
 - /library/ — Research library (filterable in the browser; also works as a static list)
 - /whitepaper/ — The Digital Nomad Visa Whitepaper (2023) by Lily Szabo and Leanna Lee. The PDF is not hosted here; download remains on the current Remote Commons site.
 - /about/ — Lily Szabo: talks, published work, and about the project
+- /why-remote-commons/ — Why Remote Commons (what the project is for)
 - /contribute/ — Ways to contribute (data, research, hosting a paper, the expert directory, sponsorship, consulting or speaking) and a contact form
 - /index/ — Nomad Countries Index (coming soon; under construction)
 - /nomad-visas/ — Nomad Visa Directory (coming soon; under construction)
