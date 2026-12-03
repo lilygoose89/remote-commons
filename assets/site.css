@@ -529,3 +529,21 @@ body.pk .panel{transform:none}body.pk .scrim{display:block}
 .hero .opener .lede{color:var(--on-ink);max-width:100%}
 .hero .cov{box-shadow:var(--cov-lift)}
 .hero .pub{align-items:center}
+
+/* Rev27: Must reads shelf — five covers in a row. 5-up from 768;
+   on the phone, a horizontal snap-scroll shelf so covers stay a readable size.
+   Only --cov-lift on the covers; sharp corners; no decorative eyebrows.
+   Keep margin-inline:auto so the section stays in the same --container as the header and hero. */
+.must-reads{margin-top:var(--section-space);margin-inline:auto;margin-bottom:0;padding-bottom:var(--section-space);border-bottom:var(--hair) solid var(--ink)}
+.must-reads h2{font-size:var(--t-h2);margin:0 0 var(--space-4);color:var(--ink)}
+.shelf{display:flex;gap:var(--grid-gap);list-style:none;margin:0;padding:2px 0 var(--space-3);overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.shelf-card{flex:0 0 10rem;width:10rem;min-width:10rem;scroll-snap-align:start;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.shelf-cover{display:block;position:relative;width:100%;aspect-ratio:3/4;background:var(--raised);box-shadow:var(--cov-lift)}
+.shelf-card .cov{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:contain;object-position:center;border-radius:0;box-shadow:none}
+.shelf-card .ttl{font-family:var(--font-heading);font-weight:var(--font-heading-weight);letter-spacing:var(--font-heading-track);font-size:var(--t-body);line-height:1.25;color:var(--ink);margin:var(--space-3) 0 var(--space-1)}
+.shelf-card .sub{font-family:var(--font-body);font-size:var(--t-small);color:var(--meta);line-height:1.4}
+.shelf-card:hover .ttl{text-decoration:underline;text-decoration-thickness:var(--hair);text-underline-offset:.18em}
+@media(min-width:768px){
+  .shelf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible;padding:0 0 var(--space-3);scroll-snap-type:none;width:100%}
+  .shelf-card{flex:none;width:auto;min-width:0}
+}
