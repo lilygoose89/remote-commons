@@ -8,7 +8,7 @@ const TYPES=['Journal article','Policy institute','Advisory / law firm','Industr
 const TOPICS=['policy','visas','tax','legal','citizenship','remote-work','economics','demographics','tourism','destinations','community-impacts'];
 const YEARS=[...new Set(D.map(d=>d.year).filter(Boolean))].sort().reverse();
 const F={access:Object.keys(AM),type:TYPES,topic:TOPICS,year:YEARS},FN={access:'Access',type:'Type',topic:'Topic',year:'Year'};
-const S={q:'',access:new Set(),type:new Set(),topic:new Set(),year:new Set(),sort:'open',dir:1,view:'grid',group:true,open:new Set(),menu:''};
+const S={q:'',access:new Set(),type:new Set(),topic:new Set(),year:new Set(),sort:'new',dir:1,view:'grid',group:true,open:new Set(),menu:''};
 const H=new URLSearchParams(location.hash.slice(1));if(H.get('view'))S.view=H.get('view');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const org=o=>o.replace(/\s*\(.*?\)\s*/g,' ').replace(/,? in collaboration.*$/,'').trim();
@@ -25,18 +25,19 @@ function cmp(a,b){const y=x=>+x.year||0;switch(S.sort){
 function bar(){const fb=Object.keys(F).map(f=>{const n=S[f].size;const it=F[f].map(v=>`<label><input type="checkbox" ${S[f].has(v)?'checked':''} data-f="${f}" data-v="${e(v)}">${e(f=='access'?AM[v]:v)}<span class="n">${D.filter(d=>ok(d,f)&&(f=='topic'?d.topics.includes(v):d[f]==v)).length}</span></label>`).join('');
   return `<span class="f"><button class="fb ${n?'on':''}" data-menu="${f}" aria-haspopup="true">${FN[f]}${n?' · '+n:''} ▾</button><div class="menu ${S.menu==f?'open':''}">${it}</div></span>`}).join('');
  document.getElementById('bar').innerHTML=`<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" value="${e(S.q)}" placeholder="Search titles, authors, organisations" aria-label="Search the library"></label>${fb}${fil()?'<button class="clr" id="clr">Clear</button>':''}<span class="sp"></span>
- <select id="sort" aria-label="Sort">${[['open','Most open first'],['new','Newest'],['old','Oldest'],['title','A–Z']].map(([v,t])=>`<option value="${v}" ${S.sort==v?'selected':''}>${t}</option>`).join('')}${S.sort=='access'?'<option selected>By access</option>':''}</select>
+ <select id="sort" aria-label="Sort">${[['new','Newest'],['old','Oldest'],['title','A–Z'],['open','Most open first']].map(([v,t])=>`<option value="${v}" ${S.sort==v?'selected':''}>${t}</option>`).join('')}${S.sort=='access'?'<option selected>By access</option>':''}</select>
  <span class="f"><button class="fb" data-menu="opt" aria-label="View options">⋯</button><div class="menu r ${S.menu=='opt'?'open':''}"><label><input type="checkbox" id="grp" ${S.group?'checked':''}>Group report series</label></div></span>
  <span class="tg" role="group" aria-label="View"><button class="${S.view=='grid'?'on':''}" data-view="grid">Grid</button><button class="${S.view=='list'?'on':''}" data-view="list">List</button></span>`}
 function items(){let rs=D.filter(d=>ok(d)).sort(cmp);if(!fil())rs=rs.filter(d=>!START.includes(d.id));
  if(!S.group||fil())return rs.map(d=>({d}));const o=[],seen=new Set();
  for(const d of rs){if(!d.series){o.push({d});continue}if(seen.has(d.series))continue;seen.add(d.series);const all=D.filter(x=>x.series==d.series).sort((a,b)=>b.year-a.year);o.push({s:d.series,all,d:all[0]})}return o}
 const span=all=>{const y=all.map(x=>+x.year).filter(Boolean);return Math.min(...y)+'–'+Math.max(...y)};
-const go=d=>d.go?`href="${e(d.go)}" rel="noopener" target="_blank"`:`href="${d.id}/"`;
+const detail=d=>`${d.id}/`;
 function card(it){const d=it.d;
- if(it.s)return `<article class="card"><span class="ty">Report series</span><a class="ttl" href="#" data-series="${e(it.s)}">${e(it.s)}</a><div class="sub">${it.all.length} editions · ${span(it.all)}</div><div class="foot">${amchip(d)}<a href="#" data-series="${e(it.s)}">Editions</a></div></article>`;
- return `<article class="card"><span class="ty">${e(d.type)}</span><a class="ttl" ${go(d)} title="${e(d.where?'Opens at '+d.where:'Details')}">${e(d.title)}</a><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div><div class="foot">${amchip(d)}<a href="${d.id}/">Details</a></div></article>`}
-function row(d){return `<tr><td><a class="t" ${go(d)}>${e(d.title)}</a><div class="by">${e([au(d.authors),org(d.org)].filter(Boolean).join(' · '))}</div></td><td>${e(d.year||'–')}</td><td class="nw">${amchip(d)}</td><td class="d"><a href="${d.id}/">Details</a></td></tr>`}
+ if(it.s)return `<a class="card" href="#" data-series="${e(it.s)}"><span class="ty">Report series</span><span class="ttl">${e(it.s)}</span><div class="sub">${it.all.length} editions · ${span(it.all)}</div><div class="foot">Editions</div></a>`;
+ const foot=amchip(d)?`<div class="foot">${amchip(d)}</div>`:'';
+ return `<a class="card" href="${detail(d)}"><span class="ty">${e(d.type)}</span><span class="ttl">${e(d.title)}</span><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div>${foot}</a>`}
+function row(d){return `<tr><td><a class="t" href="${detail(d)}">${e(d.title)}</a><div class="by">${e([au(d.authors),org(d.org)].filter(Boolean).join(' · '))}</div></td><td>${e(d.year||'–')}</td><td class="nw">${amchip(d)}</td><td class="d"><a href="${detail(d)}">Details</a></td></tr>`}
 function th(k,t){const on=S.sort==k||(k=='year'&&['new','old'].includes(S.sort));const a=on?(k=='year'?(S.sort=='new'?' ↓':' ↑'):(S.dir>0?' ↑':' ↓')):'';return `<th class="${on?'on':''}" data-sort="${k}">${t}${a}</th>`}
 function draw(){const its=items(),n=its.reduce((s,i)=>s+(i.s?i.all.length:1),0);let h='';
  const start=document.getElementById('start');if(start)start.hidden=!!fil();
@@ -50,7 +51,7 @@ function draw(){const its=items(),n=its.reduce((s,i)=>s+(i.s?i.all.length:1),0);
  document.getElementById('out').innerHTML=h}
 function render(){bar();draw()}
 function ps(s){const all=D.filter(x=>x.series==s).sort((a,b)=>b.year-a.year);
- document.getElementById('panel').innerHTML=`<button class="x" id="px" aria-label="Close">×</button><h3>${e(s)}</h3><p class="small">${all.length} editions, newest first</p><ul>${all.map(x=>`<li><span><a ${go(x)}>${e(x.title)}</a> <span class="small">${x.year}</span></span><a class="small" href="${x.id}/">details</a></li>`).join('')}</ul>`;
+ document.getElementById('panel').innerHTML=`<button class="x" id="px" aria-label="Close">×</button><h3>${e(s)}</h3><p class="small">${all.length} editions, newest first</p><ul>${all.map(x=>`<li><span><a href="${detail(x)}">${e(x.title)}</a> <span class="small">${x.year}</span></span><a class="small" href="${detail(x)}">details</a></li>`).join('')}</ul>`;
  document.body.classList.add('pk')}
 const cl=()=>document.body.classList.remove('pk');
 document.addEventListener('click',ev=>{const t=ev.target.closest('[data-menu],[data-series],[data-view],[data-sort],[data-expand],#clr,#clr2,#px,.scrim,.menu');
