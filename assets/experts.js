@@ -8,7 +8,7 @@
   var dialog=document.createElement('dialog');
   dialog.className='expert-dialog';
   dialog.setAttribute('aria-labelledby','expert-dialog-title');
-  dialog.innerHTML='<form method="dialog" class="expert-dialog-bar"><button type="submit" class="btn2 expert-dialog-close">Close</button></form><div class="expert-dialog-body"></div>';
+  dialog.innerHTML='<form method="dialog" class="expert-dialog-bar"><button type="submit" class="x expert-dialog-close" aria-label="Close">×</button></form><div class="expert-dialog-body"></div>';
   document.body.appendChild(dialog);
 
   var lastBtn=null;

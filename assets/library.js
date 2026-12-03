@@ -2,7 +2,7 @@
 (function(){
 const D=window.RC_DATA,START=window.RC_START;
 const AM={free:'Free',registration:'Free after sign-up',paid:'Paid',not_found:'No copy found'};
-const amchip=d=>d.access==='free'?'':`<span class="am ${d.access}">${AM[d.access]}</span>`;
+const amchip=d=>!AM[d.access]||d.access==='free'?'':`<span class="am ${d.access}">${AM[d.access]}</span>`;
 const AO={free:0,registration:1,paid:2,not_found:3};
 const TYPES=['Journal article','Policy institute','Advisory / law firm','Industry report','Book / chapter','Thesis','Dataset'];
 const TOPICS=['policy','visas','tax','legal','citizenship','remote-work','economics','demographics','tourism','destinations','community-impacts'];
@@ -18,10 +18,10 @@ function ok(d,skip){if(S.q&&!(d.title+' '+d.authors+' '+d.org).toLowerCase().inc
  for(const f in F){if(f==skip||!S[f].size)continue;if(f=='topic'?![...S.topic].some(t=>d.topics.includes(t)):!S[f].has(d[f]))return 0}return 1}
 const fil=()=>S.q||S.access.size||S.type.size||S.topic.size||S.year.size;
 function cmp(a,b){const y=x=>+x.year||0;switch(S.sort){
- case'open':return AO[a.access]-AO[b.access]||(b.free?1:0)-(a.free?1:0)||y(b)-y(a);
+ case'open':return (AO[a.access]??2)-(AO[b.access]??2)||(b.free?1:0)-(a.free?1:0)||y(b)-y(a);
  case'new':return y(b)-y(a)||a.title.localeCompare(b.title);case'old':return (y(a)||9999)-(y(b)||9999);
  case'title':return a.title.localeCompare(b.title)*S.dir;
- case'access':return (AO[a.access]-AO[b.access])*S.dir||y(b)-y(a)}}
+ case'access':return ((AO[a.access]??2)-(AO[b.access]??2))*S.dir||y(b)-y(a)}}
 function bar(){const fb=Object.keys(F).map(f=>{const n=S[f].size;const it=F[f].map(v=>`<label><input type="checkbox" ${S[f].has(v)?'checked':''} data-f="${f}" data-v="${e(v)}">${e(f=='access'?AM[v]:v)}<span class="n">${D.filter(d=>ok(d,f)&&(f=='topic'?d.topics.includes(v):d[f]==v)).length}</span></label>`).join('');
   return `<span class="f"><button class="fb ${n?'on':''}" data-menu="${f}" aria-haspopup="true">${FN[f]}${n?' · '+n:''} ▾</button><div class="menu ${S.menu==f?'open':''}">${it}</div></span>`}).join('');
  document.getElementById('bar').innerHTML=`<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" value="${e(S.q)}" placeholder="Search titles, authors, organisations" aria-label="Search the library"></label>${fb}${fil()?'<button class="clr" id="clr">Clear</button>':''}<span class="sp"></span>

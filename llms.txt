@@ -25,4 +25,4 @@ This preview is marked noindex, nofollow, and robots.txt disallows crawling. The
 - /sitemap.xml — Page list
 - /llms.txt — This file
 
-Access values: free, registration, paid, not_found. Works are free to read unless marked otherwise.
+Access values: free, registration, paid, not_found, link. link means a page to visit, not classified as free or paid. Works are free to read unless marked otherwise.

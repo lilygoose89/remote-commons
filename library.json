@@ -931,7 +931,7 @@
     "pub_date": "2025",
     "official_url": "https://abrotherabroad.com/digital-nomad-book/",
     "free_url": "",
-    "access": "paid",
+    "access": "link",
     "topics": "remote-work;visas",
     "last_checked": "2026-12-03"
   },
@@ -942,9 +942,9 @@
     "organization": "Flâneur Books",
     "year": "2023",
     "pub_date": "2023",
-    "official_url": "https://www.amazon.com/Global-Natives-Digital-Innovation-Migration-ebook/dp/B0BV7DMNQ5/",
+    "official_url": "https://www.lraz.io/global-natives/",
     "free_url": "",
-    "access": "paid",
+    "access": "link",
     "topics": "remote-work;visas;policy",
     "last_checked": "2026-12-03"
   }
