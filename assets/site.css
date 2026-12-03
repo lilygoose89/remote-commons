@@ -22,7 +22,7 @@ p{margin:0 0 var(--s4)}
 /* skip link */
 .skip{position:absolute;left:var(--gutter);top:-100%;z-index:100;background:var(--ink);color:var(--parchment);padding:var(--space-2) var(--space-4);text-decoration:none}
 .skip:focus{top:var(--space-2)}
-/* header — compact bar; logo/name is the home link. Drawer below lg (1024), inline nav at lg. CNXlocal SiteHeader.astro. */
+/* header — compact bar; logo/name is the home link. Drawer below lg (1024), inline nav at lg. CNXlocal SiteHeader.astro. Resources is a dropdown on desktop and a labelled group in the drawer. */
 .top{position:relative;z-index:50;border-bottom:var(--hair) solid var(--ink);background:var(--parchment)}
 .top .inner,.wrap,footer .inner,.band .in{
   max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)
@@ -71,6 +71,41 @@ p{margin:0 0 var(--s4)}
   .top nav a{padding:0 0 .15em;border-bottom:.12em solid transparent}
   .top nav a[aria-current]{border-bottom-color:var(--ink)}
   .tools{gap:var(--space-6)}
+  .nav-drop{position:relative}
+  .nav-drop > summary{
+    list-style:none;cursor:pointer;
+    color:var(--meta);font-family:var(--font-body);font-size:var(--t-body);
+    display:inline-flex;align-items:center;gap:.35em;
+    padding:0 0 .15em;border-bottom:.12em solid transparent;
+  }
+  .nav-drop > summary::-webkit-details-marker,.nav-drop > summary::marker{display:none;content:""}
+  .nav-drop > summary:hover{color:var(--ink)}
+  .nav-drop.is-current > summary{color:var(--ink);font-weight:600;border-bottom-color:var(--ink)}
+  .nav-caret{font-size:.85em;line-height:1}
+  .nav-drop-panel{
+    position:absolute;top:calc(100% + .7rem);left:0;
+    min-width:16rem;
+    background:var(--parchment);
+    border:var(--hair) solid var(--ink);
+    border-radius:var(--radius);
+    padding:var(--space-2) 0;
+    z-index:70;
+  }
+  .nav-wide .nav-drop-panel a{
+    display:block;padding:var(--space-3) var(--space-4);
+    border-bottom:0;white-space:nowrap;
+  }
+  .nav-wide .nav-drop-panel a:hover{color:var(--ink);background:var(--raised)}
+  .nav-wide .nav-drop-panel a[aria-current]{color:var(--ink);font-weight:600;border-bottom:0}
+}
+.nav-group-label{display:none}
+@media(max-width:1023.98px){
+  .nav-group{display:flex;flex-direction:column;margin-top:var(--space-2)}
+  .top nav .nav-group-label{
+    display:block;margin:var(--space-3) 0 var(--space-2);padding:0;border:0;
+    color:var(--meta);font-size:var(--t-small);font-weight:600;
+  }
+  .top nav .nav-group a{padding-left:var(--space-4)}
 }
 /* layout: one container, one gutter, shared left edge, section rhythm (CNXlocal .section / .section-inner) */
 main{padding-block:var(--section-space)}
@@ -155,7 +190,6 @@ ol.covers li::before{content:counter(c,decimal-leading-zero);font-family:var(--f
 .slot{border:var(--hair) dashed var(--rule-strong);border-radius:var(--radius);padding:var(--s4) var(--gutter);color:var(--meta);background:var(--raised);margin-top:0;margin-bottom:var(--s4);font-size:var(--t-small)}
 figure.sketch{margin:var(--space-8) 0;max-width:var(--container)}
 figure.sketch svg{display:block;width:100%;height:auto;max-width:100%;background:var(--parchment)}
-figure.sketch figcaption{margin:var(--space-3) 0 0;color:var(--meta);font-size:var(--t-small)}
 .slot.map{min-height:14rem;display:flex;align-items:center;justify-content:center;background-color:var(--raised);background-image:linear-gradient(var(--rule) var(--hair),transparent var(--hair)),linear-gradient(90deg,var(--rule) var(--hair),transparent var(--hair));background-size:2.5rem 2.5rem}
 .cite{background:var(--raised);padding:var(--s3) var(--gutter);font-family:var(--font-body);font-size:var(--t-small)}
 /* about */

@@ -12,10 +12,9 @@ This preview is marked noindex, nofollow, and robots.txt disallows crawling. The
 - /about/ — Lily Szabo: talks, published work, and about the project
 - /contribute/ — Ways to contribute (data, research, hosting a paper, the expert directory, sponsorship, consulting or speaking) and a contact form
 - /index/ — Nomad Countries Index (coming soon; under construction)
-- /visas/ — Nomad Visa Directory (coming soon; under construction)
+- /nomad-visas/ — Nomad Visa Directory (coming soon; under construction)
 - /relocation-programs/ — Relocation Programs (coming soon; under construction)
-- /countries/ — Redirects to /index/
-- /experts/ — Draft expert directory (pending permission; not in the main navigation)
+- /experts/ — Draft expert directory (pending permission; listed under Resources)
 - /library/{id}/ — One page per work, with access, source links and last-checked date
 
 ## Data
