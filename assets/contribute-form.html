@@ -1,7 +1,6 @@
-<!-- At go-live this form moves to a Cloudflare form. No third-party form service in this preview. -->
-<form class="cform" data-contribute action="mailto:lily@remotecommons.com?subject=Contribute%20to%20Remote%20Commons" method="post" enctype="text/plain">
+<!-- At go-live this form posts to a Cloudflare form handler. No third-party form service in this preview, and the preview form does not send messages. -->
+<form class="cform" data-contribute action="#" method="post">
 <h2 id="form">Get in touch</h2>
-<p class="measure">Tell me how you would like to contribute. The form opens an email to me with your details filled in.</p>
 <p class="field">
 <label for="c-type">Type of contribution</label>
 <select id="c-type" name="type" required>
@@ -11,6 +10,7 @@
 <option value="Host my paper">Host my paper</option>
 <option value="Expert directory">Expert directory</option>
 <option value="Sponsorship">Sponsorship</option>
+<option value="Consulting or speaking">Consulting or speaking</option>
 <option value="Other">Other</option>
 </select>
 </p>
@@ -30,6 +30,6 @@
 <label for="c-note">Short note</label>
 <textarea id="c-note" name="note" rows="6"></textarea>
 </p>
-<p class="field"><button class="btn" type="submit">Email me your contribution</button></p>
-<p class="form-fallback">If the form does not open an email, <a href="mailto:lily@remotecommons.com?subject=Contribute%20to%20Remote%20Commons">write to lily@remotecommons.com</a>.</p>
+<p class="field"><button class="btn" type="submit">Send</button></p>
+<p class="form-status" aria-live="polite">Thanks. This form is a preview and isn't sending messages yet.</p>
 </form>

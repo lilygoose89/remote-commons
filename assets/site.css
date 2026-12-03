@@ -278,7 +278,7 @@ body.pk .panel{transform:none}body.pk .scrim{display:block}
 .cform input:focus-visible,.cform select:focus-visible,.cform textarea:focus-visible{
   outline:.15em solid var(--ink);outline-offset:.15em
 }
-.cform .form-fallback{margin:var(--space-4) 0 0;font-size:var(--t-small);color:var(--meta)}
+.cform .form-status,.cform .form-fallback{margin:var(--space-4) 0 0;font-size:var(--t-small);color:var(--meta)}
 
 #start[hidden]{display:none!important}
 .crumb+.label{margin-top:var(--space-6)}
