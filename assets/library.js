@@ -41,7 +41,7 @@ function row(d){return `<tr><td><a class="t" href="${detail(d)}">${e(d.title)}</
 function th(k,t){const on=S.sort==k||(k=='year'&&['new','old'].includes(S.sort));const a=on?(k=='year'?(S.sort=='new'?' ↓':' ↑'):(S.dir>0?' ↑':' ↓')):'';return `<th class="${on?'on':''}" data-sort="${k}">${t}${a}</th>`}
 function draw(){const its=items(),n=its.reduce((s,i)=>s+(i.s?i.all.length:1),0);let h='';
  const start=document.getElementById('start');if(start)start.hidden=!!fil();
- h+=`<h2 class="allh">${fil()?'Results':'All other works'} <span>${n}${fil()?'':' more · '+D.length+' in total'}</span></h2>`;
+ h+=`<h2 class="allh">${fil()?'Results':'All other works'} <span>${n}${fil()?'':' more · '+(D.length-2)+' works plus two books'}</span></h2>`;
  if(!its.length)h+=`<p class="small">Nothing matches. <button class="xs" id="clr2">Clear filters</button></p>`;
  else if(S.view=='grid')h+=`<div class="grid">${its.map(card).join('')}</div>`;
  else{h+=`<table><thead><tr>${th('title','Title')}${th('year','Year')}${th('access','Access')}<th class="nos"><span class="hm">Record</span></th></tr></thead><tbody>`;
