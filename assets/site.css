@@ -103,6 +103,8 @@ main>.band{max-width:none;padding-inline:0;margin-inline:0}
 
 .dispatch-link{display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;color:inherit;padding-block:var(--space-8);height:100%}
 .dispatch-link h2{margin:0 0 var(--space-4);font-size:var(--t-h2)}
+.dispatch-link h2:has(+ .label){margin-bottom:var(--space-2)}
+.dispatch-link .label{margin:0 0 var(--space-4);color:var(--meta)}
 .dispatch-link p{margin:0}
 .dispatch-link .go{margin-top:auto;padding-top:var(--space-4);font-weight:600;font-size:var(--t-small);color:var(--ink)}
 .dispatch-link:hover .go{text-decoration:underline}
@@ -151,6 +153,9 @@ ol.covers{list-style:none;padding-inline:var(--gutter);padding-block:0;margin-to
 ol.covers li{counter-increment:c;display:grid;grid-template-columns:2.2rem 1fr;gap:var(--s3);align-items:center;padding:var(--s2) 0;border-top:var(--hair) solid var(--rule)}
 ol.covers li::before{content:counter(c,decimal-leading-zero);font-family:var(--font-heading);font-size:var(--t-h2);font-weight:var(--font-heading-weight);font-variant-numeric:lining-nums tabular-nums;color:var(--ink);background:none;border-radius:0;display:inline-flex;align-items:center;justify-content:flex-start;width:auto;height:auto}
 .slot{border:var(--hair) dashed var(--rule-strong);border-radius:var(--radius);padding:var(--s4) var(--gutter);color:var(--meta);background:var(--raised);margin-top:0;margin-bottom:var(--s4);font-size:var(--t-small)}
+figure.sketch{margin:var(--space-8) 0;max-width:var(--container)}
+figure.sketch svg{display:block;width:100%;height:auto;max-width:100%;background:var(--parchment)}
+figure.sketch figcaption{margin:var(--space-3) 0 0;color:var(--meta);font-size:var(--t-small)}
 .slot.map{min-height:14rem;display:flex;align-items:center;justify-content:center;background-color:var(--raised);background-image:linear-gradient(var(--rule) var(--hair),transparent var(--hair)),linear-gradient(90deg,var(--rule) var(--hair),transparent var(--hair));background-size:2.5rem 2.5rem}
 .cite{background:var(--raised);padding:var(--s3) var(--gutter);font-family:var(--font-body);font-size:var(--t-small)}
 /* about */
