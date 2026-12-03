@@ -88,4 +88,30 @@
       if (!el.contains(ev.target)) closeDetails(el, false);
     });
   });
+
+
+  /* Sticky header recolors from ink to parchment once the hero leaves the
+     area below the 4rem bar. Without this file the header stays dark. */
+  var header = document.querySelector('header.top');
+  var hero = document.querySelector('main > .hero');
+  if (header && hero && 'IntersectionObserver' in window) {
+    var headerH = Math.round(header.getBoundingClientRect().height) || 64;
+    var io = new IntersectionObserver(function (entries) {
+      var entry = entries[0];
+      if (!entry) return;
+      header.classList.toggle('header--light', !entry.isIntersecting);
+    }, { root: null, rootMargin: '-' + headerH + 'px 0px 0px 0px', threshold: 0 });
+    io.observe(hero);
+  }
+
+  var DOWNLOAD_NOTE = 'Downloads open at launch. Enter your email then to get the PDF.';
+  document.querySelectorAll('[data-download-note]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var note = document.getElementById('download-note');
+      if (!note) return;
+      note.hidden = false;
+      note.textContent = DOWNLOAD_NOTE;
+    });
+  });
+
 })();

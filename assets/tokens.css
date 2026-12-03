@@ -14,6 +14,9 @@
   --on-teal:#f8f5f0;      /* text on teal, 12.4:1 */
   --on-teal-muted:#c2c4c0;/* secondary text on teal, 7.7:1 */
   --coral:#fe5f54;        /* solid fills only: primary btn, small marks, expert frames. Never body text, never lines */
+  --on-ink:var(--parchment); /* text on the ink hero and dark header; parchment on ink is ~15:1 */
+  --on-ink-muted:var(--on-teal-muted); /* secondary text on ink (muted already 7.7:1 on teal) */
+  --header-h:4rem;         /* sticky header height (.top .inner min-height) */
   --coral-text:#c52b20;   /* reserved: small coral text if ever needed, 5.2:1 */
   --scrim:rgb(0 39 43 / .2);
   /* cover-only (whitepaper JPG on the teal band): light edge + lift. Not for UI. */
