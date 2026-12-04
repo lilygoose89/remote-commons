@@ -242,7 +242,8 @@ button.btn{font:inherit;cursor:pointer}
   margin-top:auto;padding-top:var(--space-4);
   font-weight:600;font-size:var(--t-small);color:var(--ink)
 }
-.home-cell:hover .go{text-decoration:underline}
+a.home-cell:hover .go,.home-library a.go:hover{text-decoration:underline}
+.home-library a.go{text-decoration:none}
 .lib-peek{
   width:100%;margin-top:var(--space-4);
   background:var(--card);border:var(--hair) solid var(--ink);border-radius:var(--radius);
@@ -595,8 +596,24 @@ body.pk .panel{transform:none}body.pk .scrim{display:block}
 .shelf-card .sub{font-family:var(--font-body);font-size:var(--t-small);color:var(--meta);line-height:1.4}
 .shelf-card:hover .ttl{text-decoration:underline;text-decoration-thickness:var(--hair);text-underline-offset:.18em}
 @media(min-width:768px){
-  .shelf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible;padding:0 0 var(--space-3);scroll-snap-type:none;width:100%}
-  .shelf-card{flex:none;width:auto;min-width:0}
+  .must-reads .shelf{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));overflow:visible;padding:0 0 var(--space-3);scroll-snap-type:none;width:100%}
+  .must-reads .shelf .shelf-card{flex:none;width:auto;min-width:0}
+}
+.home-library .shelf{
+  margin-top:var(--space-4);
+  width:100%;
+  container-type:inline-size;
+}
+.home-library .shelf-card{
+  flex:0 0 min(10rem,calc((100cqi - 2 * var(--grid-gap) - 2.25rem) / 2));
+  width:min(10rem,calc((100cqi - 2 * var(--grid-gap) - 2.25rem) / 2));
+  min-width:0;
+}
+@media(min-width:768px){
+  .home-library .shelf-card{
+    flex-basis:min(10rem,calc((100cqi - 3 * var(--grid-gap) - 2.25rem) / 3));
+    width:min(10rem,calc((100cqi - 3 * var(--grid-gap) - 2.25rem) / 3));
+  }
 }
 
 /* Rev28: library-page invitation to Lily's LinkedIn group, after the catalogue. */
