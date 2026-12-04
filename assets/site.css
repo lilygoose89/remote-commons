@@ -90,23 +90,23 @@ h1 i,h1 em,h2 i,h2 em,h3 i,h3 em,.pt i,.pt em,.brand i,.ttl i,td .t i,td .t em{f
   .share[data-copied] .share-label{display:none}
   .nav-wide{display:flex;align-items:center;gap:var(--space-6)}
   .nav-drawer{display:none}
-  .top nav a{padding:0 0 .15em;border-bottom:.12em solid transparent}
-  .top nav a[aria-current]{border-bottom-color:var(--parchment)}
-  .top.header--light nav a[aria-current]{border-bottom-color:var(--ink)}
+  .top nav a,.top.header--light nav a,.top nav a[aria-current],.top.header--light nav a[aria-current]{
+    padding:0 0 .15em;border-bottom:0;text-decoration:none
+  }
   .tools{gap:var(--space-6)}
   .nav-drop{position:relative}
   .nav-drop > summary{
     list-style:none;cursor:pointer;
     color:var(--parchment);font-family:var(--font-body);font-size:var(--t-body);
     display:inline-flex;align-items:center;gap:.35em;
-    padding:0 0 .15em;border-bottom:.12em solid transparent;
+    padding:0 0 .15em;border-bottom:0;
   }
   .nav-drop > summary::-webkit-details-marker,.nav-drop > summary::marker{display:none;content:""}
   .nav-drop > summary:hover{color:var(--parchment)}
-  .nav-drop.is-current > summary{color:var(--parchment);font-weight:600;border-bottom-color:var(--parchment)}
+  .nav-drop.is-current > summary{color:var(--parchment);font-weight:600}
   .top.header--light .nav-drop > summary{color:var(--meta)}
   .top.header--light .nav-drop > summary:hover{color:var(--ink)}
-  .top.header--light .nav-drop.is-current > summary{color:var(--ink);font-weight:600;border-bottom-color:var(--ink)}
+  .top.header--light .nav-drop.is-current > summary{color:var(--ink);font-weight:600}
   .nav-caret{font-size:.85em;line-height:1}
   .nav-drop-panel{
     position:absolute;top:calc(100% + .7rem);left:0;
@@ -604,15 +604,27 @@ body.pk .panel{transform:none}body.pk .scrim{display:block}
   width:100%;
   container-type:inline-size;
 }
+/* Phone and tablet: snap-scroll shelf, with a peek of the next cover. */
 .home-library .shelf-card{
   flex:0 0 min(10rem,calc((100cqi - 2 * var(--grid-gap) - 2.25rem) / 2));
   width:min(10rem,calc((100cqi - 2 * var(--grid-gap) - 2.25rem) / 2));
   min-width:0;
 }
-@media(min-width:768px){
+/* Desktop: three covers fit the span-6 cell in one row, no clip, no scroll. */
+@media(min-width:1024px){
+  .home-library .shelf{
+    display:grid;
+    grid-template-columns:repeat(3,minmax(0,1fr));
+    overflow:visible;
+    padding:0 0 var(--space-3);
+    scroll-snap-type:none;
+    width:100%;
+    container-type:normal;
+  }
   .home-library .shelf-card{
-    flex-basis:min(10rem,calc((100cqi - 3 * var(--grid-gap) - 2.25rem) / 3));
-    width:min(10rem,calc((100cqi - 3 * var(--grid-gap) - 2.25rem) / 3));
+    flex:none;
+    width:auto;
+    min-width:0;
   }
 }
 
