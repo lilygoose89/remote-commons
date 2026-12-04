@@ -772,3 +772,19 @@ dialog.expert-dialog .person .details-wrap{display:none}
   .about-hero .portrait-frame{width:23rem;margin-bottom:calc(-1 * (var(--section-space) + 4rem))}
   .hero:has(.about-hero){margin-bottom:calc(var(--section-space) + 4rem)}
 }
+
+/* ===== rev52: Research library spans the row; 5/7 split inside the panel on desktop ===== */
+.home-research{grid-template-rows:auto}
+.home-research > .home-cell.home-library{grid-row:auto;grid-template-rows:none}
+@media(min-width:1024px){
+  .home-research > .home-cell.home-library{
+    display:grid;grid-template-columns:5fr 7fr;column-gap:var(--space-12);
+    grid-template-rows:auto auto 1fr;row-gap:var(--space-3);align-items:start
+  }
+  .home-library .cell-body{display:contents}
+  .home-library h2{grid-column:1;grid-row:1}
+  .home-library .cell-body > p{grid-column:1;grid-row:2;margin:0}
+  .home-library .lib-cta{grid-column:1;grid-row:3;align-self:start}
+  .home-library .shelf{grid-column:2;grid-row:1 / span 3;margin:0}
+}
+@media(min-width:1024px){.home-library .lib-cta{margin-top:calc(1.75rem - var(--space-3))}}
