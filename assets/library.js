@@ -32,11 +32,13 @@ function items(){let rs=D.filter(d=>ok(d)).sort(cmp);if(!fil())rs=rs.filter(d=>!
  for(const d of rs){if(!d.series){o.push({d});continue}if(seen.has(d.series))continue;seen.add(d.series);const all=D.filter(x=>x.series==d.series).sort((a,b)=>b.year-a.year);o.push({s:d.series,all,d:all[0]})}return o}
 const span=all=>{const y=all.map(x=>+x.year).filter(Boolean);return Math.min(...y)+'–'+Math.max(...y)};
 const detail=d=>`${d.id}/`;
+const isPdf=u=>/\.pdf([?#].*)?$|\/article\/download\/|\/article-pdf\/|frontiersin\.org\/.*\/pdf$/i.test(u||'');
+const nt=u=>isPdf(u)?' target="_blank" rel="noopener"':'';
 function card(it){const d=it.d;
  if(it.s)return `<a class="card" href="#" data-series="${e(it.s)}"><span class="ty">Report series</span><span class="ttl">${e(it.s)}</span><div class="sub">${it.all.length} editions · ${span(it.all)}</div><div class="foot">Editions</div></a>`;
  const foot=amchip(d)?`<div class="foot">${amchip(d)}</div>`:'';
- return `<a class="card" href="${detail(d)}"><span class="ty">${e(d.type)}</span><span class="ttl">${e(d.title)}</span><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div>${foot}</a>`}
-function row(d){return `<tr><td><a class="t" href="${detail(d)}">${e(d.title)}</a><div class="by">${e([au(d.authors),org(d.org)].filter(Boolean).join(' · '))}</div></td><td>${e(d.year||'–')}</td><td class="nw">${amchip(d)}</td><td class="d"><a href="${detail(d)}">Details</a></td></tr>`}
+ return `<a class="card" href="${detail(d)}"${nt(detail(d))}><span class="ty">${e(d.type)}</span><span class="ttl">${e(d.title)}</span><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div>${foot}</a>`}
+function row(d){return `<tr><td><a class="t" href="${detail(d)}"${nt(detail(d))}>${e(d.title)}</a><div class="by">${e([au(d.authors),org(d.org)].filter(Boolean).join(' · '))}</div></td><td>${e(d.year||'–')}</td><td class="nw">${amchip(d)}</td><td class="d"><a href="${detail(d)}"${nt(detail(d))}>Details</a></td></tr>`}
 function th(k,t){const on=S.sort==k||(k=='year'&&['new','old'].includes(S.sort));const a=on?(k=='year'?(S.sort=='new'?' ↓':' ↑'):(S.dir>0?' ↑':' ↓')):'';return `<th class="${on?'on':''}" data-sort="${k}">${t}${a}</th>`}
 function draw(){const its=items(),n=its.reduce((s,i)=>s+(i.s?i.all.length:1),0);let h='';
  const start=document.getElementById('start');if(start)start.hidden=!!fil();
