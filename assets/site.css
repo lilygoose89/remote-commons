@@ -138,13 +138,38 @@ main>section+*,main>nav+*,main>*+section,main>*+nav,main>.bar+*{margin-top:var(-
 main>section+h2,article>h2:first-child{margin-top:0}
 main>.band,main>.home-invite,main>.hero{max-width:none;padding-inline:0;margin-inline:0}
 main:has(> .home-invite:last-child){padding-bottom:0}
-main:has(> .hero:first-child){padding-top:0}
+main:has(> .hero:first-child),
+main:has(> article > .hero:first-child){padding-top:0}
+/* Full-bleed ink hero inside <article> (editorial posts). Body stays in .wrap. */
+main>article:has(>.hero){max-width:none;padding-inline:0;margin-inline:0}
+/* Shared hero separation: padding and margin both use --section-space.
+   The margin is the gap before the next container; do not add a second
+   section-space on the following sibling. */
+main>.hero+*,
+main>article>.hero+*{margin-top:0}
 /* long-form prose starts at the same left edge; measure is CNXlocal --reading 760 */
 /* Measure limits line length and stays left-aligned with the container, including when the viewport is narrower than 1100px. */
 .measure,.lede,.intro{
   max-width:min(var(--container),calc(var(--measure) + 2 * var(--gutter)));
   margin-left:max(0px,calc((100% - var(--container)) / 2));
   margin-right:auto;
+}
+/* Editorial source citations. Unique: Instrument Sans at 0.9375rem (between
+   body 1rem and small 0.875rem) in muted ink mixed at 80% (body text is 90%,
+   --meta is 72%). Not used by any other element. */
+.citation{
+  font-family:var(--font-body);
+  font-size:.9375rem;
+  font-weight:400;
+  font-style:normal;
+  letter-spacing:0;
+  text-transform:none;
+  color:color-mix(in srgb,var(--ink) 80%,var(--parchment));
+}
+a.citation{
+  color:color-mix(in srgb,var(--ink) 80%,var(--parchment));
+  text-decoration-thickness:from-font;
+  text-underline-offset:.12em;
 }
 /* buttons */
 .btn,.btn2{display:inline-block;text-decoration:none;border-radius:var(--radius);padding:.6em 1.1em;font-family:var(--font-body);font-weight:600;font-size:var(--t-body);border:var(--hair) solid var(--ink)}
@@ -335,7 +360,8 @@ figure.sketch svg{display:block;width:100%;height:auto;max-width:100%;background
 .cite{background:var(--raised);padding:var(--s3) var(--gutter);font-family:var(--font-body);font-size:var(--t-small)}
 .cite-wrap{
   position:relative;display:grid;grid-template-columns:1fr auto;gap:var(--space-4);align-items:start;
-  background:var(--raised);padding:var(--s3) var(--gutter);border-radius:var(--radius)
+  background:var(--raised);padding:var(--s3) var(--gutter);border-radius:var(--radius);
+  margin-bottom:var(--s4)
 }
 .cite-wrap .cite{background:none;padding:0;margin:0}
 .cite-wrap.is-enhanced{cursor:pointer}
@@ -513,7 +539,7 @@ body.pk .panel{transform:none}body.pk .scrim{display:block}
 /* Rev25: full-bleed ink hero (H1 + one lead line + at most one CTA or visual).
    Parchment text on ink (~15:1). Same body type style as the rest of the site.
    Coming-soon sketch panels sit below the hero, not inside it. */
-.hero{background:var(--ink);color:var(--on-ink);padding-block:var(--section-space)}
+.hero{background:var(--ink);color:var(--on-ink);padding-block:var(--section-space);margin-bottom:var(--section-space)}
 .hero h1,.hero h2{color:var(--on-ink)}
 .hero p,.hero .lede,.hero .intro,.hero .dek{color:var(--on-ink);font-family:var(--font-body);font-size:var(--t-body);font-weight:400;font-style:normal}
 .hero .lede,.hero .dek{line-height:1.55;max-width:36em}
