@@ -27,12 +27,17 @@
   --font-heading:"Newsreader",Georgia,"Times New Roman",serif;
   --font-body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --font-heading-weight:500;
-  --font-heading-track:-0.012em;
-  /* scale: display, h2, body, small */
-  --t-display:2.5rem;
-  --t-h2:1.5rem;
-  --t-body:1rem;
-  --t-small:.875rem;
+  --font-heading-track:-0.01em; /* alias of --track-h2 */
+  --track-display:-0.02em;
+  --track-h2:-0.01em;
+  --track-body:0;
+  /* scale: display, h2, body, small, citation. Body is 18px at a 16px root.
+     Headings, small and citation are 18/16 of the previous 16px-body scale. */
+  --t-display:2.8125rem;   /* 45px; hero cap is 72px */
+  --t-h2:1.6875rem;        /* 27px */
+  --t-body:1.125rem;       /* 18px */
+  --t-small:0.984375rem;   /* 15.75px, was 14px */
+  --t-citation:1.0546875rem; /* 16.875px, was 15px; stays unique vs body and small */
   /* Breakpoints (CNXlocal / Tailwind v4 stock, plus true-mobile 480 from the article-grid ladder). Used in @media, documented here. */
   --bp-mobile:480px;
   --bp-sm:640px;
@@ -42,7 +47,7 @@
   --bp-2xl:1536px;
   /* One content container (CNXlocal default .section-inner --container-1100) and one gutter (.section padding-inline). */
   --container:68.75rem;   /* 1100px */
-  --measure:47.5rem;      /* 760px CNXlocal --reading; long-form prose, left-aligned in the container */
+  --measure:53.4375rem;   /* 855px: same 47.5ch measure at 18px body as 760px was at 16px */
   --home-measure:65ch;    /* Home line length: no text line longer than this, including opener and invite */
   --gutter:1rem;          /* .section padding-inline below md */
   /* One spacing scale: Tailwind default ladder (CNXlocal). */
@@ -71,5 +76,5 @@
   }
 }
 @media(max-width:767.98px){
-  :root{--t-display:2rem;--t-h2:1.35rem}
+  :root{--t-display:2.25rem;--t-h2:1.51875rem}
 }
