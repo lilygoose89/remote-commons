@@ -4,25 +4,30 @@ const D=window.RC_DATA,START=window.RC_START;
 const AM={free:'Free',registration:'Free after Sign-Up',paid:'Paid',not_found:'No Copy Found'};
 const amchip=d=>!AM[d.access]||d.access==='free'?'':`<span class="am ${d.access}">${AM[d.access]}</span>`;
 const AO={free:0,registration:1,paid:2,not_found:3};
-TYPEL={'Journal article':'Journal Article','Policy institute':'Policy Institute','Advisory / law firm':'Advisory / Law Firm','Industry report':'Industry Report','Book / chapter':'Book / Chapter'}
-const TYPES=['Journal article','Policy institute','Advisory / law firm','Industry report','Book / chapter','Thesis','Dataset'];
-const TOPICS=['policy','visas','tax','legal','citizenship','remote-work','economics','demographics','tourism','destinations','community-impacts'];
+TYPEL={'Journal article':'Journal Article','Book':'Book','Book chapter':'Book Chapter','Conference paper':'Conference Paper','Report':'Report','Working paper':'Working Paper','Thesis':'Thesis','Essays & articles':'Essays & Articles'}
+const TYPES=['Journal article','Book','Book chapter','Conference paper','Report','Working paper','Thesis','Essays & articles'];
+const TOPICS=['Definitions','Typologies','Demographics','Remote Work','Lifestyle','Policy','Visas','Tax','Talent Attraction','Economic Impact','Geoarbitrage','Housing','Tourism','Destination Marketing','Relocation Programs','Coworking & Coliving'];
+const MINN=3;// topic and place menus list only values with at least this many works; all stay in the data
+const tally=(k)=>{const c={};D.forEach(d=>(d[k]||[]).forEach(v=>c[v]=(c[v]||0)+1));return c};
+const TC=tally('topics'),PC=tally('places');
+const PLACES=Object.keys(PC).filter(v=>PC[v]>=MINN).sort((a,b)=>a.localeCompare(b));
 const YEARS=[...new Set(D.map(d=>d.year).filter(Boolean))].sort().reverse();
-const F={access:Object.keys(AM),type:TYPES,topic:TOPICS,year:YEARS},FN={access:'Access',type:'Type',topic:'Topic',year:'Year'};
-const S={q:'',access:new Set(),type:new Set(),topic:new Set(),year:new Set(),sort:'new',dir:1,view:'grid',group:true,open:new Set(),menu:''};
+const F={access:Object.keys(AM),type:TYPES,topic:TOPICS.filter(t=>TC[t]>=MINN),place:PLACES,year:YEARS},FN={access:'Access',type:'Type',topic:'Topic',place:'Place',year:'Year'};
+const MF={topic:'topics',place:'places'};// filters whose field holds a list of values
+const S={q:'',access:new Set(),type:new Set(),topic:new Set(),place:new Set(),year:new Set(),sort:'new',dir:1,view:'grid',group:true,open:new Set(),menu:''};
 const H=new URLSearchParams(location.hash.slice(1));if(H.get('view'))S.view=H.get('view');
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const org=o=>o.replace(/\s*\(.*?\)\s*/g,' ').replace(/,? in collaboration.*$/,'').trim();
 const au=a=>{if(!a)return'';const l=a.split(';').map(s=>s.trim().split(' ').pop());return l.length>2?l[0]+' et al.':l.join(' & ')};
 const byl=d=>au(d.authors)||org(d.org);
 function ok(d,skip){if(S.q&&!(d.title+' '+d.authors+' '+d.org).toLowerCase().includes(S.q.toLowerCase()))return 0;
- for(const f in F){if(f==skip||!S[f].size)continue;if(f=='topic'?![...S.topic].some(t=>d.topics.includes(t)):!S[f].has(d[f]))return 0}return 1}
-const fil=()=>S.q||S.access.size||S.type.size||S.topic.size||S.year.size;
+ for(const f in F){if(f==skip||!S[f].size)continue;if(MF[f]?![...S[f]].some(t=>(d[MF[f]]||[]).includes(t)):!S[f].has(d[f]))return 0}return 1}
+const fil=()=>S.q||S.access.size||S.type.size||S.topic.size||S.place.size||S.year.size;
 function cmp(a,b){const y=x=>+x.year||0;switch(S.sort){
  case'new':return y(b)-y(a)||a.title.localeCompare(b.title);case'old':return (y(a)||9999)-(y(b)||9999);
  case'title':return a.title.localeCompare(b.title)*S.dir;
  case'access':return ((AO[a.access]??2)-(AO[b.access]??2))*S.dir||y(b)-y(a)}}
-function bar(){const fb=Object.keys(F).map(f=>{const n=S[f].size;const it=F[f].map(v=>`<label><input type="checkbox" ${S[f].has(v)?'checked':''} data-f="${f}" data-v="${e(v)}">${e(f=='access'?AM[v]:v)}<span class="n">${D.filter(d=>ok(d,f)&&(f=='topic'?d.topics.includes(v):d[f]==v)).length}</span></label>`).join('');
+function bar(){const fb=Object.keys(F).map(f=>{const n=S[f].size;const it=F[f].map(v=>`<label><input type="checkbox" ${S[f].has(v)?'checked':''} data-f="${f}" data-v="${e(v)}">${e(f=='access'?AM[v]:v)}<span class="n">${D.filter(d=>ok(d,f)&&(MF[f]?(d[MF[f]]||[]).includes(v):d[f]==v)).length}</span></label>`).join('');
   return `<span class="f"><button class="fb ${n?'on':''}" data-menu="${f}" aria-haspopup="true">${FN[f]}${n?' · '+n:''} ▾</button><div class="menu ${S.menu==f?'open':''}">${it}</div></span>`}).join('');
  document.getElementById('bar').innerHTML=`<label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="q" type="search" value="${e(S.q)}" placeholder="Search Titles, Authors, Organisations" aria-label="Search the library"></label>${fb}${fil()?'<button class="clr" id="clr">Clear</button>':''}<span class="sp"></span>
  <select id="sort" aria-label="Sort">${[['new','Newest'],['old','Oldest'],['title','A–Z']].map(([v,t])=>`<option value="${v}" ${S.sort==v?'selected':''}>${t}</option>`).join('')}${S.sort=='access'?'<option selected>By access</option>':''}</select>
