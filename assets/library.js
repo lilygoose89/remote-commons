@@ -4,6 +4,7 @@ const D=window.RC_DATA,START=window.RC_START;
 const AM={free:'Free',registration:'Free after Sign-Up',paid:'Paid',not_found:'No Copy Found'};
 const amchip=d=>!AM[d.access]||d.access==='free'?'':`<span class="am ${d.access}">${AM[d.access]}</span>`;
 const AO={free:0,registration:1,paid:2,not_found:3};
+TYPEL={'Journal article':'Journal Article','Policy institute':'Policy Institute','Advisory / law firm':'Advisory / Law Firm','Industry report':'Industry Report','Book / chapter':'Book / Chapter'}
 const TYPES=['Journal article','Policy institute','Advisory / law firm','Industry report','Book / chapter','Thesis','Dataset'];
 const TOPICS=['policy','visas','tax','legal','citizenship','remote-work','economics','demographics','tourism','destinations','community-impacts'];
 const YEARS=[...new Set(D.map(d=>d.year).filter(Boolean))].sort().reverse();
@@ -37,7 +38,7 @@ const nt=u=>isPdf(u)?' target="_blank" rel="noopener"':'';
 function card(it){const d=it.d;
  if(it.s)return `<a class="card" href="#" data-series="${e(it.s)}"><span class="ty">Report Series</span><span class="ttl">${e(it.s)}</span><div class="sub">${it.all.length} editions · ${span(it.all)}</div><div class="foot">Editions</div></a>`;
  const foot=amchip(d)?`<div class="foot">${amchip(d)}</div>`:'';
- return `<a class="card" href="${detail(d)}"${nt(detail(d))}><span class="ty">${e(d.type)}</span><span class="ttl">${e(d.title)}</span><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div>${foot}</a>`}
+ return `<a class="card" href="${detail(d)}"${nt(detail(d))}><span class="ty">${e(TYPEL[d.type]||d.type)}</span><span class="ttl">${e(d.title)}</span><div class="sub">${e(byl(d))}${d.year?' · '+d.year:''}</div>${foot}</a>`}
 function row(d){return `<tr><td><a class="t" href="${detail(d)}"${nt(detail(d))}>${e(d.title)}</a><div class="by">${e([au(d.authors),org(d.org)].filter(Boolean).join(' · '))}</div></td><td>${e(d.year||'–')}</td><td class="nw">${amchip(d)}</td><td class="d"><a href="${detail(d)}"${nt(detail(d))}>Details</a></td></tr>`}
 function th(k,t){const on=S.sort==k||(k=='year'&&['new','old'].includes(S.sort));const a=on?(k=='year'?(S.sort=='new'?' ↓':' ↑'):(S.dir>0?' ↑':' ↓')):'';return `<th class="${on?'on':''}" data-sort="${k}">${t}${a}</th>`}
 function draw(){const its=items(),n=its.reduce((s,i)=>s+(i.s?i.all.length:1),0);let h='';
