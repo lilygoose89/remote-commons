@@ -325,3 +325,49 @@ details.nci-fr[open] .nci-fx::before{content:'\2013'}
  .nci-view{min-width:0;flex:1 1 22%}
 }
 
+
+/* rev83: the Index list is a data grid (desktop), a compact rank, country, score list (mobile). Brand colours only. */
+.ng-key{margin:0 0 var(--space-2)}
+.ng-wrap{border-top:var(--hair) solid var(--ink)}
+@media(min-width:1024px){.ng-wrap{width:min(96rem,calc(100vw - 2rem));margin-left:50%;transform:translateX(-50%)}}
+.nci-tbl{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.nci-tbl th,.nci-tbl td{padding:.3rem .24rem;border-bottom:var(--hair) solid var(--rule);text-align:left;vertical-align:middle;font-weight:400}
+.nci-tbl thead th{vertical-align:bottom;border-bottom:var(--hair) solid var(--ink);font:600 .72rem/1.15 var(--font-body);color:var(--ink);padding-top:.45rem}
+.nci-tbl .off,.nci-tbl tr[hidden]{display:none}
+.g-rk{width:2rem;font:var(--font-heading-weight) 1.05rem/1 var(--font-heading);color:var(--ink)}
+.nci-tbl thead .g-rk{font:600 .72rem/1 var(--font-body)}
+.g-cn{min-width:8rem}
+.g-n{display:block;font:var(--font-heading-weight) 1.08rem/1.1 var(--font-heading);color:var(--ink);text-decoration:none}
+.g-n:hover{text-decoration:underline}
+.g-cn small{display:block;font:400 .66rem/1.25 var(--font-body);color:var(--meta);max-width:12rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.g-sc{width:3rem;font:var(--font-heading-weight) 1.35rem/1 var(--font-heading);color:var(--ink)}
+.nci-tbl thead .g-sc{font:600 .72rem/1.15 var(--font-body)}
+.nci-tbl .f{border-left:var(--hair) solid var(--rule);font-size:.74rem;line-height:1.2;white-space:nowrap}
+.nci-tbl td.f[data-k=tax_cat],.nci-tbl td.f[data-k=settle_step],.nci-tbl td.f[data-k=nomad_association],.nci-tbl td.f[data-k=nomad_event]{white-space:normal}
+.nci-tbl thead .f{white-space:normal;hyphens:none}
+.nci-tbl td.f{background:rgba(0,39,43,calc(var(--p,0)*.22))}
+.nci-tbl td.f b{font-weight:600;color:var(--ink)}
+.nci-tbl td.f em{font-style:normal;font-weight:400;font-size:.66rem;color:var(--ink);opacity:.75}
+.nci-tbl td.nd{background:transparent}
+.nci-tbl td.nd i{font-style:normal;font-weight:400;font-size:.68rem;color:var(--meta)}
+.ng-hk{background:none;border:0;padding:0;margin:0;font:inherit;color:inherit;text-align:left;cursor:pointer;display:block;width:100%}
+.ng-hk small{display:block;font-weight:400;font-size:.64rem;color:var(--meta);margin-top:.1rem}
+.ng-hk:hover{text-decoration:underline}
+.ng-hk.is-on{text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:2px;text-underline-offset:3px}
+.ng-hk:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media(hover:hover){.nci-tbl tr.gr:hover th,.nci-tbl tr.gr:hover td:not(.f){background:var(--raised)}}
+.gr.is-prov .g-sc,.gr.is-gated .g-sc{color:var(--meta)}
+.gr.is-gated td.f{opacity:.55}
+.nci-lead .nci-more{margin-top:var(--space-4)}
+@media(min-width:1024px) and (max-width:1439.98px){.ng-wrap{overflow-x:auto}}
+@media(max-width:1023.98px){
+ .nci-tbl .f{display:none}
+ .nci-tbl th,.nci-tbl td{padding:.5rem .4rem}
+ .g-cn{min-width:0}
+ .g-sc{width:3.2rem;text-align:right}
+ .nci-tbl thead .g-sc{text-align:right}
+ .nci-tbl thead .g-sc .ng-hk{text-align:right}
+}
+
+@media(max-width:1023.98px){.ng-key{display:none}}
+@media(max-width:639.98px){.nci-lead .nci-tools{flex-wrap:wrap}.nci-lead .nci-tools .nci-fld:first-child{flex:1 1 100%}}
