@@ -9,7 +9,7 @@ var open={};
 function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
  R.sort(function(a,b){return ((a.cov<TH)-(b.cov<TH))||((b.s||0)-(a.s||0))});
  R.forEach(function(r,i){var li=rows[r.c.c];li.classList.toggle('is-prov',r.cov<TH);
-  li.querySelector('.nci-rk').textContent=i+1;li.querySelector('.nci-fill').style.width=(r.s||0)+'%';
+  li.querySelector('.nci-rk').textContent=i+1;
   li.querySelector('.nci-sc').textContent=r.s==null?'No Data Yet':r.s;
   li.querySelector('.nci-cn small').textContent=r.c.r+(r.cov<TH?' · Provisional':'');
   list.appendChild(li)});
@@ -50,7 +50,7 @@ if(adj&&wp)adj.addEventListener('click',function(){var o=wp.hidden;wp.hidden=!o;
 var BD=null;try{BD=JSON.parse(document.getElementById('nci-bd').textContent)}catch(x){}
 var GK={};G.forEach(function(g){g.f.forEach(function(k){GK[k]=g.k})});
 var TAGOF={};G.forEach(function(g){TAGOF[g.k]=g.t});
-var TAGS=[['Policy Lever','p'],['Infrastructure','i'],['Given','g']];
+var TAGS=D.tg||[['Policy Lever','p'],['Infrastructure','i'],['Given','g'],['Community','c']];
 var NODATA={'Infrastructure':['Café and Coworking Culture'],'Given':['Climate and Nature']};
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]})}
 function f1(x){return (Math.round(x*100)/100).toFixed(2)}
@@ -75,9 +75,9 @@ function srcHtml(r){return '<a href="'+esc(r.s)+'" rel="noopener">'+esc(r.sn)+'<
 function bdHtml(code,li){var c=BD.c[code],R=calc(code);if(!c||!R)return '';
  var nm=li.querySelector('.nci-name').textContent,h='';
  TAGS.forEach(function(t){var tg=t[0],T=R.tags[tg];
-  h+='<div class="nci-bg"><div class="nci-bgh"><h3>'+tg+'</h3><span class="nci-bgw">Weight '+fmtw(T.w)+'</span><span class="nci-bgs">'+(T.has?f1(T.d/100)+' Points':'No Data Yet')+'</span></div>';
+  h+='<div class="nci-bg"><div class="nci-bgh"><h3>'+tg+'</h3><span class="nci-bgw">Weight '+fmtw(T.w)+'</span><span class="nci-bgs">'+(T.has?f1(T.d/100)+' Points':(T.w?'No Data Yet':'Not Scored Yet'))+'</span></div>';
   h+='<div class="nci-bt" role="table"><div class="nci-btr nci-bth" role="row"><span>Factor</span><span>Figure</span><span>Score</span><span>Weight</span><span>Points</span><span>Source</span></div>';
-  R.items.forEach(function(it){var r=it.r;var tag=r.g?tagOfFactor(r.g):({startup_eco:1,healthcare:1}[r.k]?'Infrastructure':({community:1,nomad_event:1}[r.k]?'Given':'Infrastructure'));
+  R.items.forEach(function(it){var r=it.r;var tag=r.tg||(r.g?tagOfFactor(r.g):'Infrastructure');
    if(tag!==tg)return;
    var scored=!!r.g;
    h+='<div class="nci-btr'+(r.nd?' is-nd':'')+'" role="row"><span class="nci-bf" data-l="Factor">'+esc(r.n)+(scored?'':' <small>Not Scored</small>')+'</span>';
@@ -88,8 +88,8 @@ function bdHtml(code,li){var c=BD.c[code],R=calc(code);if(!c||!R)return '';
    h+='<span class="nci-bs" data-l="Source">'+srcHtml(r)+'</span></div>'});
   (NODATA[tg]||[]).forEach(function(n){var gk=n==='Climate and Nature'?'nature':'cowork';
    h+='<div class="nci-btr is-nd" role="row"><span class="nci-bf" data-l="Factor">'+esc(n)+'</span><span class="nci-bv" data-l="Figure">No Data Yet</span><span data-l="Score">–</span><span data-l="Weight">'+fmtw(W[gk])+'</span><span data-l="Points">–</span><span class="nci-bs" data-l="Source"></span></div>'});
-  h+='</div><p class="nci-bsub"><span>'+tg+' Subtotal</span><b>'+(T.has?f1(T.d/100):'No Data Yet')+'</b></p></div>'});
- var sum=TAGS.map(function(t){var T=R.tags[t[0]];return '<span class="nci-beq"><small>'+t[0]+'</small><b>'+(T.has?f1(T.d/100):'No Data Yet')+'</b></span>'}).join('<span class="nci-bop">+</span>');
+  h+='</div>'+((T.w>0||T.has)?'<p class="nci-bsub"><span>'+tg+' Subtotal</span><b>'+(T.has?f1(T.d/100):'No Data Yet')+'</b></p>':'')+'</div>'});
+ var sum=TAGS.filter(function(t){var T=R.tags[t[0]];return T.w>0||T.has}).map(function(t){var T=R.tags[t[0]];return '<span class="nci-beq"><small>'+t[0]+'</small><b>'+(T.has?f1(T.d/100):'No Data Yet')+'</b></span>'}).join('<span class="nci-bop">+</span>');
  h+='<div class="nci-btot">'+sum+'<span class="nci-bop">=</span><span class="nci-beq"><small>Total</small><b>'+(R.score==null?'No Data Yet':f1(R.totd/100))+'</b></span>'+
   (R.score==null?'':'<span class="nci-bop">→</span><span class="nci-beq nci-bscore"><small>Score</small><b>'+R.score+'</b></span>')+'</div>';
  h+='<p class="nci-bfoot"><a href="'+esc(c.s)+'/">'+esc(nm)+' Country Page</a> · Points use the weights now set'+(isDefault()?' (what nomads say matters most)':'')+'. Missing data is left out, not counted as zero. <strong>Research, not legal, tax or immigration advice.</strong></p>';
@@ -97,7 +97,7 @@ function bdHtml(code,li){var c=BD.c[code],R=calc(code);if(!c||!R)return '';
 function isDefault(){return G.every(function(g){return W[g.k]===g.w})}
 function breakdowns(){if(!BD)return;
  Array.prototype.forEach.call(list.children,function(li){var code=li.getAttribute('data-c'),R=calc(code);if(!R)return;
-  ['p','i','g'].forEach(function(x,i){var T=R.tags[TAGS[i][0]],el=li.querySelector('[data-gs="'+x+'"]');if(el)el.innerHTML=T.has?f1(T.d/100):'<i>No Data Yet</i>'});
+  TAGS.forEach(function(t){var T=R.tags[t[0]],el=li.querySelector('.nci-seg.s-'+t[1]);if(el)el.style.width=(T.d/100)+'%'});
   var d=li.querySelector('.nci-det');if(d.open){var box=li.querySelector('.nci-bd');box.innerHTML=bdHtml(code,li)}})}
 Array.prototype.forEach.call(list.querySelectorAll('.nci-det'),function(d){d.addEventListener('toggle',function(){if(d.open){var li=d.closest('li');li.querySelector('.nci-bd').innerHTML=bdHtml(li.getAttribute('data-c'),li)}})});
 if(parse()){Array.prototype.forEach.call(document.querySelectorAll('.nci-pre'),function(b){b.classList.remove('is-on')})}
