@@ -13,7 +13,7 @@ This preview is marked noindex, nofollow, and robots.txt disallows crawling. The
 - /editorials/ — Editorials
 - /editorials/why-remote-commons/ — Why Remote Commons
 - /contribute/ — Ways to contribute (data, research, hosting a paper, the expert directory, sponsorship, consulting or speaking) and a contact form
-- /index/ — Nomad Countries Index (coming soon)
+- /index/ — Nomad Countries Index (in development; hackathon project)
 - /nomad-visas/ — Nomad Visa Directory (coming soon)
 - /relocation-programs/ — Relocation Programs (coming soon)
 - /experts/ — Expert directory (listed under Resources)
