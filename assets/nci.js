@@ -13,8 +13,18 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
   li.querySelector('.nci-cn small').textContent=r.c.r+(r.cov<TH?' · Provisional':'');
   var m=li.querySelectorAll('.nci-meta span');m[0].textContent='Policy '+(r.p==null?'–':r.p);m[1].textContent=r.cov+'% Sourced';
   list.appendChild(li)});
+ view();
  G.forEach(function(g){var box=document.querySelector('.nci-sl[data-g="'+g.k+'"]');box.querySelector('input').value=W[g.k];box.querySelector('output').textContent=W[g.k]});
 }
+var q=document.getElementById('nci-q'),reg=document.getElementById('nci-reg'),allb=document.getElementById('nci-all'),cnt=document.getElementById('nci-count'),ALL=false,TOP=20;
+function fold(t){return (t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function view(){var t=fold(q&&q.value.trim()),rg=reg?reg.value:'',f=!!(t||rg),n=0,shown=0;
+ Array.prototype.forEach.call(list.children,function(li){var ok=(!rg||li.getAttribute('data-r')===rg)&&(!t||fold(li.querySelector('.nci-cn a').textContent).indexOf(t)>=0);
+  if(ok)n++;var on=ok&&(f||ALL||n<=TOP);li.hidden=!on;if(on)shown++});
+ if(cnt)cnt.textContent=f?(n+(n===1?' match.':' matches.')):(ALL?'All '+C.length+' countries and territories.':'Top '+TOP+' of '+C.length+' countries and territories.');
+ if(allb){allb.hidden=f;allb.textContent=ALL?'Show Top '+TOP:'Show All '+C.length}}
+if(q)q.addEventListener('input',view);if(reg)reg.addEventListener('change',view);
+if(allb)allb.addEventListener('click',function(){ALL=!ALL;view();if(!ALL)list.scrollIntoView({block:'start'})});
 function hash(){history.replaceState(null,'','#w='+G.map(function(g){return g.k+':'+W[g.k]}).join(','))}
 function preset(p){G.forEach(function(g){W[g.k]=(p==='policy'&&POL.indexOf(g.k)<0)?0:g.w});
  Array.prototype.forEach.call(document.querySelectorAll('.nci-pre'),function(b){b.classList.toggle('is-on',b.getAttribute('data-p')===p)})}
