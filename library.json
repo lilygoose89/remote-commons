@@ -240,21 +240,6 @@
     "last_checked": "2026-12-01"
   },
   {
-    "id": "kpmg-digital-nomad-remote-work-visa-options-2024",
-    "title": "Digital Nomad and Remote Work visa options",
-    "authors": "",
-    "organization": "KPMG",
-    "year": "2024",
-    "pub_date": "2024-11",
-    "official_url": "https://assets.kpmg.com/content/dam/kpmg/xx/pdf/2022/09/GMS-DigitalNomad-RemoteWork-TrackerMap.pdf",
-    "free_url": "",
-    "access": "free",
-    "topics": "Policy;Visas;Tax",
-    "type": "Report",
-    "places": "",
-    "last_checked": "2026-12-01"
-  },
-  {
     "id": "andino-frydman-work-and-pleasure-mexico-2022",
     "title": "Work and Pleasure; Investigating the Rise of Digital Nomads in Mexico",
     "authors": "Alma Andino Frydman",
@@ -454,15 +439,15 @@
     "title": "Shaping a Global Standard for Digital Nomad Visas",
     "authors": "Lauren Razavi; Stefan Heggelund; Rambod Behboodi; Alma Andino-Frydman; Eman Zabi; Ioana Chiculita",
     "organization": "Plumia",
-    "year": "2025",
-    "pub_date": "2025-03",
+    "year": "2024",
+    "pub_date": "2024",
     "official_url": "https://www.plumia.org/nomad-visa-standard/",
     "free_url": "",
     "access": "free",
     "topics": "Policy;Visas",
     "type": "Report",
     "places": "",
-    "last_checked": "2026-12-01"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "owl-labs-state-of-remote-work-2022",
@@ -585,21 +570,6 @@
     "last_checked": "2026-12-01"
   },
   {
-    "id": "kpmg-digital-nomad-remote-work-visa-options-2023",
-    "title": "Digital Nomad and Remote Work visa options",
-    "authors": "",
-    "organization": "KPMG",
-    "year": "2023",
-    "pub_date": "2023-10",
-    "official_url": "https://assets.kpmg.com/content/dam/kpmgsites/lv/pdf/2023/GMS-DigitalNomad-RemoteWork-TrackerMap.pdf.coredownload.pdf",
-    "free_url": "",
-    "access": "free",
-    "topics": "Policy;Visas;Tax",
-    "type": "Report",
-    "places": "",
-    "last_checked": "2026-12-01"
-  },
-  {
     "id": "kpmg-digital-nomad-remote-work-visa-options-2026",
     "title": "Digital Nomad and Remote Work visa options",
     "authors": "",
@@ -612,7 +582,7 @@
     "topics": "Policy;Visas;Tax",
     "type": "Report",
     "places": "",
-    "last_checked": "2026-12-01"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "remote-best-destinations-for-remote-work-2024",
@@ -1163,11 +1133,11 @@
     "pub_date": "2026",
     "official_url": "https://doi.org/10.1017/9781009669313.005",
     "free_url": "",
-    "access": "free",
+    "access": "paid",
     "topics": "Policy;Tax",
     "type": "Book chapter",
     "places": "",
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "brauner-comfortably-numb-should-reign-residence-2026",
@@ -1178,11 +1148,11 @@
     "pub_date": "2026",
     "official_url": "https://doi.org/10.1017/9781009669313.004",
     "free_url": "",
-    "access": "free",
+    "access": "paid",
     "topics": "Policy;Tax",
     "type": "Book chapter",
     "places": "",
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "aroles-conceptualising-meta-work-context-continuous-2023",
@@ -1267,12 +1237,12 @@
     "year": "2023",
     "pub_date": "2023-05-01",
     "official_url": "https://doi.org/10.54648/taxi2023033",
-    "free_url": "",
-    "access": "paid",
+    "free_url": "https://taxdialog.gr/wp-content/uploads/2023/08/TAXI2023033.pdf",
+    "access": "free",
     "topics": "Policy;Tax",
     "type": "Journal article",
     "places": "",
-    "last_checked": "2026-12-11"
+    "last_checked": "2026-12-12"
   },
   {
     "id": "ouro-there-must-be-fifty-ways-2023",
