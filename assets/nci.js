@@ -53,7 +53,7 @@ var BD=null;try{BD=JSON.parse(document.getElementById('nci-bd').textContent)}cat
 var GK={};G.forEach(function(g){g.f.forEach(function(k){GK[k]=g.k})});
 var TAGOF={};G.forEach(function(g){TAGOF[g.k]=g.t});
 var TAGS=D.tg||[['Policy Lever','p'],['Infrastructure','i'],['Given','g'],['Community','c']];
-var NODATA={'Given':['Climate and Nature']};
+var NODATA={};
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]})}
 function f1(x){return (Math.round(x*100)/100).toFixed(2)}
 function fw(gk){var g=G.filter(function(x){return x.k===gk})[0];if(!g)return 0;return W[gk]/g.f.length}
@@ -70,7 +70,6 @@ function calc(code){var c=BD.c[code];if(!c)return null;var av=0,items=[];
  var SC=100;var target=Math.round(tot*SC),fl=parts.map(function(it){return Math.floor(it.pts*SC+1e-9)}),rem=target-fl.reduce(function(a,b){return a+b},0);
  var idx=parts.map(function(it,i){return i}).sort(function(a,b){return (parts[b].pts*SC-fl[b])-(parts[a].pts*SC-fl[a])});
  parts.forEach(function(it,i){it.d=fl[i]});for(var j=0;j<rem&&j<idx.length;j++)parts[idx[j]].d++;
- res.tags['Given'].w+=W.nature;
  TAGS.forEach(function(t){res.tags[t[0]].d=0});parts.forEach(function(it){res.tags[it.tag].d+=it.d});res.totd=parts.reduce(function(a,it){return a+it.d},0);
  return res}
 function srcHtml(r){return '<a href="'+esc(r.s)+'" rel="noopener">'+esc(r.sn)+'</a> · Checked '+esc(r.c)+(r.u?' · Unverified':'')}
@@ -88,7 +87,7 @@ function bdHtml(code,li){var c=BD.c[code],R=calc(code);if(!c||!R)return '';
    h+='<span data-l="Score">'+(scored?Math.round(r.v*100):'–')+'</span><span data-l="Weight">'+(scored?fmtw(it.w):'–')+'</span>';
    h+='<span data-l="Points">'+(scored?(it.d!=null?f1(it.d/100):(it.w?'–':'Not Counted')):'–')+'</span>';
    h+='<span class="nci-bs" data-l="Source">'+srcHtml(r)+'</span></div>'});
-  (NODATA[tg]||[]).forEach(function(n){var gk=n==='Climate and Nature'?'nature':'cowork';
+  (NODATA[tg]||[]).forEach(function(n){var gk=n;
    h+='<div class="nci-btr is-nd" role="row"><span class="nci-bf" data-l="Factor">'+esc(n)+'</span><span class="nci-bv" data-l="Figure">No Data Yet</span><span data-l="Score">–</span><span data-l="Weight">'+fmtw(W[gk])+'</span><span data-l="Points">–</span><span class="nci-bs" data-l="Source"></span></div>'});
   h+='</div>'+((T.w>0||T.has)?'<p class="nci-bsub"><span>'+tg+' Subtotal</span><b>'+(T.has?f1(T.d/100):'No Data Yet')+'</b></p>':'')+'</div>'});
  var sum=TAGS.filter(function(t){var T=R.tags[t[0]];return T.w>0||T.has}).map(function(t){var T=R.tags[t[0]];return '<span class="nci-beq"><small>'+t[0]+'</small><b>'+(T.has?f1(T.d/100):'No Data Yet')+'</b></span>'}).join('<span class="nci-bop">+</span>');
