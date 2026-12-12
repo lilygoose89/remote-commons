@@ -11,7 +11,7 @@
     "key": "cost",
     "name": "Resident Cost of Living",
     "weight": 28,
-    "tag": "Mixed",
+    "tag": "Given",
     "factors": [
      "cost"
     ]
