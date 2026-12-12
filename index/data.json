@@ -99,10 +99,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Residence permit for remote professional activity, with a matching residence visa (AIMA).",
+     "note": "Portugal D8 (remote professional activity).",
      "source": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
@@ -237,19 +237,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Law 28/2022 (Startups Law) creates a visa and residence permit for international teleworkers.",
-     "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "note": "Spain international telework residence (Startup Act). Initial stay: Visa from abroad: 1 year (or shorter if the work period is shorter). Residence authorisation if already legally in Spain: 3 years. Fees: 73.26 EUR for initial applications (holder and family) on the UGE FAQ payment gateway; consular visa fee not confirmed on this page.",
+     "source": "https://prie.comercio.gob.es/es-es/paginas/teletrabajadores-caracter-internacional.aspx",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The teleworker route is a residence permit, not only a visa.",
-     "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "note": "Spain international telework residence (Startup Act). After the 1-year visa, an initial residence authorisation may be requested (UGE FAQ: from 60 days before the visa expires, while it is still valid).",
+     "source": "https://prie.comercio.gob.es/es-es/paginas/teletrabajadores-caracter-internacional.aspx",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "startup_visa": {
      "value": "Strong",
@@ -375,10 +375,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The ordinance lists digital nomads who wish to travel to and stay in Romania while continuing to earn income from an employment contract with a company registered outside Romania or from activities through their own company registered abroad, using technology. It describes long-stay visas as granting temporary residence; this page does not state a specific visa duration for digital nomads.",
-     "source": "https://igi.mai.gov.ro/wp-content/uploads/2026/04/ORDONANTA-DE-URGENTA-nr.-194-din-12-decembrie-2002.pdf",
+     "note": "Romania digital nomad visa.",
+     "source": "https://www.mae.ro/en/node/2054",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -468,10 +468,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page says foreigners employed outside the UAE may live there with a virtual work visa while working for a company outside the UAE. It states that the visa is for one year.",
-     "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/Types-of-visas/Residence-visa/residence-visa-for-working-outside-the-uae",
+     "note": "UAE (Dubai) Virtual Working Programme / remote work visa.",
+     "source": "https://www.visitdubai.com/en/invest-in-dubai/live-and-work/visas-and-entry/work-remotely-from-dubai",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -561,19 +561,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page describes the White Card for non-EU citizens working remotely from Hungary for an employer or business in another country. It is valid for up to 1 year and may be extended once for up to 1 year.",
+     "note": "White Card (Feher Kartya) - digital nomad residence. Initial stay: Up to 1 year. Income threshold: 3,000 EUR per month.",
      "source": "https://oif.gov.hu/feher-kartya-digitalis-nomad-tartozkodas",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Partial",
      "display": "Partial",
      "normalised": 0.5,
-     "note": "The residence permit may be extended once for the same purpose, for up to 1 year. The extension must be applied for in Hungary.",
+     "note": "White Card (Feher Kartya) - digital nomad residence. May be extended once, for the same purpose, for up to 1 year. Extension only in Hungary via Enter Hungary. Applicant must have been in Hungary at least 90 days in any 180-day period.",
      "source": "https://oif.gov.hu/feher-kartya-digitalis-nomad-tartozkodas",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -663,19 +663,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "DE Rantau Nomad Pass. Minimum annual income USD 36,000 for tech talent and USD 60,000 for non-tech.",
-     "source": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "note": "DE Rantau Nomad Pass. Initial stay: 3 to 12 months (Professional Visit Pass). Fees: Processing fee RM1,080.00 per applicant (incl. 8% SST) and RM540.00 per dependent (incl. 8% SST), non-refundable. Separate Immigration Pass fee RM90 per three months or RM360 per year, payable at endorsement.",
+     "source": "https://www.mdec.my/md-programmes/digital-nomad-pass",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Initial stay of 3 to 12 months, with up to three 12-month renewals, for a maximum of 48 months.",
-     "source": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "note": "DE Rantau Nomad Pass. Up to three 12-month renewals, for a maximum total stay of 48 months, subject to continued eligibility and approval.",
+     "source": "https://www.mdec.my/md-programmes/digital-nomad-pass",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "startup_visa": {
      "value": "Strong",
@@ -779,134 +779,32 @@
    }
   },
   {
-   "code": "MD",
-   "name": "Moldova",
-   "region": "Europe",
-   "url": "/index/moldova/",
-   "rank": 7,
-   "score": 66,
-   "policyScore": 84,
-   "coverage": 83,
-   "values": {
-    "nomad_visa": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page describes granting and extending a right of residence for digital nomads working remotely under an employment or service contract with a legal entity registered outside Moldova. It requires proof of monthly income for the last 6 months and provides for extension of the residence right.",
-     "source": "https://igm.gov.md/en/imigrare/sederea-provizorie/munca/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "long_stay": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page lists documents for extending the right of residence for digital nomads, including those working under an employment or service contract. It does not state a limit on extensions or that the right leads to permanent residence.",
-     "source": "https://igm.gov.md/en/imigrare/sederea-provizorie/munca/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "For non-residents, the page lists a passport of the country of origin (in original) or a residence permit, and other documents, as the case may be. It says a current account can be opened at any of the bank’s subdivisions.",
-     "source": "https://micb.md/en/services/contul-curent/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "Foreign investors may establish companies without physical presence in Moldova. Documents required for state registration may be submitted electronically, signed with an electronic signature, via the Public Services Portal.",
-     "source": "https://www.invest.gov.md/wp-content/uploads/2026/06/Investor-Guide-EN-2026.pdf",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 273.71,
-     "display": "273.71 Mbps",
-     "normalised": 0.374,
-     "note": "Median fixed broadband download 273.71 Mbps, world rank 43 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 35.7,
-     "display": "Index 35.7",
-     "normalised": 0.85,
-     "note": "Cost of Living Index 35.7 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "safety": {
-     "value": 1.918,
-     "display": "GPI 1.918",
-     "normalised": 0.649,
-     "note": "Global Peace Index 2025: rank 66, score 1.918 (lower is more peaceful).",
-     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "healthcare": {
-     "value": 52.1,
-     "display": "Index 52.1",
-     "normalised": 0.319,
-     "note": "Health Care Index 52.1 (Numbeo).",
-     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 49,
-     "display": "49 Treaties",
-     "normalised": 0.355,
-     "note": "49 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/moldova/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "foreign_ownership": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "Both joint ventures and wholly foreign-owned companies may be set up in Moldova. Foreigners are prohibited from owning agricultural or forest land, and high-risk strategic investments require prior government approval.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/moldova",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "TH",
    "name": "Thailand",
    "region": "Southeast Asia",
    "url": "/index/thailand/",
-   "rank": 8,
-   "score": 66,
-   "policyScore": 63,
+   "rank": 7,
+   "score": 68,
+   "policyScore": 74,
    "coverage": 87,
    "values": {
     "nomad_visa": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Destination Thailand Visa (DTV) for digital nomads, remote workers and freelancers working for entities outside Thailand. Multiple entry for 5 years, up to 180 days per entry.",
-     "source": "https://london.thaiembassy.org/en/page/dtv-for-workcation",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "note": "Destination Thailand Visa (DTV) — workcation / remote-work category. Initial stay: 180 days per entry. Fees: 10,000 THB (official MFA infographic, July 2024).",
+     "source": "https://www.thaievisa.go.th/visa/dtv-visa",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "One 180-day extension per stay without leaving Thailand. Classed as a long-term tourist visa, not residence.",
-     "source": "https://london.thaiembassy.org/en/page/dtv-for-workcation",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "LTR Visa — Work-from-Thailand Professional. Yes: first stay of five years, extendable for five more years if qualifications are met (10-year renewable visa).",
+     "source": "https://ltr.boi.go.th/",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "startup_visa": {
      "value": "Strong",
@@ -1019,134 +917,32 @@
    }
   },
   {
-   "code": "SI",
-   "name": "Slovenia",
-   "region": "Europe",
-   "url": "/index/slovenia/",
-   "rank": 9,
-   "score": 65,
-   "policyScore": 57,
-   "coverage": 84,
-   "values": {
-    "nomad_visa": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "Slovenia introduced a temporary residence permit for digital nomads on 21 November 2025. It is for eligible non-EU/EEA foreigners working remotely for businesses based outside Slovenia or as self-employed people abroad, and may be issued for up to one year.",
-     "source": "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "long_stay": {
-     "value": "Absent",
-     "display": "Absent",
-     "normalised": 0.0,
-     "note": "The permit may be issued for up to one year and cannot be extended. A holder may apply for a different type of temporary residence permit during its validity, or reapply for the digital-nomad permit six months after it expires.",
-     "source": "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says residents of Slovenia are taxed on income earned in Slovenia and abroad, while non-residents are taxed on income originating in Slovenia. It also says a person working abroad may be considered a Slovenian resident if they have a registered permanent residence in Slovenia where their family lives.",
-     "source": "https://www.fu.gov.si/en/life_events_individuals/i_work_and_receive_income_from_abroad/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page says anyone may register a company and that non-residents must obtain a Slovenian tax number before setting one up. Applicants with a digital certificate may establish a business via the Slovenian Business Point portal.",
-     "source": "https://spot.gov.si/en/info/company-registration/how-to-register-a-company-in-slovenia",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 375.06,
-     "display": "375.06 Mbps",
-     "normalised": 0.524,
-     "note": "Median fixed broadband download 375.06 Mbps, world rank 14 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 53.2,
-     "display": "Index 53.2",
-     "normalised": 0.702,
-     "note": "Cost of Living Index 53.2 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "safety": {
-     "value": 1.409,
-     "display": "GPI 1.409",
-     "normalised": 0.866,
-     "note": "Global Peace Index 2025: rank 9, score 1.409 (lower is more peaceful).",
-     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "healthcare": {
-     "value": 66.2,
-     "display": "Index 66.2",
-     "normalised": 0.593,
-     "note": "Health Care Index 66.2 (Numbeo).",
-     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 59,
-     "display": "59 Treaties",
-     "normalised": 0.428,
-     "note": "59 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/slovenia/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "foreign_ownership": {
-     "value": "Open",
-     "display": "Open",
-     "normalised": 1.0,
-     "note": "Both foreign and domestic private entities have the right to establish and own business enterprises, and Slovenia has relatively few formal limits on foreign ownership or control. The page describes investment screening for certain sectors and sector-specific restrictions, including a 20 percent cap on private ownership of individual gaming companies.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/slovenia",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "JP",
    "name": "Japan",
    "region": "East Asia",
    "url": "/index/japan/",
-   "rank": 10,
-   "score": 64,
-   "policyScore": 39,
+   "rank": 8,
+   "score": 67,
+   "policyScore": 51,
    "coverage": 85,
    "values": {
     "nomad_visa": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page describes a designated activities status for digital nomads doing international remote work in Japan for a period not exceeding six months. The stay is six months, with no extension granted.",
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Designated Activities (Digital Nomad). Initial stay: 6 months. Income threshold: 10,000,000 JPY per year.",
      "source": "https://www.moj.go.jp/isa/applications/status/designatedactivities53_00001.html",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Absent",
      "display": "Absent",
      "normalised": 0.0,
-     "note": "The period of stay is six months, and “No extension will be granted.” After exceeding the maximum period of stay, an applicant must wait for six months to reapply for the same status.",
+     "note": "Designated Activities (Digital Nomad). No extension. May reapply after a 6-month wait.",
      "source": "https://www.moj.go.jp/isa/applications/status/designatedactivities53_00001.html",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -1232,11 +1028,419 @@
    }
   },
   {
+   "code": "MD",
+   "name": "Moldova",
+   "region": "Europe",
+   "url": "/index/moldova/",
+   "rank": 9,
+   "score": 66,
+   "policyScore": 84,
+   "coverage": 83,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The page describes granting and extending a right of residence for digital nomads working remotely under an employment or service contract with a legal entity registered outside Moldova. It requires proof of monthly income for the last 6 months and provides for extension of the residence right.",
+     "source": "https://igm.gov.md/en/imigrare/sederea-provizorie/munca/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "long_stay": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The page lists documents for extending the right of residence for digital nomads, including those working under an employment or service contract. It does not state a limit on extensions or that the right leads to permanent residence.",
+     "source": "https://igm.gov.md/en/imigrare/sederea-provizorie/munca/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "For non-residents, the page lists a passport of the country of origin (in original) or a residence permit, and other documents, as the case may be. It says a current account can be opened at any of the bank’s subdivisions.",
+     "source": "https://micb.md/en/services/contul-curent/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Foreign investors may establish companies without physical presence in Moldova. Documents required for state registration may be submitted electronically, signed with an electronic signature, via the Public Services Portal.",
+     "source": "https://www.invest.gov.md/wp-content/uploads/2026/06/Investor-Guide-EN-2026.pdf",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 273.71,
+     "display": "273.71 Mbps",
+     "normalised": 0.374,
+     "note": "Median fixed broadband download 273.71 Mbps, world rank 43 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 35.7,
+     "display": "Index 35.7",
+     "normalised": 0.85,
+     "note": "Cost of Living Index 35.7 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.918,
+     "display": "GPI 1.918",
+     "normalised": 0.649,
+     "note": "Global Peace Index 2025: rank 66, score 1.918 (lower is more peaceful).",
+     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 52.1,
+     "display": "Index 52.1",
+     "normalised": 0.319,
+     "note": "Health Care Index 52.1 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 49,
+     "display": "49 Treaties",
+     "normalised": 0.355,
+     "note": "49 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/moldova/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Both joint ventures and wholly foreign-owned companies may be set up in Moldova. Foreigners are prohibited from owning agricultural or forest land, and high-risk strategic investments require prior government approval.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/moldova",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "SI",
+   "name": "Slovenia",
+   "region": "Europe",
+   "url": "/index/slovenia/",
+   "rank": 10,
+   "score": 65,
+   "policyScore": 57,
+   "coverage": 84,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Temporary residence permit for digital nomads. Initial stay: Up to 1 year.",
+     "source": "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "long_stay": {
+     "value": "Absent",
+     "display": "Absent",
+     "normalised": 0.0,
+     "note": "Temporary residence permit for digital nomads. Cannot be extended. May reapply 6 months after expiry. During validity, may apply for another type of temporary residence permit for a different purpose of stay.",
+     "source": "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says residents of Slovenia are taxed on income earned in Slovenia and abroad, while non-residents are taxed on income originating in Slovenia. It also says a person working abroad may be considered a Slovenian resident if they have a registered permanent residence in Slovenia where their family lives.",
+     "source": "https://www.fu.gov.si/en/life_events_individuals/i_work_and_receive_income_from_abroad/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The page says anyone may register a company and that non-residents must obtain a Slovenian tax number before setting one up. Applicants with a digital certificate may establish a business via the Slovenian Business Point portal.",
+     "source": "https://spot.gov.si/en/info/company-registration/how-to-register-a-company-in-slovenia",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 375.06,
+     "display": "375.06 Mbps",
+     "normalised": 0.524,
+     "note": "Median fixed broadband download 375.06 Mbps, world rank 14 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 53.2,
+     "display": "Index 53.2",
+     "normalised": 0.702,
+     "note": "Cost of Living Index 53.2 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.409,
+     "display": "GPI 1.409",
+     "normalised": 0.866,
+     "note": "Global Peace Index 2025: rank 9, score 1.409 (lower is more peaceful).",
+     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 66.2,
+     "display": "Index 66.2",
+     "normalised": 0.593,
+     "note": "Health Care Index 66.2 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 59,
+     "display": "59 Treaties",
+     "normalised": 0.428,
+     "note": "59 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/slovenia/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Both foreign and domestic private entities have the right to establish and own business enterprises, and Slovenia has relatively few formal limits on foreign ownership or control. The page describes investment screening for certain sectors and sector-specific restrictions, including a 20 percent cap on private ownership of individual gaming companies.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/slovenia",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "TW",
+   "name": "Taiwan",
+   "region": "East Asia",
+   "url": "/index/taiwan/",
+   "rank": 11,
+   "score": 65,
+   "policyScore": 79,
+   "coverage": 84,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Digital Nomad Visitor Visa. Initial stay: 6 months (multiple-entry visitor visa).",
+     "source": "https://www.boca.gov.tw/cp-158-7718-c0382-2.html",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says an individual without registered residence in the R.O.C. who stays for 183 days or longer is an R.O.C. resident for income-tax purposes. Individuals not meeting the listed resident categories are non-residents.",
+     "source": "https://www.ntbt.gov.tw/english/singlehtml/71b35f4132414a35a91daf5aeebbb801?cntId=f1926a3127914fbcbd8a414bb146f9cc",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "A foreign natural person without a residence certificate can open a deposit account by presenting a passport with a valid entry visa (or stamp sealed) or an overseas compatriot identity certificate, and a “Record of ID No. in the Republic of China”.",
+     "source": "https://www.banking.gov.tw/en/home.jsp?id=201&parentpath=0%2C179",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The page lists foreign companies as eligible for company registration. It describes an online application process, including submitting digitally signed application documents online.",
+     "source": "https://www.gov.tw/News_Content_18_706605",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "long_stay": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Digital Nomad Visitor Visa. Yes: after entry, apply to the National Immigration Agency (NIA) before the visa expires, without leaving Taiwan, for an extension of up to six months at a time; maximum total period of each stay is two years (NDC Article 14).",
+     "source": "https://www.boca.gov.tw/cp-158-7718-c0382-2.html",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "internet": {
+     "value": 305.39,
+     "display": "305.39 Mbps",
+     "normalised": 0.421,
+     "note": "Median fixed broadband download 305.39 Mbps, world rank 35 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 49.1,
+     "display": "Index 49.1",
+     "normalised": 0.737,
+     "note": "Cost of Living Index 49.1 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.73,
+     "display": "GPI 1.73",
+     "normalised": 0.729,
+     "note": "Global Peace Index 2025: rank 40, score 1.73 (lower is more peaceful).",
+     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 87.1,
+     "display": "Index 87.1",
+     "normalised": 1.0,
+     "note": "Health Care Index 87.1 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 35,
+     "display": "35 Treaties",
+     "normalised": 0.254,
+     "note": "35 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/chinese-taipei/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "CZ",
+   "name": "Czechia",
+   "region": "Europe",
+   "url": "/index/czechia/",
+   "rank": 12,
+   "score": 63,
+   "policyScore": 86,
+   "coverage": 84,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Digital Nomad Program (employee of a foreign employer). Initial stay: Visa for a stay of more than 90 days for other purposes; inclusion in the Program valid for a maximum of 1 year.",
+     "source": "https://mpo.gov.cz/en/foreign-trade/economic-migration/digital-nomad-program--275799",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "tax_clarity": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The Financial Administration responds to a query about work performed exclusively online from Australia for a Czech organization. It says that, if the worker is a Czech tax nonresident, this work does not create Czech-source income and is taxed in Australia as part of worldwide income.",
+     "source": "https://app.fs.gov.cz/dotazy-verejnosti/dotaz/danova-rezidence-a-prijmy-ze-zahranici-2779",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says EU citizens can open an account with a national ID card or passport, while non-EU citizens must also provide a passport and a temporary or permanent residence permit. Opening an account requires an in-person branch visit.",
+     "source": "https://www.partnersbanka.cz/bankovni-ucet-pro-cizince",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Foreign legal entities may become founders or co-founders of a company, join an existing Czech company, or establish a Czech company. The page does not say that registration can be done online.",
+     "source": "https://czechinvest.gov.cz/en/For-Investors/Doing-business-in-Czechia/Setting-up-a-business",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "long_stay": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Digital Nomad Program (employee of a foreign employer). Yes: apply to extend inclusion in the Program before the long-term visa expires, then apply for a long-term stay permit for the same purpose at the Ministry of the Interior.",
+     "source": "https://mpo.gov.cz/en/foreign-trade/economic-migration/digital-nomad-program--275799",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "internet": {
+     "value": 217.62,
+     "display": "217.62 Mbps",
+     "normalised": 0.291,
+     "note": "Median fixed broadband download 217.62 Mbps, world rank 60 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 52.0,
+     "display": "Index 52.0",
+     "normalised": 0.712,
+     "note": "Cost of Living Index 52.0 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.435,
+     "display": "GPI 1.435",
+     "normalised": 0.855,
+     "note": "Global Peace Index 2025: rank 11, score 1.435 (lower is more peaceful).",
+     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 75.6,
+     "display": "Index 75.6",
+     "normalised": 0.776,
+     "note": "Health Care Index 75.6 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 87,
+     "display": "87 Treaties",
+     "normalised": 0.63,
+     "note": "87 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/czech-republic/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
    "code": "KR",
    "name": "South Korea",
    "region": "East Asia",
    "url": "/index/south-korea/",
-   "rank": 11,
+   "rank": 13,
    "score": 63,
    "policyScore": 78,
    "coverage": 84,
@@ -1245,19 +1449,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page describes the F-1-D Workation Visa for eligible applicants working remotely for a foreign company. It allows a stay in Korea for one year, with the opportunity to extend for one year at a time up to three years.",
+     "note": "F-1-D Workation Visa. Initial stay: 1 year.",
      "source": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761493",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The F-1-D visa allows individuals to stay in Korea for one year, with the opportunity to extend for one year at a time up to three years. Extensions of stay are handled by the local immigration office in Korea.",
+     "note": "F-1-D Workation Visa. May be extended 1 year at a time, up to 3 years in total (as stated on a 2026 official embassy page).",
      "source": "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761493",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -1338,7 +1542,7 @@
    "name": "Montenegro",
    "region": "Europe",
    "url": "/index/montenegro/",
-   "rank": 12,
+   "rank": 14,
    "score": 63,
    "policyScore": 81,
    "coverage": 85,
@@ -1449,7 +1653,7 @@
    "name": "Brazil",
    "region": "Latin America and the Caribbean",
    "url": "/index/brazil/",
-   "rank": 13,
+   "rank": 15,
    "score": 62,
    "policyScore": 71,
    "coverage": 84,
@@ -1458,19 +1662,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Resolução Normativa nº 45 estabelece visto temporário e autorização de residência para nômades digitais que trabalham remotamente no Brasil para empregador estrangeiro. O prazo inicial da residência é de até um ano.",
+     "note": "VITEM XIV (Digital Nomad). Initial stay: Up to 1 year. Income threshold: 1,500 USD per month.",
      "source": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/trabalho-sem-contrato-de-trabalho-no-brasil/nomade-digital/nomade-digital",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The residence term may be renewed for an equal period if the specified documents are submitted. The initial residence term is up to one year.",
+     "note": "VITEM XIV (Digital Nomad). May be renewed for an equal period (up to 1 year), subject to the documents in the resolution.",
      "source": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/trabalho-sem-contrato-de-trabalho-no-brasil/nomade-digital/nomade-digital",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -1547,113 +1751,11 @@
    }
   },
   {
-   "code": "EC",
-   "name": "Ecuador",
-   "region": "Latin America and the Caribbean",
-   "url": "/index/ecuador/",
-   "rank": 14,
-   "score": 62,
-   "policyScore": 67,
-   "coverage": 81,
-   "values": {
-    "nomad_visa": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "Ecuador offers a temporary residence rentista visa for foreigners working remotely for employers, clients, or companies domiciled abroad. The visa is valid for up to 2 years.",
-     "source": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says a natural person is an Ecuadorian tax resident if they are in Ecuador for 183 calendar days or more in a tax year, or meet other listed conditions. It also says a person must pay Ecuador income tax on Ecuador-source income even when their tax residence is in another jurisdiction.",
-     "source": "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/0bcb30b5-61d5-4a50-854c-ad29c6748f49/Residencia%20Fiscal%20de%20personas%20naturales%20(Ley).pdf",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "Quienes no tienen cédula ecuatoriana solo pueden abrir una cuenta presencialmente. Deben presentar pasaporte vigente con el sello de su última entrada a Ecuador, visa o documento que indique su estado migratorio y una planilla de servicios básicos emitida en los últimos 3 meses.",
-     "source": "https://ayuda.bancoguayaquil.com/hc/es/articles/42282340532244--Puedo-abrir-una-cuenta-si-vivo-en-el-extranjero",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page says a company can be constituted online through the Electronic and Dematerialized Constitution System. It lists foreign natural persons as eligible and includes requirements for foreign legal entities.",
-     "source": "https://www.gob.ec/scvs/tramites/constitucion-electronica-companias",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 306.97,
-     "display": "306.97 Mbps",
-     "normalised": 0.423,
-     "note": "Median fixed broadband download 306.97 Mbps, world rank 33 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 31.0,
-     "display": "Index 31.0",
-     "normalised": 0.89,
-     "note": "Cost of Living Index 31.0 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "safety": {
-     "value": 2.459,
-     "display": "GPI 2.459",
-     "normalised": 0.419,
-     "note": "Global Peace Index 2025: rank 129, score 2.459 (lower is more peaceful).",
-     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "healthcare": {
-     "value": 78.2,
-     "display": "Index 78.2",
-     "normalised": 0.827,
-     "note": "Health Care Index 78.2 (Numbeo).",
-     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 12,
-     "display": "12 Treaties",
-     "normalised": 0.087,
-     "note": "12 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/ecuador/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "foreign_ownership": {
-     "value": "Open",
-     "display": "Open",
-     "normalised": 1.0,
-     "note": "Foreign and domestic private entities are allowed to establish and own business enterprises, with limitations in strategic sectors. The page states there are no restrictions on foreign equity ownership for private companies operating in strategic sectors.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/ecuador",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "LV",
    "name": "Latvia",
    "region": "Europe",
    "url": "/index/latvia/",
-   "rank": 15,
+   "rank": 16,
    "score": 62,
    "policyScore": 74,
    "coverage": 81,
@@ -1662,10 +1764,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page says third-country nationals employed by an employer registered in an OECD member state or self-employed persons registered there may request a long-term visa for one year to reside in Latvia and work remotely. It also says remote work visa holders are not entitled to employment in Latvia.",
+     "note": "Long-term visa for remote work. Initial stay: 1 year. Income threshold: 4,538 EUR per month.",
      "source": "https://www.pmlp.gov.lv/en/receiving-long-term-visa-remote-work",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -1751,99 +1853,6 @@
    }
   },
   {
-   "code": "AR",
-   "name": "Argentina",
-   "region": "Latin America and the Caribbean",
-   "url": "/index/argentina/",
-   "rank": 16,
-   "score": 61,
-   "policyScore": 75,
-   "coverage": 83,
-   "values": {
-    "nomad_visa": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "Argentina offers a temporary residence for digital nomads to provide services remotely for people or entities domiciled abroad. It is granted for 180 days and is renewable for an equal period.",
-     "source": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "long_stay": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "Se otorga una residencia transitoria por un plazo de hasta ciento ochenta (180) días, prorrogable por igual plazo.",
-     "source": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says foreign nationals are residents if they obtain permanent residence in Argentina or stay under temporary authorizations for 12 months. For personal deductions, it considers individuals who live in Argentina for more than 6 months during the fiscal year to be residents.",
-     "source": "https://www.afip.gov.ar/gananciasYBienes/ganancias/conceptos-basicos/residencia.asp",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The communication says it is feasible to open deposit accounts for foreigners regularizing their immigration status and for non-residents. It states that non-residents may identify themselves with a document identifying them in their country of residence, legalized consularly or by apostille, subject to applicable requirements.",
-     "source": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/B12635.pdf",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 229.35,
-     "display": "229.35 Mbps",
-     "normalised": 0.309,
-     "note": "Median fixed broadband download 229.35 Mbps, world rank 55 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 44.9,
-     "display": "Index 44.9",
-     "normalised": 0.772,
-     "note": "Cost of Living Index 44.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "safety": {
-     "value": 1.768,
-     "display": "GPI 1.768",
-     "normalised": 0.713,
-     "note": "Global Peace Index 2025: rank 46, score 1.768 (lower is more peaceful).",
-     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "healthcare": {
-     "value": 67.8,
-     "display": "Index 67.8",
-     "normalised": 0.625,
-     "note": "Health Care Index 67.8 (Numbeo).",
-     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 21,
-     "display": "21 Treaties",
-     "normalised": 0.152,
-     "note": "21 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/argentina/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "BG",
    "name": "Bulgaria",
    "region": "Europe",
@@ -1857,19 +1866,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page describes a residence permit basis for a “digital nomad,” including foreign-employed workers and people providing remote services through information technology. It lists fees for residence permits “up to 6 months” and “up to 1 year.”",
+     "note": "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB). Initial stay: 1 year.",
      "source": "https://mvr.bg/sdvr/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8/%D0%BE%D1%82%D0%B4%D0%B5%D0%BB-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Partial",
      "display": "Partial",
      "normalised": 0.5,
-     "note": "The residence permit is valid for one year and may be extended once for another year. The page describes this as a prolonged residence permit.",
+     "note": "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB). Yes: may be extended once for one further year.",
      "source": "https://mvr.bg/sdvr/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8/%D0%BE%D1%82%D0%B4%D0%B5%D0%BB-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -1955,30 +1964,30 @@
    }
   },
   {
-   "code": "CZ",
-   "name": "Czechia",
-   "region": "Europe",
-   "url": "/index/czechia/",
+   "code": "EC",
+   "name": "Ecuador",
+   "region": "Latin America and the Caribbean",
+   "url": "/index/ecuador/",
    "rank": 18,
    "score": 61,
-   "policyScore": 81,
-   "coverage": 80,
+   "policyScore": 63,
+   "coverage": 85,
    "values": {
     "nomad_visa": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The Digital Nomad Program is intended for foreign employees who continue working remotely in the Czech Republic for an extended period for a foreign employer, and for freelancers. Participants may apply for a long-term visa or long-term residence permit; applications are processed within 45 days.",
-     "source": "https://mpo.gov.cz/en/foreign-trade/economic-migration/digital-nomad-program--275799",
+     "note": "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada). Initial stay: 2 years. Fees: USD 50 application + USD 270 grant (official); 50% exemption at age 65+; 100% exemption for disability of 30% or more with the official disability card.",
+     "source": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The Financial Administration responds to a query about work performed exclusively online from Australia for a Czech organization. It says that, if the worker is a Czech tax nonresident, this work does not create Czech-source income and is taxed in Australia as part of worldwide income.",
-     "source": "https://app.fs.gov.cz/dotazy-verejnosti/dotaz/danova-rezidence-a-prijmy-ze-zahranici-2779",
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says a natural person is an Ecuadorian tax resident if they are in Ecuador for 183 calendar days or more in a tax year, or meet other listed conditions. It also says a person must pay Ecuador income tax on Ecuador-source income even when their tax residence is in another jurisdiction.",
+     "source": "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/0bcb30b5-61d5-4a50-854c-ad29c6748f49/Residencia%20Fiscal%20de%20personas%20naturales%20(Ley).pdf",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
@@ -1986,62 +1995,80 @@
      "value": "Partial",
      "display": "Partial",
      "normalised": 0.5,
-     "note": "The page says EU citizens can open an account with a national ID card or passport, while non-EU citizens must also provide a passport and a temporary or permanent residence permit. Opening an account requires an in-person branch visit.",
-     "source": "https://www.partnersbanka.cz/bankovni-ucet-pro-cizince",
+     "note": "Quienes no tienen cédula ecuatoriana solo pueden abrir una cuenta presencialmente. Deben presentar pasaporte vigente con el sello de su última entrada a Ecuador, visa o documento que indique su estado migratorio y una planilla de servicios básicos emitida en los últimos 3 meses.",
+     "source": "https://ayuda.bancoguayaquil.com/hc/es/articles/42282340532244--Puedo-abrir-una-cuenta-si-vivo-en-el-extranjero",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
     "business_registration": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "Foreign legal entities may become founders or co-founders of a company, join an existing Czech company, or establish a Czech company. The page does not say that registration can be done online.",
-     "source": "https://czechinvest.gov.cz/en/For-Investors/Doing-business-in-Czechia/Setting-up-a-business",
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The page says a company can be constituted online through the Electronic and Dematerialized Constitution System. It lists foreign natural persons as eligible and includes requirements for foreign legal entities.",
+     "source": "https://www.gob.ec/scvs/tramites/constitucion-electronica-companias",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "long_stay": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada). Yes: Article 60 of the Organic Law on Human Mobility (cited on the official page) describes temporary residence as a two-year stay, renewable once.",
+     "source": "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
     "internet": {
-     "value": 217.62,
-     "display": "217.62 Mbps",
-     "normalised": 0.291,
-     "note": "Median fixed broadband download 217.62 Mbps, world rank 60 (Speedtest Global Index, Oct 2026).",
+     "value": 306.97,
+     "display": "306.97 Mbps",
+     "normalised": 0.423,
+     "note": "Median fixed broadband download 306.97 Mbps, world rank 33 (Speedtest Global Index, Oct 2026).",
      "source": "https://www.speedtest.net/global-index",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "cost": {
-     "value": 52.0,
-     "display": "Index 52.0",
-     "normalised": 0.712,
-     "note": "Cost of Living Index 52.0 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "value": 31.0,
+     "display": "Index 31.0",
+     "normalised": 0.89,
+     "note": "Cost of Living Index 31.0 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
      "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "safety": {
-     "value": 1.435,
-     "display": "GPI 1.435",
-     "normalised": 0.855,
-     "note": "Global Peace Index 2025: rank 11, score 1.435 (lower is more peaceful).",
+     "value": 2.459,
+     "display": "GPI 2.459",
+     "normalised": 0.419,
+     "note": "Global Peace Index 2025: rank 129, score 2.459 (lower is more peaceful).",
      "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "healthcare": {
-     "value": 75.6,
-     "display": "Index 75.6",
-     "normalised": 0.776,
-     "note": "Health Care Index 75.6 (Numbeo).",
+     "value": 78.2,
+     "display": "Index 78.2",
+     "normalised": 0.827,
+     "note": "Health Care Index 78.2 (Numbeo).",
      "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "double_tax_treaties": {
-     "value": 87,
-     "display": "87 Treaties",
-     "normalised": 0.63,
-     "note": "87 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/czech-republic/number-of-tax-treaties/",
+     "value": 12,
+     "display": "12 Treaties",
+     "normalised": 0.087,
+     "note": "12 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/ecuador/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Foreign and domestic private entities are allowed to establish and own business enterprises, with limitations in strategic sectors. The page states there are no restrictions on foreign equity ownership for private companies operating in strategic sectors.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/ecuador",
      "verified": false,
      "lastChecked": "2026-12-12"
     }
@@ -2061,10 +2088,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page describes dedicated visas for digital nomads and remote workers who intend to work remotely in Italy. Applicants must demonstrate at least six months’ experience in the work field.",
+     "note": "Italy Digital Nomad and Remote Worker Visa. Initial stay: 91-365 days (as stated on one official embassy information sheet). Income threshold: 25,500 EUR per year.",
      "source": "https://ambseoul.esteri.it/wp-content/uploads/2026/09/Nomadi-digitali-e-Lavoratori-da-remoto.rev-EN.pdf",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -2141,93 +2168,93 @@
    }
   },
   {
-   "code": "TW",
-   "name": "Taiwan",
-   "region": "East Asia",
-   "url": "/index/taiwan/",
+   "code": "KG",
+   "name": "Kyrgyzstan",
+   "region": "Caucasus and Central Asia",
+   "url": "/index/kyrgyzstan/",
    "rank": 20,
    "score": 60,
-   "policyScore": 56,
-   "coverage": 80,
+   "policyScore": 70,
+   "coverage": 84,
    "values": {
     "nomad_visa": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says Taiwan’s Digital Nomad Visa is “Launching in 2025” and allows eligible applicants to live and work in Taiwan for up to six months.",
-     "source": "https://digitalnomad.ndc.gov.tw/",
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Digital Nomad status («Цифровой кочевник»). Initial stay: 60 days. Income threshold: 5,000 USD per year.",
+     "source": "https://dnomad.e-gov.kg/index.php?lng=en",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
      "display": "Partial",
      "normalised": 0.5,
-     "note": "The page says an individual without registered residence in the R.O.C. who stays for 183 days or longer is an R.O.C. resident for income-tax purposes. Individuals not meeting the listed resident categories are non-residents.",
-     "source": "https://www.ntbt.gov.tw/english/singlehtml/71b35f4132414a35a91daf5aeebbb801?cntId=f1926a3127914fbcbd8a414bb146f9cc",
+     "note": "The page says a foreign individual is a tax resident if present in Kyrgyzstan for 183 or more days during any 12 consecutive months ending in the current tax period. It says income tax treatment depends on citizenship, resident or nonresident status, income source, and income type.",
+     "source": "https://sti.gov.kg/section/%D0%A4%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BB%D0%B8%D1%86%D0%B0?doc=01a07075-f713-78c9-84af-be9488a55780",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
     "bank_account": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "A foreign natural person without a residence certificate can open a deposit account by presenting a passport with a valid entry visa (or stamp sealed) or an overseas compatriot identity certificate, and a “Record of ID No. in the Republic of China”.",
-     "source": "https://www.banking.gov.tw/en/home.jsp?id=201&parentpath=0%2C179",
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "For a non-resident, the page lists a foreign passport or other recognized identification document, with a certified translation. It also lists a document confirming the right to stay or reside in Kyrgyzstan, if necessary.",
+     "source": "https://ksbc.kg/media/cash_services/useful/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%B4%D0%BE%D0%BA_%D0%B4%D0%BB%D1%8F_%D0%A4%D0%9B_Eng.pdf",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
     "business_registration": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page lists foreign companies as eligible for company registration. It describes an online application process, including submitting digitally signed application documents online.",
-     "source": "https://www.gov.tw/News_Content_18_706605",
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says LLC founders may be individuals or legal entities, including foreign ones, and foreign legal entities may create branches or representative offices. Registration is carried out in digital form in some cases.",
+     "source": "https://invest.gov.kg/en/invest-compass/business/setup",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "long_stay": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Digital Nomad status («Цифровой кочевник»). Yes: extended for 1 year, with annual renewal up to 10 years.",
+     "source": "https://dnomad.e-gov.kg/index.php?lng=en",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
     "internet": {
-     "value": 305.39,
-     "display": "305.39 Mbps",
-     "normalised": 0.421,
-     "note": "Median fixed broadband download 305.39 Mbps, world rank 35 (Speedtest Global Index, Oct 2026).",
+     "value": 163.35,
+     "display": "163.35 Mbps",
+     "normalised": 0.211,
+     "note": "Median fixed broadband download 163.35 Mbps, world rank 81 (Speedtest Global Index, Oct 2026).",
      "source": "https://www.speedtest.net/global-index",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "cost": {
-     "value": 49.1,
-     "display": "Index 49.1",
-     "normalised": 0.737,
-     "note": "Cost of Living Index 49.1 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "value": 27.6,
+     "display": "Index 27.6",
+     "normalised": 0.919,
+     "note": "Cost of Living Index 27.6 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
      "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "safety": {
-     "value": 1.73,
-     "display": "GPI 1.73",
-     "normalised": 0.729,
-     "note": "Global Peace Index 2025: rank 40, score 1.73 (lower is more peaceful).",
+     "value": 1.988,
+     "display": "GPI 1.988",
+     "normalised": 0.619,
+     "note": "Global Peace Index 2025: rank 78, score 1.988 (lower is more peaceful).",
      "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
-    "healthcare": {
-     "value": 87.1,
-     "display": "Index 87.1",
-     "normalised": 1.0,
-     "note": "Health Care Index 87.1 (Numbeo).",
-     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
     "double_tax_treaties": {
-     "value": 35,
-     "display": "35 Treaties",
-     "normalised": 0.254,
-     "note": "35 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/chinese-taipei/number-of-tax-treaties/",
+     "value": 28,
+     "display": "28 Treaties",
+     "normalised": 0.203,
+     "note": "28 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/kyrgyzstan/number-of-tax-treaties/",
      "verified": false,
      "lastChecked": "2026-12-12"
     }
@@ -2247,19 +2274,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Croatia grants temporary stay to digital nomads—third-country nationals working through communication technology for a company or their own company not registered in Croatia and not working for Croatian employers. Temporary stay is granted for up to a maximum of eighteen months.",
+     "note": "Temporary stay of digital nomads. Initial stay: Up to 18 months.",
      "source": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Partial",
      "display": "Partial",
      "normalised": 0.5,
-     "note": "Temporary stay is granted for up to a maximum of eighteen months. If it is granted for less than 18 months, an application may be submitted for an extension, which shall be granted for the maximum of 6 months.",
+     "note": "Temporary stay of digital nomads. If granted for less than 18 months, may apply to extend (application no later than 60 days before expiry) for a maximum of 6 months. A new digital-nomad stay application may be submitted 6 months after expiry.",
      "source": "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -2358,10 +2385,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "E33G remote worker visa: 1 year, multiple re-entry, no local sponsor. Requires USD 60,000 a year in income and a USD 2,000 balance. Estimated cost IDR 7,000,000.",
-     "source": "https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/e33g-visa-guide-en.pdf",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "note": "E33G Visa (Second Home for Remote Workers). Initial stay: 1 year. Income threshold: 60,000 USD per year. Fees: IDR 7,000,000 total for a 1-year stay (Limited Stay Visa IDR 500,000; Category II verification IDR 2,000,000; Limited Stay Permit 1 year IDR 3,000,000; Multiple Entry Re-entry Permit 1 year IDR 1,500,000).",
+     "source": "https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "bank_account": {
      "value": "Partial",
@@ -2660,11 +2687,104 @@
    }
   },
   {
+   "code": "AR",
+   "name": "Argentina",
+   "region": "Latin America and the Caribbean",
+   "url": "/index/argentina/",
+   "rank": 25,
+   "score": 58,
+   "policyScore": 62,
+   "coverage": 83,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Residencia transitoria como Nómada Digital. Initial stay: 180 days.",
+     "source": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "long_stay": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Residencia transitoria como Nómada Digital. Extendable once for the same period (180 days).",
+     "source": "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says foreign nationals are residents if they obtain permanent residence in Argentina or stay under temporary authorizations for 12 months. For personal deductions, it considers individuals who live in Argentina for more than 6 months during the fiscal year to be residents.",
+     "source": "https://www.afip.gov.ar/gananciasYBienes/ganancias/conceptos-basicos/residencia.asp",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The communication says it is feasible to open deposit accounts for foreigners regularizing their immigration status and for non-residents. It states that non-residents may identify themselves with a document identifying them in their country of residence, legalized consularly or by apostille, subject to applicable requirements.",
+     "source": "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/B12635.pdf",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 229.35,
+     "display": "229.35 Mbps",
+     "normalised": 0.309,
+     "note": "Median fixed broadband download 229.35 Mbps, world rank 55 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 44.9,
+     "display": "Index 44.9",
+     "normalised": 0.772,
+     "note": "Cost of Living Index 44.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.768,
+     "display": "GPI 1.768",
+     "normalised": 0.713,
+     "note": "Global Peace Index 2025: rank 46, score 1.768 (lower is more peaceful).",
+     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 67.8,
+     "display": "Index 67.8",
+     "normalised": 0.625,
+     "note": "Health Care Index 67.8 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 21,
+     "display": "21 Treaties",
+     "normalised": 0.152,
+     "note": "21 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/argentina/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
    "code": "CO",
    "name": "Colombia",
    "region": "Latin America and the Caribbean",
    "url": "/index/colombia/",
-   "rank": 25,
+   "rank": 26,
    "score": 58,
    "policyScore": 61,
    "coverage": 83,
@@ -2673,10 +2793,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Visa V for digital nomads: remote work for foreign companies, or starting a digital content or IT venture. Income of at least three monthly minimum wages over the last 3 months.",
-     "source": "https://cancilleria.gov.co/node/26950",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "note": "Colombia V Visitor visa - digital nomad.",
+     "source": "https://tramitesmre.cancilleria.gov.co/tramites/enlinea/solicitarVisa.xhtml",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "startup_visa": {
      "value": "Partial",
@@ -2793,7 +2913,7 @@
    "name": "Cyprus",
    "region": "Europe",
    "url": "/index/cyprus/",
-   "rank": 26,
+   "rank": 27,
    "score": 58,
    "policyScore": 75,
    "coverage": 84,
@@ -2802,19 +2922,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The Migration Department is once again accepting applications under the “Cyprus Digital Nomad Visa” scheme. It allows eligible non-EU and non-EEA nationals to reside in Cyprus and work remotely for employers or clients abroad; the first permit is valid for one year, with renewal for up to two years.",
+     "note": "Cyprus Digital Nomad Visa Scheme. Initial stay: 1 year. Income threshold: 3,500 EUR per month. Fees: Issuance or renewal of a temporary residence permit: 70 EUR. Registration in the Aliens Registry (initial registration only): 70 EUR.",
      "source": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
+     "verified": true,
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page says the Digital Nomad residence permit grants residence for a year, with a possibility of renewal for further two years. A first temporary residence permit is valid for one year; upon renewal, it is valid for a maximum of two years.",
+     "note": "Cyprus Digital Nomad Visa Scheme. May be renewed; on renewal the permit may be issued with a validity of maximum two years.",
      "source": "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
+     "verified": true,
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -2895,7 +3015,7 @@
    "name": "Greece",
    "region": "Europe",
    "url": "/index/greece/",
-   "rank": 27,
+   "rank": 28,
    "score": 58,
    "policyScore": 80,
    "coverage": 83,
@@ -2904,10 +3024,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Third-party nationals can apply for a Digital Nomad Visa, which lets them live and work in Greece for up to a year while working remotely for employers outside Greece. The page says they can then apply for a Digital Nomad Residence Permit valid for up to two years, renewable every 2 years for 2 more years.",
+     "note": "Greece digital nomad / remote work visa.",
      "source": "https://workfromgreece.gr/",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
@@ -2984,90 +3104,6 @@
    }
   },
   {
-   "code": "KG",
-   "name": "Kyrgyzstan",
-   "region": "Caucasus and Central Asia",
-   "url": "/index/kyrgyzstan/",
-   "rank": 28,
-   "score": 58,
-   "policyScore": 60,
-   "coverage": 80,
-   "values": {
-    "nomad_visa": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page says the Digital Nomad status lets foreign citizens legally reside and work remotely in Kyrgyzstan. It is available through an online application platform and, after an initial 60 days, can be extended for 1 year with annual renewals for up to 10 years.",
-     "source": "https://mlsp.gov.kg/ru/2025/12/16/v-kyrgyzskoj-respublike-zapushhena-elektronnaya-platforma-dlya-podachi-hodatajstv-inostrannymi-grazhdanami-na-prisvoenie-statusa-czifrovoj-kochevnik-digital-nomad/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says a foreign individual is a tax resident if present in Kyrgyzstan for 183 or more days during any 12 consecutive months ending in the current tax period. It says income tax treatment depends on citizenship, resident or nonresident status, income source, and income type.",
-     "source": "https://sti.gov.kg/section/%D0%A4%D0%B8%D0%B7%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5%20%D0%BB%D0%B8%D1%86%D0%B0?doc=01a07075-f713-78c9-84af-be9488a55780",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "For a non-resident, the page lists a foreign passport or other recognized identification document, with a certified translation. It also lists a document confirming the right to stay or reside in Kyrgyzstan, if necessary.",
-     "source": "https://ksbc.kg/media/cash_services/useful/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%B4%D0%BE%D0%BA_%D0%B4%D0%BB%D1%8F_%D0%A4%D0%9B_Eng.pdf",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says LLC founders may be individuals or legal entities, including foreign ones, and foreign legal entities may create branches or representative offices. Registration is carried out in digital form in some cases.",
-     "source": "https://invest.gov.kg/en/invest-compass/business/setup",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 163.35,
-     "display": "163.35 Mbps",
-     "normalised": 0.211,
-     "note": "Median fixed broadband download 163.35 Mbps, world rank 81 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 27.6,
-     "display": "Index 27.6",
-     "normalised": 0.919,
-     "note": "Cost of Living Index 27.6 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "safety": {
-     "value": 1.988,
-     "display": "GPI 1.988",
-     "normalised": 0.619,
-     "note": "Global Peace Index 2025: rank 78, score 1.988 (lower is more peaceful).",
-     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 28,
-     "display": "28 Treaties",
-     "normalised": 0.203,
-     "note": "28 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/kyrgyzstan/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "KZ",
    "name": "Kazakhstan",
    "region": "Caucasus and Central Asia",
@@ -3081,19 +3117,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Kazakhstan introduced the Neo Nomad Visa on November 18, 2024, for foreign citizens working remotely with permanent income from foreign sources. It allows a stay of up to 1 year and can be extended for up to 1 additional year; the page says it does not permit employment in Kazakhstan.",
+     "note": "Neo Nomad Visa (B12-1). Initial stay: 1 year. Income threshold: 3,000 USD per month.",
      "source": "https://www.gov.kz/uploads/2025/2/19/d79373170d20305395432e0d15db1acc_original.116081.pdf",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Partial",
      "display": "Partial",
      "normalised": 0.5,
-     "note": "The visa is valid for up to 1 year and can be extended for up to 1 additional year based on an application submitted to the Ministry of Internal Affairs of the Republic of Kazakhstan.",
+     "note": "Neo Nomad Visa (B12-1). Yes: can be extended for up to 1 additional year on an application to the Ministry of Internal Affairs.",
      "source": "https://www.gov.kz/uploads/2025/2/19/d79373170d20305395432e0d15db1acc_original.116081.pdf",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -3294,10 +3330,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page describes a Visa de Corta Estancia como Trabajador Remoto for eligible foreigners working remotely for a foreign company or as independent workers, with income from foreign sources. The visa lasts nine months and may be extended once for the same period.",
-     "source": "https://www.migracion.gob.pa/wp-content/uploads/2026/04/PM18.pdf",
+     "note": "Short Stay Visa for Remote Workers.",
+     "source": "https://www.migracion.gob.pa/",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -3383,11 +3419,113 @@
    }
   },
   {
+   "code": "UY",
+   "name": "Uruguay",
+   "region": "Latin America and the Caribbean",
+   "url": "/index/uruguay/",
+   "rank": 32,
+   "score": 57,
+   "policyScore": 61,
+   "coverage": 84,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Hoja de identidad provisoria de nómada digital (Provisional Identity Sheet for Digital Nomads). Initial stay: 180 days. Fees: 55.71 U.I. (official gub.uy; payment cannot be made from abroad).",
+     "source": "https://www.gub.uy/tramites/hoja-identidad-provisoria",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says an individual is a Uruguayan tax resident if they spend more than 183 days in Uruguay during a calendar year, or if their main center of activities or economic or vital interests is there. It also describes a tax option for certain foreign workers in specified circumstances, but does not provide general guidance for remote workers on taxation of foreign income.",
+     "source": "https://www.impo.com.uy/bases/todgi-2023/7-2024?verOriginal=1",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Foreigners and/or non-residents must provide a valid identity document, proof of address, and proof of activity and monthly income. New foreign non-resident clients must contract a fixed-term deposit of at least U$S 5.000 for a minimum term of 181 days.",
+     "source": "https://www.brou.com.uy/sk/personas/requisitos-para-operar-con-el-banco",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "long_stay": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Hoja de identidad provisoria de nómada digital (Provisional Identity Sheet for Digital Nomads). Yes: renewable for another 180 days (official Ministry of Interior, Decree 238/022).",
+     "source": "https://www.gub.uy/tramites/hoja-identidad-provisoria",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "internet": {
+     "value": 249.87,
+     "display": "249.87 Mbps",
+     "normalised": 0.339,
+     "note": "Median fixed broadband download 249.87 Mbps, world rank 51 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 54.0,
+     "display": "Index 54.0",
+     "normalised": 0.695,
+     "note": "Cost of Living Index 54.0 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.784,
+     "display": "GPI 1.784",
+     "normalised": 0.706,
+     "note": "Global Peace Index 2025: rank 48, score 1.784 (lower is more peaceful).",
+     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 69.0,
+     "display": "Index 69.0",
+     "normalised": 0.648,
+     "note": "Health Care Index 69.0 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 20,
+     "display": "20 Treaties",
+     "normalised": 0.145,
+     "note": "20 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/uruguay/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Uruguay’s legal system treats foreign and national investments equally, and the government does not require nationals to own shares or foreign equity to be reduced over time. The page notes a few limited sectors involving national security and limited legal government monopolies where foreign investment is not permitted.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/uruguay",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
    "code": "LK",
    "name": "Sri Lanka",
    "region": "South Asia",
    "url": "/index/sri-lanka/",
-   "rank": 32,
+   "rank": 33,
    "score": 56,
    "policyScore": 74,
    "coverage": 85,
@@ -3396,19 +3534,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page describes a Digital Nomad Visa for foreign professionals working remotely for clients or companies outside Sri Lanka. It allows residence for up to 12 months and is renewable annually.",
+     "note": "Digital Nomad Visa (DNV). Initial stay: 1 year. Income threshold: 2,000 USD per month. Fees: USD 500 per year for the main applicant; USD 500 per year for a spouse; USD 500 per year for each dependant.",
      "source": "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Holders may reside legally in Sri Lanka for up to 12 months, renewable annually. The visa duration is 01 year.",
+     "note": "Digital Nomad Visa (DNV). Renewable annually. For an extension, the official PDF also requires proof of tax registration with the Inland Revenue Department, in addition to the first-issuance documents.",
      "source": "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -3498,7 +3636,7 @@
    "name": "Estonia",
    "region": "Europe",
    "url": "/index/estonia/",
-   "rank": 33,
+   "rank": 34,
    "score": 55,
    "policyScore": 72,
    "coverage": 83,
@@ -3507,10 +3645,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Digital Nomad Visa: up to 1 year. Income of at least €4,500 a month (gross) over the previous six months. State fee €120.",
-     "source": "https://washington.mfa.ee/digital-nomad-visa/",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "note": "Digital Nomad Visa (long-stay D visa for teleworking). Initial stay: Up to 12 months (D visa: validity up to 12 months and up to 365 days stay within 12 consecutive months). Income threshold: 4,500 EUR per month. Fees: D visa state fee 120 EUR; C visa (short-stay) state fee 90 EUR (official PBGB state-fee table).",
+     "source": "https://www.politsei.ee/en/instructions/visa-and-extending-period-of-stay/long-term-visa",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "startup_visa": {
      "value": "Strong",
@@ -3623,30 +3761,30 @@
    }
   },
   {
-   "code": "UY",
-   "name": "Uruguay",
-   "region": "Latin America and the Caribbean",
-   "url": "/index/uruguay/",
-   "rank": 34,
-   "score": 54,
-   "policyScore": 48,
-   "coverage": 80,
+   "code": "TR",
+   "name": "Türkiye",
+   "region": "Europe",
+   "url": "/index/t-rkiye/",
+   "rank": 35,
+   "score": 55,
+   "policyScore": 83,
+   "coverage": 81,
    "values": {
     "nomad_visa": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says the Hoja de identidad provisoria enables work in Uruguay for a maximum of 180 days, renewable for 180 more days, and that digital nomads can access it. It does not specify that the work must be remote or for employers or clients abroad.",
-     "source": "https://www.gub.uy/ministerio-interior/comunicacion/publicaciones/tipos-residencias-uruguay",
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Digital Nomad Visa. Income threshold: 3,000 USD per month.",
+     "source": "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says an individual is a Uruguayan tax resident if they spend more than 183 days in Uruguay during a calendar year, or if their main center of activities or economic or vital interests is there. It also describes a tax option for certain foreign workers in specified circumstances, but does not provide general guidance for remote workers on taxation of foreign income.",
-     "source": "https://www.impo.com.uy/bases/todgi-2023/7-2024?verOriginal=1",
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The communiqué exempts foreign-source income of qualifying individuals treated as resident in Türkiye from income tax for 20 years, subject to specified prior-residence and tax-liability conditions. It says only individuals may benefit and provides application and exemption-certificate requirements.",
+     "source": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-14.htm",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
@@ -3654,53 +3792,62 @@
      "value": "Partial",
      "display": "Partial",
      "normalised": 0.5,
-     "note": "Foreigners and/or non-residents must provide a valid identity document, proof of address, and proof of activity and monthly income. New foreign non-resident clients must contract a fixed-term deposit of at least U$S 5.000 for a minimum term of 181 days.",
-     "source": "https://www.brou.com.uy/sk/personas/requisitos-para-operar-con-el-banco",
+     "note": "The page says applicants need a valid passport or, if applicable, a valid residence permit, a Foreigner’s Identification Number or Tax Identification Number, and proof of a valid residence address in Turkey. It does not state that non-residents can open an account.",
+     "source": "https://www.isbank.com.tr/en/become-our-customer",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page describes company establishment through MERSİS, but says a foreign national who is a company official must obtain a work permit. It does not state that foreigners can complete company registration entirely online.",
+     "source": "https://agencyadm.invest.gov.tr/en/library/publications/lists/investpublications/one-stop-shop-en.pdf",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
     "internet": {
-     "value": 249.87,
-     "display": "249.87 Mbps",
-     "normalised": 0.339,
-     "note": "Median fixed broadband download 249.87 Mbps, world rank 51 (Speedtest Global Index, Oct 2026).",
+     "value": 231.25,
+     "display": "231.25 Mbps",
+     "normalised": 0.312,
+     "note": "Median fixed broadband download 231.25 Mbps, world rank 54 (Speedtest Global Index, Oct 2026).",
      "source": "https://www.speedtest.net/global-index",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "cost": {
-     "value": 54.0,
-     "display": "Index 54.0",
-     "normalised": 0.695,
-     "note": "Cost of Living Index 54.0 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "value": 40.2,
+     "display": "Index 40.2",
+     "normalised": 0.812,
+     "note": "Cost of Living Index 40.2 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
      "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "safety": {
-     "value": 1.784,
-     "display": "GPI 1.784",
-     "normalised": 0.706,
-     "note": "Global Peace Index 2025: rank 48, score 1.784 (lower is more peaceful).",
+     "value": 2.852,
+     "display": "GPI 2.852",
+     "normalised": 0.251,
+     "note": "Global Peace Index 2025: rank 146, score 2.852 (lower is more peaceful).",
      "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "healthcare": {
-     "value": 69.0,
-     "display": "Index 69.0",
-     "normalised": 0.648,
-     "note": "Health Care Index 69.0 (Numbeo).",
+     "value": 71.3,
+     "display": "Index 71.3",
+     "normalised": 0.693,
+     "note": "Health Care Index 71.3 (Numbeo).",
      "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
     "double_tax_treaties": {
-     "value": 20,
-     "display": "20 Treaties",
-     "normalised": 0.145,
-     "note": "20 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/uruguay/number-of-tax-treaties/",
+     "value": 88,
+     "display": "88 Treaties",
+     "normalised": 0.638,
+     "note": "88 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/turkey/number-of-tax-treaties/",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
@@ -3708,8 +3855,110 @@
      "value": "Open",
      "display": "Open",
      "normalised": 1.0,
-     "note": "Uruguay’s legal system treats foreign and national investments equally, and the government does not require nationals to own shares or foreign equity to be reduced over time. The page notes a few limited sectors involving national security and limited legal government monopolies where foreign investment is not permitted.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/uruguay",
+     "note": "There are no general limits on foreign ownership or control. Investors can establish a business in Türkiye irrespective of nationality or place of residence.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/turkey",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "IS",
+   "name": "Iceland",
+   "region": "Europe",
+   "url": "/index/iceland/",
+   "rank": 36,
+   "score": 54,
+   "policyScore": 31,
+   "coverage": 81,
+   "values": {
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "An individual staying in Iceland for less than six months in a twelve-month period has limited tax liability and pays tax on income from sources in Iceland. A stay of six months or longer makes the individual a resident with unlimited tax liability on worldwide income.",
+     "source": "https://www.skatturinn.is/english/individuals/tax-liability/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "An Icelandic ID number is required to open a bank account. Customers from outside the EEA/EFTA must also have a residence permit; applicants without electronic ID can apply at a branch and should bring a passport.",
+     "source": "https://www.islandsbanki.is/en/milestone/banking-in-iceland",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Private limited companies can be registered electronically, but all parties must have Icelandic Electronic ID. The page says foreign companies’ branches are registered in the company register and lists required documents and a registration fee.",
+     "source": "https://www.skatturinn.is/english/company-registration/register-a-company/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nomad_visa": {
+     "value": "Absent",
+     "display": "Absent",
+     "normalised": 0.0,
+     "note": "Long-term visa for remote workers: closed.",
+     "source": "https://island.is/en/short-term-residence-permit",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "internet": {
+     "value": 443.27,
+     "display": "443.27 Mbps",
+     "normalised": 0.624,
+     "note": "Median fixed broadband download 443.27 Mbps, world rank 5 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 97.6,
+     "display": "Index 97.6",
+     "normalised": 0.325,
+     "note": "Cost of Living Index 97.6 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.095,
+     "display": "GPI 1.095",
+     "normalised": 1.0,
+     "note": "Global Peace Index 2025: rank 1, score 1.095 (lower is more peaceful).",
+     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 68.7,
+     "display": "Index 68.7",
+     "normalised": 0.642,
+     "note": "Health Care Index 68.7 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 38,
+     "display": "38 Treaties",
+     "normalised": 0.275,
+     "note": "38 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/iceland/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says foreign ownership of businesses is generally unrestricted, except for limits in the fishing, energy, and aviation sectors. It specifies ownership restrictions or caps for those sectors.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/iceland",
      "verified": false,
      "lastChecked": "2026-12-12"
     }
@@ -3720,7 +3969,7 @@
    "name": "Costa Rica",
    "region": "Latin America and the Caribbean",
    "url": "/index/costa-rica/",
-   "rank": 35,
+   "rank": 37,
    "score": 53,
    "policyScore": 56,
    "coverage": 81,
@@ -3729,10 +3978,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Digital Nomads immigration category (Law 10008).",
+     "note": "Estancia for Remote Workers and Service Providers (Law 10008). Income threshold: 3,000 USD per month. Fees: USD 100 government payment (official Dirección General de Migración y Extranjería requirements).",
      "source": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Digital-Nomads.aspx",
-     "verified": true,
-     "lastChecked": "2026-12-12"
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "bank_account": {
      "value": "Partial",
@@ -3836,113 +4085,11 @@
    }
   },
   {
-   "code": "TR",
-   "name": "Türkiye",
-   "region": "Europe",
-   "url": "/index/t-rkiye/",
-   "rank": 36,
-   "score": 53,
-   "policyScore": 68,
-   "coverage": 81,
-   "values": {
-    "nomad_visa": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page describes a Digital Nomad Visa and requirements for a Digital Nomad Identification Certificate, including proof of work with a company outside Türkiye. It does not state how long the visa or permit allows the applicant to stay.",
-     "source": "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "tax_clarity": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The communiqué exempts foreign-source income of qualifying individuals treated as resident in Türkiye from income tax for 20 years, subject to specified prior-residence and tax-liability conditions. It says only individuals may benefit and provides application and exemption-certificate requirements.",
-     "source": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-14.htm",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says applicants need a valid passport or, if applicable, a valid residence permit, a Foreigner’s Identification Number or Tax Identification Number, and proof of a valid residence address in Turkey. It does not state that non-residents can open an account.",
-     "source": "https://www.isbank.com.tr/en/become-our-customer",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page describes company establishment through MERSİS, but says a foreign national who is a company official must obtain a work permit. It does not state that foreigners can complete company registration entirely online.",
-     "source": "https://agencyadm.invest.gov.tr/en/library/publications/lists/investpublications/one-stop-shop-en.pdf",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 231.25,
-     "display": "231.25 Mbps",
-     "normalised": 0.312,
-     "note": "Median fixed broadband download 231.25 Mbps, world rank 54 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 40.2,
-     "display": "Index 40.2",
-     "normalised": 0.812,
-     "note": "Cost of Living Index 40.2 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "safety": {
-     "value": 2.852,
-     "display": "GPI 2.852",
-     "normalised": 0.251,
-     "note": "Global Peace Index 2025: rank 146, score 2.852 (lower is more peaceful).",
-     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "healthcare": {
-     "value": 71.3,
-     "display": "Index 71.3",
-     "normalised": 0.693,
-     "note": "Health Care Index 71.3 (Numbeo).",
-     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 88,
-     "display": "88 Treaties",
-     "normalised": 0.638,
-     "note": "88 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/turkey/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "foreign_ownership": {
-     "value": "Open",
-     "display": "Open",
-     "normalised": 1.0,
-     "note": "There are no general limits on foreign ownership or control. Investors can establish a business in Türkiye irrespective of nationality or place of residence.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/turkey",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "KE",
    "name": "Kenya",
    "region": "Sub-Saharan Africa",
    "url": "/index/kenya/",
-   "rank": 37,
+   "rank": 38,
    "score": 52,
    "policyScore": 73,
    "coverage": 84,
@@ -3951,19 +4098,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Permit Class N is for digital nomads working remotely within Kenya for a company registered outside the country, including employees, shareholders, and self-employed people serving clients abroad. It is issued for one or two years and is renewable.",
+     "note": "Permit Class N (Digital Nomads). Initial stay: 1 or 2 years. Fees: Processing fee (non-refundable) US$ 200; issuance fee US$ 1,000 per year.",
      "source": "https://fns.immigration.go.ke/infopack/permits/classN/",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The permit is issued for a period of one (1) or two (2) years renewable. The requirements include documents for both new and renewal applications.",
+     "note": "Permit Class N (Digital Nomads). Renewable (the official eFNS page describes the permit as issued for one or two years, renewable).",
      "source": "https://fns.immigration.go.ke/infopack/permits/classN/",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -4044,7 +4191,7 @@
    "name": "South Africa",
    "region": "Sub-Saharan Africa",
    "url": "/index/south-africa/",
-   "rank": 38,
+   "rank": 39,
    "score": 52,
    "policyScore": 76,
    "coverage": 81,
@@ -4053,10 +4200,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page describes a dedicated Remote Work visitor’s visa for a foreigner staying in South Africa to work for a foreign employer. Its title says it is for remote work “EXCEEDING 3 MONTHS TO 3 YEARS,” and it is effective 9 October 2024.",
+     "note": "Remote Work Visitor's Visa (section 11(1)(b)(iv)). Initial stay: Exceeding 3 months up to 3 years. Income threshold: 650,796 ZAR per year.",
      "source": "https://www.dha.gov.za/images/notices/8october24/Remote_Work_Visa_-_requirements_-_9_Oct_2024.pdf",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -4142,23 +4289,143 @@
    }
   },
   {
+   "code": "GE",
+   "name": "Georgia",
+   "region": "Caucasus and Central Asia",
+   "url": "/index/georgia/",
+   "rank": 40,
+   "score": 51,
+   "policyScore": 70,
+   "coverage": 80,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "C5 ordinary visa (work only for a non-resident whose activity is outside Georgia). Initial stay: Multiple-entry visa validity up to 5 years; stay up to 1 year (as described in the official law text reviewed).",
+     "source": "https://matsne.gov.ge/en/document/download/2278806/22/en/pdf",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "startup_visa": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Government residency guide describes innovative startup status (employee salaries exempt from income tax for 3 years) and small business status.",
+     "source": "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Bank page for non-resident customers.",
+     "source": "https://bankofgeorgia.ge/en/retail/non-resident",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Public Registry fees and terms for business registration.",
+     "source": "https://napr.gov.ge/EN/page/fees-and-terms",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 55.65,
+     "display": "55.65 Mbps",
+     "normalised": 0.052,
+     "note": "Median fixed broadband download 55.65 Mbps, world rank 132 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 34.9,
+     "display": "Index 34.9",
+     "normalised": 0.857,
+     "note": "Cost of Living Index 34.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 2.185,
+     "display": "GPI 2.185",
+     "normalised": 0.535,
+     "note": "Global Peace Index 2025: rank 109, score 2.185 (lower is more peaceful).",
+     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 56.5,
+     "display": "Index 56.5",
+     "normalised": 0.405,
+     "note": "Health Care Index 56.5 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 57,
+     "display": "57 Treaties",
+     "normalised": 0.413,
+     "note": "57 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/georgia/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 66,
+     "display": "#66 Worldwide",
+     "normalised": 0.156,
+     "note": "Ranked #66 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/georgia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 63,
+     "display": "63 Destinations",
+     "normalised": 0.034,
+     "note": "TBS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Tbilisi_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
    "code": "NA",
    "name": "Namibia",
    "region": "Sub-Saharan Africa",
    "url": "/index/namibia/",
-   "rank": 39,
-   "score": 46,
-   "policyScore": 39,
+   "rank": 41,
+   "score": 49,
+   "policyScore": 51,
    "coverage": 85,
    "values": {
     "nomad_visa": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The Namibia Digital Nomad Visa allows remote work for companies or clients based outside Namibia and grants a six-month stay. The page says the visa is non-renewable.",
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Namibia Digital Nomad Visa.",
      "source": "https://www.nipdb.com/digital-nomad-visa",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Absent",
@@ -4248,7 +4515,7 @@
    "name": "Grenada",
    "region": "Latin America and the Caribbean",
    "url": "/index/grenada/",
-   "rank": 40,
+   "rank": 42,
    "score": 95,
    "policyScore": 95,
    "coverage": 14,
@@ -4301,11 +4568,98 @@
    }
   },
   {
+   "code": "CW",
+   "name": "Curaçao",
+   "region": "Latin America and the Caribbean",
+   "url": "/index/cura-ao/",
+   "rank": 43,
+   "score": 86,
+   "policyScore": 86,
+   "coverage": 10,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "At Home in Curacao.",
+     "source": "https://athomeincuracao.com/",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says a natural person is a Curaçao tax resident if they have their permanent residence or residence there, assessed using circumstances such as where they spend most of their time and where they work. It does not specifically address foreign remote workers or the taxation of foreign income.",
+     "source": "https://minfin.cw/en/fatca-crs-intro-en/what-rules-apply-for-determining-the-country-of-tax-residence-or-domicile/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The page offers a personal account in Curaçao specifically for non-residents. It lists valid identification showing nationality (passport or ID), address verification, income confirmation, proof of a local tie, and a reference letter as required documents.",
+     "source": "https://www.mcb-bank.com/personal/products/non-resident-account",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The page says any natural or legal person wishing to establish a business in Curaçao must have a Vestigingsvergunning. It says applications may be submitted online, personally, by post, or through an authorized representative.",
+     "source": "https://loketdigital.gobiernu.cw/vergunningen/vestigingsvergunning",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "AI",
+   "name": "Anguilla",
+   "region": "Latin America and the Caribbean",
+   "url": "/index/anguilla/",
+   "rank": 44,
+   "score": 83,
+   "policyScore": 83,
+   "coverage": 8,
+   "values": {
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The bill describes a tax-residence programme requiring physical residence in Anguilla for at least 45 days in each calendar year and annual lump-sum tax payments for 5 years. It does not specify how foreign income is taxed.",
+     "source": "https://www.gov.ai/document/finance/Bill%20for%20Anguilla%20Economic%20Residence%20Act%202019%20Final.pdf",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "CRES allows companies to be incorporated from anywhere in the world 24-hours a day, 365 days a year.",
+     "source": "http://www.commercialregistry.ai/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Work from Anguilla.",
+     "source": "https://portal.ivisitanguilla.com/work-from-anguilla/",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    }
+   }
+  },
+  {
    "code": "LC",
    "name": "Saint Lucia",
    "region": "Latin America and the Caribbean",
    "url": "/index/saint-lucia/",
-   "rank": 41,
+   "rank": 45,
    "score": 80,
    "policyScore": 80,
    "coverage": 7,
@@ -4353,7 +4707,7 @@
    "name": "Montserrat",
    "region": "Latin America and the Caribbean",
    "url": "/index/montserrat/",
-   "rank": 42,
+   "rank": 46,
    "score": 80,
    "policyScore": 80,
    "coverage": 7,
@@ -4362,10 +4716,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page offers the Montserrat Remote Workers Stamp for people to work remotely while calling Montserrat home for a year. It lists the length of the permit as 1 year.",
+     "note": "Montserrat Remote Worker Programme.",
      "source": "https://montserratremoteworker.com/",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -4383,7 +4737,7 @@
    "name": "Fiji",
    "region": "Oceania",
    "url": "/index/fiji/",
-   "rank": 43,
+   "rank": 47,
    "score": 77,
    "policyScore": 5,
    "coverage": 29,
@@ -4413,7 +4767,7 @@
    "name": "Dominica",
    "region": "Latin America and the Caribbean",
    "url": "/index/dominica/",
-   "rank": 44,
+   "rank": 48,
    "score": 75,
    "policyScore": 75,
    "coverage": 11,
@@ -4422,10 +4776,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The Work in Nature (WIN) Extended Stay Visa programme provides individuals and families the opportunity to work remotely in Dominica for up to 18 months. The page says the WIN Visa allows you to live and work in Dominica for up to 18 months.",
+     "note": "Work in Dominica.",
      "source": "https://windominica.gov.dm/",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -4470,7 +4824,7 @@
    "name": "Belarus",
    "region": "Europe",
    "url": "/index/belarus/",
-   "rank": 45,
+   "rank": 49,
    "score": 73,
    "policyScore": 52,
    "coverage": 43,
@@ -4518,7 +4872,7 @@
    "name": "Chile",
    "region": "Latin America and the Caribbean",
    "url": "/index/chile/",
-   "rank": 46,
+   "rank": 50,
    "score": 73,
    "policyScore": 26,
    "coverage": 43,
@@ -4566,7 +4920,7 @@
    "name": "Singapore",
    "region": "Southeast Asia",
    "url": "/index/singapore/",
-   "rank": 47,
+   "rank": 51,
    "score": 73,
    "policyScore": 67,
    "coverage": 70,
@@ -4623,7 +4977,7 @@
    "name": "Iran",
    "region": "South Asia",
    "url": "/index/iran/",
-   "rank": 48,
+   "rank": 52,
    "score": 70,
    "policyScore": 29,
    "coverage": 43,
@@ -4671,7 +5025,7 @@
    "name": "Vietnam",
    "region": "Southeast Asia",
    "url": "/index/vietnam/",
-   "rank": 49,
+   "rank": 53,
    "score": 70,
    "policyScore": 53,
    "coverage": 75,
@@ -4773,7 +5127,7 @@
    "name": "Bhutan",
    "region": "South Asia",
    "url": "/index/bhutan/",
-   "rank": 50,
+   "rank": 54,
    "score": 68,
    "policyScore": 0,
    "coverage": 17,
@@ -4803,7 +5157,7 @@
    "name": "Cuba",
    "region": "Latin America and the Caribbean",
    "url": "/index/cuba/",
-   "rank": 51,
+   "rank": 55,
    "score": 68,
    "policyScore": 14,
    "coverage": 43,
@@ -4842,7 +5196,7 @@
    "name": "France",
    "region": "Europe",
    "url": "/index/france/",
-   "rank": 52,
+   "rank": 56,
    "score": 68,
    "policyScore": 91,
    "coverage": 70,
@@ -4895,41 +5249,11 @@
    }
   },
   {
-   "code": "AI",
-   "name": "Anguilla",
-   "region": "Latin America and the Caribbean",
-   "url": "/index/anguilla/",
-   "rank": 53,
-   "score": 67,
-   "policyScore": 67,
-   "coverage": 4,
-   "values": {
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The bill describes a tax-residence programme requiring physical residence in Anguilla for at least 45 days in each calendar year and annual lump-sum tax payments for 5 years. It does not specify how foreign income is taxed.",
-     "source": "https://www.gov.ai/document/finance/Bill%20for%20Anguilla%20Economic%20Residence%20Act%202019%20Final.pdf",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "CRES allows companies to be incorporated from anywhere in the world 24-hours a day, 365 days a year.",
-     "source": "http://www.commercialregistry.ai/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "MV",
    "name": "Maldives",
    "region": "South Asia",
    "url": "/index/maldives/",
-   "rank": 54,
+   "rank": 57,
    "score": 67,
    "policyScore": 2,
    "coverage": 29,
@@ -4959,7 +5283,7 @@
    "name": "China",
    "region": "East Asia",
    "url": "/index/china/",
-   "rank": 55,
+   "rank": 58,
    "score": 65,
    "policyScore": 78,
    "coverage": 70,
@@ -5016,7 +5340,7 @@
    "name": "Canada",
    "region": "North America",
    "url": "/index/canada/",
-   "rank": 56,
+   "rank": 59,
    "score": 64,
    "policyScore": 67,
    "coverage": 70,
@@ -5069,59 +5393,11 @@
    }
   },
   {
-   "code": "CW",
-   "name": "Curaçao",
-   "region": "Latin America and the Caribbean",
-   "url": "/index/cura-ao/",
-   "rank": 57,
-   "score": 64,
-   "policyScore": 64,
-   "coverage": 10,
-   "values": {
-    "nomad_visa": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page describes a short-stay residence permit for remote workers whose employer is based abroad and offers remote work. Remote workers may come to work for a maximum of 6 months.",
-     "source": "https://immigrationcur.org/en/dep/kort-verblijf/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says a natural person is a Curaçao tax resident if they have their permanent residence or residence there, assessed using circumstances such as where they spend most of their time and where they work. It does not specifically address foreign remote workers or the taxation of foreign income.",
-     "source": "https://minfin.cw/en/fatca-crs-intro-en/what-rules-apply-for-determining-the-country-of-tax-residence-or-domicile/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page offers a personal account in Curaçao specifically for non-residents. It lists valid identification showing nationality (passport or ID), address verification, income confirmation, proof of a local tie, and a reference letter as required documents.",
-     "source": "https://www.mcb-bank.com/personal/products/non-resident-account",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page says any natural or legal person wishing to establish a business in Curaçao must have a Vestigingsvergunning. It says applications may be submitted online, personally, by post, or through an authorized representative.",
-     "source": "https://loketdigital.gobiernu.cw/vergunningen/vestigingsvergunning",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "KW",
    "name": "Kuwait",
    "region": "Middle East and North Africa",
    "url": "/index/kuwait/",
-   "rank": 58,
+   "rank": 60,
    "score": 64,
    "policyScore": 36,
    "coverage": 70,
@@ -5178,7 +5454,7 @@
    "name": "Peru",
    "region": "Latin America and the Caribbean",
    "url": "/index/peru/",
-   "rank": 59,
+   "rank": 61,
    "score": 64,
    "policyScore": 7,
    "coverage": 70,
@@ -5235,7 +5511,7 @@
    "name": "Qatar",
    "region": "Middle East and North Africa",
    "url": "/index/qatar/",
-   "rank": 60,
+   "rank": 62,
    "score": 64,
    "policyScore": 52,
    "coverage": 70,
@@ -5292,7 +5568,7 @@
    "name": "Poland",
    "region": "Europe",
    "url": "/index/poland/",
-   "rank": 61,
+   "rank": 63,
    "score": 63,
    "policyScore": 64,
    "coverage": 70,
@@ -5349,7 +5625,7 @@
    "name": "Aruba",
    "region": "Latin America and the Caribbean",
    "url": "/index/aruba/",
-   "rank": 62,
+   "rank": 64,
    "score": 62,
    "policyScore": 62,
    "coverage": 6,
@@ -5388,7 +5664,7 @@
    "name": "Lithuania",
    "region": "Europe",
    "url": "/index/lithuania/",
-   "rank": 63,
+   "rank": 65,
    "score": 62,
    "policyScore": 39,
    "coverage": 70,
@@ -5445,7 +5721,7 @@
    "name": "Uzbekistan",
    "region": "Caucasus and Central Asia",
    "url": "/index/uzbekistan/",
-   "rank": 64,
+   "rank": 66,
    "score": 62,
    "policyScore": 40,
    "coverage": 70,
@@ -5502,7 +5778,7 @@
    "name": "Syria",
    "region": "Middle East and North Africa",
    "url": "/index/syria/",
-   "rank": 65,
+   "rank": 67,
    "score": 61,
    "policyScore": 10,
    "coverage": 43,
@@ -5550,7 +5826,7 @@
    "name": "Malta",
    "region": "Europe",
    "url": "/index/malta/",
-   "rank": 66,
+   "rank": 68,
    "score": 60,
    "policyScore": 84,
    "coverage": 66,
@@ -5559,10 +5835,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The Nomad Residence Permit lets holders retain employment based in another country while legally residing in Malta and is open to people who can work remotely. It is issued for one year and can be renewed upon application.",
-     "source": "https://nomad.residencymalta.gov.mt/",
+     "note": "Malta Nomad Residence Permit.",
+     "source": "https://residencymalta.gov.mt/overview/",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Strong",
@@ -5634,7 +5910,7 @@
    "name": "Timor-Leste",
    "region": "Southeast Asia",
    "url": "/index/timor-leste/",
-   "rank": 67,
+   "rank": 69,
    "score": 60,
    "policyScore": 0,
    "coverage": 17,
@@ -5664,7 +5940,7 @@
    "name": "Andorra",
    "region": "Europe",
    "url": "/index/andorra/",
-   "rank": 68,
+   "rank": 70,
    "score": 59,
    "policyScore": 74,
    "coverage": 45,
@@ -5673,19 +5949,19 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page describes a dedicated digital nomad residence authorization for people whose work does not require a specific geographic location and who use telecommunications and technology. The initial authorization is granted for two years, and applicants must establish their principal and effective residence in Andorra for at least 90 days per calendar year.",
+     "note": "D.3 Residencia per a nomada digital. Initial stay: 2 years.",
      "source": "https://www.govern.ad/ca/tematiques/immigracio/residencia/residencia-per-a-nomada-digital",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The initial residence authorization is granted for two years. The first renewal is for two years, the second for three years, and subsequent renewals for ten years, with an exception for nationals of states that have signed and ratified an agreement with Andorra.",
+     "note": "D.3 Residencia per a nomada digital. First renewal for 2 years; second renewal for 3 years; subsequent renewals for 10 years, except for nationals of states that have signed and ratified a convention with Andorra.",
      "source": "https://www.govern.ad/ca/tematiques/immigracio/residencia/residencia-per-a-nomada-digital",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -5748,7 +6024,7 @@
    "name": "Jordan",
    "region": "Middle East and North Africa",
    "url": "/index/jordan/",
-   "rank": 69,
+   "rank": 71,
    "score": 59,
    "policyScore": 29,
    "coverage": 70,
@@ -5801,11 +6077,77 @@
    }
   },
   {
+   "code": "SC",
+   "name": "Seychelles",
+   "region": "Sub-Saharan Africa",
+   "url": "/index/seychelles/",
+   "rank": 72,
+   "score": 59,
+   "policyScore": 60,
+   "coverage": 39,
+   "values": {
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page cites Seychelles’ Business Tax Act 2009 and says an individual may be resident if they reside in Seychelles or are present for 183 days or more in any twelve-month period that commences or ends during a tax year. It does not give guidance specifically for remote workers or explain how foreign income is taxed.",
+     "source": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issue-focus/aeoi/seychelles-tax-residency.pdf",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "A valid passport is mandatory for non-residents/foreigners. The page also lists a valid GOP or residency permit for foreigners, if applicable, among other documents for individuals.",
+     "source": "https://www.absa.sc/customer-information-required/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says that upon government approval of a business concept, a business or company can be registered at the Registration Division. It does not say registration can be completed online, and notes a requirement for foreigners applying for a building change of use.",
+     "source": "https://investinseychelles.com/investors-guide/start-your-business",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Seychelles workcation / remote work programme.",
+     "source": "https://workcation.seychelles.travel/",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "cost": {
+     "value": 67.7,
+     "display": "Index 67.7",
+     "normalised": 0.579,
+     "note": "Cost of Living Index 67.7 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 29,
+     "display": "29 Treaties",
+     "normalised": 0.21,
+     "note": "29 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/seychelles/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
    "code": "SK",
    "name": "Slovakia",
    "region": "Europe",
    "url": "/index/slovakia/",
-   "rank": 70,
+   "rank": 73,
    "score": 59,
    "policyScore": 49,
    "coverage": 70,
@@ -5862,7 +6204,7 @@
    "name": "Denmark",
    "region": "Europe",
    "url": "/index/denmark/",
-   "rank": 71,
+   "rank": 74,
    "score": 58,
    "policyScore": 58,
    "coverage": 70,
@@ -5919,7 +6261,7 @@
    "name": "Hong Kong",
    "region": "East Asia",
    "url": "/index/hong-kong/",
-   "rank": 72,
+   "rank": 75,
    "score": 58,
    "policyScore": 33,
    "coverage": 56,
@@ -5967,7 +6309,7 @@
    "name": "Ireland",
    "region": "Europe",
    "url": "/index/ireland/",
-   "rank": 73,
+   "rank": 76,
    "score": 58,
    "policyScore": 54,
    "coverage": 70,
@@ -6024,7 +6366,7 @@
    "name": "Macao",
    "region": "East Asia",
    "url": "/index/macao/",
-   "rank": 74,
+   "rank": 77,
    "score": 58,
    "policyScore": 6,
    "coverage": 56,
@@ -6063,7 +6405,7 @@
    "name": "Netherlands",
    "region": "Europe",
    "url": "/index/netherlands/",
-   "rank": 75,
+   "rank": 78,
    "score": 58,
    "policyScore": 70,
    "coverage": 70,
@@ -6120,7 +6462,7 @@
    "name": "Azerbaijan",
    "region": "Caucasus and Central Asia",
    "url": "/index/azerbaijan/",
-   "rank": 76,
+   "rank": 79,
    "score": 57,
    "policyScore": 41,
    "coverage": 70,
@@ -6177,7 +6519,7 @@
    "name": "Switzerland",
    "region": "Europe",
    "url": "/index/switzerland/",
-   "rank": 77,
+   "rank": 80,
    "score": 57,
    "policyScore": 80,
    "coverage": 70,
@@ -6234,7 +6576,7 @@
    "name": "United Kingdom",
    "region": "Europe",
    "url": "/index/united-kingdom/",
-   "rank": 78,
+   "rank": 81,
    "score": 57,
    "policyScore": 94,
    "coverage": 70,
@@ -6291,7 +6633,7 @@
    "name": "The Gambia",
    "region": "Sub-Saharan Africa",
    "url": "/index/the-gambia/",
-   "rank": 79,
+   "rank": 82,
    "score": 57,
    "policyScore": 2,
    "coverage": 17,
@@ -6317,104 +6659,11 @@
    }
   },
   {
-   "code": "IS",
-   "name": "Iceland",
-   "region": "Europe",
-   "url": "/index/iceland/",
-   "rank": 80,
-   "score": 57,
-   "policyScore": 44,
-   "coverage": 77,
-   "values": {
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "An individual staying in Iceland for less than six months in a twelve-month period has limited tax liability and pays tax on income from sources in Iceland. A stay of six months or longer makes the individual a resident with unlimited tax liability on worldwide income.",
-     "source": "https://www.skatturinn.is/english/individuals/tax-liability/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "An Icelandic ID number is required to open a bank account. Customers from outside the EEA/EFTA must also have a residence permit; applicants without electronic ID can apply at a branch and should bring a passport.",
-     "source": "https://www.islandsbanki.is/en/milestone/banking-in-iceland",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "Private limited companies can be registered electronically, but all parties must have Icelandic Electronic ID. The page says foreign companies’ branches are registered in the company register and lists required documents and a registration fee.",
-     "source": "https://www.skatturinn.is/english/company-registration/register-a-company/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 443.27,
-     "display": "443.27 Mbps",
-     "normalised": 0.624,
-     "note": "Median fixed broadband download 443.27 Mbps, world rank 5 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 97.6,
-     "display": "Index 97.6",
-     "normalised": 0.325,
-     "note": "Cost of Living Index 97.6 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "safety": {
-     "value": 1.095,
-     "display": "GPI 1.095",
-     "normalised": 1.0,
-     "note": "Global Peace Index 2025: rank 1, score 1.095 (lower is more peaceful).",
-     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "healthcare": {
-     "value": 68.7,
-     "display": "Index 68.7",
-     "normalised": 0.642,
-     "note": "Health Care Index 68.7 (Numbeo).",
-     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 38,
-     "display": "38 Treaties",
-     "normalised": 0.275,
-     "note": "38 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/iceland/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "foreign_ownership": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says foreign ownership of businesses is generally unrestricted, except for limits in the fishing, energy, and aviation sectors. It specifies ownership restrictions or caps for those sectors.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/iceland",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "PY",
    "name": "Paraguay",
    "region": "Latin America and the Caribbean",
    "url": "/index/paraguay/",
-   "rank": 81,
+   "rank": 83,
    "score": 57,
    "policyScore": 3,
    "coverage": 70,
@@ -6462,7 +6711,7 @@
    "name": "Algeria",
    "region": "Middle East and North Africa",
    "url": "/index/algeria/",
-   "rank": 82,
+   "rank": 84,
    "score": 56,
    "policyScore": 22,
    "coverage": 70,
@@ -6519,7 +6768,7 @@
    "name": "Finland",
    "region": "Europe",
    "url": "/index/finland/",
-   "rank": 83,
+   "rank": 85,
    "score": 56,
    "policyScore": 56,
    "coverage": 70,
@@ -6576,7 +6825,7 @@
    "name": "Mongolia",
    "region": "East Asia",
    "url": "/index/mongolia/",
-   "rank": 84,
+   "rank": 86,
    "score": 56,
    "policyScore": 21,
    "coverage": 70,
@@ -6624,7 +6873,7 @@
    "name": "Philippines",
    "region": "Southeast Asia",
    "url": "/index/philippines/",
-   "rank": 85,
+   "rank": 87,
    "score": 56,
    "policyScore": 45,
    "coverage": 78,
@@ -6735,7 +6984,7 @@
    "name": "Sierra Leone",
    "region": "Sub-Saharan Africa",
    "url": "/index/sierra-leone/",
-   "rank": 86,
+   "rank": 88,
    "score": 56,
    "policyScore": 4,
    "coverage": 17,
@@ -6765,7 +7014,7 @@
    "name": "Belgium",
    "region": "Europe",
    "url": "/index/belgium/",
-   "rank": 87,
+   "rank": 89,
    "score": 55,
    "policyScore": 69,
    "coverage": 70,
@@ -6822,7 +7071,7 @@
    "name": "Egypt",
    "region": "Middle East and North Africa",
    "url": "/index/egypt/",
-   "rank": 88,
+   "rank": 90,
    "score": 55,
    "policyScore": 41,
    "coverage": 70,
@@ -6879,7 +7128,7 @@
    "name": "India",
    "region": "South Asia",
    "url": "/index/india/",
-   "rank": 89,
+   "rank": 91,
    "score": 55,
    "policyScore": 67,
    "coverage": 70,
@@ -6936,7 +7185,7 @@
    "name": "Nepal",
    "region": "South Asia",
    "url": "/index/nepal/",
-   "rank": 90,
+   "rank": 92,
    "score": 55,
    "policyScore": 37,
    "coverage": 77,
@@ -7029,7 +7278,7 @@
    "name": "Oman",
    "region": "Middle East and North Africa",
    "url": "/index/oman/",
-   "rank": 91,
+   "rank": 93,
    "score": 55,
    "policyScore": 25,
    "coverage": 70,
@@ -7086,7 +7335,7 @@
    "name": "Serbia",
    "region": "Europe",
    "url": "/index/serbia/",
-   "rank": 92,
+   "rank": 94,
    "score": 55,
    "policyScore": 45,
    "coverage": 70,
@@ -7143,7 +7392,7 @@
    "name": "Sweden",
    "region": "Europe",
    "url": "/index/sweden/",
-   "rank": 93,
+   "rank": 95,
    "score": 55,
    "policyScore": 60,
    "coverage": 70,
@@ -7200,7 +7449,7 @@
    "name": "Guernsey",
    "region": "Europe",
    "url": "/index/guernsey/",
-   "rank": 94,
+   "rank": 96,
    "score": 54,
    "policyScore": null,
    "coverage": 26,
@@ -7221,7 +7470,7 @@
    "name": "Liberia",
    "region": "Sub-Saharan Africa",
    "url": "/index/liberia/",
-   "rank": 95,
+   "rank": 97,
    "score": 54,
    "policyScore": 3,
    "coverage": 17,
@@ -7251,7 +7500,7 @@
    "name": "North Macedonia",
    "region": "Europe",
    "url": "/index/north-macedonia/",
-   "rank": 96,
+   "rank": 98,
    "score": 54,
    "policyScore": 35,
    "coverage": 70,
@@ -7308,7 +7557,7 @@
    "name": "Malawi",
    "region": "Sub-Saharan Africa",
    "url": "/index/malawi/",
-   "rank": 97,
+   "rank": 99,
    "score": 54,
    "policyScore": 4,
    "coverage": 17,
@@ -7338,7 +7587,7 @@
    "name": "Puerto Rico",
    "region": "Latin America and the Caribbean",
    "url": "/index/puerto-rico/",
-   "rank": 98,
+   "rank": 100,
    "score": 54,
    "policyScore": 0,
    "coverage": 29,
@@ -7377,7 +7626,7 @@
    "name": "Russia",
    "region": "Europe",
    "url": "/index/russia/",
-   "rank": 99,
+   "rank": 101,
    "score": 54,
    "policyScore": 61,
    "coverage": 43,
@@ -7421,68 +7670,11 @@
    }
   },
   {
-   "code": "SC",
-   "name": "Seychelles",
-   "region": "Sub-Saharan Africa",
-   "url": "/index/seychelles/",
-   "rank": 100,
-   "score": 54,
-   "policyScore": 40,
-   "coverage": 35,
-   "values": {
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page cites Seychelles’ Business Tax Act 2009 and says an individual may be resident if they reside in Seychelles or are present for 183 days or more in any twelve-month period that commences or ends during a tax year. It does not give guidance specifically for remote workers or explain how foreign income is taxed.",
-     "source": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issue-focus/aeoi/seychelles-tax-residency.pdf",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "A valid passport is mandatory for non-residents/foreigners. The page also lists a valid GOP or residency permit for foreigners, if applicable, among other documents for individuals.",
-     "source": "https://www.absa.sc/customer-information-required/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says that upon government approval of a business concept, a business or company can be registered at the Registration Division. It does not say registration can be completed online, and notes a requirement for foreigners applying for a building change of use.",
-     "source": "https://investinseychelles.com/investors-guide/start-your-business",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 67.7,
-     "display": "Index 67.7",
-     "normalised": 0.579,
-     "note": "Cost of Living Index 67.7 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 29,
-     "display": "29 Treaties",
-     "normalised": 0.21,
-     "note": "29 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/seychelles/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "US",
    "name": "United States",
    "region": "North America",
    "url": "/index/united-states/",
-   "rank": 101,
+   "rank": 102,
    "score": 54,
    "policyScore": 49,
    "coverage": 70,
@@ -7539,7 +7731,7 @@
    "name": "Kosovo",
    "region": "Europe",
    "url": "/index/kosovo/",
-   "rank": 102,
+   "rank": 103,
    "score": 54,
    "policyScore": 14,
    "coverage": 70,
@@ -7587,7 +7779,7 @@
    "name": "Armenia",
    "region": "Caucasus and Central Asia",
    "url": "/index/armenia/",
-   "rank": 103,
+   "rank": 104,
    "score": 53,
    "policyScore": 34,
    "coverage": 70,
@@ -7644,7 +7836,7 @@
    "name": "Bahrain",
    "region": "Middle East and North Africa",
    "url": "/index/bahrain/",
-   "rank": 104,
+   "rank": 105,
    "score": 53,
    "policyScore": 54,
    "coverage": 75,
@@ -7719,7 +7911,7 @@
    "name": "Bolivia",
    "region": "Latin America and the Caribbean",
    "url": "/index/bolivia/",
-   "rank": 105,
+   "rank": 106,
    "score": 53,
    "policyScore": 5,
    "coverage": 70,
@@ -7767,7 +7959,7 @@
    "name": "Saudi Arabia",
    "region": "Middle East and North Africa",
    "url": "/index/saudi-arabia/",
-   "rank": 106,
+   "rank": 107,
    "score": 53,
    "policyScore": 40,
    "coverage": 70,
@@ -7824,7 +8016,7 @@
    "name": "Suriname",
    "region": "Latin America and the Caribbean",
    "url": "/index/suriname/",
-   "rank": 107,
+   "rank": 108,
    "score": 53,
    "policyScore": 4,
    "coverage": 56,
@@ -7863,7 +8055,7 @@
    "name": "Austria",
    "region": "Europe",
    "url": "/index/austria/",
-   "rank": 108,
+   "rank": 109,
    "score": 52,
    "policyScore": 65,
    "coverage": 70,
@@ -7920,7 +8112,7 @@
    "name": "Australia",
    "region": "Oceania",
    "url": "/index/australia/",
-   "rank": 109,
+   "rank": 110,
    "score": 52,
    "policyScore": 33,
    "coverage": 70,
@@ -7977,7 +8169,7 @@
    "name": "Bangladesh",
    "region": "South Asia",
    "url": "/index/bangladesh/",
-   "rank": 110,
+   "rank": 111,
    "score": 52,
    "policyScore": 25,
    "coverage": 70,
@@ -8034,7 +8226,7 @@
    "name": "Botswana",
    "region": "Sub-Saharan Africa",
    "url": "/index/botswana/",
-   "rank": 111,
+   "rank": 112,
    "score": 52,
    "policyScore": 10,
    "coverage": 70,
@@ -8082,7 +8274,7 @@
    "name": "Germany",
    "region": "Europe",
    "url": "/index/germany/",
-   "rank": 112,
+   "rank": 113,
    "score": 52,
    "policyScore": 70,
    "coverage": 70,
@@ -8139,7 +8331,7 @@
    "name": "Tajikistan",
    "region": "Caucasus and Central Asia",
    "url": "/index/tajikistan/",
-   "rank": 113,
+   "rank": 114,
    "score": 52,
    "policyScore": 18,
    "coverage": 70,
@@ -8187,7 +8379,7 @@
    "name": "Equatorial Guinea",
    "region": "Sub-Saharan Africa",
    "url": "/index/equatorial-guinea/",
-   "rank": 114,
+   "rank": 115,
    "score": 51,
    "policyScore": 1,
    "coverage": 17,
@@ -8217,7 +8409,7 @@
    "name": "Morocco",
    "region": "Middle East and North Africa",
    "url": "/index/morocco/",
-   "rank": 115,
+   "rank": 116,
    "score": 51,
    "policyScore": 43,
    "coverage": 70,
@@ -8274,7 +8466,7 @@
    "name": "Madagascar",
    "region": "Sub-Saharan Africa",
    "url": "/index/madagascar/",
-   "rank": 116,
+   "rank": 117,
    "score": 51,
    "policyScore": 6,
    "coverage": 70,
@@ -8322,7 +8514,7 @@
    "name": "Tanzania",
    "region": "Sub-Saharan Africa",
    "url": "/index/tanzania/",
-   "rank": 117,
+   "rank": 118,
    "score": 51,
    "policyScore": 10,
    "coverage": 70,
@@ -8370,7 +8562,7 @@
    "name": "Bosnia and Herzegovina",
    "region": "Europe",
    "url": "/index/bosnia-and-herzegovina/",
-   "rank": 118,
+   "rank": 119,
    "score": 50,
    "policyScore": 30,
    "coverage": 70,
@@ -8427,7 +8619,7 @@
    "name": "Gibraltar",
    "region": "Europe",
    "url": "/index/gibraltar/",
-   "rank": 119,
+   "rank": 120,
    "score": 50,
    "policyScore": 0,
    "coverage": 29,
@@ -8457,7 +8649,7 @@
    "name": "Rwanda",
    "region": "Sub-Saharan Africa",
    "url": "/index/rwanda/",
-   "rank": 120,
+   "rank": 121,
    "score": 50,
    "policyScore": 7,
    "coverage": 70,
@@ -8505,7 +8697,7 @@
    "name": "El Salvador",
    "region": "Latin America and the Caribbean",
    "url": "/index/el-salvador/",
-   "rank": 121,
+   "rank": 122,
    "score": 50,
    "policyScore": 4,
    "coverage": 70,
@@ -8553,7 +8745,7 @@
    "name": "Dominican Republic",
    "region": "Latin America and the Caribbean",
    "url": "/index/dominican-republic/",
-   "rank": 122,
+   "rank": 123,
    "score": 49,
    "policyScore": 6,
    "coverage": 70,
@@ -8610,7 +8802,7 @@
    "name": "Ghana",
    "region": "Sub-Saharan Africa",
    "url": "/index/ghana/",
-   "rank": 123,
+   "rank": 124,
    "score": 49,
    "policyScore": 11,
    "coverage": 70,
@@ -8667,7 +8859,7 @@
    "name": "Guyana",
    "region": "Latin America and the Caribbean",
    "url": "/index/guyana/",
-   "rank": 124,
+   "rank": 125,
    "score": 49,
    "policyScore": 3,
    "coverage": 70,
@@ -8715,7 +8907,7 @@
    "name": "Honduras",
    "region": "Latin America and the Caribbean",
    "url": "/index/honduras/",
-   "rank": 125,
+   "rank": 126,
    "score": 49,
    "policyScore": 2,
    "coverage": 70,
@@ -8763,7 +8955,7 @@
    "name": "Isle of Man",
    "region": "Europe",
    "url": "/index/isle-of-man/",
-   "rank": 126,
+   "rank": 127,
    "score": 49,
    "policyScore": null,
    "coverage": 26,
@@ -8784,7 +8976,7 @@
    "name": "Cambodia",
    "region": "Southeast Asia",
    "url": "/index/cambodia/",
-   "rank": 127,
+   "rank": 128,
    "score": 49,
    "policyScore": 9,
    "coverage": 70,
@@ -8841,7 +9033,7 @@
    "name": "Luxembourg",
    "region": "Europe",
    "url": "/index/luxembourg/",
-   "rank": 128,
+   "rank": 129,
    "score": 49,
    "policyScore": 59,
    "coverage": 56,
@@ -8889,7 +9081,7 @@
    "name": "Nicaragua",
    "region": "Latin America and the Caribbean",
    "url": "/index/nicaragua/",
-   "rank": 129,
+   "rank": 130,
    "score": 49,
    "policyScore": 4,
    "coverage": 70,
@@ -8937,7 +9129,7 @@
    "name": "Eswatini",
    "region": "Sub-Saharan Africa",
    "url": "/index/eswatini/",
-   "rank": 130,
+   "rank": 131,
    "score": 49,
    "policyScore": 4,
    "coverage": 17,
@@ -8967,7 +9159,7 @@
    "name": "Tunisia",
    "region": "Middle East and North Africa",
    "url": "/index/tunisia/",
-   "rank": 131,
+   "rank": 132,
    "score": 49,
    "policyScore": 40,
    "coverage": 70,
@@ -9024,7 +9216,7 @@
    "name": "Trinidad and Tobago",
    "region": "Latin America and the Caribbean",
    "url": "/index/trinidad-and-tobago/",
-   "rank": 132,
+   "rank": 133,
    "score": 49,
    "policyScore": 9,
    "coverage": 70,
@@ -9081,7 +9273,7 @@
    "name": "Venezuela",
    "region": "Latin America and the Caribbean",
    "url": "/index/venezuela/",
-   "rank": 133,
+   "rank": 134,
    "score": 49,
    "policyScore": 22,
    "coverage": 70,
@@ -9128,117 +9320,6 @@
      "normalised": 0.225,
      "note": "31 double taxation agreements in force, per the Nomadino leaderboard.",
      "source": "https://www.nomadino.com/en/countries/venezuela/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
-   "code": "GE",
-   "name": "Georgia",
-   "region": "Caucasus and Central Asia",
-   "url": "/index/georgia/",
-   "rank": 134,
-   "score": 48,
-   "policyScore": 55,
-   "coverage": 75,
-   "values": {
-    "startup_visa": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "Government residency guide describes innovative startup status (employee salaries exempt from income tax for 3 years) and small business status.",
-     "source": "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "Bank page for non-resident customers.",
-     "source": "https://bankofgeorgia.ge/en/retail/non-resident",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "Public Registry fees and terms for business registration.",
-     "source": "https://napr.gov.ge/EN/page/fees-and-terms",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 55.65,
-     "display": "55.65 Mbps",
-     "normalised": 0.052,
-     "note": "Median fixed broadband download 55.65 Mbps, world rank 132 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 34.9,
-     "display": "Index 34.9",
-     "normalised": 0.857,
-     "note": "Cost of Living Index 34.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "safety": {
-     "value": 2.185,
-     "display": "GPI 2.185",
-     "normalised": 0.535,
-     "note": "Global Peace Index 2025: rank 109, score 2.185 (lower is more peaceful).",
-     "source": "https://www.economicsandpeace.org/wp-content/uploads/2025/08/GPI_public_release_2025.xlsx",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "healthcare": {
-     "value": 56.5,
-     "display": "Index 56.5",
-     "normalised": 0.405,
-     "note": "Health Care Index 56.5 (Numbeo).",
-     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 57,
-     "display": "57 Treaties",
-     "normalised": 0.413,
-     "note": "57 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/georgia/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "startup_eco": {
-     "value": 66,
-     "display": "#66 Worldwide",
-     "normalised": 0.156,
-     "note": "Ranked #66 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
-     "source": "https://www.startupblink.com/startup-ecosystem/georgia",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "nonstop_destinations": {
-     "value": 63,
-     "display": "63 Destinations",
-     "normalised": 0.034,
-     "note": "TBS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
-     "source": "https://en.wikipedia.org/wiki/Tbilisi_International_Airport",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "foreign_ownership": {
-     "value": "Open",
-     "display": "Open",
-     "normalised": 1.0,
-     "note": "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
      "verified": false,
      "lastChecked": "2026-12-12"
     }
@@ -9404,39 +9485,30 @@
    }
   },
   {
-   "code": "BB",
-   "name": "Barbados",
-   "region": "Latin America and the Caribbean",
-   "url": "/index/barbados/",
+   "code": "CV",
+   "name": "Cabo Verde",
+   "region": "Sub-Saharan Africa",
+   "url": "/index/cabo-verde/",
    "rank": 137,
    "score": 47,
-   "policyScore": 78,
-   "coverage": 43,
+   "policyScore": 66,
+   "coverage": 67,
    "values": {
     "nomad_visa": {
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page describes the 12-month Barbados Welcome Stamp as a remote work visa for people whose work is location independent. It says the visa is for work with companies and individuals outside Barbados and provides an online application process.",
-     "source": "https://www.visitbarbados.org/barbados-welcome-stamp",
+     "note": "Nómadas Digitais visa.",
+     "source": "https://e-portaldef.gov.cv/nomadas-digitais",
      "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "long_stay": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page says the visa is valid for one year and that holders can reapply. It does not state that reapplication leads to residence or permanent residence.",
-     "source": "https://www.visitbarbados.org/barbados-welcome-stamp",
-     "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
      "display": "Partial",
      "normalised": 0.5,
-     "note": "Individuals who spend in the aggregate more than 182 days in Barbados in an income year and persons with ordinarily resident status are deemed resident for tax purposes. Individuals resident but not domiciled are taxed on income derived in Barbados and on income from foreign sources where a benefit is received in Barbados.",
-     "source": "https://bra.gov.bb/Individuals/",
+     "note": "The law says individuals are tax-resident if, among other conditions, they spend more than 183 days in Cabo Verde in any 12-month period. Residents are subject to IRPS on all income, including income obtained outside Cabo Verde; non-residents are subject only to income obtained there.",
+     "source": "https://www.mf.gov.cv/documents/54571/64542/Lei+n%C2%BA+78+-2014+-+C%C3%B3digo+do+Imposto+Rendimentos+Pessoas+Singulares.pdf/fa41af65-2624-75e2-10fd-7f65aead95dd?t=1552048395466&version=1.0",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
@@ -9444,35 +9516,53 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "For non-residents, the page lists two valid forms of identification, including a passport, proof of address, a banker's reference letter or bank statement, and proof of source of income. It also lists separate requirements for expats, including evidence of eligibility to work and/or reside in Barbados.",
-     "source": "https://support.sagicor.bank/hc/en-us/articles/9525170971917-Account-Opening-Requirements",
+     "note": "The page says non-resident clients may be of Cape Verdean or other nationality and lists an updated passport and other documents required to open a non-resident account. Opening is effective upon presentation of the originals or certified copies of the required documents.",
+     "source": "https://www.caixa.cv/non-residents?l=en",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The page says any natural person, national or foreign, can create a company. It describes company creation through the Empresa Online platform.",
+     "source": "https://peo.gov.cv/criacaoempresa",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
     "internet": {
-     "value": 200.93,
-     "display": "200.93 Mbps",
-     "normalised": 0.267,
-     "note": "Median fixed broadband download 200.93 Mbps, world rank 70 (Speedtest Global Index, Oct 2026).",
+     "value": 72.92,
+     "display": "72.92 Mbps",
+     "normalised": 0.078,
+     "note": "Median fixed broadband download 72.92 Mbps, world rank 118 (Speedtest Global Index, Oct 2026).",
      "source": "https://www.speedtest.net/global-index",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
+    "cost": {
+     "value": 45.6,
+     "display": "Index 45.6",
+     "normalised": 0.766,
+     "note": "Cost of Living Index 45.6 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
     "double_tax_treaties": {
-     "value": 22,
-     "display": "22 Treaties",
-     "normalised": 0.159,
-     "note": "22 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/barbados/number-of-tax-treaties/",
+     "value": 6,
+     "display": "6 Treaties",
+     "normalised": 0.043,
+     "note": "6 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/cape-verde/number-of-tax-treaties/",
      "verified": false,
      "lastChecked": "2026-12-12"
     },
     "foreign_ownership": {
-     "value": "Open",
-     "display": "Open",
-     "normalised": 1.0,
-     "note": "Local laws do not place any limits on foreign control, and nationals and non-nationals may establish and own private enterprises. There are no quotas or other restrictions on foreign ownership of local enterprises or participation in joint ventures, although some activities require a government license.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/barbados",
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The Investment Law enshrines freedom of investment regardless of nationality and applies to foreign and domestic investors. Sector-specific laws require at least 51 percent Cabo Verdean participation in fisheries and at least 25 percent in interisland maritime transport.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/cabo-verde",
      "verified": false,
      "lastChecked": "2026-12-12"
     }
@@ -9776,11 +9866,95 @@
    }
   },
   {
+   "code": "BZ",
+   "name": "Belize",
+   "region": "Latin America and the Caribbean",
+   "url": "/index/belize/",
+   "rank": 144,
+   "score": 46,
+   "policyScore": 66,
+   "coverage": 67,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Work Where You Vacation.",
+     "source": "https://www.travelbelize.org/work-where-you-vacation/",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "The page says an individual is deemed resident during a basis year if they spent in the aggregate more than one hundred and eighty-two (182) days within Belize. It discusses general tax-residency criteria, not remote workers or the taxation of foreign income.",
+     "source": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issue-focus/aeoi/belize-tax-residency.pdf",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The form includes a statement confirming non-resident status and requests each account holder’s nationality and a valid passport. It requires a notarized color copy of the passport’s picture and signature pages, a utility bill, and a financial or professional reference letter.",
+     "source": "https://www.cayebank.bz/wp-content/uploads/2023/05/Personal-Account-Application-Form-.pdf",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Business registration is digital via OBRS, which offers registration services for companies. The page says business entities with a foreign participant must use a Licensed Registered Agent.",
+     "source": "https://bccar.bz/services/obrs/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 85.21,
+     "display": "85.21 Mbps",
+     "normalised": 0.096,
+     "note": "Median fixed broadband download 85.21 Mbps, world rank 111 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 49.9,
+     "display": "Index 49.9",
+     "normalised": 0.73,
+     "note": "Cost of Living Index 49.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 5,
+     "display": "5 Treaties",
+     "normalised": 0.036,
+     "note": "5 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/belize/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Belize generally has no restrictions on foreign ownership and control of companies. There are no sector-specific restrictions, limitations, or requirements for foreign-owned entities for most industries, though some incentives are tailored for Belizean-owned companies.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/belize",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
    "code": "CI",
    "name": "Côte d'Ivoire",
    "region": "Sub-Saharan Africa",
    "url": "/index/c-te-d-ivoire/",
-   "rank": 144,
+   "rank": 145,
    "score": 46,
    "policyScore": 9,
    "coverage": 70,
@@ -9828,7 +10002,7 @@
    "name": "Libya",
    "region": "Middle East and North Africa",
    "url": "/index/libya/",
-   "rank": 145,
+   "rank": 146,
    "score": 46,
    "policyScore": 9,
    "coverage": 70,
@@ -9876,7 +10050,7 @@
    "name": "Jamaica",
    "region": "Latin America and the Caribbean",
    "url": "/index/jamaica/",
-   "rank": 146,
+   "rank": 147,
    "score": 45,
    "policyScore": 7,
    "coverage": 70,
@@ -9924,7 +10098,7 @@
    "name": "Mozambique",
    "region": "Sub-Saharan Africa",
    "url": "/index/mozambique/",
-   "rank": 147,
+   "rank": 148,
    "score": 45,
    "policyScore": 7,
    "coverage": 70,
@@ -9972,7 +10146,7 @@
    "name": "Pakistan",
    "region": "South Asia",
    "url": "/index/pakistan/",
-   "rank": 148,
+   "rank": 149,
    "score": 45,
    "policyScore": 49,
    "coverage": 70,
@@ -10029,7 +10203,7 @@
    "name": "Senegal",
    "region": "Sub-Saharan Africa",
    "url": "/index/senegal/",
-   "rank": 149,
+   "rank": 150,
    "score": 45,
    "policyScore": 10,
    "coverage": 70,
@@ -10077,7 +10251,7 @@
    "name": "Zimbabwe",
    "region": "Sub-Saharan Africa",
    "url": "/index/zimbabwe/",
-   "rank": 150,
+   "rank": 151,
    "score": 45,
    "policyScore": 5,
    "coverage": 70,
@@ -10115,90 +10289,6 @@
      "normalised": 0.051,
      "note": "7 double taxation agreements in force, per the Nomadino leaderboard.",
      "source": "https://www.nomadino.com/en/countries/zimbabwe/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
-   "code": "CV",
-   "name": "Cabo Verde",
-   "region": "Sub-Saharan Africa",
-   "url": "/index/cabo-verde/",
-   "rank": 151,
-   "score": 44,
-   "policyScore": 51,
-   "coverage": 67,
-   "values": {
-    "nomad_visa": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "A página descreve um visto para trabalhar remotamente num país diferente daquele de que a pessoa é cidadã ou residente e lista documentos necessários. Não informa a duração permitida.",
-     "source": "https://e-portaldef.gov.cv/nomadas-digitais",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The law says individuals are tax-resident if, among other conditions, they spend more than 183 days in Cabo Verde in any 12-month period. Residents are subject to IRPS on all income, including income obtained outside Cabo Verde; non-residents are subject only to income obtained there.",
-     "source": "https://www.mf.gov.cv/documents/54571/64542/Lei+n%C2%BA+78+-2014+-+C%C3%B3digo+do+Imposto+Rendimentos+Pessoas+Singulares.pdf/fa41af65-2624-75e2-10fd-7f65aead95dd?t=1552048395466&version=1.0",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page says non-resident clients may be of Cape Verdean or other nationality and lists an updated passport and other documents required to open a non-resident account. Opening is effective upon presentation of the originals or certified copies of the required documents.",
-     "source": "https://www.caixa.cv/non-residents?l=en",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The page says any natural person, national or foreign, can create a company. It describes company creation through the Empresa Online platform.",
-     "source": "https://peo.gov.cv/criacaoempresa",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 72.92,
-     "display": "72.92 Mbps",
-     "normalised": 0.078,
-     "note": "Median fixed broadband download 72.92 Mbps, world rank 118 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 45.6,
-     "display": "Index 45.6",
-     "normalised": 0.766,
-     "note": "Cost of Living Index 45.6 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 6,
-     "display": "6 Treaties",
-     "normalised": 0.043,
-     "note": "6 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/cape-verde/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "foreign_ownership": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The Investment Law enshrines freedom of investment regardless of nationality and applies to foreign and domestic investors. Sector-specific laws require at least 51 percent Cabo Verdean participation in fisheries and at least 25 percent in interisland maritime transport.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/cabo-verde",
      "verified": false,
      "lastChecked": "2026-12-12"
     }
@@ -10301,95 +10391,11 @@
    }
   },
   {
-   "code": "BZ",
-   "name": "Belize",
-   "region": "Latin America and the Caribbean",
-   "url": "/index/belize/",
-   "rank": 154,
-   "score": 43,
-   "policyScore": 51,
-   "coverage": 67,
-   "values": {
-    "nomad_visa": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The Work Where You Vacation program is described as allowing participants to live and work in Belize for a maximum of 180 days. It requires proof of employment outside Belize.",
-     "source": "https://www.travelbelize.org/work-where-you-vacation/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "tax_clarity": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "The page says an individual is deemed resident during a basis year if they spent in the aggregate more than one hundred and eighty-two (182) days within Belize. It discusses general tax-residency criteria, not remote workers or the taxation of foreign income.",
-     "source": "https://www.oecd.org/content/dam/oecd/en/topics/policy-issue-focus/aeoi/belize-tax-residency.pdf",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "bank_account": {
-     "value": "Strong",
-     "display": "Strong",
-     "normalised": 1.0,
-     "note": "The form includes a statement confirming non-resident status and requests each account holder’s nationality and a valid passport. It requires a notarized color copy of the passport’s picture and signature pages, a utility bill, and a financial or professional reference letter.",
-     "source": "https://www.cayebank.bz/wp-content/uploads/2023/05/Personal-Account-Application-Form-.pdf",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "business_registration": {
-     "value": "Partial",
-     "display": "Partial",
-     "normalised": 0.5,
-     "note": "Business registration is digital via OBRS, which offers registration services for companies. The page says business entities with a foreign participant must use a Licensed Registered Agent.",
-     "source": "https://bccar.bz/services/obrs/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "internet": {
-     "value": 85.21,
-     "display": "85.21 Mbps",
-     "normalised": 0.096,
-     "note": "Median fixed broadband download 85.21 Mbps, world rank 111 (Speedtest Global Index, Oct 2026).",
-     "source": "https://www.speedtest.net/global-index",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "cost": {
-     "value": 49.9,
-     "display": "Index 49.9",
-     "normalised": 0.73,
-     "note": "Cost of Living Index 49.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
-     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "double_tax_treaties": {
-     "value": 5,
-     "display": "5 Treaties",
-     "normalised": 0.036,
-     "note": "5 double taxation agreements in force, per the Nomadino leaderboard.",
-     "source": "https://www.nomadino.com/en/countries/belize/number-of-tax-treaties/",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    },
-    "foreign_ownership": {
-     "value": "Open",
-     "display": "Open",
-     "normalised": 1.0,
-     "note": "Belize generally has no restrictions on foreign ownership and control of companies. There are no sector-specific restrictions, limitations, or requirements for foreign-owned entities for most industries, though some incentives are tailored for Belizean-owned companies.",
-     "source": "https://www.state.gov/reports/2025-investment-climate-statements/belize",
-     "verified": false,
-     "lastChecked": "2026-12-12"
-    }
-   }
-  },
-  {
    "code": "IQ",
    "name": "Iraq",
    "region": "Middle East and North Africa",
    "url": "/index/iraq/",
-   "rank": 155,
+   "rank": 154,
    "score": 43,
    "policyScore": 11,
    "coverage": 70,
@@ -10446,7 +10452,7 @@
    "name": "Papua New Guinea",
    "region": "Oceania",
    "url": "/index/papua-new-guinea/",
-   "rank": 156,
+   "rank": 155,
    "score": 43,
    "policyScore": 6,
    "coverage": 70,
@@ -10484,6 +10490,81 @@
      "normalised": 0.058,
      "note": "8 double taxation agreements in force, per the Nomadino leaderboard.",
      "source": "https://www.nomadino.com/en/countries/papua-new-guinea/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "BB",
+   "name": "Barbados",
+   "region": "Latin America and the Caribbean",
+   "url": "/index/barbados/",
+   "rank": 156,
+   "score": 42,
+   "policyScore": 65,
+   "coverage": 43,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Barbados Welcome Stamp. Initial stay: 12 months. Income threshold: 50,000 USD per year. Fees: USD 2,000 individual; USD 3,000 family bundle. Non-refundable; due within 28 days of approval.",
+     "source": "https://www.visitbarbados.org/barbados-welcome-stamp",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "long_stay": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Barbados Welcome Stamp. May reapply (the official page says the visa is valid for one year and you can easily reapply).",
+     "source": "https://www.visitbarbados.org/barbados-welcome-stamp",
+     "verified": false,
+     "lastChecked": "2026-12-03"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Individuals who spend in the aggregate more than 182 days in Barbados in an income year and persons with ordinarily resident status are deemed resident for tax purposes. Individuals resident but not domiciled are taxed on income derived in Barbados and on income from foreign sources where a benefit is received in Barbados.",
+     "source": "https://bra.gov.bb/Individuals/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "For non-residents, the page lists two valid forms of identification, including a passport, proof of address, a banker's reference letter or bank statement, and proof of source of income. It also lists separate requirements for expats, including evidence of eligibility to work and/or reside in Barbados.",
+     "source": "https://support.sagicor.bank/hc/en-us/articles/9525170971917-Account-Opening-Requirements",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 200.93,
+     "display": "200.93 Mbps",
+     "normalised": 0.267,
+     "note": "Median fixed broadband download 200.93 Mbps, world rank 70 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 22,
+     "display": "22 Treaties",
+     "normalised": 0.159,
+     "note": "22 double taxation agreements in force, per the Nomadino leaderboard.",
+     "source": "https://www.nomadino.com/en/countries/barbados/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Local laws do not place any limits on foreign control, and nationals and non-nationals may establish and own private enterprises. There are no quotas or other restrictions on foreign ownership of local enterprises or participation in joint ventures, although some activities require a government license.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/barbados",
      "verified": false,
      "lastChecked": "2026-12-12"
     }
@@ -11067,10 +11148,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The page announces the BEATS programme for people who want to work remotely and says it offers a chance to call the islands home for up to a year.",
+     "note": "Bahamas BEATS. Initial stay: Up to 1 year (as stated on the official BEATS site).",
      "source": "https://www.bahamasbeats.com/",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "bank_account": {
      "value": "Partial",
@@ -11220,10 +11301,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "Antigua and Barbuda's Nomad Digital Residency programme offers a Nomad Digital Residence Visa to live and work in the country for two years. Applicants must be employed outside Antigua and Barbuda and able to work remotely.",
+     "note": "Antigua and Barbuda Nomad Digital Residence.",
      "source": "https://nomad.gov.ag/ui/",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "tax_clarity": {
      "value": "Partial",
@@ -11355,10 +11436,10 @@
      "value": "Strong",
      "display": "Strong",
      "normalised": 1.0,
-     "note": "The One Year Residential Certificate entitles eligible persons to reside in Bermuda and work remotely, while prohibiting gainful employment in Bermuda. It was made effective on 1st August 2020, and the page describes the application process and fee.",
-     "source": "https://gov.bm/online-services/one-year-residential-certificate",
+     "note": "Work from Bermuda Certificate.",
+     "source": "https://forms.gov.bm/work-from-bermuda/faq",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-03"
     },
     "long_stay": {
      "value": "Strong",
@@ -11806,9 +11887,9 @@
    "region": "Latin America and the Caribbean",
    "url": "/index/cayman-islands/",
    "rank": 189,
-   "score": 14,
-   "policyScore": 17,
-   "coverage": 31,
+   "score": 12,
+   "policyScore": 8,
+   "coverage": 35,
    "values": {
     "bank_account": {
      "value": "Partial",
@@ -11818,6 +11899,15 @@
      "source": "https://www.rbcroyalbank.com/caribbean/personal/banking-accounts.html?country=cayman",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nomad_visa": {
+     "value": "Absent",
+     "display": "Absent",
+     "normalised": 0.0,
+     "note": "Global Citizen Concierge Programme: closed.",
+     "source": "https://www.visitcaymanislands.com/en-us/global-citizen-concierge",
+     "verified": false,
+     "lastChecked": "2026-12-03"
     },
     "cost": {
      "value": 119.9,
