@@ -13,7 +13,8 @@ This preview is marked noindex, nofollow, and robots.txt disallows crawling. The
 - /editorials/ — Editorials
 - /editorials/why-remote-commons/ — Why Remote Commons
 - /contribute/ — Ways to contribute (data, research, hosting a paper, the expert directory, sponsorship, consulting or speaking) and a contact form
-- /index/ — Nomad Countries Index (in development; hackathon project)
+- /index/ — Nomad Countries Index: country ranking with adjustable weights (first version, 12 countries)
+- /index/{country}/ — One page per country: at a glance, what makes it attractive to nomads, top policy changes, every figure with its source
 - /nomad-visas/ — Nomad Visa Directory (coming soon)
 - /relocation-programs/ — Relocation Programs (coming soon)
 - /experts/ — Expert directory (listed under Resources)
@@ -23,6 +24,7 @@ This preview is marked noindex, nofollow, and robots.txt disallows crawling. The
 
 - /library.json — The library catalogue (id, title, authors, organization, year, pub_date, official_url, free_url, access, topics, type, places, last_checked)
 - /library.csv — The same catalogue as CSV
+- /index/data.json — Nomad Countries Index data: every value with its source, verification and last-checked date, plus weights and method
 - /sitemap.xml — Page list
 - /llms.txt — This file
 

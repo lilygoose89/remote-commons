@@ -1,0 +1,1565 @@
+{
+ "name": "Nomad Countries Index",
+ "publisher": "Remote Commons",
+ "lastChecked": "2026-12-12",
+ "disclaimer": "Research, not legal, tax or immigration advice. Check official sources before acting.",
+ "weights": {
+  "method": "Survey-based defaults: Global Digital Nomad Study (Carlos Grider, ABrotherAbroad.com, 4,000+ responses, January 2021 to January 2022), share of nomads naming each factor their #1. Cost of living and internet were reported together (56%) and are split evenly. Tax and Business and Banking were not asked in the survey and are set at 6 each.",
+  "source": "https://abrotherabroad.com/digital-nomad-statistics/",
+  "groups": [
+   {
+    "key": "cost",
+    "name": "Resident Cost of Living",
+    "weight": 28,
+    "tag": "Mixed",
+    "factors": [
+     "cost"
+    ]
+   },
+   {
+    "key": "internet",
+    "name": "Internet",
+    "weight": 28,
+    "tag": "Infrastructure",
+    "factors": [
+     "internet"
+    ]
+   },
+   {
+    "key": "safety",
+    "name": "Safety",
+    "weight": 15,
+    "tag": "Infrastructure",
+    "factors": [
+     "safety"
+    ]
+   },
+   {
+    "key": "nature",
+    "name": "Nature, Outdoors and Climate",
+    "weight": 11,
+    "tag": "Given",
+    "factors": []
+   },
+   {
+    "key": "visa",
+    "name": "Nomad-Friendly Visa",
+    "weight": 9,
+    "tag": "Policy Lever",
+    "factors": [
+     "nomad_visa",
+     "long_stay"
+    ]
+   },
+   {
+    "key": "cowork",
+    "name": "Café and Coworking Culture",
+    "weight": 3,
+    "tag": "Infrastructure",
+    "factors": []
+   },
+   {
+    "key": "tax",
+    "name": "Tax",
+    "weight": 6,
+    "tag": "Policy Lever",
+    "factors": [
+     "tax_clarity",
+     "double_tax_treaties"
+    ]
+   },
+   {
+    "key": "biz",
+    "name": "Business and Banking",
+    "weight": 6,
+    "tag": "Policy Lever",
+    "factors": [
+     "startup_visa",
+     "bank_account",
+     "business_registration",
+     "foreign_ownership"
+    ]
+   }
+  ]
+ },
+ "scoring": "score = sum(weight x normalised value) / sum(weight of factors with data) x 100. Missing data is missing, not zero. Numeric factors are min-max normalised across the countries and flipped where lower is better. Levers: Strong 1, Partial 0.5, Absent 0. A country is Provisional when less than 80% of the weight has data, and is listed after the others.",
+ "topChanges": "priority = (best peer normalised value - country normalised value) x factor weight x number of peers ahead, for policy levers only",
+ "countries": [
+  {
+   "code": "PT",
+   "name": "Portugal",
+   "region": "Europe",
+   "url": "/index/portugal/",
+   "rank": 1,
+   "score": 76,
+   "policyScore": 87,
+   "coverage": 87,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Residence permit for remote professional activity, with a matching residence visa (AIMA).",
+     "source": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "long_stay": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The remote work route leads to a residence permit, not only a visa.",
+     "source": "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "StartUP Visa residence permit for immigrant entrepreneurs (Art. 89, no. 4).",
+     "source": "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-imigrantes-empreendedores-startup-visa-art-89-o-n-o-4",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Bank guide to opening an account as a foreigner.",
+     "source": "https://www.santander.pt/salto/como-abrir-conta-bancaria-em-portugal-sendo-estrangeiro",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Empresa 2.0: create a company online in a few steps.",
+     "source": "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Tax Authority guide to tax residency rules.",
+     "source": "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/irs/Pages/irs16.aspx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 372.18,
+     "display": "372.18 Mbps",
+     "normalised": 0.996,
+     "note": "Median fixed broadband download 372.18 Mbps, world rank 16 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/portugal",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 48.7,
+     "display": "Index 48.7",
+     "normalised": 0.308,
+     "note": "Cost of Living Index 48.7 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.427,
+     "display": "GPI 1.427",
+     "normalised": 1.0,
+     "note": "Global Peace Index 2026: rank 7, score 1.427 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 72,
+     "display": "Index 72",
+     "normalised": 0.735,
+     "note": "Health Care Index 72 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 31,
+     "display": "#31 Worldwide",
+     "normalised": 0.703,
+     "note": "Ranked #31 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/portugal",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 79,
+     "display": "79 Treaties",
+     "normalised": 0.835,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 177,
+     "display": "177 Destinations",
+     "normalised": 0.596,
+     "note": "LIS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Wikipedia marks the Lisbon destinations list as incomplete (May 2026). Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Lisbon_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Yes. Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "MY",
+   "name": "Malaysia",
+   "region": "Southeast Asia",
+   "url": "/index/malaysia/",
+   "rank": 2,
+   "score": 75,
+   "policyScore": 81,
+   "coverage": 85,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "DE Rantau Nomad Pass. Minimum annual income USD 36,000 for tech talent and USD 60,000 for non-tech.",
+     "source": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "long_stay": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Initial stay of 3 to 12 months, with up to three 12-month renewals, for a maximum of 48 months.",
+     "source": "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Malaysia Tech Entrepreneur Programme, run by MDEC.",
+     "source": "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Company and business registration (SSM) through the government portal.",
+     "source": "https://www.malaysia.gov.my/en/digital-services/ssm-company-and-business-registration",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Inland Revenue Board rules on residence status.",
+     "source": "https://www.hasil.gov.my/en/individu/taraf-mastautin/",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 253.6,
+     "display": "253.6 Mbps",
+     "normalised": 0.623,
+     "note": "Median fixed broadband download 253.6 Mbps, world rank 48 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/malaysia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 34,
+     "display": "Index 34",
+     "normalised": 0.732,
+     "note": "Cost of Living Index 34 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.513,
+     "display": "GPI 1.513",
+     "normalised": 0.934,
+     "note": "Global Peace Index 2026: rank 12, score 1.513 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 70.7,
+     "display": "Index 70.7",
+     "normalised": 0.673,
+     "note": "Health Care Index 70.7 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 41,
+     "display": "#41 Worldwide",
+     "normalised": 0.547,
+     "note": "Ranked #41 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/malaysia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 74,
+     "display": "74 Treaties",
+     "normalised": 0.776,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 152,
+     "display": "152 Destinations",
+     "normalised": 0.473,
+     "note": "KUL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Partial. Coded from source text: there continue to exist requirements for local equity participation within specific sectors... this limitation most commonly manifests as a 70-30 equity split between foreign investors (maximum 70 percent) and bumiputera entities (minimum 30 percent).",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/malaysia",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "TH",
+   "name": "Thailand",
+   "region": "Southeast Asia",
+   "url": "/index/thailand/",
+   "rank": 3,
+   "score": 73,
+   "policyScore": 66,
+   "coverage": 87,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Destination Thailand Visa (DTV) for digital nomads, remote workers and freelancers working for entities outside Thailand. Multiple entry for 5 years, up to 180 days per entry.",
+     "source": "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "long_stay": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "One 180-day extension per stay without leaving Thailand. Classed as a long-term tourist visa, not residence.",
+     "source": "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "SMART S visa for technology-based startup entrepreneurs, run by the Board of Investment.",
+     "source": "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Government guide to the documents foreigners need to open a bank account.",
+     "source": "https://thailand.go.th/issue-focus-detail/006_049",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Board of Investment One Start One Stop guide to registering a business.",
+     "source": "https://osos.boi.go.th/EN/how-to/135/Registering-a-Business/",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Revenue Department guidance on how foreigners pay tax.",
+     "source": "https://rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 373.3,
+     "display": "373.3 Mbps",
+     "normalised": 1.0,
+     "note": "Median fixed broadband download 373.3 Mbps, world rank 15 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/thailand",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 36.8,
+     "display": "Index 36.8",
+     "normalised": 0.651,
+     "note": "Cost of Living Index 36.8 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 2.089,
+     "display": "GPI 2.089",
+     "normalised": 0.494,
+     "note": "Global Peace Index 2026: rank 101, score 2.089 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 77.6,
+     "display": "Index 77.6",
+     "normalised": 1.0,
+     "note": "Health Care Index 77.6 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 49,
+     "display": "#49 Worldwide",
+     "normalised": 0.422,
+     "note": "Ranked #49 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/thailand",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 61,
+     "display": "61 Treaties",
+     "normalised": 0.624,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 158,
+     "display": "158 Destinations",
+     "normalised": 0.502,
+     "note": "BKK: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Partial. Thai laws restrict foreign ownership in certain sectors (banking, insurance, telecommunications), and the Foreign Business Act reserves three lists of activities, including accounting, legal, architectural and engineering services, advertising, hotels and guided tours. Restricted businesses must have under 50 percent foreign share capital unless exempt.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/thailand",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "ES",
+   "name": "Spain",
+   "region": "Europe",
+   "url": "/index/spain/",
+   "rank": 4,
+   "score": 70,
+   "policyScore": 86,
+   "coverage": 87,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Law 28/2022 (Startups Law) creates a visa and residence permit for international teleworkers.",
+     "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "long_stay": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "The teleworker route is a residence permit, not only a visa.",
+     "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Law 28/2022 extends entrepreneur residence permits from two to three years.",
+     "source": "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Bank offers a non-resident online account opened with a passport.",
+     "source": "https://www.bancosantander.es/en/particulares/cuentas-bancarias/cuenta-online-con-pasaporte/",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Government guide to creating a company and starting activity.",
+     "source": "https://sedepyme.serviciosmin.gob.es/en-us/ComienzoActividadEmpresa/Pages/Home.aspx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Tax Agency rules for when an individual is resident in Spain.",
+     "source": "https://sede.agenciatributaria.gob.es/Sede/en_gb/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 371.18,
+     "display": "371.18 Mbps",
+     "normalised": 0.993,
+     "note": "Median fixed broadband download 371.18 Mbps, world rank 17 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/spain",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 51.4,
+     "display": "Index 51.4",
+     "normalised": 0.231,
+     "note": "Cost of Living Index 51.4 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.654,
+     "display": "GPI 1.654",
+     "normalised": 0.826,
+     "note": "Global Peace Index 2026: rank 27, score 1.654 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 76.7,
+     "display": "Index 76.7",
+     "normalised": 0.957,
+     "note": "Health Care Index 76.7 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 13,
+     "display": "#13 Worldwide",
+     "normalised": 0.984,
+     "note": "Ranked #13 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/spain",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 93,
+     "display": "93 Treaties",
+     "normalised": 1.0,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 259,
+     "display": "259 Destinations",
+     "normalised": 1.0,
+     "note": "MAD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Adolfo_Su%C3%A1rez_Madrid%E2%80%93Barajas_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Yes. Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting national security.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/spain",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "ID",
+   "name": "Indonesia",
+   "region": "Southeast Asia",
+   "url": "/index/indonesia/",
+   "rank": 5,
+   "score": 60,
+   "policyScore": 74,
+   "coverage": 81,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "E33G remote worker visa: 1 year, multiple re-entry, no local sponsor. Requires USD 60,000 a year in income and a USD 2,000 balance. Estimated cost IDR 7,000,000.",
+     "source": "https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/e33g-visa-guide-en.pdf",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Law-firm guide to opening an account without a KITAS (third-party source).",
+     "source": "https://thebalilawyer.com/opening-bank-account-in-indonesia-without-kitas/",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Ministry of Investment (BKPM) licensing process for foreign-owned companies (PT PMA).",
+     "source": "https://newyork.bkpm.go.id/online-single-submission",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Directorate General of Taxes guidance on tax returns for foreign citizens.",
+     "source": "https://www.pajak.go.id/index.php/en/artikel/tax-return-reporting-foreign-citizens-indonesia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 89.46,
+     "display": "89.46 Mbps",
+     "normalised": 0.106,
+     "note": "Median fixed broadband download 89.46 Mbps, world rank 108 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/indonesia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 24.7,
+     "display": "Index 24.7",
+     "normalised": 1.0,
+     "note": "Cost of Living Index 24.7 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.918,
+     "display": "GPI 1.918",
+     "normalised": 0.625,
+     "note": "Global Peace Index 2026: rank 69, score 1.918 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 61.8,
+     "display": "Index 61.8",
+     "normalised": 0.251,
+     "note": "Health Care Index 61.8 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 45,
+     "display": "#45 Worldwide",
+     "normalised": 0.484,
+     "note": "Ranked #45 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/indonesia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 69,
+     "display": "69 Treaties",
+     "normalised": 0.718,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 106,
+     "display": "106 Destinations",
+     "normalised": 0.246,
+     "note": "CGK: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Soekarno%E2%80%93Hatta_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now, in theory, 100 percent open to foreign investment, in practice, technical and sectoral regulations may stipulate different or conflicting requirements",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "CO",
+   "name": "Colombia",
+   "region": "Latin America",
+   "url": "/index/colombia/",
+   "rank": 6,
+   "score": 60,
+   "policyScore": 61,
+   "coverage": 83,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Visa V for digital nomads: remote work for foreign companies, or starting a digital content or IT venture. Income of at least three monthly minimum wages over the last 3 months.",
+     "source": "https://cancilleria.gov.co/node/26950",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_visa": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Visa M for foreigners who have set up or bought into a company (Partner or Owner).",
+     "source": "https://www.cancilleria.gov.co/node/26972",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Bank guide to opening an account as a foreigner.",
+     "source": "https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/requisitos-abir-cuenta-bancolombia-extranjeros",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Single business window (VUI) steps to incorporate a company.",
+     "source": "https://vui.gov.co/en/portfolio-proceedings/incorporation-company",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Tax authority (DIAN) Concept 9079 of 2023.",
+     "source": "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_9079_2023.htm",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 315.35,
+     "display": "315.35 Mbps",
+     "normalised": 0.818,
+     "note": "Median fixed broadband download 315.35 Mbps, world rank 28 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/colombia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 35.6,
+     "display": "Index 35.6",
+     "normalised": 0.686,
+     "note": "Cost of Living Index 35.6 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 2.735,
+     "display": "GPI 2.735",
+     "normalised": 0.0,
+     "note": "Global Peace Index 2026: rank 141, score 2.735 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 68.9,
+     "display": "Index 68.9",
+     "normalised": 0.588,
+     "note": "Health Care Index 68.9 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 35,
+     "display": "#35 Worldwide",
+     "normalised": 0.641,
+     "note": "Ranked #35 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/colombia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 15,
+     "display": "15 Treaties",
+     "normalised": 0.082,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 116,
+     "display": "116 Destinations",
+     "normalised": 0.296,
+     "note": "BOG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/El_Dorado_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Yes. Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restricted in the amount of foreign capital').",
+     "source": "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "CR",
+   "name": "Costa Rica",
+   "region": "Latin America",
+   "url": "/index/costa-rica/",
+   "rank": 7,
+   "score": 41,
+   "policyScore": 55,
+   "coverage": 81,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Digital Nomads immigration category (Law 10008).",
+     "source": "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Digital-Nomads.aspx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "State bank compliance note on non-resident customers.",
+     "source": "https://somos.bancobcr.com/blogs/40fa6324-2c41-461d-9807-50ec8bc9998f/entry/Personas_con_categor%C3%ADa_No_residentes?lang=en_us",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "CrearEmpresa, the government business creation system.",
+     "source": "https://crearempresa.go.cr/cfmx/plantillas/gobDigital/bienvenidos.cfm",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Regulations implementing the Digital Nomads Law, published July 2022 (EY summary).",
+     "source": "https://taxnews.ey.com/news/2022-1063-costa-ricas-government-publishes-regulations-to-implement-the-digital-nomads-law",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 225.84,
+     "display": "225.84 Mbps",
+     "normalised": 0.536,
+     "note": "Median fixed broadband download 225.84 Mbps, world rank 54 (Speedtest Global Index, Sep 2026).",
+     "source": "https://www.speedtest.net/global-index/costa-rica",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 56.8,
+     "display": "Index 56.8",
+     "normalised": 0.075,
+     "note": "Cost of Living Index 56.8 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.86,
+     "display": "GPI 1.86",
+     "normalised": 0.669,
+     "note": "Global Peace Index 2026: rank 62, score 1.86 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 64.8,
+     "display": "Index 64.8",
+     "normalised": 0.393,
+     "note": "Health Care Index 64.8 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 76,
+     "display": "#76 Worldwide",
+     "normalised": 0.0,
+     "note": "Ranked #76 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/costa-rica",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 8,
+     "display": "8 Treaties",
+     "normalised": 0.0,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 56,
+     "display": "56 Destinations",
+     "normalised": 0.0,
+     "note": "SJO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Juan_Santamar%C3%ADa_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Partial. Most activities are open, but some sectors are reserved for the state or require a share held by Costa Rican citizens or residents.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/costa-rica",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "EE",
+   "name": "Estonia",
+   "region": "Europe",
+   "url": "/index/estonia/",
+   "rank": 8,
+   "score": 40,
+   "policyScore": 75,
+   "coverage": 83,
+   "values": {
+    "nomad_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Digital Nomad Visa: up to 1 year. Income of at least €4,500 a month (gross) over the previous six months. State fee €120.",
+     "source": "https://washington.mfa.ee/digital-nomad-visa/",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_visa": {
+     "value": "Strong",
+     "display": "Strong",
+     "normalised": 1.0,
+     "note": "Residence permit for start-up entrepreneurs (Police and Border Guard Board).",
+     "source": "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Bank page on opening an account as a non-resident.",
+     "source": "https://www.lhv.ee/en/non-residents",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Official e-Business Register: a private limited company can be started online with minimum capital of 1 euro cent. Founders may be natural or legal persons.",
+     "source": "https://ariregister.rik.ee/eng/application/start",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Tax and Customs Board instructions for determining residency.",
+     "source": "https://emta.ee/en/private-client/foreigner-non-resident/tax-residency/determining-residency",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 170.8,
+     "display": "170.8 Mbps",
+     "normalised": 0.363,
+     "note": "Median fixed broadband download 170.8 Mbps, world rank 79 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/estonia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 59.4,
+     "display": "Index 59.4",
+     "normalised": 0.0,
+     "note": "Cost of Living Index 59.4 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.623,
+     "display": "GPI 1.623",
+     "normalised": 0.85,
+     "note": "Global Peace Index 2026: rank 25, score 1.623 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 75.4,
+     "display": "Index 75.4",
+     "normalised": 0.896,
+     "note": "Health Care Index 75.4 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 12,
+     "display": "#12 Worldwide",
+     "normalised": 1.0,
+     "note": "Ranked #12 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/estonia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 60,
+     "display": "60 Treaties",
+     "normalised": 0.612,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 58,
+     "display": "58 Destinations",
+     "normalised": 0.01,
+     "note": "TLL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Tallinn_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Yes. Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "VN",
+   "name": "Vietnam",
+   "region": "Southeast Asia",
+   "url": "/index/vietnam/",
+   "rank": 9,
+   "score": 87,
+   "policyScore": 62,
+   "coverage": 75,
+   "values": {
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "National Business Registration Portal.",
+     "source": "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "tax_clarity": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Law on Personal Income Tax No. 109/2025/QH15, in force from 1 July 2026 (official Government gazette).",
+     "source": "https://congbao.chinhphu.vn/van-ban/luat-so-109-2025-qh15-468671.htm",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 353.05,
+     "display": "353.05 Mbps",
+     "normalised": 0.936,
+     "note": "Median fixed broadband download 353.05 Mbps, world rank 20 (Speedtest Global Index, Sep 2026).",
+     "source": "https://www.speedtest.net/global-index/vietnam",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 26.9,
+     "display": "Index 26.9",
+     "normalised": 0.937,
+     "note": "Cost of Living Index 26.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 1.738,
+     "display": "GPI 1.738",
+     "normalised": 0.762,
+     "note": "Global Peace Index 2026: rank 41, score 1.738 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 62.8,
+     "display": "Index 62.8",
+     "normalised": 0.299,
+     "note": "Health Care Index 62.8 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 50,
+     "display": "#50 Worldwide",
+     "normalised": 0.406,
+     "note": "Ranked #50 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/vietnam",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 80,
+     "display": "80 Treaties",
+     "normalised": 0.847,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 103,
+     "display": "103 Destinations",
+     "normalised": 0.232,
+     "note": "HAN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Noi_Bai_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Partial. Coded from source text: Vietnam has some statutory restrictions on foreign investment, including FOLs or requirements for joint partnerships... Regulations introduced in March 2021 identified 25 business lines in which foreigners are prohibited to invest and 59 other business lines with restrictions in place.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/vietnam",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "PH",
+   "name": "Philippines",
+   "region": "Southeast Asia",
+   "url": "/index/philippines/",
+   "rank": 10,
+   "score": 60,
+   "policyScore": 47,
+   "coverage": 78,
+   "values": {
+    "nomad_visa": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Executive Order No. 86 (April 2025) authorizes the Department of Foreign Affairs to issue Digital Nomad Visas.",
+     "source": "https://www.lawphil.net/executive/execord/eo2025/eo_86_2025.html",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_visa": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Republic Act No. 11337, the Innovative Startup Act.",
+     "source": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/88693",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "OneSEC one-day e-registration of companies.",
+     "source": "https://esparc.sec.gov.ph/application/select-one-sec",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 193.47,
+     "display": "193.47 Mbps",
+     "normalised": 0.434,
+     "note": "Median fixed broadband download 193.47 Mbps, world rank 72 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/philippines",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 29.1,
+     "display": "Index 29.1",
+     "normalised": 0.873,
+     "note": "Cost of Living Index 29.1 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 2.092,
+     "display": "GPI 2.092",
+     "normalised": 0.492,
+     "note": "Global Peace Index 2026: rank 102, score 2.092 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 67,
+     "display": "Index 67",
+     "normalised": 0.498,
+     "note": "Health Care Index 67 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 63,
+     "display": "#63 Worldwide",
+     "normalised": 0.203,
+     "note": "Ranked #63 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/philippines",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 41,
+     "display": "41 Treaties",
+     "normalised": 0.388,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 97,
+     "display": "97 Destinations",
+     "normalised": 0.202,
+     "note": "MNL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Ninoy_Aquino_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Partial. Coded from source text: The Philippines' Foreign Investment Negative List (FINL) outlines sectors in which foreign investment is restricted.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/philippines",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "GE",
+   "name": "Georgia",
+   "region": "Caucasus",
+   "url": "/index/georgia/",
+   "rank": 11,
+   "score": 41,
+   "policyScore": 61,
+   "coverage": 75,
+   "values": {
+    "startup_visa": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Government residency guide describes innovative startup status (employee salaries exempt from income tax for 3 years) and small business status.",
+     "source": "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Bank page for non-resident customers.",
+     "source": "https://bankofgeorgia.ge/en/retail/non-resident",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Public Registry fees and terms for business registration.",
+     "source": "https://napr.gov.ge/EN/page/fees-and-terms",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 55.65,
+     "display": "55.65 Mbps",
+     "normalised": 0.0,
+     "note": "Median fixed broadband download 55.65 Mbps, world rank 132 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/georgia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 34.9,
+     "display": "Index 34.9",
+     "normalised": 0.706,
+     "note": "Cost of Living Index 34.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 2.066,
+     "display": "GPI 2.066",
+     "normalised": 0.511,
+     "note": "Global Peace Index 2026: rank 94, score 2.066 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 56.5,
+     "display": "Index 56.5",
+     "normalised": 0.0,
+     "note": "Health Care Index 56.5 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 66,
+     "display": "#66 Worldwide",
+     "normalised": 0.156,
+     "note": "Ranked #66 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/georgia",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 57,
+     "display": "57 Treaties",
+     "normalised": 0.576,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 63,
+     "display": "63 Destinations",
+     "normalised": 0.034,
+     "note": "TBS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Tbilisi_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Open",
+     "display": "Open",
+     "normalised": 1.0,
+     "note": "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  },
+  {
+   "code": "MX",
+   "name": "Mexico",
+   "region": "Latin America",
+   "url": "/index/mexico/",
+   "rank": 12,
+   "score": 38,
+   "policyScore": 55,
+   "coverage": 78,
+   "values": {
+    "long_stay": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Temporary residence visa, issued by Mexican consulates.",
+     "source": "https://consulmex.sre.gob.mx/orlando/images/pdfs/2026/TEMPORARY_RESIDENCE_english.pdf",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "bank_account": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Bank offers accounts for non-resident foreigners.",
+     "source": "https://www.scotiabank.com.mx/servicios-bancarios/bank-account-non-resident-foreigners.aspx",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "business_registration": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Government single window for creating a new business (VUMIPYMES).",
+     "source": "https://ventanillamipymes.economia.gob.mx/nueva-empresa/",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "internet": {
+     "value": 192.53,
+     "display": "192.53 Mbps",
+     "normalised": 0.431,
+     "note": "Median fixed broadband download 192.53 Mbps, world rank 73 (Speedtest Global Index, Oct 2026).",
+     "source": "https://www.speedtest.net/global-index/mexico",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "cost": {
+     "value": 44.4,
+     "display": "Index 44.4",
+     "normalised": 0.432,
+     "note": "Cost of Living Index 44.4 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "source": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "safety": {
+     "value": 2.65,
+     "display": "GPI 2.65",
+     "normalised": 0.065,
+     "note": "Global Peace Index 2026: rank 139, score 2.65 (lower is more peaceful).",
+     "source": "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "healthcare": {
+     "value": 72.3,
+     "display": "Index 72.3",
+     "normalised": 0.749,
+     "note": "Health Care Index 72.3 (Numbeo).",
+     "source": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "startup_eco": {
+     "value": 47,
+     "display": "#47 Worldwide",
+     "normalised": 0.453,
+     "note": "Ranked #47 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "source": "https://www.startupblink.com/startup-ecosystem/mexico",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "double_tax_treaties": {
+     "value": 68,
+     "display": "68 Treaties",
+     "normalised": 0.706,
+     "note": "Effective comprehensive DTAs for income and/or capital. Secondary aggregator, not an official government list; not cross-checked against official lists.",
+     "source": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+     "verified": false,
+     "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 120,
+     "display": "120 Destinations",
+     "normalised": 0.315,
+     "note": "MEX: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Mexico_City_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    },
+    "foreign_ownership": {
+     "value": "Partial",
+     "display": "Partial",
+     "normalised": 0.5,
+     "note": "Partial. Certain professional and technical services, development banks and land transportation of passengers and cargo are reserved entirely for Mexican nationals.",
+     "source": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
+     "verified": true,
+     "lastChecked": "2026-12-12"
+    }
+   }
+  }
+ ]
+}
