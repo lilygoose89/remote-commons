@@ -788,3 +788,12 @@ dialog.expert-dialog .person .details-wrap{display:none}
   .home-library .shelf{grid-column:2;grid-row:1 / span 3;margin:0}
 }
 @media(min-width:1024px){.home-library .lib-cta{margin-top:calc(1.75rem - var(--space-3))}}
+
+/* rev66: Index hero QR code */
+.hero .hero-qr{display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-6)}
+.hero .hero-qr-img{display:block;width:220px;height:220px;max-width:100%}
+@media(min-width:768px){
+  .hero .hero-qr{flex-direction:row;align-items:center;justify-content:space-between;gap:var(--space-8)}
+  .hero .hero-qr-text{flex:1 1 auto;min-width:0}
+  .hero .hero-qr-img{flex:none;width:180px;height:180px}
+}
