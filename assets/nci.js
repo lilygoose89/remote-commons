@@ -14,7 +14,7 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
   li.querySelector('.nci-cn small').textContent=r.c.r+(r.cov<TH?' · Provisional':'');
   list.appendChild(li)});
  view();
- G.forEach(function(g){var box=document.querySelector('.nci-sl[data-g="'+g.k+'"]');box.querySelector('input').value=W[g.k];box.querySelector('output').textContent=W[g.k]});
+ G.forEach(function(g){var box=document.querySelector('.nci-sl[data-g="'+g.k+'"]');box.querySelector('input').value=W[g.k];box.querySelector('output').textContent=(Math.round(W[g.k]*10)/10).toFixed(1)});
  var pol=POL.every(function(k){return W[k]===G.filter(function(g){return g.k===k})[0].w})&&G.every(function(g){return POL.indexOf(g.k)>=0||W[g.k]===0});
  Array.prototype.forEach.call(document.querySelectorAll('.nci-modes .nci-pre'),function(b){var p=b.getAttribute('data-p');
   if(p==='policy'){b.classList.toggle('is-on',pol);b.setAttribute('aria-pressed',pol?'true':'false')}
@@ -30,7 +30,7 @@ function view(){var t=fold(q&&q.value.trim()),rg=reg?reg.value:'',f=!!(t||rg),n=
  if(allb){allb.hidden=f;allb.textContent=ALL?'Show Top '+TOP:'Show All '+C.length}}
 if(q)q.addEventListener('input',view);if(reg)reg.addEventListener('change',view);
 if(allb)allb.addEventListener('click',function(){ALL=!ALL;view();if(!ALL)list.scrollIntoView({block:'start'})});
-function hash(){history.replaceState(null,'','#w='+G.map(function(g){return g.k+':'+W[g.k]}).join(','))}
+function hash(){history.replaceState(null,'','#w='+G.map(function(g){return g.k+':'+(Math.round(W[g.k]*100)/100)}).join(','))}
 function preset(p){G.forEach(function(g){W[g.k]=(p==='policy'&&POL.indexOf(g.k)<0)?0:g.w});
  Array.prototype.forEach.call(document.querySelectorAll('.nci-pre'),function(b){b.classList.toggle('is-on',b.getAttribute('data-p')===p)})}
 Array.prototype.forEach.call(document.querySelectorAll('.nci-sl input'),function(inp){inp.addEventListener('input',function(){W[inp.closest('.nci-sl').getAttribute('data-g')]=+inp.value;
@@ -51,7 +51,7 @@ var BD=null;try{BD=JSON.parse(document.getElementById('nci-bd').textContent)}cat
 var GK={};G.forEach(function(g){g.f.forEach(function(k){GK[k]=g.k})});
 var TAGOF={};G.forEach(function(g){TAGOF[g.k]=g.t});
 var TAGS=D.tg||[['Policy Lever','p'],['Infrastructure','i'],['Given','g'],['Community','c']];
-var NODATA={'Infrastructure':['Café and Coworking Culture'],'Given':['Climate and Nature']};
+var NODATA={'Given':['Climate and Nature']};
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(ch){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]})}
 function f1(x){return (Math.round(x*100)/100).toFixed(2)}
 function fw(gk){var g=G.filter(function(x){return x.k===gk})[0];if(!g)return 0;return W[gk]/g.f.length}
@@ -68,7 +68,7 @@ function calc(code){var c=BD.c[code];if(!c)return null;var av=0,items=[];
  var SC=100;var target=Math.round(tot*SC),fl=parts.map(function(it){return Math.floor(it.pts*SC+1e-9)}),rem=target-fl.reduce(function(a,b){return a+b},0);
  var idx=parts.map(function(it,i){return i}).sort(function(a,b){return (parts[b].pts*SC-fl[b])-(parts[a].pts*SC-fl[a])});
  parts.forEach(function(it,i){it.d=fl[i]});for(var j=0;j<rem&&j<idx.length;j++)parts[idx[j]].d++;
- res.tags['Given'].w+=W.nature;res.tags['Infrastructure'].w+=W.cowork;
+ res.tags['Given'].w+=W.nature;
  TAGS.forEach(function(t){res.tags[t[0]].d=0});parts.forEach(function(it){res.tags[it.tag].d+=it.d});res.totd=parts.reduce(function(a,it){return a+it.d},0);
  return res}
 function srcHtml(r){return '<a href="'+esc(r.s)+'" rel="noopener">'+esc(r.sn)+'</a> · Checked '+esc(r.c)+(r.u?' · Unverified':'')}
@@ -80,7 +80,7 @@ function bdHtml(code,li){var c=BD.c[code],R=calc(code);if(!c||!R)return '';
   R.items.forEach(function(it){var r=it.r;var tag=r.tg||(r.g?tagOfFactor(r.g):'Infrastructure');
    if(tag!==tg)return;
    var scored=!!r.g;
-   h+='<div class="nci-btr'+(r.nd?' is-nd':'')+'" role="row"><span class="nci-bf" data-l="Factor">'+esc(r.n)+(scored?'':' <small>Not Scored</small>')+'</span>';
+   h+='<div class="nci-btr'+(r.nd?' is-nd':'')+'" role="row"><span class="nci-bf" data-l="Factor">'+esc(r.n)+(scored?'':(r.pt?' <small>Part of Community Score</small>':' <small>Not Scored</small>'))+'</span>';
    if(r.nd){h+='<span class="nci-bv" data-l="Figure">No Data Yet</span><span data-l="Score">–</span><span data-l="Weight">'+(scored?fmtw(it.w):'–')+'</span><span data-l="Points">–</span><span class="nci-bs" data-l="Source"></span></div>';return}
    h+='<span class="nci-bv" data-l="Figure">'+esc(r.d)+(r.t?'<small>'+esc(r.t)+'</small>':'')+'</span>';
    h+='<span data-l="Score">'+(scored?Math.round(r.v*100):'–')+'</span><span data-l="Weight">'+(scored?fmtw(it.w):'–')+'</span>';
