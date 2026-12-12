@@ -33,7 +33,7 @@
 .nci-row .nci-track{grid-area:tr}
 .nci-sc{grid-area:sc;font:var(--font-heading-weight) 1.6rem/1 var(--font-heading);color:var(--ink);text-align:right}
 .nci-meta{grid-area:me;display:flex;gap:var(--space-4)}
-.nci-row.is-prov .nci-fill{background:var(--rule-strong)}
+.nci-row.is-prov .nci-fill,.nci-row.is-gated .nci-fill{background:var(--rule-strong)}
 .nci-track{display:block;height:.9rem;background:var(--rule);border-radius:0;overflow:hidden}
 .nci-fill{display:block;height:100%;background:var(--ink);transition:width .2s ease}
 @media(prefers-reduced-motion:reduce){.nci-fill{transition:none}}
@@ -219,7 +219,10 @@ main>.nci-hero+*{margin-top:0}
 .nci-lg b{font-weight:600}
 .nci-stack{display:flex;height:.85rem;background:var(--rule);overflow:hidden;min-width:0}
 .nci-seg{display:block;height:100%;flex:none;transition:width .2s ease}
-.nci-row.is-prov .nci-seg{opacity:.5}
+.nci-row.is-prov .nci-seg,.nci-row.is-gated .nci-seg{opacity:.5}
+.nci-gate{margin:.75rem 0 0;display:flex;flex-wrap:wrap;gap:.25rem .75rem;align-items:center}
+.nci-gate label{display:inline-flex;gap:.5rem;align-items:center;cursor:pointer}
+.nci-floor{margin:.5rem 0 0}
 @media(prefers-reduced-motion:reduce){.nci-seg{transition:none}}
 .nci-lead .nci-sc{font:var(--font-heading-weight) 1.95rem/1 var(--font-heading);color:var(--ink);text-align:left;font-variant-numeric:tabular-nums}
 .nci-lead .nci-name{font-size:1.2rem}
