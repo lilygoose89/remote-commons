@@ -1,0 +1,35 @@
+{
+ "key": "sb_quantity",
+ "label": "Startups",
+ "full": "StartupBlink Startup Activity",
+ "tag": "Entrepreneurship",
+ "group": "entre",
+ "measures": "StartupBlink Quantity Score.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "log_vs_max"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "StartupBlink",
+  "url": "https://www.startupblink.com/"
+ },
+ "text": {
+  "header_hover": "StartupBlink Quantity Score.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

@@ -1,0 +1,96 @@
+{
+ "key": "short_tax",
+ "label": null,
+ "full": "Short-Stay Tax Clarity",
+ "tag": "Policy Lever",
+ "group": "clarity",
+ "measures": "",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Tax Resident After 183 Days": {
+   "show": "Tax Resident After 183 Days",
+   "meaning": "Tax Resident After 183 Days",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Tax Resident After 90 Days": {
+   "show": "Tax Resident After 90 Days",
+   "meaning": "Tax Resident After 90 Days",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Tax Resident After 365 Days": {
+   "show": "Tax Resident After 365 Days",
+   "meaning": "Tax Resident After 365 Days",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Tax Resident After 182 Days": {
+   "show": "Tax Resident After 182 Days",
+   "meaning": "Tax Resident After 182 Days",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Tax Resident After 184 Days": {
+   "show": "Tax Resident After 184 Days",
+   "meaning": "Tax Resident After 184 Days",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Tax Resident After 30 Days": {
+   "show": "Tax Resident After 30 Days",
+   "meaning": "Tax Resident After 30 Days",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Tax Resident After 91 Days": {
+   "show": "Tax Resident After 91 Days",
+   "meaning": "Tax Resident After 91 Days",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Tax Resident After 60 Days": {
+   "show": "Tax Resident After 60 Days",
+   "meaning": "Tax Resident After 60 Days",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Tax Resident After 120 Days": {
+   "show": "Tax Resident After 120 Days",
+   "meaning": "Tax Resident After 120 Days",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Tax Resident After 180 Days": {
+   "show": "Tax Resident After 180 Days",
+   "meaning": "Tax Resident After 180 Days",
+   "num": 1.0,
+   "points": 1.0
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "",
+  "url": ""
+ },
+ "text": {
+  "header_hover": "",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

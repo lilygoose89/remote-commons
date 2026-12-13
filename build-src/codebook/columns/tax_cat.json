@@ -1,0 +1,72 @@
+{
+ "key": "tax_cat",
+ "label": "Tax",
+ "full": "Tax on Foreign Income",
+ "tag": "Policy Lever",
+ "group": "tax",
+ "measures": "How the country taxes foreign income.",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Taxed on Worldwide Income If Resident": {
+   "show": "Taxed on Worldwide Income If Resident",
+   "meaning": "Taxed on Worldwide Income If Resident",
+   "num": 0.2,
+   "points": 0.2
+  },
+  "No Personal Income Tax": {
+   "show": "No Personal Income Tax",
+   "meaning": "No Personal Income Tax",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Exempt Under a Remote Work Visa": {
+   "show": "Exempt Under a Remote Work Visa",
+   "meaning": "Exempt Under a Remote Work Visa",
+   "num": 0.9,
+   "points": 0.9
+  },
+  "Territorial, Foreign Income Not Taxed": {
+   "show": "Territorial, Foreign Income Not Taxed",
+   "meaning": "Territorial, Foreign Income Not Taxed",
+   "num": 0.7,
+   "points": 0.7
+  },
+  "Special Regime for Newcomers": {
+   "show": "Special Regime for Newcomers",
+   "meaning": "Special Regime for Newcomers",
+   "num": 0.6,
+   "points": 0.6
+  },
+  "Remittance Basis": {
+   "show": "Remittance Basis",
+   "meaning": "Remittance Basis",
+   "num": 0.7,
+   "points": 0.7
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Official government and tax authority pages",
+  "url": "#sources"
+ },
+ "text": {
+  "header_hover": "How the country taxes foreign income.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

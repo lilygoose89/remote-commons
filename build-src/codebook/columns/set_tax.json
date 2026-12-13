@@ -1,0 +1,48 @@
+{
+ "key": "set_tax",
+ "label": null,
+ "full": "Tax Position Stated",
+ "tag": "Policy Lever",
+ "group": "settle",
+ "measures": "",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "No Programme": {
+   "show": "No Programme",
+   "meaning": "No Programme",
+   "num": 0.0,
+   "points": 0.0
+  },
+  "Yes": {
+   "show": "Yes",
+   "meaning": "Yes",
+   "num": 1.0,
+   "points": 1.0
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "",
+  "url": ""
+ },
+ "text": {
+  "header_hover": "",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

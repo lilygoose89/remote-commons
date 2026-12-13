@@ -1,0 +1,35 @@
+{
+ "key": "climate",
+ "label": "Climate",
+ "full": "Climate Comfort Score",
+ "tag": "Given",
+ "group": "nature",
+ "measures": "Average monthly comfort score for the highest-ranked Nomad List city, or the capital where Nomad List has no city, 0 to 100, from the Holiday Climate Index for cities. Higher is more comfortable.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "identity"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Open-Meteo (ERA5)",
+  "url": "https://open-meteo.com/en/docs/historical-weather-api"
+ },
+ "text": {
+  "header_hover": "Average monthly comfort score for the highest-ranked Nomad List city, or the capital where Nomad List has no city, 0 to 100, from the Holiday Climate Index for cities. Higher is more comfortable.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

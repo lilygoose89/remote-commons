@@ -1,0 +1,38 @@
+{
+ "key": "crowd_size",
+ "label": "Crowd",
+ "full": "Nomad Crowd",
+ "tag": "Community",
+ "group": null,
+ "measures": "Remote workers here now, or logged visits where there is no here-now figure (Nomads.com).",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "crowd",
+  "now_share": 0.7,
+  "visits_share": 0.3
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Nomads.com",
+  "url": "https://nomads.com/"
+ },
+ "text": {
+  "header_hover": "Remote workers here now, or logged visits where there is no here-now figure (Nomads.com).",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": [],
+ "part_name": "Who’s There"
+}

@@ -1,0 +1,38 @@
+{
+ "key": "visa_wp",
+ "label": "Visa*",
+ "full": "Nomad Visa Score",
+ "tag": "Policy Lever",
+ "group": "visa",
+ "measures": "My 2023 Digital Nomad Visa Scoring System, out of 100.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "clip_divide",
+  "lo": 0,
+  "hi": 100,
+  "k": 100
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "My Nomad Visa Database and official programme pages",
+  "url": "../nomad-visas/"
+ },
+ "text": {
+  "header_hover": "My 2023 Digital Nomad Visa Scoring System, out of 100.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

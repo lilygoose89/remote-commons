@@ -1,0 +1,42 @@
+{
+ "key": "internet",
+ "label": "Internet",
+ "full": "Internet Speed",
+ "tag": "Infrastructure",
+ "group": "internet",
+ "measures": "Median fixed broadband download speed in Mbps (Speedtest Global Index).",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "linear",
+  "zero": "views.internet.zero_mbps",
+  "full": "views.internet.full_mbps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": {
+  "adj": "Fastest",
+  "dir": 1,
+  "style": "index"
+ },
+ "source": {
+  "name": "Speedtest Global Index",
+  "url": "https://www.speedtest.net/global-index"
+ },
+ "text": {
+  "header_hover": "Median fixed broadband download speed in Mbps (Speedtest Global Index).",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": "",
+  "note_suffix": " Scored on a straight line: {zero} Mbps or less scores 0 and {full} Mbps or more scores 100."
+ },
+ "calls": []
+}

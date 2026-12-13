@@ -1,0 +1,54 @@
+{
+ "key": "visitor_access",
+ "label": "Visa",
+ "full": "Visitor Access",
+ "tag": "Policy Lever",
+ "group": "visafree",
+ "measures": "The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival, or with an e-visa or ETA.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "visitor_access",
+  "days_points": [
+   [
+    0,
+    0
+   ],
+   [
+    30,
+    50
+   ],
+   [
+    90,
+    80
+   ],
+   [
+    180,
+    100
+   ]
+  ],
+  "min_stays": 3
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Passport Index dataset",
+  "url": "https://github.com/ilyankou/passport-index-dataset"
+ },
+ "text": {
+  "header_hover": "The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival, or with an e-visa or ETA.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

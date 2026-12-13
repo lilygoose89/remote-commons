@@ -1,0 +1,96 @@
+{
+ "key": "stay_visa",
+ "label": null,
+ "full": "Remote Work Visa",
+ "tag": "Policy Lever",
+ "group": "stay",
+ "measures": "",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Yes, No Stated End": {
+   "show": "Yes, No Stated End",
+   "meaning": "Yes, No Stated End",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "None in My Directory": {
+   "show": "None in My Directory",
+   "meaning": "None in My Directory",
+   "num": 0.0,
+   "points": 0.0
+  },
+  "Yes, up to 24 Months": {
+   "show": "Yes, up to 24 Months",
+   "meaning": "Yes, up to 24 Months",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Yes, up to 12 Months": {
+   "show": "Yes, up to 12 Months",
+   "meaning": "Yes, up to 12 Months",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Closed": {
+   "show": "Closed",
+   "meaning": "Closed",
+   "num": 0.0,
+   "points": 0.0
+  },
+  "No, up to 6 Months": {
+   "show": "No, up to 6 Months",
+   "meaning": "No, up to 6 Months",
+   "num": 0.0,
+   "points": 0.0
+  },
+  "Yes, up to 36 Months": {
+   "show": "Yes, up to 36 Months",
+   "meaning": "Yes, up to 36 Months",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Yes, up to 18 Months": {
+   "show": "Yes, up to 18 Months",
+   "meaning": "Yes, up to 18 Months",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Yes, up to 120 Months": {
+   "show": "Yes, up to 120 Months",
+   "meaning": "Yes, up to 120 Months",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Yes, up to 48 Months": {
+   "show": "Yes, up to 48 Months",
+   "meaning": "Yes, up to 48 Months",
+   "num": 1.0,
+   "points": 1.0
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "",
+  "url": ""
+ },
+ "text": {
+  "header_hover": "",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

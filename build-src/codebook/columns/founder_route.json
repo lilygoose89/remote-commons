@@ -1,0 +1,35 @@
+{
+ "key": "founder_route",
+ "label": null,
+ "full": "Other Entrepreneur Route",
+ "tag": "Entrepreneurship",
+ "group": null,
+ "measures": "",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "none"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "",
+  "url": ""
+ },
+ "text": {
+  "header_hover": "",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

@@ -1,0 +1,54 @@
+{
+ "key": "rw_tourist",
+ "label": null,
+ "full": "Remote Work on a Tourist Stay",
+ "tag": "Policy Lever",
+ "group": "clarity",
+ "measures": "",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Allowed": {
+   "show": "Allowed",
+   "meaning": "Allowed",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Allowed (stated for US citizens)": {
+   "show": "Allowed (stated for US citizens)",
+   "meaning": "Allowed (stated for US citizens)",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "Not Allowed": {
+   "show": "Not Allowed",
+   "meaning": "Not Allowed",
+   "num": 0.0,
+   "points": 0.0
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "",
+  "url": ""
+ },
+ "text": {
+  "header_hover": "",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

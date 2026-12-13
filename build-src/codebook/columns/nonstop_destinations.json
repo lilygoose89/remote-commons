@@ -1,0 +1,39 @@
+{
+ "key": "nonstop_destinations",
+ "label": "Flights",
+ "full": "Flight Access",
+ "tag": "Infrastructure",
+ "group": "flights",
+ "measures": "Nonstop destinations from the main airport.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": false
+ },
+ "transform": {
+  "fn": "minmax"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": {
+  "adj": "Most Routes",
+  "dir": 1,
+  "style": "index"
+ },
+ "source": {
+  "name": "Wikipedia airport tables",
+  "url": "#sources"
+ },
+ "text": {
+  "header_hover": "Nonstop destinations from the main airport.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

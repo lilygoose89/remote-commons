@@ -1,0 +1,66 @@
+{
+ "key": "settle_step",
+ "label": "Path",
+ "full": "Path to Indefinite Residence",
+ "tag": "Policy Lever",
+ "group": "ladder",
+ "measures": "The deepest step reachable without starting over.",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Permanent Residence": {
+   "show": "Permanent Residence",
+   "meaning": "Permanent Residence",
+   "num": 85,
+   "points": 0.85
+  },
+  "No Programme": {
+   "show": "No Programme",
+   "meaning": "No Programme",
+   "num": 0,
+   "points": 0.0
+  },
+  "No Path": {
+   "show": "No Path",
+   "meaning": "No Path",
+   "num": 0,
+   "points": 0.0
+  },
+  "No Renewal or Residence Path": {
+   "show": "No Renewal or Residence Path",
+   "meaning": "No Renewal or Residence Path",
+   "num": 0,
+   "points": 0.0
+  },
+  "Unlimited Renewals": {
+   "show": "Unlimited Renewals",
+   "meaning": "Unlimited Renewals",
+   "num": 60,
+   "points": 0.6
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "My Nomad Visa Database and official programme pages",
+  "url": "../nomad-visas/"
+ },
+ "text": {
+  "header_hover": "The deepest step reachable without starting over.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

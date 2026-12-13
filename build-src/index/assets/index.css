@@ -93,15 +93,14 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .g-cn small{font:400 .68rem/1 var(--font-body);color:var(--meta);margin-left:.45rem}
 .g-cn .rg,.nci-tbl .fm{display:none}
 .g-sc{font:var(--font-heading-weight) 1.3rem/1 var(--font-heading);color:var(--ink)}
-.gr.is-prov .g-sc,.gr.is-gated .g-sc,.nci-tbl.by-fact td.g-sc{color:var(--meta)}
-.gr.is-prov .nci-seg,.gr.is-gated .nci-seg{opacity:.5}
+.gr.is-prov .g-sc,.nci-tbl.by-fact td.g-sc{color:var(--meta)}
+.gr.is-prov .nci-seg{opacity:.5}
 .nci-tbl .f{border-left:var(--hair) solid var(--rule);font-size:.76rem;line-height:1.2}
 .nci-tbl tbody td.f{border-left:var(--hair) solid var(--rule);background:rgba(var(--h),calc(.1 + var(--p,0)*(var(--m) - .1)))}
 .nci-tbl tbody td.nd{background:transparent}
 .nci-tbl td.f b{font-weight:600;color:var(--ink)}
 .nci-tbl td.f em{font-style:normal;font-weight:400;font-size:.66rem;color:var(--ink);opacity:.75}
 .nci-tbl td.nd i{font-style:normal;font-weight:400;font-size:.68rem;color:var(--meta)}
-.gr.is-gated td.f{opacity:.55}
 
 /* Hover info box */
 .ng-tip{position:absolute;z-index:60;max-width:19rem;display:flex;flex-direction:column;gap:.25rem;padding:.5rem .65rem;background:var(--parchment);color:var(--ink);border:1px solid var(--ink-35);border-radius:0;box-shadow:var(--tip-shadow);font:400 .76rem/1.35 var(--font-body)}
@@ -161,8 +160,6 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .nci-rail .nci-reset{width:100%;margin:.25rem 0 0;padding:.2rem .8em;border:var(--hair) solid var(--rule-strong)}
 .nci-reset:not(:disabled):hover{border-color:var(--ink)}
 .nci-reset:disabled{opacity:.4;cursor:default}
-.nci-gate{display:flex;flex-wrap:nowrap;align-items:center;gap:.35rem;margin:.3rem 0 0;white-space:nowrap;font-size:var(--t-small)}
-.nci-gate label{display:inline-flex;gap:.5rem;align-items:center;cursor:pointer}
 .nci-rail .nci-copyb{width:100%;margin:.3rem 0 0;padding:.3em .6em;font-size:var(--t-small)}
 #nci-msg{margin:.4rem 0 0}
 #nci-msg:empty{display:none}

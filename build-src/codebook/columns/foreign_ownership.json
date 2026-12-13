@@ -1,0 +1,48 @@
+{
+ "key": "foreign_ownership",
+ "label": "Foreign",
+ "full": "Foreign Ownership Open",
+ "tag": "Entrepreneurship",
+ "group": "entre",
+ "measures": "Whether foreigners may own businesses outside a few sensitive sectors.",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Yes": {
+   "show": "Yes",
+   "meaning": "Yes",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "No, Restricted in Several Sectors": {
+   "show": "No, Restricted in Several Sectors",
+   "meaning": "No, Restricted in Several Sectors",
+   "num": 0.0,
+   "points": 0.0
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "US State Dept, Investment Climate 2025",
+  "url": "https://www.state.gov/reports/2025-investment-climate-statements/"
+ },
+ "text": {
+  "header_hover": "Whether foreigners may own businesses outside a few sensitive sectors.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

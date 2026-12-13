@@ -1,0 +1,35 @@
+{
+ "key": "walk",
+ "label": "Walk",
+ "full": "Walkability",
+ "tag": "Given",
+ "group": "walk",
+ "measures": "Share of urban residents within a 15-minute walk of key services, 0 to 100, from the UN SDSN pedestrian accessibility indicators. Higher is more walkable.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "identity"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "UN SDSN Pedestrian Accessibility Indicators (2023), share of residents within a 15-minute walk of services",
+  "url": "#walkability"
+ },
+ "text": {
+  "header_hover": "Share of urban residents within a 15-minute walk of key services, 0 to 100, from the UN SDSN pedestrian accessibility indicators. Higher is more walkable.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

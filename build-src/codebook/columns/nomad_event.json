@@ -1,0 +1,55 @@
+{
+ "key": "nomad_event",
+ "label": "Festival",
+ "full": "Nomad Festival",
+ "tag": "Community",
+ "group": null,
+ "measures": "Counts recurring nomad festivals, plus summits, conferences and similar gatherings. Partial means it is not shown to recur.",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Absent": {
+   "show": "Absent",
+   "meaning": "Absent",
+   "num": 0.0,
+   "points": 0.0
+  },
+  "Partial": {
+   "show": "Partial",
+   "meaning": "Partial",
+   "num": 0.5,
+   "points": 0.5
+  },
+  "Strong": {
+   "show": "Strong",
+   "meaning": "Strong",
+   "num": 1.0,
+   "points": 1.0
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Event pages found by web search",
+  "url": "#sources"
+ },
+ "text": {
+  "header_hover": "Counts recurring nomad festivals, plus summits, conferences and similar gatherings. Partial means it is not shown to recur.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": [],
+ "part_name": "Nomad Festival"
+}

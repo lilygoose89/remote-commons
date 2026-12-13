@@ -1,0 +1,39 @@
+{
+ "key": "healthcare",
+ "label": "Health",
+ "full": "Health Care",
+ "tag": "Infrastructure",
+ "group": "health",
+ "measures": "Numbeo Health Care Index. Higher is better.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "minmax"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": {
+  "adj": "Highest",
+  "dir": 1,
+  "style": "index"
+ },
+ "source": {
+  "name": "",
+  "url": ""
+ },
+ "text": {
+  "header_hover": "Numbeo Health Care Index. Higher is better.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

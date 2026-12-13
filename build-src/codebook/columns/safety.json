@@ -1,0 +1,40 @@
+{
+ "key": "safety",
+ "label": "Safety",
+ "full": "Safety",
+ "tag": "Infrastructure",
+ "group": "safety",
+ "measures": "Plain average of the 0 to 100 safety scores I have for the country. Higher is safer.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "divide",
+  "k": 100
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": {
+  "adj": "Safest",
+  "dir": 1,
+  "style": "competition"
+ },
+ "source": {
+  "name": "World Population Review (TravelSafe Abroad, U.S. News), Numbeo",
+  "url": "#safety"
+ },
+ "text": {
+  "header_hover": "Plain average of the 0 to 100 safety scores I have for the country. Higher is safer.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

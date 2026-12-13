@@ -104,7 +104,6 @@ def index_body(order,res,names,slugs,C,raw):
       '<div class="nci-panel nci-rail" id="nci-wpanel" aria-labelledby="sp-h" hidden><div class="nci-wh"><div class="nci-wt"><h2 id="sp-h">Set Your Own Weights</h2><p class="nci-from small" id="nci-from">Starts From Visit</p></div><button type="button" class="nci-x" id="nci-wclose" aria-label="Close Weights">\u00d7</button></div>'
       +sl+
       '<button type="button" class="nci-mode nci-reset" id="nci-reset" disabled>Reset to Visit</button>'
-      '<p class="nci-gate" title="Hold Countries Below the Internet Floor (%d Mbps) at the Bottom"><label><input type="checkbox" id="nci-gate" checked> Internet Floor</label></p>'%(INTERNET_FLOOR)
       +'<button type="button" class="btn nci-copyb" id="nci-copy">Copy My Ranking Link</button><p class="small" id="nci-msg" aria-live="polite"></p></div>'
       '<p class="small nci-count" id="nci-count" aria-live="polite">Top 20 of %d countries and territories.</p>'%N+grid_legend()+'<p class="small nci-desknote">The full table is best viewed on desktop.</p>'+
       '<div class="ng-wrap"><table class="nci-tbl" id="nci-tbl"><caption class="vh">Nomad Countries Index, one row per country</caption>'+grid_head()+'<tbody id="nci-list">'+rows+'</tbody></table></div>'

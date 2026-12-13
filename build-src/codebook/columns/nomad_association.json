@@ -1,0 +1,55 @@
+{
+ "key": "nomad_association",
+ "label": "Association",
+ "full": "Nomad Association",
+ "tag": "Community",
+ "group": null,
+ "measures": "A national digital nomad association: Strong, Partial or Absent.",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Absent": {
+   "show": "Absent",
+   "meaning": "Absent",
+   "num": 0.0,
+   "points": 0.0
+  },
+  "Partial": {
+   "show": "Partial",
+   "meaning": "Partial",
+   "num": 0.5,
+   "points": 0.5
+  },
+  "Strong": {
+   "show": "Strong",
+   "meaning": "Strong",
+   "num": 1.0,
+   "points": 1.0
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Each association’s own site or LinkedIn page",
+  "url": "#sources"
+ },
+ "text": {
+  "header_hover": "A national digital nomad association: Strong, Partial or Absent.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": [],
+ "part_name": "Nomad Association"
+}

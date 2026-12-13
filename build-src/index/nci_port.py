@@ -627,3 +627,4 @@ def country_body(c,codes,res,names,slugs,C,MOD,M,raw):
     return hero+score+top+how
 
 exec(open(os.path.join(HERE,'rev81.py'),encoding='utf-8').read())  # rev81
+exec(open(os.path.join(HERE,'codebook_bridge.py'),encoding='utf-8').read())  # codebook: every Index number from build-src/codebook/

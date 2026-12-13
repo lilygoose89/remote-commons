@@ -1,0 +1,43 @@
+{
+ "key": "comm_score",
+ "label": "Community",
+ "full": "Community Score",
+ "tag": "Community",
+ "group": "community",
+ "measures": "My 0 to 100 score from Who’s There, Coliving, Coworking, Nomad Association and Nomad Festival.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "composite",
+  "parts": {
+   "crowd_size": 0.5,
+   "coworking": 0.2,
+   "coliving": 0.2,
+   "nomad_association": 0.05,
+   "nomad_event": 0.05
+  },
+  "requires": "crowd_size"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Nomads.com, association sites, event pages",
+  "url": "#sources"
+ },
+ "text": {
+  "header_hover": "My 0 to 100 score from Who’s There, Coliving, Coworking, Nomad Association and Nomad Festival.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

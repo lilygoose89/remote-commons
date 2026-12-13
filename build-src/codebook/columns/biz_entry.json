@@ -1,0 +1,35 @@
+{
+ "key": "biz_entry",
+ "label": "Business",
+ "full": "Business Entry (B-READY)",
+ "tag": "Entrepreneurship",
+ "group": "entre",
+ "measures": "World Bank B-READY Business Entry score, 0 to 100.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "identity"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "World Bank B-READY 2025",
+  "url": "https://data.worldbank.org/indicator/IC.BRE.BE.OS"
+ },
+ "text": {
+  "header_hover": "World Bank B-READY Business Entry score, 0 to 100.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

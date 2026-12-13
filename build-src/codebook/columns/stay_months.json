@@ -1,0 +1,84 @@
+{
+ "key": "stay_months",
+ "label": null,
+ "full": "Longest Stay With Renewals",
+ "tag": "Policy Lever",
+ "group": null,
+ "measures": "",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "No Stated End": {
+   "show": "No Stated End",
+   "meaning": "No Stated End",
+   "num": 999.0,
+   "points": null
+  },
+  "24 Months": {
+   "show": "24 Months",
+   "meaning": "24 Months",
+   "num": 24.0,
+   "points": null
+  },
+  "12 Months": {
+   "show": "12 Months",
+   "meaning": "12 Months",
+   "num": 12.0,
+   "points": null
+  },
+  "6 Months": {
+   "show": "6 Months",
+   "meaning": "6 Months",
+   "num": 6.0,
+   "points": null
+  },
+  "36 Months": {
+   "show": "36 Months",
+   "meaning": "36 Months",
+   "num": 36.0,
+   "points": null
+  },
+  "18 Months": {
+   "show": "18 Months",
+   "meaning": "18 Months",
+   "num": 18.0,
+   "points": null
+  },
+  "120 Months": {
+   "show": "120 Months",
+   "meaning": "120 Months",
+   "num": 120.0,
+   "points": null
+  },
+  "48 Months": {
+   "show": "48 Months",
+   "meaning": "48 Months",
+   "num": 48.0,
+   "points": null
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "",
+  "url": ""
+ },
+ "text": {
+  "header_hover": "",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

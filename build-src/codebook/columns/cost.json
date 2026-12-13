@@ -1,0 +1,39 @@
+{
+ "key": "cost",
+ "label": "Cost",
+ "full": "Resident Cost of Living",
+ "tag": "Given",
+ "group": "cost",
+ "measures": "Numbeo Cost of Living Index, excluding rent, New York = 100. Lower is cheaper.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "minmax_flip"
+ },
+ "sort": {
+  "dir": -1,
+  "missing": "last"
+ },
+ "rank": {
+  "adj": "Lowest Cost",
+  "dir": -1,
+  "style": "index"
+ },
+ "source": {
+  "name": "Numbeo",
+  "url": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp"
+ },
+ "text": {
+  "header_hover": "Numbeo Cost of Living Index, excluding rent, New York = 100. Lower is cheaper.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

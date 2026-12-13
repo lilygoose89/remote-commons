@@ -1,0 +1,37 @@
+{
+ "key": "coworking",
+ "label": "Coworking",
+ "full": "Coworking Spaces",
+ "tag": "Community",
+ "group": null,
+ "measures": "Spaces listed on Coworker.com.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "coworking",
+  "density_cap": 50
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Coworker.com, CoworkAtlas where Coworker lists none",
+  "url": "https://www.coworker.com/"
+ },
+ "text": {
+  "header_hover": "Spaces listed on Coworker.com.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": [],
+ "part_name": "Coworking"
+}

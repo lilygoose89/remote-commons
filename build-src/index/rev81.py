@@ -33,7 +33,7 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
 # Cache-busting versions for the Index page's own assets; bump the number when that file changes.
-INDEX_ASSET_V={'index.css':'127','nci.js':'127'}
+INDEX_ASSET_V={'index.css':'130','nci.js':'130'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={
@@ -412,6 +412,7 @@ def _ids(h):
     return re.sub(r'<h3>([^<]+)</h3>',lambda m_:'<h3 id="%s">%s</h3>'%(re.sub(r'[^a-z0-9]+','-',m_.group(1).lower()).strip('-'),m_.group(1)),h)
 def how_html(groups_li,order):
     fl,fu=INTERNET_FLOOR,INTERNET_FULL
+    INTERNET_ZERO=globals().get('INTERNET_ZERO',0)
     old=_how80(groups_li,order)
     i=old.index('<h3>Visa-Free Stay</h3>'); j=old.rfind('</section>'); j=len(old) if j<i else j
     keep=old[i:j].replace('Community is worth 24 points, and its Community Score runs','The Community Score runs')
@@ -438,10 +439,10 @@ def how_html(groups_li,order):
       '<p class="measure">Settle scores the deepest step a remote worker can reach without starting over: unlimited renewals 60, permanent residence 85, a path to citizenship 100. Only the deepest step counts. These step values are my proposal and still open to tuning. A step counts only when an official government or legislation source states it. A status that official sources say does not lead on, or that cannot be converted, scores 0 (No Path). A visa that is renewable with no stated limit, or whose path official sources do not settle, shows No Data. A country with no programme scores 0.</p>'
       '<p class="measure">Other visa facts, such as renewing without leaving, family joining, the longest stay, income floors and fees, are shown and sortable but not scored. MIPEX scores for access to permanent residence and to nationality are shown for the 56 countries MIPEX covers, but not scored, because they measure paths for all migrants rather than for remote workers. Remote work on a tourist stay and short-stay tax are shown, not scored. Tax on Foreign Income uses my tax scale: no personal income tax 100, exempt under a remote work visa 90, remittance basis or territorial 70, special regime for newcomers 60, taxed on worldwide income if resident 20.</p>'
       '<p class="measure">Entrepreneurship counts in every view and works like Community: five parts, each a fifth, with missing parts left out, and it counts only when at least two parts have data. They are StartupBlink startup activity (log scale against the highest country), a startup or founder visa, a talent visa, World Bank B-READY Business Entry (score out of 100) and foreign ownership. Founder and talent visas count separately. Bank accounts are not part of it, because every remote worker who stays needs one; they count in Stay and Settle.</p>'
-      '<h3>The Internet Floor</h3>'
-      '<p class="measure">Internet is a gate as well as a weight. Floor %d Mbps, Full Marks at %d Mbps. A country whose median fixed broadband speed is under %d Mbps is listed below every country that passes, in every view, under Below Internet Floor. Countries with no internet data are not gated. You can switch the gate off under Set Your Own Weights.</p>'%(fl,fu,fl)+
+      '<h3>Internet Speed</h3>'
+      '<p class="measure">Internet counts as a weight only. Full Marks at %d Mbps. A slower speed, or no measured speed, lowers or leaves out the Internet score, but never moves a country below the rest: in every view, countries are ordered by Provisional status, then by score.</p>'%(fu,)+
       '<h3>How Scores Work</h3>'
-      '<p class="measure">Each fact is scored from 0 to 1 and then weighted. Internet is scored on a straight line, with %d Mbps or more scoring 100. Safety is scored directly on its 0 to 100 value. Cost of living, health care and flight access are scaled across the countries in the index, flipped where lower is better. Climate is the average of the 12 monthly Holiday Climate Index values for the highest-ranked Nomad List city, or the capital where Nomad List has no city, from 0 to 100, divided by 100. A country\u2019s score is the weighted average of the facts it has data for, times 100. Missing data is missing, not zero. A country is Provisional when less than 80%% of the view\u2019s weight has data, and is listed after the others.</p>'%fu
+      '<p class="measure">Each fact is scored from 0 to 1 and then weighted. Internet is scored on a straight line from %d Mbps or less, which scores 0, to %d Mbps or more, which scores 100. Safety is scored directly on its 0 to 100 value. Cost of living, health care and flight access are scaled across the countries in the index, flipped where lower is better. Climate is the average of the 12 monthly Holiday Climate Index values for the highest-ranked Nomad List city, or the capital where Nomad List has no city, from 0 to 100, divided by 100. A country\u2019s score is the weighted average of the facts it has data for, times 100. Missing data is missing, not zero. A country is Provisional when less than 80%% of the view\u2019s weight has data, and is listed after the others.</p>'%(INTERNET_ZERO,fu)
       +keep+
       CLUSTSEC85+
       '<h3>Use the Data</h3><p class="measure">The full dataset, with every value, source and check date and the score and rank in each view, is open at <a href="../data.json">data.json</a>, for researchers, journalists and AI agents. I built the first version with a team at the Grok Bot Hackathon Chiang Mai on 12 December 2026.</p>'
@@ -581,9 +582,9 @@ def country_body(c,codes,res,names,slugs,C,MOD,M,raw):
     i=h.find('<section class="nci-how" id="how"><h2>How the Points Work</h2>')
     if i>=0:
         h=h[:i]+('<section class="nci-how" id="how"><h2>How the Points Work</h2>'
-          '<p class="measure">These points use the Visit view, the default. The same facts are weighted differently in Stay and Settle, and the ranks above show where %s stands in each. Weights: %s. Internet is also a gate: floor %d Mbps, Full Marks at %d Mbps. Policy Score uses policy levers alone. Sourced is the share of weight with data; missing data is missing, not zero.</p>'
+          '<p class="measure">These points use the Visit view, the default. The same facts are weighted differently in Stay and Settle, and the ranks above show where %s stands in each. Weights: %s. Internet scores 0 at %d Mbps or less and full marks at %d Mbps or more; it is a weight only. Policy Score uses policy levers alone. Sourced is the share of weight with data; missing data is missing, not zero.</p>'
           '<p class="measure">Stay scores the visa with my 2023 Digital Nomad Visa Scoring System, and Settle scores the deepest step toward indefinite residence. Every value has a source and a check date. Income floors, fees and the longest stay are shown, not scored. Unverified means a source was found but not yet read on an official page. The full method is in <a href="../methodology/">Methodology</a>, and the data is open at <a href="../data.json">data.json</a>.</p>'
-          '<p class="measure"><strong>This is research, not legal, tax or immigration advice.</strong> Check official sources before acting.</p></section>')%(e(names[c]),e(wlist('visit')),INTERNET_FLOOR,INTERNET_FULL)
+          '<p class="measure"><strong>This is research, not legal, tax or immigration advice.</strong> Check official sources before acting.</p></section>')%(e(names[c]),e(wlist('visit')),globals().get('INTERNET_ZERO',0),INTERNET_FULL)
     return h
 def build(page, e_unused, OUT):
     C,MOD,M,codes,raw=load()

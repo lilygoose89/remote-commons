@@ -1,0 +1,54 @@
+{
+ "key": "bank_account",
+ "label": "Bank",
+ "full": "Bank Account for Non-Residents",
+ "tag": "Policy Lever",
+ "group": "bank",
+ "measures": "Whether a non-resident can open one.",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Yes": {
+   "show": "Yes",
+   "meaning": "Yes",
+   "num": 1.0,
+   "points": 1.0
+  },
+  "No, Needs Residence or Extra Conditions": {
+   "show": "No, Needs Residence or Extra Conditions",
+   "meaning": "No, Needs Residence or Extra Conditions",
+   "num": 0.0,
+   "points": 0.0
+  },
+  "No": {
+   "show": "No",
+   "meaning": "No",
+   "num": 0.0,
+   "points": 0.0
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Official bank and government pages",
+  "url": "#sources"
+ },
+ "text": {
+  "header_hover": "Whether a non-resident can open one.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

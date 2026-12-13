@@ -1,0 +1,37 @@
+{
+ "key": "coliving",
+ "label": "Coliving",
+ "full": "Coliving Spaces",
+ "tag": "Community",
+ "group": null,
+ "measures": "Coliving space pages listed on Coliving.com.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "log_vs_max",
+  "keep_score": true
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Coliving.com",
+  "url": "https://coliving.com/"
+ },
+ "text": {
+  "header_hover": "Coliving space pages listed on Coliving.com.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": [],
+ "part_name": "Coliving"
+}

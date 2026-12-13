@@ -1,0 +1,42 @@
+{
+ "key": "founder_visa",
+ "label": "Founder",
+ "full": "Startup or Founder Visa",
+ "tag": "Entrepreneurship",
+ "group": "entre",
+ "measures": "Whether the country offers one.",
+ "raw": {
+  "type": "category"
+ },
+ "codes": {
+  "Yes": {
+   "show": "Yes",
+   "meaning": "Yes",
+   "num": 1.0,
+   "points": 1.0
+  }
+ },
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "steps"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "Official government pages",
+  "url": "#sources"
+ },
+ "text": {
+  "header_hover": "Whether the country offers one.",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}

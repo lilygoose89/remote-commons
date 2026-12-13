@@ -1,0 +1,39 @@
+{
+ "key": "double_tax_treaties",
+ "label": null,
+ "full": "Tax Treaties",
+ "tag": "Policy Lever",
+ "group": null,
+ "measures": "",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "minmax"
+ },
+ "sort": {
+  "dir": 1,
+  "missing": "last"
+ },
+ "rank": {
+  "adj": "Most Treaties",
+  "dir": 1,
+  "style": "index"
+ },
+ "source": {
+  "name": "",
+  "url": ""
+ },
+ "text": {
+  "header_hover": "",
+  "cell_hover": "{country} · {full}: {show}.",
+  "methodology": ""
+ },
+ "calls": []
+}
