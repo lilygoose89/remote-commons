@@ -158,6 +158,7 @@ function srcLine(el){var n=el.getAttribute('data-src'),u=el.getAttribute('data-s
 function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
  if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of 100 in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
  else line=h.def+' Weight '+round1(w)+' of 100 in this view.';
+ if(k==='nomad_event'&&h.def)line=h.def+' '+line;
  return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(line)+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
 function tipHtml(el){if(el.classList.contains('fm'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-note'))+'</b>';return el.tagName==='TH'?headTip(el):cellTip(el)}
 function cellTip(td){var t=td._tip||'';var i=t.indexOf('. ');var first=i<0?t:t.slice(0,i),pts=i<0?'':t.slice(i+2);
