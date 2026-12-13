@@ -241,7 +241,7 @@
    }
   }
  },
- "scoring": "score = sum(weight x normalised value) / sum(weight of facts with data) x 100, per view. Stay visa: my 2023 Digital Nomad Visa Scoring System points, capped 0-100, no programme 0. Settle: deepest sourced step, unlimited renewals 0.6, permanent residence 0.85, citizenship path 1.0 (proposed, open to tuning), no programme 0, unclear missing. Other policy levers are yes/no facts (yes 1, no 0). Tax on foreign income: none 1, exempt under a remote work visa 0.9, remittance or territorial 0.7, special regime 0.6, worldwide if resident 0.2. Visitor Access = half Openness (share of all passports with visa-free, visa on arrival, e-visa or ETA entry) and half Default Stay (median stay of passports with a stated number of days, 30 days 50, 90 days 80, 180 days or more 100, straight line between; fewer than 3 such passports means No Data and Openness alone), Passport Index dataset, my method. Climate = mean of the 12 monthly Holiday Climate Index for cities values (0 to 100) in the main city, rounded to one decimal, divided by 100. Safety = plain average of whichever of these a country has, each 0 to 100: Safest Countries Index (TravelSafe Abroad, via World Population Review), Numbeo Safety Index, U.S. News public safety rank turned into 0 to 100. Internet = min(1, Mbps/400), gate at 50 Mbps. Community Score = 50% Who’s There, 20% Coliving, 20% Coworking, 5% association, 5% event. Entrepreneurship = equal fifths of StartupBlink Quantity (log scale), startup or founder visa, talent visa, B-READY Business Entry / 100, foreign ownership open. Values shown but not scored: income floor, fees, longest stay, tax treaties, MIPEX, remote work on a tourist stay, short-stay tax. Provisional below 80% of a view’s weight with data.",
+ "scoring": "score = sum(weight x normalised value) / sum(weight of facts with data) x 100, per view. Stay visa: my 2023 Digital Nomad Visa Scoring System points, capped 0-100, no programme 0. Settle: deepest sourced step, unlimited renewals 0.6, permanent residence 0.85, citizenship path 1.0 (proposed, open to tuning), no programme 0, unclear missing. Other policy levers are yes/no facts (yes 1, no 0). Tax on foreign income: none 1, exempt under a remote work visa 0.9, remittance or territorial 0.7, special regime 0.6, worldwide if resident 0.2. Visitor Access = half Openness (share of all passports with visa-free, visa on arrival, e-visa or ETA entry) and half Default Stay (median stay of passports with a stated number of days, 30 days 50, 90 days 80, 180 days or more 100, straight line between; fewer than 3 such passports means No Data and Openness alone), Passport Index dataset, my method. Climate = mean of the 12 monthly Holiday Climate Index for cities values (0 to 100) in the main city, rounded to one decimal, divided by 100. Safety = plain average of whichever of these a country has, each 0 to 100: Safest Countries Index (TravelSafe Abroad, via World Population Review), Numbeo Safety Index, U.S. News public safety rank turned into 0 to 100. Internet = min(1, Mbps/400), gate at 50 Mbps. Community Score = 50% Who’s There, 20% Coliving, 20% Coworking, 5% association, 5% festival. Entrepreneurship = equal fifths of StartupBlink Quantity (log scale), startup or founder visa, talent visa, B-READY Business Entry / 100, foreign ownership open. Values shown but not scored: income floor, fees, longest stay, tax treaties, MIPEX, remote work on a tourist stay, short-stay tax. Provisional below 80% of a view’s weight with data.",
  "topChanges": "priority = (best peer normalised value - country normalised value) x factor weight x number of peers ahead, for policy levers only",
  "countries": [
   {
@@ -387,7 +387,7 @@
      "display": "86.8 of 100",
      "normalised": 0.868,
      "scored": true,
-     "note": "Community Score 86.8 of 100, from Who’s There 94 (50%), Coworking 76 (20%), Coliving 86 (20%), Nomad Association 50 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 86.8 of 100, from Who’s There 94 (50%), Coworking 76 (20%), Coliving 86 (20%), Nomad Association 50 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/spain",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -717,7 +717,7 @@
      "display": "74.5 of 100",
      "normalised": 0.745,
      "scored": true,
-     "note": "Community Score 74.5 of 100, from Who’s There 86 (50%), Coworking 56 (20%), Coliving 51 (20%), Nomad Association 100 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 74.5 of 100, from Who’s There 86 (50%), Coworking 56 (20%), Coliving 51 (20%), Nomad Association 100 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/japan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -1027,7 +1027,7 @@
      "display": "80.7 of 100",
      "normalised": 0.807,
      "scored": true,
-     "note": "Community Score 80.7 of 100, from Who’s There 90 (50%), Coworking 75 (20%), Coliving 67 (20%), Nomad Association 50 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 80.7 of 100, from Who’s There 90 (50%), Coworking 75 (20%), Coliving 67 (20%), Nomad Association 50 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/portugal",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -1347,7 +1347,7 @@
      "display": "70.9 of 100",
      "normalised": 0.709,
      "scored": true,
-     "note": "Community Score 70.9 of 100, from Who’s There 98 (50%), Coworking 51 (20%), Coliving 33 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 70.9 of 100, from Who’s There 98 (50%), Coworking 51 (20%), Coliving 33 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/thailand",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -1657,7 +1657,7 @@
      "display": "88.4 of 100",
      "normalised": 0.884,
      "scored": true,
-     "note": "Community Score 88.4 of 100, from Who’s There 98 (50%), Coworking 84 (20%), Coliving 100 (20%), Nomad Association 50 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 88.4 of 100, from Who’s There 98 (50%), Coworking 84 (20%), Coliving 100 (20%), Nomad Association 50 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/united-states",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -1987,7 +1987,7 @@
      "display": "60.1 of 100",
      "normalised": 0.601,
      "scored": true,
-     "note": "Community Score 60.1 of 100, from Who’s There 82 (50%), Coworking 73 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 60.1 of 100, from Who’s There 82 (50%), Coworking 73 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/united-arab-emirates",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -2247,7 +2247,7 @@
      "display": "74.3 of 100",
      "normalised": 0.743,
      "scored": true,
-     "note": "Community Score 74.3 of 100, from Who’s There 85 (50%), Coworking 62 (20%), Coliving 97 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 74.3 of 100, from Who’s There 85 (50%), Coworking 62 (20%), Coliving 97 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/france",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -2547,7 +2547,7 @@
      "display": "72.0 of 100",
      "normalised": 0.72,
      "scored": true,
-     "note": "Community Score 72.0 of 100, from Who’s There 83 (50%), Coworking 71 (20%), Coliving 68 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 72.0 of 100, from Who’s There 83 (50%), Coworking 71 (20%), Coliving 68 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/canada",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -2877,7 +2877,7 @@
      "display": "59.7 of 100",
      "normalised": 0.597,
      "scored": true,
-     "note": "Community Score 59.7 of 100, from Who’s There 76 (50%), Coworking 44 (20%), Coliving 39 (20%), Nomad Association 50 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 59.7 of 100, from Who’s There 76 (50%), Coworking 44 (20%), Coliving 39 (20%), Nomad Association 50 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/south-korea",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -3197,7 +3197,7 @@
      "display": "61.7 of 100",
      "normalised": 0.617,
      "scored": true,
-     "note": "Community Score 61.7 of 100, from Who’s There 72 (50%), Coworking 54 (20%), Coliving 36 (20%), Nomad Association 100 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 61.7 of 100, from Who’s There 72 (50%), Coworking 54 (20%), Coliving 36 (20%), Nomad Association 100 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/taiwan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -3467,7 +3467,7 @@
      "display": "60.5 of 100",
      "normalised": 0.605,
      "scored": true,
-     "note": "Community Score 60.5 of 100, from Who’s There 81 (62.5%), Coworking 39 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 60.5 of 100, from Who’s There 81 (62.5%), Coworking 39 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/china",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -3767,7 +3767,7 @@
      "display": "72.5 of 100",
      "normalised": 0.725,
      "scored": true,
-     "note": "Community Score 72.5 of 100, from Who’s There 88 (50%), Coworking 98 (20%), Coliving 45 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 72.5 of 100, from Who’s There 88 (50%), Coworking 98 (20%), Coliving 45 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/united-kingdom",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -4107,7 +4107,7 @@
      "display": "73.7 of 100",
      "normalised": 0.737,
      "scored": true,
-     "note": "Community Score 73.7 of 100, from Who’s There 84 (50%), Coworking 61 (20%), Coliving 61 (20%), Nomad Association 50 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 73.7 of 100, from Who’s There 84 (50%), Coworking 61 (20%), Coliving 61 (20%), Nomad Association 50 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/italy",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -4407,7 +4407,7 @@
      "display": "66.4 of 100",
      "normalised": 0.664,
      "scored": true,
-     "note": "Community Score 66.4 of 100, from Who’s There 88 (50%), Coworking 47 (20%), Coliving 39 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 66.4 of 100, from Who’s There 88 (50%), Coworking 47 (20%), Coliving 39 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/vietnam",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -4707,7 +4707,7 @@
      "display": "70.7 of 100",
      "normalised": 0.707,
      "scored": true,
-     "note": "Community Score 70.7 of 100, from Who’s There 82 (50%), Coworking 49 (20%), Coliving 61 (20%), Nomad Association 50 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 70.7 of 100, from Who’s There 82 (50%), Coworking 49 (20%), Coliving 61 (20%), Nomad Association 50 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/colombia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -4977,7 +4977,7 @@
      "display": "56.7 of 100",
      "normalised": 0.567,
      "scored": true,
-     "note": "Community Score 56.7 of 100, from Who’s There 77 (50%), Coworking 44 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 56.7 of 100, from Who’s There 77 (50%), Coworking 44 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/peru",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -5257,7 +5257,7 @@
      "display": "58.1 of 100",
      "normalised": 0.581,
      "scored": true,
-     "note": "Community Score 58.1 of 100, from Who’s There 82 (50%), Coworking 56 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 58.1 of 100, from Who’s There 82 (50%), Coworking 56 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/poland",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -5567,7 +5567,7 @@
      "display": "54.2 of 100",
      "normalised": 0.542,
      "scored": true,
-     "note": "Community Score 54.2 of 100, from Who’s There 61 (62.5%), Coworking 52 (25%), Nomad Association 50 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 54.2 of 100, from Who’s There 61 (62.5%), Coworking 52 (25%), Nomad Association 50 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/slovenia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -5867,7 +5867,7 @@
      "display": "65.0 of 100",
      "normalised": 0.65,
      "scored": true,
-     "note": "Community Score 65.0 of 100, from Who’s There 88 (50%), Coworking 47 (20%), Coliving 45 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 65.0 of 100, from Who’s There 88 (50%), Coworking 47 (20%), Coliving 45 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/brazil",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -6167,7 +6167,7 @@
      "display": "51.7 of 100",
      "normalised": 0.517,
      "scored": true,
-     "note": "Community Score 51.7 of 100, from Who’s There 66 (50%), Coworking 44 (20%), Coliving 36 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 51.7 of 100, from Who’s There 66 (50%), Coworking 44 (20%), Coliving 36 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/ecuador",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -6457,7 +6457,7 @@
      "display": "50.2 of 100",
      "normalised": 0.502,
      "scored": true,
-     "note": "Community Score 50.2 of 100, from Who’s There 73 (50%), Coworking 51 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 50.2 of 100, from Who’s There 73 (50%), Coworking 51 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/hungary",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -6757,7 +6757,7 @@
      "display": "57.7 of 100",
      "normalised": 0.577,
      "scored": true,
-     "note": "Community Score 57.7 of 100, from Who’s There 82 (50%), Coworking 73 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 57.7 of 100, from Who’s There 82 (50%), Coworking 73 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/netherlands",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -7057,7 +7057,7 @@
      "display": "36.6 of 100",
      "normalised": 0.366,
      "scored": true,
-     "note": "Community Score 36.6 of 100, from Who’s There 58 (50%), Coworking 39 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 36.6 of 100, from Who’s There 58 (50%), Coworking 39 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/qatar",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -7307,7 +7307,7 @@
      "display": "50.9 of 100",
      "normalised": 0.509,
      "scored": true,
-     "note": "Community Score 50.9 of 100, from Who’s There 72 (50%), Coworking 52 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 50.9 of 100, from Who’s There 72 (50%), Coworking 52 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/romania",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -7557,7 +7557,7 @@
      "display": "60.7 of 100",
      "normalised": 0.607,
      "scored": true,
-     "note": "Community Score 60.7 of 100, from Who’s There 83 (50%), Coworking 78 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 60.7 of 100, from Who’s There 83 (50%), Coworking 78 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/australia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -7867,7 +7867,7 @@
      "display": "48.1 of 100",
      "normalised": 0.481,
      "scored": true,
-     "note": "Community Score 48.1 of 100, from Who’s There 71 (50%), Coworking 45 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 48.1 of 100, from Who’s There 71 (50%), Coworking 45 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/chile",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -8167,7 +8167,7 @@
      "display": "63.3 of 100",
      "normalised": 0.633,
      "scored": true,
-     "note": "Community Score 63.3 of 100, from Who’s There 83 (50%), Coworking 64 (20%), Coliving 33 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 63.3 of 100, from Who’s There 83 (50%), Coworking 64 (20%), Coliving 33 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/malaysia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -8477,7 +8477,7 @@
      "display": "62.2 of 100",
      "normalised": 0.622,
      "scored": true,
-     "note": "Community Score 62.2 of 100, from Who’s There 73 (50%), Coworking 61 (20%), Coliving 31 (20%), Nomad Association 50 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 62.2 of 100, from Who’s There 73 (50%), Coworking 61 (20%), Coliving 31 (20%), Nomad Association 50 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/bulgaria",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -8747,7 +8747,7 @@
      "display": "72.6 of 100",
      "normalised": 0.726,
      "scored": true,
-     "note": "Community Score 72.6 of 100, from Who’s There 79 (50%), Coworking 75 (20%), Coliving 40 (20%), Nomad Association 100 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 72.6 of 100, from Who’s There 79 (50%), Coworking 75 (20%), Coliving 40 (20%), Nomad Association 100 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/switzerland",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -9027,7 +9027,7 @@
      "display": "75.6 of 100",
      "normalised": 0.756,
      "scored": true,
-     "note": "Community Score 75.6 of 100, from Who’s There 89 (50%), Coworking 71 (20%), Coliving 60 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 75.6 of 100, from Who’s There 89 (50%), Coworking 71 (20%), Coliving 60 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/germany",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -9337,7 +9337,7 @@
      "display": "57.4 of 100",
      "normalised": 0.574,
      "scored": true,
-     "note": "Community Score 57.4 of 100, from Who’s There 79 (50%), Coworking 46 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 57.4 of 100, from Who’s There 79 (50%), Coworking 46 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/turkey",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -9627,7 +9627,7 @@
      "display": "61.2 of 100",
      "normalised": 0.612,
      "scored": true,
-     "note": "Community Score 61.2 of 100, from Who’s There 83 (50%), Coworking 42 (20%), Coliving 31 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 61.2 of 100, from Who’s There 83 (50%), Coworking 42 (20%), Coliving 31 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/argentina",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -9897,7 +9897,7 @@
      "display": "49.5 of 100",
      "normalised": 0.495,
      "scored": true,
-     "note": "Community Score 49.5 of 100, from Who’s There 64 (50%), Coworking 58 (20%), Coliving 31 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 49.5 of 100, from Who’s There 64 (50%), Coworking 58 (20%), Coliving 31 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/denmark",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -10197,7 +10197,7 @@
      "display": "68.7 of 100",
      "normalised": 0.687,
      "scored": true,
-     "note": "Community Score 68.7 of 100, from Who’s There 71 (62.5%), Coworking 71 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 100 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 68.7 of 100, from Who’s There 71 (62.5%), Coworking 71 (25%), Nomad Association 0 (6.25%), Nomad Festival 100 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/ireland",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -10507,7 +10507,7 @@
      "display": "44.8 of 100",
      "normalised": 0.448,
      "scored": true,
-     "note": "Community Score 44.8 of 100, from Who’s There 64 (50%), Coworking 54 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 44.8 of 100, from Who’s There 64 (50%), Coworking 54 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/lithuania",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -10797,7 +10797,7 @@
      "display": "56.7 of 100",
      "normalised": 0.567,
      "scored": true,
-     "note": "Community Score 56.7 of 100, from Who’s There 74 (50%), Coworking 64 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 56.7 of 100, from Who’s There 74 (50%), Coworking 64 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/sweden",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -11107,7 +11107,7 @@
      "display": "61.8 of 100",
      "normalised": 0.618,
      "scored": true,
-     "note": "Community Score 61.8 of 100, from Who’s There 72 (50%), Coworking 65 (20%), Coliving 65 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 61.8 of 100, from Who’s There 72 (50%), Coworking 65 (20%), Coliving 65 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/belgium",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -11407,7 +11407,7 @@
      "display": "52.8 of 100",
      "normalised": 0.528,
      "scored": true,
-     "note": "Community Score 52.8 of 100, from Who’s There 66 (50%), Coworking 52 (20%), Coliving 22 (20%), Nomad Association 50 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 52.8 of 100, from Who’s There 66 (50%), Coworking 52 (20%), Coliving 22 (20%), Nomad Association 50 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/croatia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -11697,7 +11697,7 @@
      "display": "56.3 of 100",
      "normalised": 0.563,
      "scored": true,
-     "note": "Community Score 56.3 of 100, from Who’s There 65 (62.5%), Coworking 50 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 50 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 56.3 of 100, from Who’s There 65 (62.5%), Coworking 50 (25%), Nomad Association 0 (6.25%), Nomad Festival 50 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/israel",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -12007,7 +12007,7 @@
      "display": "53.1 of 100",
      "normalised": 0.531,
      "scored": true,
-     "note": "Community Score 53.1 of 100, from Who’s There 67 (50%), Coworking 61 (20%), Coliving 25 (20%), Nomad Association 50 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 53.1 of 100, from Who’s There 67 (50%), Coworking 61 (20%), Coliving 25 (20%), Nomad Association 50 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/montenegro",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -12257,7 +12257,7 @@
      "display": "49.8 of 100",
      "normalised": 0.498,
      "scored": true,
-     "note": "Community Score 49.8 of 100, from Who’s There 61 (50%), Coworking 68 (20%), Coliving 17 (20%), Nomad Association 50 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 49.8 of 100, from Who’s There 61 (50%), Coworking 68 (20%), Coliving 17 (20%), Nomad Association 50 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/malta",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -12537,7 +12537,7 @@
      "display": "56.6 of 100",
      "normalised": 0.566,
      "scored": true,
-     "note": "Community Score 56.6 of 100, from Who’s There 65 (62.5%), Coworking 50 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 50 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 56.6 of 100, from Who’s There 65 (62.5%), Coworking 50 (25%), Nomad Association 0 (6.25%), Nomad Festival 50 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/armenia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -12827,7 +12827,7 @@
      "display": "58.7 of 100",
      "normalised": 0.587,
      "scored": true,
-     "note": "Community Score 58.7 of 100, from Who’s There 76 (50%), Coworking 69 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 58.7 of 100, from Who’s There 76 (50%), Coworking 69 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/austria",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -13127,7 +13127,7 @@
      "display": "51.3 of 100",
      "normalised": 0.513,
      "scored": true,
-     "note": "Community Score 51.3 of 100, from Who’s There 72 (50%), Coworking 51 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 51.3 of 100, from Who’s There 72 (50%), Coworking 51 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/czechia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -13437,7 +13437,7 @@
      "display": "59.6 of 100",
      "normalised": 0.596,
      "scored": true,
-     "note": "Community Score 59.6 of 100, from Who’s There 77 (50%), Coworking 51 (20%), Coliving 31 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 59.6 of 100, from Who’s There 77 (50%), Coworking 51 (20%), Coliving 31 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/greece",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -13727,7 +13727,7 @@
      "display": "58.9 of 100",
      "normalised": 0.589,
      "scored": true,
-     "note": "Community Score 58.9 of 100, from Who’s There 75 (50%), Coworking 57 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 58.9 of 100, from Who’s There 75 (50%), Coworking 57 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/india",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -14037,7 +14037,7 @@
      "display": "72.2 of 100",
      "normalised": 0.722,
      "scored": true,
-     "note": "Community Score 72.2 of 100, from Who’s There 89 (50%), Coworking 59 (20%), Coliving 66 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 72.2 of 100, from Who’s There 89 (50%), Coworking 59 (20%), Coliving 66 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/mexico",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -14327,7 +14327,7 @@
      "display": "49.0 of 100",
      "normalised": 0.49,
      "scored": true,
-     "note": "Community Score 49.0 of 100, from Who’s There 71 (62.5%), Coworking 20 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 49.0 of 100, from Who’s There 71 (62.5%), Coworking 20 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/paraguay",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -14587,7 +14587,7 @@
      "display": "47.3 of 100",
      "normalised": 0.473,
      "scored": true,
-     "note": "Community Score 47.3 of 100, from Who’s There 63 (50%), Coworking 54 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 47.3 of 100, from Who’s There 63 (50%), Coworking 54 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/finland",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -14897,7 +14897,7 @@
      "display": "65.2 of 100",
      "normalised": 0.652,
      "scored": true,
-     "note": "Community Score 65.2 of 100, from Who’s There 91 (50%), Coworking 42 (20%), Coliving 45 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 65.2 of 100, from Who’s There 91 (50%), Coworking 42 (20%), Coliving 45 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/indonesia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -15207,7 +15207,7 @@
      "display": "40.9 of 100",
      "normalised": 0.409,
      "scored": true,
-     "note": "Community Score 40.9 of 100, from Who’s There 52 (62.5%), Coworking 33 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 40.9 of 100, from Who’s There 52 (62.5%), Coworking 33 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/jordan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -15497,7 +15497,7 @@
      "display": "50.6 of 100",
      "normalised": 0.506,
      "scored": true,
-     "note": "Community Score 50.6 of 100, from Who’s There 71 (50%), Coworking 64 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 50.6 of 100, from Who’s There 71 (50%), Coworking 64 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/new-zealand",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -15777,7 +15777,7 @@
      "display": "49.6 of 100",
      "normalised": 0.496,
      "scored": true,
-     "note": "Community Score 49.6 of 100, from Who’s There 71 (50%), Coworking 59 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 49.6 of 100, from Who’s There 71 (50%), Coworking 59 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/cyprus",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -16097,7 +16097,7 @@
      "display": "41.8 of 100",
      "normalised": 0.418,
      "scored": true,
-     "note": "Community Score 41.8 of 100, from Who’s There 57 (50%), Coworking 56 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 41.8 of 100, from Who’s There 57 (50%), Coworking 56 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/latvia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -16397,7 +16397,7 @@
      "display": "61.8 of 100",
      "normalised": 0.618,
      "scored": true,
-     "note": "Community Score 61.8 of 100, from Who’s There 77 (50%), Coworking 48 (20%), Coliving 31 (20%), Nomad Association 50 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 61.8 of 100, from Who’s There 77 (50%), Coworking 48 (20%), Coliving 31 (20%), Nomad Association 50 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/philippines",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -16667,7 +16667,7 @@
      "display": "55.1 of 100",
      "normalised": 0.551,
      "scored": true,
-     "note": "Community Score 55.1 of 100, from Who’s There 73 (50%), Coworking 58 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 55.1 of 100, from Who’s There 73 (50%), Coworking 58 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/serbia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -16987,7 +16987,7 @@
      "display": "47.5 of 100",
      "normalised": 0.475,
      "scored": true,
-     "note": "Community Score 47.5 of 100, from Who’s There 62 (50%), Coworking 47 (20%), Coliving 11 (20%), Nomad Association 50 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 47.5 of 100, from Who’s There 62 (50%), Coworking 47 (20%), Coliving 11 (20%), Nomad Association 50 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/albania",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -17237,7 +17237,7 @@
      "display": "40.9 of 100",
      "normalised": 0.409,
      "scored": true,
-     "note": "Community Score 40.9 of 100, from Who’s There 62 (50%), Coworking 49 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 40.9 of 100, from Who’s There 62 (50%), Coworking 49 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/slovakia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -17547,7 +17547,7 @@
      "display": "52.9 of 100",
      "normalised": 0.529,
      "scored": true,
-     "note": "Community Score 52.9 of 100, from Who’s There 63 (62.5%), Coworking 41 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 50 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 52.9 of 100, from Who’s There 63 (62.5%), Coworking 41 (25%), Nomad Association 0 (6.25%), Nomad Festival 50 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/ukraine",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -17837,7 +17837,7 @@
      "display": "29.5 of 100",
      "normalised": 0.295,
      "scored": true,
-     "note": "Community Score 29.5 of 100, from Who’s There 40 (50%), Coworking 46 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 29.5 of 100, from Who’s There 40 (50%), Coworking 46 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/bahrain",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -18137,7 +18137,7 @@
      "display": "60.4 of 100",
      "normalised": 0.604,
      "scored": true,
-     "note": "Community Score 60.4 of 100, from Who’s There 65 (62.5%), Coworking 55 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 100 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 60.4 of 100, from Who’s There 65 (62.5%), Coworking 55 (25%), Nomad Association 0 (6.25%), Nomad Festival 100 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/estonia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -18467,7 +18467,7 @@
      "display": "44.9 of 100",
      "normalised": 0.449,
      "scored": true,
-     "note": "Community Score 44.9 of 100, from Who’s There 63 (50%), Coworking 41 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 44.9 of 100, from Who’s There 63 (50%), Coworking 41 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/egypt",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -18737,7 +18737,7 @@
      "display": "30.7 of 100",
      "normalised": 0.307,
      "scored": true,
-     "note": "Community Score 30.7 of 100, from Who’s There 47 (50%), Coworking 35 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 30.7 of 100, from Who’s There 47 (50%), Coworking 35 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/moldova",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -18997,7 +18997,7 @@
      "display": "42.4 of 100",
      "normalised": 0.424,
      "scored": true,
-     "note": "Community Score 42.4 of 100, from Who’s There 63 (50%), Coworking 29 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 42.4 of 100, from Who’s There 63 (50%), Coworking 29 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/nepal",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -19267,7 +19267,7 @@
      "display": "33.6 of 100",
      "normalised": 0.336,
      "scored": true,
-     "note": "Community Score 33.6 of 100, from Who’s There 49 (50%), Coworking 34 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 33.6 of 100, from Who’s There 49 (50%), Coworking 34 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/oman",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -19557,7 +19557,7 @@
      "display": "48.4 of 100",
      "normalised": 0.484,
      "scored": true,
-     "note": "Community Score 48.4 of 100, from Who’s There 65 (50%), Coworking 55 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 48.4 of 100, from Who’s There 65 (50%), Coworking 55 (20%), Coliving 25 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/panama",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -19767,7 +19767,7 @@
      "display": "33.0 of 100",
      "normalised": 0.33,
      "scored": true,
-     "note": "Community Score 33.0 of 100, from Who’s There 58 (50%), Coworking 21 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 33.0 of 100, from Who’s There 58 (50%), Coworking 21 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/uzbekistan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -20037,7 +20037,7 @@
      "display": "37.3 of 100",
      "normalised": 0.373,
      "scored": true,
-     "note": "Community Score 37.3 of 100, from Who’s There 60 (50%), Coworking 27 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 37.3 of 100, from Who’s There 60 (50%), Coworking 27 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/bolivia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -20297,7 +20297,7 @@
      "display": "56.3 of 100",
      "normalised": 0.563,
      "scored": true,
-     "note": "Community Score 56.3 of 100, from Who’s There 79 (50%), Coworking 50 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 56.3 of 100, from Who’s There 79 (50%), Coworking 50 (20%), Coliving 22 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/georgia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -20547,7 +20547,7 @@
      "display": "35.8 of 100",
      "normalised": 0.358,
      "scored": true,
-     "note": "Community Score 35.8 of 100, from Who’s There 53 (50%), Coworking 23 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 35.8 of 100, from Who’s There 53 (50%), Coworking 23 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/kyrgyzstan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -20807,7 +20807,7 @@
      "display": "50.1 of 100",
      "normalised": 0.501,
      "scored": true,
-     "note": "Community Score 50.1 of 100, from Who’s There 59 (50%), Coworking 59 (20%), Coliving 44 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 50.1 of 100, from Who’s There 59 (50%), Coworking 59 (20%), Coliving 44 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/norway",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -21107,7 +21107,7 @@
      "display": "38.5 of 100",
      "normalised": 0.385,
      "scored": true,
-     "note": "Community Score 38.5 of 100, from Who’s There 59 (50%), Coworking 45 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 38.5 of 100, from Who’s There 59 (50%), Coworking 45 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/saudi-arabia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -21417,7 +21417,7 @@
      "display": "39.5 of 100",
      "normalised": 0.395,
      "scored": true,
-     "note": "Community Score 39.5 of 100, from Who’s There 61 (50%), Coworking 34 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 39.5 of 100, from Who’s There 61 (50%), Coworking 34 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/uruguay",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -21687,7 +21687,7 @@
      "display": "40.4 of 100",
      "normalised": 0.404,
      "scored": true,
-     "note": "Community Score 40.4 of 100, from Who’s There 57 (50%), Coworking 59 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 40.4 of 100, from Who’s There 57 (50%), Coworking 59 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/iceland",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -21987,7 +21987,7 @@
      "display": "22.4 of 100",
      "normalised": 0.224,
      "scored": true,
-     "note": "Community Score 22.4 of 100, from Who’s There 36 (50%), Coworking 22 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 22.4 of 100, from Who’s There 36 (50%), Coworking 22 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/kuwait",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -22237,7 +22237,7 @@
      "display": "54.4 of 100",
      "normalised": 0.544,
      "scored": true,
-     "note": "Community Score 54.4 of 100, from Who’s There 74 (50%), Coworking 44 (20%), Coliving 31 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 54.4 of 100, from Who’s There 74 (50%), Coworking 44 (20%), Coliving 31 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/morocco",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -22497,7 +22497,7 @@
      "display": "36.4 of 100",
      "normalised": 0.364,
      "scored": true,
-     "note": "Community Score 36.4 of 100, from Who’s There 47 (62.5%), Coworking 28 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 36.4 of 100, from Who’s There 47 (62.5%), Coworking 28 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/el-salvador",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -22767,7 +22767,7 @@
      "display": "44.7 of 100",
      "normalised": 0.447,
      "scored": true,
-     "note": "Community Score 44.7 of 100, from Who’s There 62 (50%), Coworking 40 (20%), Coliving 28 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 44.7 of 100, from Who’s There 62 (50%), Coworking 40 (20%), Coliving 28 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/sri-lanka",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -23017,7 +23017,7 @@
      "display": "49.9 of 100",
      "normalised": 0.499,
      "scored": true,
-     "note": "Community Score 49.9 of 100, from Who’s There 58 (62.5%), Coworking 42 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 50 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 49.9 of 100, from Who’s There 58 (62.5%), Coworking 42 (25%), Nomad Association 0 (6.25%), Nomad Festival 50 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/nigeria",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -23277,7 +23277,7 @@
      "display": "38.7 of 100",
      "normalised": 0.387,
      "scored": true,
-     "note": "Community Score 38.7 of 100, from Who’s There 55 (62.5%), Coworking 18 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 38.7 of 100, from Who’s There 55 (62.5%), Coworking 18 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/nicaragua",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -23547,7 +23547,7 @@
      "display": "61.2 of 100",
      "normalised": 0.612,
      "scored": true,
-     "note": "Community Score 61.2 of 100, from Who’s There 77 (50%), Coworking 49 (20%), Coliving 39 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 61.2 of 100, from Who’s There 77 (50%), Coworking 49 (20%), Coliving 39 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/south-africa",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -23837,7 +23837,7 @@
      "display": "31.0 of 100",
      "normalised": 0.31,
      "scored": true,
-     "note": "Community Score 31.0 of 100, from Who’s There 50 (50%), Coworking 29 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 31.0 of 100, from Who’s There 50 (50%), Coworking 29 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/azerbaijan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -24107,7 +24107,7 @@
      "display": "49.4 of 100",
      "normalised": 0.494,
      "scored": true,
-     "note": "Community Score 49.4 of 100, from Who’s There 68 (50%), Coworking 48 (20%), Coliving 28 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 49.4 of 100, from Who’s There 68 (50%), Coworking 48 (20%), Coliving 28 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/costa-rica",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -24387,7 +24387,7 @@
      "display": "39.9 of 100",
      "normalised": 0.399,
      "scored": true,
-     "note": "Community Score 39.9 of 100, from Who’s There 62 (50%), Coworking 27 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 39.9 of 100, from Who’s There 62 (50%), Coworking 27 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/guatemala",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -24637,7 +24637,7 @@
      "display": "50.4 of 100",
      "normalised": 0.504,
      "scored": true,
-     "note": "Community Score 50.4 of 100, from Who’s There 73 (50%), Coworking 35 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 50.4 of 100, from Who’s There 73 (50%), Coworking 35 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/cambodia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -24897,7 +24897,7 @@
      "display": "39.7 of 100",
      "normalised": 0.397,
      "scored": true,
-     "note": "Community Score 39.7 of 100, from Who’s There 54 (50%), Coworking 50 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 39.7 of 100, from Who’s There 54 (50%), Coworking 50 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/north-macedonia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -25197,7 +25197,7 @@
      "display": "30.9 of 100",
      "normalised": 0.309,
      "scored": true,
-     "note": "Community Score 30.9 of 100, from Who’s There 40 (50%), Coworking 42 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 30.9 of 100, from Who’s There 40 (50%), Coworking 42 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/mauritius",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -25687,7 +25687,7 @@
      "display": "42.3 of 100",
      "normalised": 0.423,
      "scored": true,
-     "note": "Community Score 42.3 of 100, from Who’s There 61 (50%), Coworking 24 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 42.3 of 100, from Who’s There 61 (50%), Coworking 24 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/dominican-republic",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -25957,7 +25957,7 @@
      "display": "33.9 of 100",
      "normalised": 0.339,
      "scored": true,
-     "note": "Community Score 33.9 of 100, from Who’s There 60 (50%), Coworking 20 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 33.9 of 100, from Who’s There 60 (50%), Coworking 20 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/kazakhstan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -26217,7 +26217,7 @@
      "display": "29.2 of 100",
      "normalised": 0.292,
      "scored": true,
-     "note": "Community Score 29.2 of 100, from Who’s There 48 (50%), Coworking 15 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 29.2 of 100, from Who’s There 48 (50%), Coworking 15 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/madagascar",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -26467,7 +26467,7 @@
      "display": "29.0 of 100",
      "normalised": 0.29,
      "scored": true,
-     "note": "Community Score 29.0 of 100, from Who’s There 40 (50%), Coworking 31 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 29.0 of 100, from Who’s There 40 (50%), Coworking 31 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/mongolia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -26737,7 +26737,7 @@
      "display": "47.9 of 100",
      "normalised": 0.479,
      "scored": true,
-     "note": "Community Score 47.9 of 100, from Who’s There 73 (62.5%), Coworking 8 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 47.9 of 100, from Who’s There 73 (62.5%), Coworking 8 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/russia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -27017,7 +27017,7 @@
      "display": "16.6 of 100",
      "normalised": 0.166,
      "scored": true,
-     "note": "Community Score 16.6 of 100, from Who’s There 23 (50%), Coworking 25 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 16.6 of 100, from Who’s There 23 (50%), Coworking 25 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/suriname",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -27247,7 +27247,7 @@
      "display": "32.1 of 100",
      "normalised": 0.321,
      "scored": true,
-     "note": "Community Score 32.1 of 100, from Who’s There 56 (50%), Coworking 21 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 32.1 of 100, from Who’s There 56 (50%), Coworking 21 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/tanzania",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -27507,7 +27507,7 @@
      "display": "45.9 of 100",
      "normalised": 0.459,
      "scored": true,
-     "note": "Community Score 45.9 of 100, from Who’s There 61 (50%), Coworking 40 (20%), Coliving 0 (20%), Nomad Association 50 (5%), Annual Nomad Event 100 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 45.9 of 100, from Who’s There 61 (50%), Coworking 40 (20%), Coliving 0 (20%), Nomad Association 50 (5%), Nomad Festival 100 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/bosnia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -27797,7 +27797,7 @@
      "display": "37.2 of 100",
      "normalised": 0.372,
      "scored": true,
-     "note": "Community Score 37.2 of 100, from Who’s There 50 (62.5%), Coworking 23 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 37.2 of 100, from Who’s There 50 (62.5%), Coworking 23 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/bangladesh",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -28057,7 +28057,7 @@
      "display": "35.7 of 100",
      "normalised": 0.357,
      "scored": true,
-     "note": "Community Score 35.7 of 100, from Who’s There 36 (62.5%), Coworking 52 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 35.7 of 100, from Who’s There 36 (62.5%), Coworking 52 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/brunei",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -28297,7 +28297,7 @@
      "display": "28.9 of 100",
      "normalised": 0.289,
      "scored": true,
-     "note": "Community Score 28.9 of 100, from Who’s There 51 (50%), Coworking 16 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 28.9 of 100, from Who’s There 51 (50%), Coworking 16 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/rwanda",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -28567,7 +28567,7 @@
      "display": "16.2 of 100",
      "normalised": 0.162,
      "scored": true,
-     "note": "Community Score 16.2 of 100, from Who’s There 27 (50%), Coworking 14 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 16.2 of 100, from Who’s There 27 (50%), Coworking 14 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/botswana",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -28817,7 +28817,7 @@
      "display": "30.9 of 100",
      "normalised": 0.309,
      "scored": true,
-     "note": "Community Score 30.9 of 100, from Who’s There 47 (50%), Coworking 27 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 30.9 of 100, from Who’s There 47 (50%), Coworking 27 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/honduras",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -29077,7 +29077,7 @@
      "display": "20.8 of 100",
      "normalised": 0.208,
      "scored": true,
-     "note": "Community Score 20.8 of 100, from Who’s There 33 (50%), Coworking 22 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 20.8 of 100, from Who’s There 33 (50%), Coworking 22 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/algeria",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -29307,7 +29307,7 @@
      "display": "23.5 of 100",
      "normalised": 0.235,
      "scored": true,
-     "note": "Community Score 23.5 of 100, from Who’s There 38 (50%), Coworking 23 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 23.5 of 100, from Who’s There 38 (50%), Coworking 23 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/uganda",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -29567,7 +29567,7 @@
      "display": "31.9 of 100",
      "normalised": 0.319,
      "scored": true,
-     "note": "Community Score 31.9 of 100, from Who’s There 49 (50%), Coworking 37 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 31.9 of 100, from Who’s There 49 (50%), Coworking 37 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/cape-verde",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -29797,7 +29797,7 @@
      "display": "26.1 of 100",
      "normalised": 0.261,
      "scored": true,
-     "note": "Community Score 26.1 of 100, from Who’s There 40 (50%), Coworking 29 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 26.1 of 100, from Who’s There 40 (50%), Coworking 29 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/ghana",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -30057,7 +30057,7 @@
      "display": "27.8 of 100",
      "normalised": 0.278,
      "scored": true,
-     "note": "Community Score 27.8 of 100, from Who’s There 51 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 27.8 of 100, from Who’s There 51 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/venezuela",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -30307,7 +30307,7 @@
      "display": "21.1 of 100",
      "normalised": 0.211,
      "scored": true,
-     "note": "Community Score 21.1 of 100, from Who’s There 37 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 21.1 of 100, from Who’s There 37 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/zambia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -30547,7 +30547,7 @@
      "display": "18.1 of 100",
      "normalised": 0.181,
      "scored": true,
-     "note": "Community Score 18.1 of 100, from Who’s There 33 (50%), Coworking 9 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 18.1 of 100, from Who’s There 33 (50%), Coworking 9 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/tajikistan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -30807,7 +30807,7 @@
      "display": "22.8 of 100",
      "normalised": 0.228,
      "scored": true,
-     "note": "Community Score 22.8 of 100, from Who’s There 30 (50%), Coworking 27 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 22.8 of 100, from Who’s There 30 (50%), Coworking 27 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/trinidad-and-tobago",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -31077,7 +31077,7 @@
      "display": "31.1 of 100",
      "normalised": 0.311,
      "scored": true,
-     "note": "Community Score 31.1 of 100, from Who’s There 54 (50%), Coworking 20 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 31.1 of 100, from Who’s There 54 (50%), Coworking 20 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/belarus",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -31327,7 +31327,7 @@
      "display": "18.8 of 100",
      "normalised": 0.188,
      "scored": true,
-     "note": "Community Score 18.8 of 100, from Who’s There 23 (50%), Coworking 35 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 18.8 of 100, from Who’s There 23 (50%), Coworking 35 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/guyana",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -31577,7 +31577,7 @@
      "display": "16.7 of 100",
      "normalised": 0.167,
      "scored": true,
-     "note": "Community Score 16.7 of 100, from Who’s There 28 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 16.7 of 100, from Who’s There 28 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/iraq",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -31817,7 +31817,7 @@
      "display": "29.3 of 100",
      "normalised": 0.293,
      "scored": true,
-     "note": "Community Score 29.3 of 100, from Who’s There 46 (50%), Coworking 21 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 29.3 of 100, from Who’s There 46 (50%), Coworking 21 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/jamaica",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -32067,7 +32067,7 @@
      "display": "17.9 of 100",
      "normalised": 0.179,
      "scored": true,
-     "note": "Community Score 17.9 of 100, from Who’s There 30 (50%), Coworking 14 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 17.9 of 100, from Who’s There 30 (50%), Coworking 14 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/mozambique",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -32307,7 +32307,7 @@
      "display": "18.3 of 100",
      "normalised": 0.183,
      "scored": true,
-     "note": "Community Score 18.3 of 100, from Who’s There 27 (50%), Coworking 23 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 18.3 of 100, from Who’s There 27 (50%), Coworking 23 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/zimbabwe",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -32557,7 +32557,7 @@
      "display": "31.5 of 100",
      "normalised": 0.315,
      "scored": true,
-     "note": "Community Score 31.5 of 100, from Who’s There 52 (50%), Coworking 29 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 31.5 of 100, from Who’s There 52 (50%), Coworking 29 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/belize",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -32797,7 +32797,7 @@
      "display": "22.5 of 100",
      "normalised": 0.225,
      "scored": true,
-     "note": "Community Score 22.5 of 100, from Who’s There 38 (50%), Coworking 16 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 22.5 of 100, from Who’s There 38 (50%), Coworking 16 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/senegal",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -33047,7 +33047,7 @@
      "display": "16.2 of 100",
      "normalised": 0.162,
      "scored": true,
-     "note": "Community Score 16.2 of 100, from Who’s There 24 (50%), Coworking 20 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 16.2 of 100, from Who’s There 24 (50%), Coworking 20 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/cote-divoire",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -33527,7 +33527,7 @@
      "display": "32.9 of 100",
      "normalised": 0.329,
      "scored": true,
-     "note": "Community Score 32.9 of 100, from Who’s There 50 (50%), Coworking 40 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 32.9 of 100, from Who’s There 50 (50%), Coworking 40 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/the-bahamas",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -33757,7 +33757,7 @@
      "display": "12.7 of 100",
      "normalised": 0.127,
      "scored": true,
-     "note": "Community Score 12.7 of 100, from Who’s There 23 (50%), Coworking 5 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 12.7 of 100, from Who’s There 23 (50%), Coworking 5 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/papua-new-guinea",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -34007,7 +34007,7 @@
      "display": "14.0 of 100",
      "normalised": 0.14,
      "scored": true,
-     "note": "Community Score 14.0 of 100, from Who’s There 25 (50%), Coworking 7 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 14.0 of 100, from Who’s There 25 (50%), Coworking 7 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/dr-congo",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -36207,7 +36207,7 @@
      "display": "41.7 of 100",
      "normalised": 0.417,
      "scored": true,
-     "note": "Community Score 41.7 of 100, from Who’s There 60 (50%), Coworking 59 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 41.7 of 100, from Who’s There 60 (50%), Coworking 59 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/andorra",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -37827,7 +37827,7 @@
      "display": "39.8 of 100",
      "normalised": 0.398,
      "scored": true,
-     "note": "Community Score 39.8 of 100, from Who’s There 48 (83.3%), Nomad Association 0 (8.33%), Annual Nomad Event 0 (8.33%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 39.8 of 100, from Who’s There 48 (83.3%), Nomad Association 0 (8.33%), Nomad Festival 0 (8.33%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/maldives",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -38257,7 +38257,7 @@
      "display": "26.4 of 100",
      "normalised": 0.264,
      "scored": true,
-     "note": "Community Score 26.4 of 100, from Who’s There 43 (50%), Coworking 24 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 26.4 of 100, from Who’s There 43 (50%), Coworking 24 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/iran",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -38467,7 +38467,7 @@
      "display": "30.2 of 100",
      "normalised": 0.302,
      "scored": true,
-     "note": "Community Score 30.2 of 100, from Who’s There 43 (50%), Coworking 44 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 30.2 of 100, from Who’s There 43 (50%), Coworking 44 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/aruba",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -38707,7 +38707,7 @@
      "display": "29.1 of 100",
      "normalised": 0.291,
      "scored": true,
-     "note": "Community Score 29.1 of 100, from Who’s There 37 (50%), Coworking 39 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 29.1 of 100, from Who’s There 37 (50%), Coworking 39 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 50 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/barbados",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -38967,7 +38967,7 @@
      "display": "20.6 of 100",
      "normalised": 0.206,
      "scored": true,
-     "note": "Community Score 20.6 of 100, from Who’s There 36 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 20.6 of 100, from Who’s There 36 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/fiji",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -39387,7 +39387,7 @@
      "display": "17.2 of 100",
      "normalised": 0.172,
      "scored": true,
-     "note": "Community Score 17.2 of 100, from Who’s There 28 (50%), Coworking 15 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 17.2 of 100, from Who’s There 28 (50%), Coworking 15 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/syria",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -39597,7 +39597,7 @@
      "display": "20.8 of 100",
      "normalised": 0.208,
      "scored": true,
-     "note": "Community Score 20.8 of 100, from Who’s There 24 (50%), Coworking 43 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 20.8 of 100, from Who’s There 24 (50%), Coworking 43 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/grenada",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -39977,7 +39977,7 @@
      "display": "14.1 of 100",
      "normalised": 0.141,
      "scored": true,
-     "note": "Community Score 14.1 of 100, from Who’s There 21 (50%), Coworking 18 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 14.1 of 100, from Who’s There 21 (50%), Coworking 18 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/gambia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -40417,7 +40417,7 @@
      "display": "17.4 of 100",
      "normalised": 0.174,
      "scored": true,
-     "note": "Community Score 17.4 of 100, from Who’s There 24 (50%), Coworking 26 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 17.4 of 100, from Who’s There 24 (50%), Coworking 26 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/palestine",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -40627,7 +40627,7 @@
      "display": "16.7 of 100",
      "normalised": 0.167,
      "scored": true,
-     "note": "Community Score 16.7 of 100, from Who’s There 27 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 16.7 of 100, from Who’s There 27 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/sierra-leone",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -40857,7 +40857,7 @@
      "display": "14.0 of 100",
      "normalised": 0.14,
      "scored": true,
-     "note": "Community Score 14.0 of 100, from Who’s There 22 (50%), Coworking 14 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 14.0 of 100, from Who’s There 22 (50%), Coworking 14 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/lesotho",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -41097,7 +41097,7 @@
      "display": "14.1 of 100",
      "normalised": 0.141,
      "scored": true,
-     "note": "Community Score 14.1 of 100, from Who’s There 25 (50%), Coworking 8 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 14.1 of 100, from Who’s There 25 (50%), Coworking 8 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/malawi",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -41297,7 +41297,7 @@
      "display": "16.3 of 100",
      "normalised": 0.163,
      "scored": true,
-     "note": "Community Score 16.3 of 100, from Who’s There 26 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 16.3 of 100, from Who’s There 26 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/bhutan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -41537,7 +41537,7 @@
      "display": "31.8 of 100",
      "normalised": 0.318,
      "scored": true,
-     "note": "Community Score 31.8 of 100, from Who’s There 58 (50%), Coworking 15 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 31.8 of 100, from Who’s There 58 (50%), Coworking 15 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/laos",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -41747,7 +41747,7 @@
      "display": "15.2 of 100",
      "normalised": 0.152,
      "scored": true,
-     "note": "Community Score 15.2 of 100, from Who’s There 24 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 15.2 of 100, from Who’s There 24 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/east-timor",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -42007,7 +42007,7 @@
      "display": "23.0 of 100",
      "normalised": 0.23,
      "scored": true,
-     "note": "Community Score 23.0 of 100, from Who’s There 32 (50%), Coworking 35 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 23.0 of 100, from Who’s There 32 (50%), Coworking 35 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/antigua-and-barbuda",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -42407,7 +42407,7 @@
      "display": "15.8 of 100",
      "normalised": 0.158,
      "scored": true,
-     "note": "Community Score 15.8 of 100, from Who’s There 25 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 15.8 of 100, from Who’s There 25 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/mauritania",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -42627,7 +42627,7 @@
      "display": "11.7 of 100",
      "normalised": 0.117,
      "scored": true,
-     "note": "Community Score 11.7 of 100, from Who’s There 18 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 11.7 of 100, from Who’s There 18 (50%), Coworking 13 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/burkina-faso",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -42857,7 +42857,7 @@
      "display": "13.3 of 100",
      "normalised": 0.133,
      "scored": true,
-     "note": "Community Score 13.3 of 100, from Who’s There 21 (50%), Coworking 14 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 13.3 of 100, from Who’s There 21 (50%), Coworking 14 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/gabon",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -43077,7 +43077,7 @@
      "display": "11.4 of 100",
      "normalised": 0.114,
      "scored": true,
-     "note": "Community Score 11.4 of 100, from Who’s There 21 (50%), Coworking 4 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 11.4 of 100, from Who’s There 21 (50%), Coworking 4 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/sudan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -43277,7 +43277,7 @@
      "display": "13.2 of 100",
      "normalised": 0.132,
      "scored": true,
-     "note": "Community Score 13.2 of 100, from Who’s There 21 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 13.2 of 100, from Who’s There 21 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/south-sudan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -43507,7 +43507,7 @@
      "display": "9.1 of 100",
      "normalised": 0.091,
      "scored": true,
-     "note": "Community Score 9.1 of 100, from Who’s There 16 (50%), Coworking 5 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 9.1 of 100, from Who’s There 16 (50%), Coworking 5 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/niger",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -43727,7 +43727,7 @@
      "display": "11.1 of 100",
      "normalised": 0.111,
      "scored": true,
-     "note": "Community Score 11.1 of 100, from Who’s There 18 (50%), Coworking 10 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 11.1 of 100, from Who’s There 18 (50%), Coworking 10 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/somalia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -43927,7 +43927,7 @@
      "display": "17.2 of 100",
      "normalised": 0.172,
      "scored": true,
-     "note": "Community Score 17.2 of 100, from Who’s There 27 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 17.2 of 100, from Who’s There 27 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/bermuda",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -44157,7 +44157,7 @@
      "display": "13.4 of 100",
      "normalised": 0.134,
      "scored": true,
-     "note": "Community Score 13.4 of 100, from Who’s There 22 (50%), Coworking 11 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 13.4 of 100, from Who’s There 22 (50%), Coworking 11 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/haiti",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -44577,7 +44577,7 @@
      "display": "14.2 of 100",
      "normalised": 0.142,
      "scored": true,
-     "note": "Community Score 14.2 of 100, from Who’s There 26 (50%), Coworking 6 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 14.2 of 100, from Who’s There 26 (50%), Coworking 6 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/turkmenistan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -44797,7 +44797,7 @@
      "display": "8.8 of 100",
      "normalised": 0.088,
      "scored": true,
-     "note": "Community Score 8.8 of 100, from Who’s There 14 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 8.8 of 100, from Who’s There 14 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/congo",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -45007,7 +45007,7 @@
      "display": "13.2 of 100",
      "normalised": 0.132,
      "scored": true,
-     "note": "Community Score 13.2 of 100, from Who’s There 21 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 13.2 of 100, from Who’s There 21 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/liberia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -45207,7 +45207,7 @@
      "display": "7.0 of 100",
      "normalised": 0.07,
      "scored": true,
-     "note": "Community Score 7.0 of 100, from Who’s There 11 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 7.0 of 100, from Who’s There 11 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/central-african-republic",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -45427,7 +45427,7 @@
      "display": "4.5 of 100",
      "normalised": 0.045,
      "scored": true,
-     "note": "Community Score 4.5 of 100, from Who’s There 7 (50%), Coworking 5 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 4.5 of 100, from Who’s There 7 (50%), Coworking 5 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/chad",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -45657,7 +45657,7 @@
      "display": "12.7 of 100",
      "normalised": 0.127,
      "scored": true,
-     "note": "Community Score 12.7 of 100, from Who’s There 22 (50%), Coworking 8 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 12.7 of 100, from Who’s There 22 (50%), Coworking 8 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/mali",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -45877,7 +45877,7 @@
      "display": "7.0 of 100",
      "normalised": 0.07,
      "scored": true,
-     "note": "Community Score 7.0 of 100, from Who’s There 11 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 7.0 of 100, from Who’s There 11 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/solomon-islands",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -46067,7 +46067,7 @@
      "display": "7.0 of 100",
      "normalised": 0.07,
      "scored": true,
-     "note": "Community Score 7.0 of 100, from Who’s There 11 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 7.0 of 100, from Who’s There 11 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/eritrea",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -46307,7 +46307,7 @@
      "display": "39.5 of 100",
      "normalised": 0.395,
      "scored": true,
-     "note": "Community Score 39.5 of 100, from Who’s There 51 (62.5%), Coworking 17 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 50 (6.25%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 39.5 of 100, from Who’s There 51 (62.5%), Coworking 17 (25%), Nomad Association 0 (6.25%), Nomad Festival 50 (6.25%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/namibia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -46567,7 +46567,7 @@
      "display": "38.1 of 100",
      "normalised": 0.381,
      "scored": true,
-     "note": "Community Score 38.1 of 100, from Who’s There 56 (50%), Coworking 41 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 38.1 of 100, from Who’s There 56 (50%), Coworking 41 (20%), Coliving 11 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/kenya",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -46817,7 +46817,7 @@
      "display": "28.9 of 100",
      "normalised": 0.289,
      "scored": true,
-     "note": "Community Score 28.9 of 100, from Who’s There 42 (50%), Coworking 40 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 28.9 of 100, from Who’s There 42 (50%), Coworking 40 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/pakistan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -47097,7 +47097,7 @@
      "display": "37.3 of 100",
      "normalised": 0.373,
      "scored": true,
-     "note": "Community Score 37.3 of 100, from Who’s There 47 (50%), Coworking 53 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 37.3 of 100, from Who’s There 47 (50%), Coworking 53 (20%), Coliving 17 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/tunisia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -47347,7 +47347,7 @@
      "display": "29.5 of 100",
      "normalised": 0.295,
      "scored": true,
-     "note": "Community Score 29.5 of 100, from Who’s There 54 (50%), Coworking 11 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 29.5 of 100, from Who’s There 54 (50%), Coworking 11 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/cuba",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -47577,7 +47577,7 @@
      "display": "23.9 of 100",
      "normalised": 0.239,
      "scored": true,
-     "note": "Community Score 23.9 of 100, from Who’s There 44 (50%), Coworking 10 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 23.9 of 100, from Who’s There 44 (50%), Coworking 10 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/ethiopia",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -47817,7 +47817,7 @@
      "display": "34.8 of 100",
      "normalised": 0.348,
      "scored": true,
-     "note": "Community Score 34.8 of 100, from Who’s There 53 (50%), Coworking 42 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more.",
+     "note": "Community Score 34.8 of 100, from Who’s There 53 (50%), Coworking 42 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more.",
      "source": "https://nomads.com/lebanon",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -48057,7 +48057,7 @@
      "display": "13.7 of 100",
      "normalised": 0.137,
      "scored": true,
-     "note": "Community Score 13.7 of 100, from Who’s There 20 (50%), Coworking 19 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 13.7 of 100, from Who’s There 20 (50%), Coworking 19 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/libya",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -48287,7 +48287,7 @@
      "display": "18.1 of 100",
      "normalised": 0.181,
      "scored": true,
-     "note": "Community Score 18.1 of 100, from Who’s There 29 (50%), Coworking 17 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 18.1 of 100, from Who’s There 29 (50%), Coworking 17 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/angola",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -48537,7 +48537,7 @@
      "display": "29.3 of 100",
      "normalised": 0.293,
      "scored": true,
-     "note": "Community Score 29.3 of 100, from Who’s There 48 (50%), Coworking 26 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 29.3 of 100, from Who’s There 48 (50%), Coworking 26 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/myanmar",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -48777,7 +48777,7 @@
      "display": "19.4 of 100",
      "normalised": 0.194,
      "scored": true,
-     "note": "Community Score 19.4 of 100, from Who’s There 29 (50%), Coworking 25 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 19.4 of 100, from Who’s There 29 (50%), Coworking 25 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/cameroon",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -49017,7 +49017,7 @@
      "display": "13.0 of 100",
      "normalised": 0.13,
      "scored": true,
-     "note": "Community Score 13.0 of 100, from Who’s There 24 (50%), Coworking 4 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 13.0 of 100, from Who’s There 24 (50%), Coworking 4 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/afghanistan",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -49237,7 +49237,7 @@
      "display": "8.8 of 100",
      "normalised": 0.088,
      "scored": true,
-     "note": "Community Score 8.8 of 100, from Who’s There 14 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Annual Nomad Event 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 8.8 of 100, from Who’s There 14 (62.5%), Coliving 0 (25%), Nomad Association 0 (6.25%), Nomad Festival 0 (6.25%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/yemen",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -49457,7 +49457,7 @@
      "display": "16.5 of 100",
      "normalised": 0.165,
      "scored": true,
-     "note": "Community Score 16.5 of 100, from Who’s There 28 (50%), Coworking 12 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 16.5 of 100, from Who’s There 28 (50%), Coworking 12 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/togo",
      "verified": true,
      "lastChecked": "2026-12-12"
@@ -49687,7 +49687,7 @@
      "display": "9.2 of 100",
      "normalised": 0.092,
      "scored": true,
-     "note": "Community Score 9.2 of 100, from Who’s There 16 (50%), Coworking 5 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Annual Nomad Event 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
+     "note": "Community Score 9.2 of 100, from Who’s There 16 (50%), Coworking 5 (20%), Coliving 0 (20%), Nomad Association 0 (5%), Nomad Festival 0 (5%). Missing parts are left out and the rest count for more. Who’s There rests on logged visits alone.",
      "source": "https://nomads.com/guinea",
      "verified": true,
      "lastChecked": "2026-12-12"
