@@ -471,3 +471,36 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  /* rev99r: the table runs 52px wider than the text column (26px each side) so the Stay Mix bar reaches about 160px. The toolbar above is unchanged. */
  .nci-lead .nci-rank>.ng-wrap{width:calc(100% + 3.25rem);margin-inline:-1.625rem}
 }
+
+/* rev101: Index toolbar on one row. Visit, Stay and Settle, then Set Your Own Weights as a solid coral button with the tabs' shape, height, padding and text size, then Search Countries at the right edge.
+   The All Regions filter is removed. Lighter tabs: 1px outline, small text, filled ink active state. Desktop edges line up with the table (26px wider than the text column on each side). */
+.nci-lead .nci-primary{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;margin:0 0 var(--space-2)}
+.nci-lead .nci-primary .nci-views{display:inline-flex;flex-wrap:nowrap;gap:0;margin:0;border:var(--hair) solid var(--ink)}
+.nci-lead .nci-primary .nci-views .nci-view{flex:1 1 auto;min-width:5.5rem;height:2.25rem;min-height:2.25rem;padding:.3em 1.1em;font:400 var(--t-small)/1.2 var(--font-body);border:0;border-radius:0;background:transparent;color:var(--ink);box-sizing:border-box;white-space:nowrap}
+.nci-lead .nci-primary .nci-views .nci-view+.nci-view{margin-left:0;border-left:var(--hair) solid var(--ink)}
+.nci-lead .nci-primary .nci-views .nci-view:hover{background:var(--hover-tint-strong)}
+.nci-lead .nci-primary .nci-views .nci-view.is-on{background:var(--ink);color:var(--parchment);font-weight:600}
+.nci-lead .nci-primary .nci-modes{display:flex;margin:0}
+.nci-lead .nci-primary #nci-adj{height:calc(2.25rem + 2*var(--hair));min-height:calc(2.25rem + 2*var(--hair));padding:.3em 1.1em;font:600 var(--t-small)/1.2 var(--font-body);border:0;border-radius:0;background:var(--coral);color:var(--ink);white-space:nowrap;box-sizing:border-box}
+.nci-lead .nci-primary #nci-adj:hover{background:var(--coral);box-shadow:inset 0 0 0 100vmax rgba(0,39,43,.08)}
+.nci-lead .nci-primary #nci-adj.is-on{background:var(--coral);color:var(--ink);font-weight:600}
+.nci-lead .nci-primary #nci-adj:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.nci-lead .nci-primary>.nci-fld{order:2;flex:0 1 16rem;min-width:0;margin:0 0 0 auto}
+.nci-lead .nci-primary>.nci-fld input{height:2.25rem;min-height:2.25rem;padding:.3em .6em;font:400 var(--t-small)/1.3 var(--font-body);color:var(--ink);border:var(--hair) solid var(--rule-strong);border-radius:0;background:transparent;box-sizing:border-box;width:100%;min-width:0}
+.nci-lead .nci-primary>.nci-fld input:focus{border-color:var(--ink)}
+@media(min-width:1024px){
+ .nci-lead .nci-rank>.nci-primary{width:calc(100% + 3.25rem);margin-inline:-1.625rem;flex-wrap:nowrap}
+}
+@media(max-width:1023.98px){
+ .nci-lead .nci-primary .nci-views{flex:1 1 100%}
+ .nci-lead .nci-primary>.nci-fld{order:2;flex:1 1 0;margin-left:0}
+ .nci-lead .nci-primary .nci-modes{order:3}
+}
+/* rev101: with the secondary row (search and region) gone, the open weights rail starts on the table header row again (it was row 5, now row 4). Desktop only. */
+@media(min-width:1024px){
+ .nci-app.w-open .nci-rank>.nci-rail{grid-row:4/span 4 !important}
+}
+/* rev101: on narrow phones the search box and Set Your Own Weights cannot share a line without cutting off "Search Countries", so each takes its own line. */
+@media(max-width:479.98px){
+ .nci-lead .nci-primary>.nci-fld{flex:1 1 100%}
+}
