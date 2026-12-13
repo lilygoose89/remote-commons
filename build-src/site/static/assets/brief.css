@@ -170,3 +170,14 @@ html.bf-on .bf-root{display:block}
   html.bf-on .bf-sheet{transform:none;position:static}
   .bf-sheet,.bf-cell,.bf-fr .bf-fb i,.bf-fr .bf-fb,.bf-cell .bf-cn i,.bf-tag{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+
+/* Brief call to action: a section at the bottom of the Thailand page, after How the Points Work. Pitch on the left, the solid coral Build Your Brief button on the right. */
+.bf-cta{margin-top:var(--section-space)}
+.bf-cta-in{display:flex;align-items:center;justify-content:space-between;gap:var(--space-6) var(--space-8);background:var(--ink);color:var(--on-ink);padding:var(--space-8)}
+.bf-cta-t{display:grid;gap:var(--space-2);min-width:0}
+.bf-cta-t h2{margin:0;color:var(--on-ink);font-size:clamp(1.4rem,2.4vw,1.8rem)}
+.bf-cta-t p{margin:0;color:var(--on-ink);max-width:40rem}
+.bf-cta-btn{flex:none;font:600 var(--t-body)/1 var(--font-body);background:var(--coral);color:var(--ink);border:0;border-radius:0;padding:.85rem 1.4rem;cursor:pointer}
+.bf-cta-btn:hover{filter:brightness(.94)}
+.bf-cta-btn:focus-visible{outline:2px solid var(--on-ink);outline-offset:3px}
+@media(max-width:759.98px){.bf-cta-in{flex-direction:column;align-items:flex-start;padding:var(--space-6) var(--space-5)}.bf-cta-btn{align-self:flex-end}}

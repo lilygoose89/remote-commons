@@ -33,7 +33,7 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
 # Cache-busting versions for the Index page's own assets; bump the number when that file changes.
-INDEX_ASSET_V={'index.css':'132','nci.js':'132'}
+INDEX_ASSET_V={'index.css':'133','nci.js':'133'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={

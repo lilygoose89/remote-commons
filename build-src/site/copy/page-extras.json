@@ -4,12 +4,12 @@
   {
    "page": "index/thailand/index.html",
    "find": "<link rel=\"stylesheet\" href=\"../../assets/breakdown.css\"><link rel=\"icon\" href=\"../../assets/favicon.svg\" type=\"image/svg+xml\">",
-   "replace": "<link rel=\"stylesheet\" href=\"../../assets/breakdown.css\"><link rel=\"stylesheet\" href=\"../../assets/brief.css\"><style>.oa h2{margin-bottom:var(--space-2)}.oa-i{display:grid;grid-template-columns:var(--cb-side) minmax(0,1fr);gap:var(--space-5);padding:var(--space-3) 0 var(--space-4);border-top:1px solid var(--rule)}.oa-i:first-of-type{border-top:3px solid var(--ink)}.oa-i h3{margin:0;font-size:1.3rem}.oa-i p{margin:0;max-width:42rem}.oa-i p.small{margin-top:var(--space-2)}.oa-dtv{margin-top:var(--space-2)}</style><link rel=\"icon\" href=\"../../assets/favicon.svg\" type=\"image/svg+xml\">"
+   "replace": "<link rel=\"stylesheet\" href=\"../../assets/breakdown.css\"><link rel=\"stylesheet\" href=\"../../assets/brief.css?v=133\"><style>.oa h2{margin-bottom:var(--space-2)}.oa-i{display:grid;grid-template-columns:var(--cb-side) minmax(0,1fr);gap:var(--space-5);padding:var(--space-3) 0 var(--space-4);border-top:1px solid var(--rule)}.oa-i:first-of-type{border-top:3px solid var(--ink)}.oa-i h3{margin:0;font-size:1.3rem}.oa-i p{margin:0;max-width:42rem}.oa-i p.small{margin-top:var(--space-2)}.oa-dtv{margin-top:var(--space-2)}</style><link rel=\"icon\" href=\"../../assets/favicon.svg\" type=\"image/svg+xml\">"
   },
   {
    "page": "index/thailand/index.html",
    "find": "</div><p class=\"nci-back\">",
-   "replace": "</div><div class=\"ct-acts\"><button type=\"button\" class=\"bf-open\" data-bf-code=\"TH\" data-bf-tip=\"Make a one-page brief for this country. Index numbers stay locked and sourced.\" aria-haspopup=\"dialog\">Brief</button><p class=\"nci-back\">"
+   "replace": "</div><div class=\"ct-acts\"><p class=\"nci-back\">"
   },
   {
    "page": "index/thailand/index.html",
@@ -45,6 +45,11 @@
    "page": "index/singapore/index.html",
    "find": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. 31 of 89 countries with data share this result.\" data-tw=\"Wo",
    "replace": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0. 31 of 89 countries with data share this result.\" data-tw=\"Wo"
+  },
+  {
+   "page": "index/thailand/index.html",
+   "find": "</main>",
+   "replace": "<section class=\"nci-sec bf-cta\" id=\"brief-cta\" aria-labelledby=\"bf-cta-h\"><div class=\"bf-cta-in\"><div class=\"bf-cta-t\"><h2 id=\"bf-cta-h\">Advocating for Nomads in Thailand?</h2><p>Turn this data into a one-page brief for your government or association.</p></div><button type=\"button\" class=\"bf-cta-btn\" data-bf-code=\"TH\" aria-haspopup=\"dialog\">Build Your Brief</button></div></section></main>"
   }
  ]
 }
