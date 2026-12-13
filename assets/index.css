@@ -335,7 +335,6 @@ details.nci-fr[open] .nci-fx::before{content:'\2013'}
 .nci-tbl .off,.nci-tbl tr[hidden]{display:none}
 .nci-tbl tbody td{background:transparent;border:0;border-bottom:var(--hair) solid var(--rule);border-radius:0}
 .nci-tbl tbody td.f{border-left:var(--hair) solid var(--rule)}
-main>.hero.nci-hero{padding-block:1.1rem .9rem;margin-bottom:var(--space-3)}
 .nci-tbl thead th{border-bottom:var(--hair) solid var(--ink);font:600 .74rem/1.1 var(--font-body);color:var(--ink);vertical-align:bottom}
 .nci-tbl thead th.f{padding:0;background:rgba(var(--h),.16);border-top:3px solid var(--bc)}
 .nci-tbl thead th.g-rk,.nci-tbl thead th.g-cn,.nci-tbl thead th.g-bar{padding:.45rem .5rem;font:600 .74rem/1.1 var(--font-body)}
@@ -374,6 +373,7 @@ tr.gr:focus-within>*{box-shadow:inset 0 0 0 999px rgba(0,39,43,.06)}
 .gr.is-gated td.f{opacity:.55}
 .nci-lead .nci-more{margin-top:var(--space-4)}
 @media(min-width:1024px){
+ main>.hero.nci-hero{padding-block:1.1rem .9rem;margin-bottom:var(--space-3)}
  .nci-lead .nci-rank{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem}
  .nci-lead .nci-views{order:1}
  .nci-lead .nci-bar2{order:2;flex:1 1 30rem;margin:0;display:flex;gap:.5rem 1rem;align-items:center}
@@ -389,11 +389,13 @@ tr.gr:focus-within>*{box-shadow:inset 0 0 0 999px rgba(0,39,43,.06)}
 @media(max-width:1023.98px){
  .nci-tbl .f,.nci-tbl .g-bar{display:none}
  .nci-tbl th,.nci-tbl td{padding:.5rem .4rem;white-space:normal}
+ .nci-tbl thead th.g-sc{font-size:.72rem}
  .g-cn{min-width:0}
- .g-cn small{display:block;margin:.1rem 0 0}
+ .g-n{display:block;font-size:1.08rem;line-height:1.1}
+ .g-cn small{display:block;margin:0;font:400 .66rem/1.25 var(--font-body);max-width:12rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .g-cn .rg{display:inline}
  .g-cn .fl:not(:empty)::before{content:" \00b7 "}
- .g-sc{width:3.2rem;text-align:right}
+ .g-sc{width:3.2rem;text-align:right;font-size:1.35rem}
  .nci-tbl thead th.g-sc .ng-hk{text-align:right}
  .nci-legend{display:none}
  tr.gr{cursor:pointer}
