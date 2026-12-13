@@ -380,8 +380,8 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 /* rev99c: one column grid for the Index table (desktop). Fixed layout, so sorting, expanding and collapsing never move a column.
    Every column is its content (the "fit" tokens, in tiers) plus one gutter on each side. Mix is the only flexible column and takes the spare width. */
 @media(min-width:1024px){
- .nci-tbl{--gut:.1875rem;--fit-country:8.875rem;--fit-score:3.125rem;--mix-min:2.5rem;
-  --fit-1:3rem;--fit-2:3.375rem;--fit-3:3.875rem;--fit-4:4.375rem;--fit-5:4.5rem;--fit-6:4.75rem;--fit-tax:4rem;--fit-path:3.875rem;--fit-nomad:3.125rem;
+ .nci-tbl{--gut:.1875rem;--fit-country:7.625rem;--fit-score:3.125rem;--mix-min:2.5rem;
+  --fit-1:3rem;--fit-2:3.375rem;--fit-3:3.875rem;--fit-4:4.375rem;--fit-5:4.25rem;--fit-6:4.25rem;--fit-tax:4rem;--fit-path:3.875rem;--fit-nomad:3.125rem;
   --base:calc(var(--fit-country) + var(--fit-score) + var(--mix-min) + 3*var(--fit-1) + 3*var(--fit-2) + var(--fit-3) + var(--fit-5) + var(--fit-6) + 24*var(--gut));
   --add-c:calc(2*var(--fit-2) + var(--fit-colive,3.625rem) + var(--fit-4) + var(--fit-assoc,4.875rem) + 10*var(--gut) + var(--mix-exp) - var(--mix-min));
   --add-e:calc(3*var(--fit-3) + var(--fit-1) + var(--fit-2) + 10*var(--gut) + var(--mix-exp) - var(--mix-min));
@@ -515,4 +515,9 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-lead .ng-wrap{overflow-x:visible}
  .nci-tbl thead th{position:sticky;top:var(--header-h,4rem);z-index:5;background-color:var(--parchment,#f8f5f0)}
  .nci-tbl thead th.f{background-image:linear-gradient(rgba(var(--h),.16),rgba(var(--h),.16))}
+}
+
+/* rev105: Country fits typical names (United Kingdom) and long names break at chosen word boundaries; the expand arrow on Nomads and Startups takes 0.75rem instead of 1rem, so those columns shrink to their header. Desktop only. */
+@media(min-width:1024px){
+ .nci-tbl thead th[data-k=comm_score] .ng-tg,.nci-tbl thead th[data-k=entre] .ng-tg{flex-basis:.75rem}
 }
