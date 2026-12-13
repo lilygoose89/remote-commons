@@ -36,7 +36,7 @@ function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),par
  band()}
 function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  G.forEach(function(g){var w=W[g.k];if(!w)return;var n=g.f.filter(function(k){return c.v[k]!=null}).length;if(n&&n>=(MP[g.k]||1))ng[g.k]=n});
- Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.querySelector('i[aria-label="No Data"]')?'No Data':td.textContent.trim(),t=c.n+' \u00b7 '+h.full+': '+val+'.';
+ Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.querySelector('i[aria-label="No Data"]')?'No Data':td.textContent.trim(),t=c.n+' \u00b7 '+h.full+': '+val+(td.getAttribute('data-mean')?', '+td.getAttribute('data-mean'):'')+'.';
   if(val==='No Data'){t+=' Left out of the score, not counted as zero.'}
   else{var w=W[g]||0,pts=null,wt=null;
    if(k==='comm_score'){if(ng[g]){pts=w*c.v[k]*100/av;wt=w}}
@@ -165,6 +165,7 @@ function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
  if(k==='walk'){return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(h.def+' A bonus in Visit only: a score above 50 adds up to 3 points, and a missing or low score never lowers a country.')+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
  if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of '+round1(WT())+' in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
  else line=h.def+' Weight '+round1(w)+' of '+round1(WT())+' in this view.';
+ if(k==='tax_cat')line+=' Steps, lowest to highest: 1/5 taxed on worldwide income if resident, 2/5 special regime for newcomers, 3/5 remittance basis or territorial, 4/5 exempt under a remote work visa, 5/5 no personal income tax.';
  if(k==='nomad_event'&&h.def)line=h.def+' '+line;
  return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(line)+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
 function tipHtml(el){if(el.classList.contains('ng-tg'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-tip'))+'</b>';if(el.classList.contains('fm'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-note'))+'</b>';return el.tagName==='TH'?headTip(el):cellTip(el)}
