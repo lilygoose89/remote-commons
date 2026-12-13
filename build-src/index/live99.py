@@ -78,7 +78,7 @@ def dense_row(c,r,names,slugs,C,raw,prov):
     fl=' \u00b7 '.join(x for x in (('Provisional' if prov else ''),('Below Internet Floor' if r.get('gated') else '')) if x)
     return ('<tr class="gr%s" data-c="%s" data-r="%s"%s data-href="%s/"><th scope="row" class="g-cn"><a class="g-n" href="%s/">%s</a><small><span class="rg">%s</span><span class="fl">%s</span></small>%s</th>'
             '<td class="g-sc">%s</td>%s%s</tr>')%(
-            (' is-prov' if prov else '')+(' is-gated' if r.get('gated') else ''),c,e(C[c]['region']),' hidden' if r['rank']>20 else '',slugs[c],slugs[c],COUNTRY_BREAK.get(c,e(names[c])),e(C[c]['region']),e(fl),('&nbsp;<span class="fm" tabindex="0" role="img" aria-label="'+e(fl)+'" data-note="'+e(fl)+'">'+('P' if prov else '')+('!' if r.get('gated') else '')+'</span>' if fl else ''),
+            (' is-prov' if prov else '')+(' is-gated' if r.get('gated') else ''),c,e(C[c]['region']),' hidden' if r['rank']>20 else '',slugs[c],slugs[c],COUNTRY_BREAK.get(c,e(names[c])),e(C[c]['region']),e(fl),('<wbr><span class="fm" tabindex="0" role="img" aria-label="'+e(fl)+'" data-note="'+e(fl)+'">'+('P' if prov else '')+('!' if r.get('gated') else '')+'</span>' if fl else ''),
             r['score'] if r['score'] is not None else '\u2014',bar,tds+'<td class="g-sp" aria-hidden="true"></td>')
 # rev106: chosen line breaks for long names in the Index Country column
 COUNTRY_BREAK={}
