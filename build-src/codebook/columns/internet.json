@@ -35,7 +35,7 @@
  "text": {
   "header_hover": "Median fixed broadband download speed in Mbps (Speedtest Global Index).",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": "",
+  "methodology": "<p class=\"measure\">Internet counts as a weight only. I score it on a straight line: {zero} Mbps or less scores 0, and points rise to full marks at {full} Mbps. I set the minimum at {zero} Mbps, the fixed broadband benchmark of 25 Mbps download and 3 Mbps upload that the US Federal Communications Commission used from 2015 until March 2024 (<a href=\"https://docs.fcc.gov/public/attachments/FCC-24-27A1_Rcd.pdf\" rel=\"noopener\">FCC 2024 Section 706 Report</a>, checked 13 Dec 2026). I cap full points at {full} Mbps: it is well above the median country, 175.39 Mbps, and 9 of the 155 countries and territories with a speed figure reach it, from the United States at 411.25 Mbps up to Singapore at 697.72 Mbps, while 38 reach 300 Mbps or more and 71 reach 200 Mbps or more (Speedtest Global Index, October 2026). A slower speed, or no measured speed, lowers or leaves out the Internet score, but never moves a country below the rest: in every view, countries are ordered by Provisional status, then by score.</p>",
   "note_suffix": " Scored on a straight line: {zero} Mbps or less scores 0 and {full} Mbps or more scores 100."
  },
  "calls": []

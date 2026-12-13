@@ -33,7 +33,7 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
 # Cache-busting versions for the Index page's own assets; bump the number when that file changes.
-INDEX_ASSET_V={'index.css':'136','nci.js':'136'}
+INDEX_ASSET_V={'index.css':'138','nci.js':'138'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={
@@ -441,7 +441,7 @@ def how_html(groups_li,order):
       '<p class="measure">Other visa facts, such as renewing without leaving, family joining, the longest stay, income floors and fees, are shown and sortable but not scored. MIPEX scores for access to permanent residence and to nationality are shown for the 56 countries MIPEX covers, but not scored, because they measure paths for all migrants rather than for remote workers. Remote work on a tourist stay and short-stay tax are shown, not scored. Tax on Foreign Income uses my tax scale: no personal income tax 100, exempt under a remote work visa 90, remittance basis or territorial 70, special regime for newcomers 60, taxed on worldwide income if resident 20.</p>'
       '<p class="measure">Entrepreneurship counts in every view and works like Community: five parts, each a fifth, with missing parts left out, and it counts only when at least two parts have data. They are StartupBlink startup activity (log scale against the highest country), a startup or founder visa, a talent visa, World Bank B-READY Business Entry (score out of 100) and foreign ownership. Founder and talent visas count separately. Bank accounts are not part of it, because every remote worker who stays needs one; they count in Stay and Settle.</p>'
       '<h3>Internet Speed</h3>'
-      '<p class="measure">Internet counts as a weight only. Full Marks at %d Mbps. A slower speed, or no measured speed, lowers or leaves out the Internet score, but never moves a country below the rest: in every view, countries are ordered by Provisional status, then by score.</p>'%(fu,)+
+      +((CBK['columns']['internet']['text'].get('methodology') or '').replace('{zero}','%g'%INTERNET_ZERO).replace('{full}','%g'%fu) if 'CBK' in globals() else '<p class="measure">Internet counts as a weight only. Full Marks at %d Mbps.</p>'%fu)+
       '<h3>How Scores Work</h3>'
       '<p class="measure">Each fact is scored from 0 to 1 and then weighted. Internet is scored on a straight line from %d Mbps or less, which scores 0, to %d Mbps or more, which scores 100. Safety is scored directly on its 0 to 100 value. Cost of living, health care and flight access are scaled across the countries in the index, flipped where lower is better. Climate is the average of the country’s Nomad HQ Comfort Index city scores, from 0 to 100, divided by 100. A country\u2019s score is the weighted average of the facts it has data for, times 100. Missing data is missing, not zero. A country is Provisional when less than 80%% of the view\u2019s weight has data, and is listed after the others.</p>'%(INTERNET_ZERO,fu)
       +keep+
