@@ -1,3 +1,4 @@
+@layer tokens, base, components, page;
 /* Remote Commons design tokens. DRAFT, not sealed. Only file with raw colour values. */
 :root{
   /* colour: ink, parchment, teal, coral, plus --white for sketch panels. Nothing else. */
