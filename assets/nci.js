@@ -41,6 +41,9 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
   tr.querySelector('.g-rk').textContent=(SORT&&r.c.x[SORT]==null)?'\u2013':(i+1);
   tr.querySelector('.g-sc').textContent=r.s==null?'No Data':r.s;
   tr.querySelector('.g-cn .fl').textContent=(r.pv?'Provisional':'')+(r.pv&&r.gt?' \u00b7 ':'')+(r.gt?'Below Internet Floor':'');
+  var fm=tr.querySelector('.g-cn .fm'),ft=(r.pv?'Provisional':'')+(r.pv&&r.gt?' \u00b7 ':'')+(r.gt?'Below Internet Floor':'');
+  if(ft&&!fm){fm=document.createElement('span');fm.className='fm';fm.setAttribute('tabindex','0');fm.setAttribute('role','img');tr.querySelector('.g-cn').appendChild(fm)}
+  if(fm){if(ft){fm.hidden=false;fm.textContent=(r.pv?'P':'')+(r.gt?'!':'');fm.setAttribute('data-note',ft);fm.setAttribute('aria-label',ft)}else fm.hidden=true}
   for(var j=0;j<TAGS.length;j++){var seg=tr.querySelector('.nci-seg.s-'+BARS[j]);if(seg)seg.style.width=(r.av?100*(r.tg[TAGS[j][0]]||0)/r.av:0)+'%'}
   list.appendChild(tr)});
  view();columns();R.forEach(tips);
@@ -90,6 +93,7 @@ function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
  if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of 100 in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
  else line=h.def+' Weight '+round1(w)+' of 100 in this view.';
  return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(line)+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
+function tipHtml(el){if(el.classList.contains('fm'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-note'))+'</b>';return el.tagName==='TH'?headTip(el):cellTip(el)}
 function cellTip(td){var t=td._tip||'';var i=t.indexOf('. ');var first=i<0?t:t.slice(0,i),pts=i<0?'':t.slice(i+2);
  return '<b class="ng-tip-h">'+esc(first)+'</b>'+(pts?'<span>'+esc(pts)+'</span>':'')+'<span class="ng-tip-s">'+srcLine(td)+'</span>'}
 function showTip(el,html){if(!DESK.matches)return;clearTimeout(tipTimer);TIP.innerHTML=html;TIP.hidden=false;tipFor=el;el.setAttribute('aria-describedby','ng-tip');
@@ -98,12 +102,12 @@ function showTip(el,html){if(!DESK.matches)return;clearTimeout(tipTimer);TIP.inn
  if(y+b.height>innerHeight-8)y=r.top-6-b.height;
  TIP.style.left=Math.round(x+scrollX)+'px';TIP.style.top=Math.round(y+scrollY)+'px'}
 function hideTip(now){clearTimeout(tipTimer);var f=function(){if(tipFor)tipFor.removeAttribute('aria-describedby');tipFor=null;TIP.hidden=true};if(now)f();else tipTimer=setTimeout(f,180)}
-function tipTarget(t){if(!t||!t.closest)return null;if(t.closest('.ng-tg'))return null;var th=t.closest('thead th.f');if(th)return th;var td=t.closest('td.f');return td}
-tbl.addEventListener('mouseover',function(ev){var el=tipTarget(ev.target);if(el&&el!==tipFor)showTip(el,el.tagName==='TH'?headTip(el):cellTip(el))});
+function tipTarget(t){if(!t||!t.closest)return null;if(t.closest('.ng-tg'))return null;var fm=t.closest('.fm');if(fm)return fm;var th=t.closest('thead th.f');if(th)return th;var td=t.closest('td.f');return td}
+tbl.addEventListener('mouseover',function(ev){var el=tipTarget(ev.target);if(el&&el!==tipFor)showTip(el,tipHtml(el))});
 tbl.addEventListener('mouseout',function(ev){var el=tipTarget(ev.target);if(el&&!(ev.relatedTarget&&(el.contains(ev.relatedTarget)||TIP.contains(ev.relatedTarget))))hideTip()});
 TIP.addEventListener('mouseenter',function(){clearTimeout(tipTimer)});
 TIP.addEventListener('mouseleave',function(){hideTip()});
-tbl.addEventListener('focusin',function(ev){var el=tipTarget(ev.target);if(el)showTip(el,el.tagName==='TH'?headTip(el):cellTip(el))});
+tbl.addEventListener('focusin',function(ev){var el=tipTarget(ev.target);if(el)showTip(el,tipHtml(el))});
 tbl.addEventListener('focusout',function(ev){if(tipFor&&!(ev.relatedTarget&&TIP.contains(ev.relatedTarget)))hideTip(true)});
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')hideTip(true)});
 window.addEventListener('scroll',function(){if(tipFor)hideTip(true)},{passive:true});
