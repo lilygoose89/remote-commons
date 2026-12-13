@@ -124,9 +124,11 @@ function fold(t){return (t||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').
 function view(){var t=fold(q&&q.value.trim()),rg=reg?reg.value:'',f=!!(t||rg),n=0,shown=0;
  Array.prototype.forEach.call(list.children,function(tr){var ok=(!rg||tr.getAttribute('data-r')===rg)&&(!t||fold(tr.querySelector('.g-n').textContent).indexOf(t)>=0);
   if(ok)n++;var on=ok&&(f||ALL||n<=TOP);tr.hidden=!on;if(on)shown++});
- var by=SORT?' Ranked by '+SL[SORT]+' alone.':'';
- if(cnt){cnt.textContent=(f?(n+(n===1?' match.':' matches.')):(ALL?'All '+C.length+' countries and territories.':'Top '+TOP+' of '+C.length+' countries and territories.'));
-  if(by){cnt.appendChild(document.createElement('br'));cnt.appendChild(document.createTextNode(by.slice(1)))}}
+ if(cnt){var txt;
+  if(SORT){var hi=((SD[SORT]||1)*(REV?-1:1))>0,nm=' by '+SL[SORT]+'.';
+   txt=f?(n+(n===1?' match':' matches')+nm):(ALL?'All '+C.length+' countries and territories'+nm:((hi||SORT==='country'?'Top ':'Lowest ')+TOP+' of '+C.length+' countries and territories'+nm))}
+  else txt=f?(n+(n===1?' match.':' matches.')):(ALL?'All '+C.length+' countries and territories.':'Top '+TOP+' of '+C.length+' countries and territories.');
+  cnt.textContent=txt}
  if(allb){allb.hidden=f;allb.textContent=ALL?'Show Top '+TOP:'Show All '+C.length}}
 if(q)q.addEventListener('input',view);if(reg)reg.addEventListener('change',view);
 if(allb)allb.addEventListener('click',function(){ALL=!ALL;view();if(!ALL)tbl.scrollIntoView({block:'start'})});
