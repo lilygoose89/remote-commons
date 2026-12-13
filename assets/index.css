@@ -572,3 +572,15 @@ tr.gr:focus-within>*{box-shadow:inset 0 0 0 999px rgba(0,39,43,.06)}
 .nci-rail .nci-copyb{padding:.3em .6em}
 .nci-rail .nci-sl{padding:0}
 .nci-subs{margin:0 0 .1rem .55rem}
+/* v3: rail starts flush with the table header row */
+@media(min-width:1024px){
+ .nci-app.w-open .nci-rank>.nci-rail{grid-row:6/span 4 !important}
+}
+/* v3: light info boxes on the Index page */
+.ng-tip{background:var(--parchment,#f8f5f0);color:var(--ink,#00272b);border:1px solid rgba(0,39,43,.35);box-shadow:0 1px 3px rgba(0,39,43,.08)}
+.ng-tip-s{opacity:.8}
+.nci-sub.is-off{opacity:.45}
+.nci-sub.is-off input{cursor:not-allowed}
+.nci-sub.is-off .nci-dm{display:none}
+.nci-sub input:disabled::-webkit-slider-thumb{background:var(--rule-strong,#aeb7b5)}
+.nci-sub input:disabled::-moz-range-thumb{background:var(--rule-strong,#aeb7b5)}
