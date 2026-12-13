@@ -105,7 +105,7 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
   tr.querySelector('.g-sc').textContent=r.s==null?'—':r.s;
   tr.querySelector('.g-cn .fl').textContent=(r.pv?'Provisional':'')+(r.pv&&r.gt?' \u00b7 ':'')+(r.gt?'Below Internet Floor':'');
   var fm=tr.querySelector('.g-cn .fm'),ft=(r.pv?'Provisional':'')+(r.pv&&r.gt?' \u00b7 ':'')+(r.gt?'Below Internet Floor':'');
-  if(ft&&!fm){fm=document.createElement('span');fm.className='fm';fm.setAttribute('tabindex','0');fm.setAttribute('role','img');tr.querySelector('.g-cn').appendChild(fm)}
+  if(ft&&!fm){fm=document.createElement('span');fm.className='fm';fm.setAttribute('tabindex','0');fm.setAttribute('role','img');var wbr=document.createElement('wbr');tr.querySelector('.g-cn').appendChild(wbr);tr.querySelector('.g-cn').appendChild(fm)}
   if(fm){if(ft){fm.hidden=false;fm.textContent=(r.pv?'P':'')+(r.gt?'!':'');fm.setAttribute('data-note',ft);fm.setAttribute('aria-label',ft)}else fm.hidden=true}
   for(var j=0;j<TAGS.length;j++){var seg=tr.querySelector('.nci-seg.s-'+BARS[j]);if(seg)seg.style.width=(r.av&&topF?100*(r.tg[TAGS[j][0]]||0)/r.av/topF:0)+'%'}
   list.appendChild(tr)});
