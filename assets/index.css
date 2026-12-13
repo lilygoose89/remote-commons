@@ -1,7 +1,7 @@
 /* Nomad Countries Index, the one stylesheet for /index/ (rev108). Values come from tokens.css; sharp corners; coral only as a solid fill.
    Column widths: one rule, no pixels. The table lays itself out; every column is as wide as its widest header or value across all rows and views (nci.js gives each
    header a hidden copy of the column's distinct values), so widths are content-relative and scale with type. Mix takes the rest. Sorting, Show All, search
-   and expanding never move a column. Group expand controls live in a slim band above the header row, not in the header cells. */
+   and expanding never move a column. The group chevron sits inside its header cell. */
 
 /* Page frame */
 .nci-app,.nci-how{max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
@@ -51,7 +51,7 @@ main>.nci-hero+*{margin-top:0}
 
 /* Table */
 .ng-wrap{overflow-x:auto;border-top:var(--hair) solid var(--ink)}
-.nci-tbl{--gut:.1875rem;--mix-min:6rem;--mix-pad:.625rem;--band-h:1.25rem;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.nci-tbl{--gut:.1875rem;--mix-min:6rem;--mix-pad:.625rem;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .nci-tbl th,.nci-tbl td{padding:.2rem .45rem;border-bottom:var(--hair) solid var(--rule);text-align:left;vertical-align:middle;font-weight:400;white-space:nowrap}
 .nci-tbl .off,.nci-tbl tr[hidden],.nci-tbl .g-sp{display:none}
 .nci-tbl tbody td{background:transparent;border:0;border-bottom:var(--hair) solid var(--rule);border-radius:0}
@@ -71,13 +71,10 @@ main>.nci-hero+*{margin-top:0}
 .ng-s[aria-sort="descending"] .ng-hk::after{background:var(--ink)}
 .ng-s[aria-sort="ascending"] .ng-hk::after{background:var(--ink);clip-path:polygon(50% 0,100% 100%,0 100%)}
 .nci-tbl.by-fact thead th.g-sc .ng-hk{color:var(--meta)}
-/* Group band: one slim cell per expandable group, above the header row. The coloured edge sits on the band; the group's header cells have none. */
-.nci-tbl thead tr.ng-band th{height:var(--band-h);padding:0;border:0;background-color:var(--parchment);line-height:1;overflow:hidden}
-.nci-tbl thead tr.ng-band th.ng-b{background-image:linear-gradient(rgba(var(--h),.16),rgba(var(--h),.16));border-top:3px solid var(--bc);border-left:var(--hair) solid var(--rule)}
-.ng-tg{display:flex;align-items:center;width:100%;height:calc(var(--band-h) - 3px);margin:0;padding:0 var(--gut);background:none;border:0;border-radius:0;font:600 .9rem/1 var(--font-body);color:var(--ink);cursor:pointer;text-align:left}
+/* Accordion chevron: sits inside the Comm. and Entrep. header cells, no divider, its own small hit target */
+.ng-tg{flex:0 0 1.1rem;margin:0;padding:0;background:none;border:0;border-radius:0;font:600 1.05rem/1 var(--font-body);color:var(--ink);cursor:pointer}
 .ng-tg:hover{background-color:var(--ink-10)}
 .ng-tg:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
-.nci-tbl thead th.f[data-cl]{border-top:0}
 .ng-sz{display:none}
 tr.gr{cursor:pointer}
 @media(hover:hover){tr.gr:hover>*{background-image:linear-gradient(var(--hover-tint),var(--hover-tint))}}
@@ -181,7 +178,6 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-tbl thead th.g-bar{width:100%}
  .nci-tbl thead th.g-bar,.nci-tbl tbody td.g-bar{padding-inline:var(--mix-pad)}
  .nci-tbl thead th.g-bar::after{content:"";display:block;width:var(--mix-min);height:0}
- .nci-tbl.has-band thead tr:not(.ng-band) th{top:calc(var(--header-h) + var(--band-h))}
  /* sizers: each header holds a zero-height, invisible copy of the column's distinct values, so the column is as wide as its widest value in any row */
  .ng-sz{display:block;height:0;overflow:hidden;visibility:hidden;pointer-events:none}
  .gz{display:block;height:0;overflow:hidden;white-space:nowrap;padding-inline:var(--gut);border-left:var(--hair) solid transparent;font-size:.72rem;line-height:1.2}
@@ -220,7 +216,6 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-primary>.nci-fld{flex:1 1 0;margin-left:0}
  .nci-primary .nci-modes{order:3}
  .nci-legend{display:none}
- .nci-tbl thead tr.ng-band{display:none}
  .nci-tbl .f,.nci-tbl .g-bar{display:none}
  .nci-tbl th,.nci-tbl td{padding:.5rem .4rem;white-space:normal}
  .nci-tbl thead th.g-sc{font-size:.72rem}

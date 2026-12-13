@@ -33,7 +33,7 @@ function round1(x){return Math.round(x*10)/10}
 function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),part=el.classList.contains('part'),cl=el.getAttribute('data-cl');el.classList.toggle('off',(el.classList.contains('ph')||g==='walk')?VIEW!=='visit':(!(W[g]>0)||(part&&!OPEN[cl])))});
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-w'),function(el){el.textContent=round1(W[el.getAttribute('data-g')]||0)});
   Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){th.removeAttribute('title')});
- band()}
+ chevrons()}
 function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  G.forEach(function(g){var w=W[g.k];if(!w)return;var n=g.f.filter(function(k){return c.v[k]!=null}).length;if(n&&n>=(MP[g.k]||1))ng[g.k]=n});
  Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.querySelector('i[aria-label="No Data"]')?'No Data':td.textContent.trim(),t=c.n+' \u00b7 '+h.full+': '+val+(td.getAttribute('data-mean')?', '+td.getAttribute('data-mean'):'')+'.';
@@ -61,7 +61,7 @@ function reorder(){var hs={};Array.prototype.forEach.call(tbl.querySelectorAll('
   units.sort(function(a,b){return (b.w-a.w)||(a.i-b.i)});
   units.forEach(function(u){u.ks.forEach(function(k){out.push(k)})})});
  keys.filter(function(k){return out.indexOf(k)<0}).forEach(function(k){out.push(k)});
- var hr=tbl.querySelector('thead tr:not(.ng-band)');out.forEach(function(k){hr.appendChild(hs[k])});var sp=hr.querySelector('.g-sp');if(sp)hr.appendChild(sp);
+ var hr=tbl.querySelector('thead tr');out.forEach(function(k){hr.appendChild(hs[k])});var sp=hr.querySelector('.g-sp');if(sp)hr.appendChild(sp);
  Array.prototype.forEach.call(list.children,function(tr){var cs={};Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(t){cs[t.getAttribute('data-k')]=t});out.forEach(function(k){if(cs[k])tr.appendChild(cs[k])});var s2=tr.querySelector('.g-sp');if(s2)tr.appendChild(s2)})}
 
 function gtot(t,src){src=src||W;return GM[t].ks.reduce(function(a,k){return a+(src[k]||0)},0)}
@@ -221,19 +221,12 @@ function sizers(){var rowsAll=Array.prototype.slice.call(list.children);
    if(wrap){var tag=c.querySelector('i')?'i':'b';c.textContent.trim().split(/\s+/).forEach(function(w){add(tag+w,'<'+tag+'>'+esc(w)+'</'+tag+'>','')});return}
    add(c.innerHTML.replace(/\d/g,'0'),c.innerHTML,sc?'gz-sc':'')});
   var z=document.createElement('span');z.className='ng-sz';z.setAttribute('aria-hidden','true');z.innerHTML=out.join('');th.appendChild(z)})}
-/* The group band: a slim row above the header, one cell per expandable group, spanning the group's visible columns. */
-function band(){var thead=tbl.tHead,BAND=thead.querySelector('tr.ng-band');if(!BAND){BAND=document.createElement('tr');BAND.className='ng-band';thead.insertBefore(BAND,thead.firstChild);tbl.classList.add('has-band')}
- var hr=thead.querySelector('tr:not(.ng-band)');
- var hs=Array.prototype.filter.call(hr.children,function(x){return x.tagName==='TH'&&!x.classList.contains('off')&&!x.classList.contains('g-sp')});
- var out=[],gap=0,i=0,any=false;
- function flush(){if(gap){out.push('<th class="ng-b0" colspan="'+gap+'" aria-hidden="true"></th>');gap=0}}
- while(i<hs.length){var x=hs[i],cl=x.getAttribute('data-cl');
-  if(cl&&!x.classList.contains('part')){var n=1;while(i+n<hs.length&&hs[i+n].classList.contains('part')&&hs[i+n].getAttribute('data-cl')===cl)n++;flush();
-   var o=!!OPEN[cl],nm=cl==='entre'?'Entrepreneurship':'Community',tc=Array.prototype.filter.call(x.classList,function(q){return /^t-/.test(q)})[0]||'',tip=(o?'Hide ':'Show ')+nm+' Inputs';if(o)any=true;
-   out.push('<th class="ng-b '+tc+'" colspan="'+n+'" scope="colgroup"><button type="button" class="ng-tg" data-cl="'+cl+'" aria-expanded="'+(o?'true':'false')+'" aria-label="'+tip+'" data-tip="'+tip+'"><span aria-hidden="true">'+(o?'\u2212':'+')+'</span></button></th>');i+=n}
-  else{gap++;i++}}
- flush();var ae=document.activeElement,fc=ae&&ae.classList&&ae.classList.contains('ng-tg')?ae.getAttribute('data-cl'):null;
- BAND.innerHTML=out.join('');if(fc){var nb=BAND.querySelector('.ng-tg[data-cl="'+fc+'"]');if(nb)nb.focus()}
+/* Accordion: a small chevron inside the Comm. and Entrep. header cells opens and closes the group's input columns. */
+function chevrons(){var any=false;
+ Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f[data-cl]:not(.part)'),function(th){var cl=th.getAttribute('data-cl'),b=th.querySelector('.ng-tg');
+  if(!b){b=document.createElement('button');b.type='button';b.className='ng-tg';b.setAttribute('data-cl',cl);th.querySelector('.ng-h').appendChild(b)}
+  var o=!!OPEN[cl],nm=cl==='entre'?'Entrepreneurship':'Community',tip=(o?'Hide ':'Show ')+nm+' Inputs';if(o)any=true;
+  b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',tip);b.setAttribute('data-tip',tip);b.textContent=o?'\u2039':'\u203a'});
  tbl.classList.toggle('has-open',any);var app=tbl.closest('.nci-app');if(app)app.classList.toggle('has-open',any)}
 sizers();columns();
 
