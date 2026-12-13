@@ -199,7 +199,7 @@ GRID=[
  ('talent_visa','Talent','entre',_yn,1,'part','entre'),
  ('biz_entry','Business','entre',lambda x:'%d'%round(x['val']),1,'part','entre'),
  ('foreign_ownership','Foreign','entre',_yn,1,'part','entre'),
- ('visitor_access','Visa','visafree',lambda x:'%d%%'%round(x['share'])+((' \u00b7 %d<em>d</em>'%round(x['med'])) if x.get('med') else ''),1,'single',None),
+ ('visitor_access','Visa','visafree',lambda x:('%d<em>d</em>'%round(x['med'])) if x.get('med') else '\u2014',1,'single',None),  # Visit Visa cell shows the median stay in days; a dash when there is none
  ('visa_wp','Visa','visa',lambda x:e('None' if x['show'].startswith('No Programme') else ('Closed' if x['show']=='Programme Closed' else '%d'%x['val'])),1,'single',None),
  ('settle_step','Path','ladder',lambda x:e(_STEP.get(x['show'],x['show'])),1,'single',None),
  # ROR-143 (13 Dec 2026): Tax shows its existing tier as a step of 5, lowest to highest score; the tier meaning goes in data-mean for the cell hover.
@@ -219,7 +219,7 @@ COLDEF={
  'climate':('Climate Comfort Score','Average monthly comfort score for the highest-ranked Nomad List city, or the capital where Nomad List has no city, 0 to 100, from the Holiday Climate Index for cities. Higher is more comfortable.'),
  'healthcare':('Health Care','Numbeo Health Care Index. Higher is better.'),
  'nonstop_destinations':('Flight Access','Nonstop destinations from the main airport.'),
- 'visitor_access':('Visitor Access','Share of passports that can enter visa-free, on arrival or with an e-visa, and the median stay in days.'),
+ 'visitor_access':('Visitor Access','The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival, or with an e-visa or ETA.'),
  'visa_wp':('Nomad Visa Score','My 2023 Digital Nomad Visa Scoring System, out of 100.'),
  'settle_step':('Path to Indefinite Residence','The deepest step reachable without starting over.'),
  'tax_cat':('Tax on Foreign Income','How the country taxes foreign income.'),
@@ -374,7 +374,9 @@ def dense_row(c,r,names,slugs,C,raw,prov):
         sx=_src85(X,k)
         a='class="f t-%s%s%s%s" data-g="%s" data-k="%s"%s%s'%(t,' nd' if v is None else '',off,' part' if role=='part' else '',g,k,(' data-cl="%s"'%cl) if cl else '',(' data-src="%s" data-surl="%s" data-ck="%s"'%(e(sx[0]),e(sx[1]),e(sx[2]))) if sx else '')
         if k=='tax_cat' and v is not None: a+=' data-mean="%s"'%e(_TAXSTEP[_TAX.get(x['show'],x['show'])][1])  # ROR-143
-        if v is None: tds+='<td %s><i role="img" aria-label="No Data">\u2014</i></td>'%a
+        if v is None: tds+=('<td %s><i>\u2014</i></td>' if k=='visitor_access' else '<td %s><i role="img" aria-label="No Data">\u2014</i></td>')%a
+        elif k=='visitor_access' and v=='\u2014':
+            tds+='<td %s><i>\u2014</i></td>'%(a.replace('class="f ','class="f nd ',1))
         else:
             p=x.get('norm'); st=(' style="--p:%.2f"'%max(0.0,min(1.0,p))) if p is not None else ''
             tds+='<td %s%s><b>%s</b></td>'%(a,st,v)
