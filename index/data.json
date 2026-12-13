@@ -4339,16 +4339,6 @@
      "verified": true,
      "lastChecked": "2026-12-12"
     },
-    "talent_visa": {
-     "value": "SMART Visa",
-     "display": "Yes, SMART Visa",
-     "normalised": 1.0,
-     "scored": true,
-     "note": "Talent route that does not need a local job offer: SMART Visa (official page).",
-     "source": "https://smart-visa.boi.go.th/smart/pages/about.html",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
     "tax_cat": {
      "value": "Remittance Basis",
      "display": "Remittance Basis",
@@ -6240,16 +6230,6 @@
      "scored": true,
      "note": "No remote work or digital nomad visa is listed for Canada in my Nomad Visa Database (2026 rebuild). Shown, not scored: whether a remote work visa exists and how long it allows in total, including renewals. Yes 100, No 0.",
      "source": "https://lilygoose89.github.io/remote-commons/nomad-visas/",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "talent_visa": {
-     "value": "Federal Skilled Worker Program",
-     "display": "Yes, Federal Skilled Worker Program",
-     "normalised": 1.0,
-     "scored": true,
-     "note": "Talent route that does not need a local job offer: Federal Skilled Worker Program (official page).",
-     "source": "https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
@@ -20486,16 +20466,6 @@
      "verified": true,
      "lastChecked": "2026-12-12"
     },
-    "talent_visa": {
-     "value": "O-1A nonimmigrant classification",
-     "display": "Yes, O-1A nonimmigrant classification",
-     "normalised": 1.0,
-     "scored": true,
-     "note": "Talent route that does not need a local job offer: O-1A nonimmigrant classification (official page).",
-     "source": "https://www.uscis.gov/working-in-the-united-states/options-for-alien-entrepreneurs-to-work-in-the-united-states",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
     "tax_cat": {
      "value": "Taxed on Worldwide Income If Resident",
      "display": "Taxed on Worldwide Income If Resident",
@@ -24800,6 +24770,16 @@
      "source": "https://services.investkenya.go.ke/service/request-work-permits",
      "verified": true,
      "lastChecked": "2026-12-12"
+    },
+    "founder_visa": {
+     "value": "No",
+     "display": "No",
+     "normalised": 0.0,
+     "scored": true,
+     "note": "The Kenya Directorate of Immigration Services permit information pack lists every class of work and residence permit and none is a startup or founder route: “There are various classes of permits as provided for under Section 36(1), as read with the seventh schedule of the Kenya Citizenship and Immigration Regulations, 2012 as listed below” (Classes A, B, C, D, F, G, I, K, M, N, P, Q, R and Exemption). The nearest is Class G: “a specific trade, business, consultancy or profession (other than a prescribed profession)”. Fact scored: Yes 100, No 0.",
+     "source": "https://fns.immigration.go.ke/infopack/permits/",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "healthcare": {
      "value": 62.2,
