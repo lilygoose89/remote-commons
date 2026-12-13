@@ -14,3 +14,4 @@
 - One quiet line above the table says the full table is best viewed on desktop.
 - The Score header stays above the bars so the list can still be sorted by score, and Country sorts A to Z. Sorting never changes widths or layout.
 - Tablet widths from 760px to 1023px keep the earlier compact list, and the desktop table from 1024px is unchanged.
+- On phones the country column is only as wide as typical names (8.25rem); longer names and region labels wrap onto a second line, and the score bar fills all the remaining width to the right margin, with the Score header aligned to the bar's left edge. No dead space between the country and the bar.
