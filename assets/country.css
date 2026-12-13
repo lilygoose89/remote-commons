@@ -24,3 +24,5 @@
 .ct-rk i{font:400 .95rem/1 var(--font-body);font-style:normal;margin-left:.4rem}
 .ct-stage .nci-stack{height:1.4rem;width:100%;display:flex}
 .ct-top .nci-legend{margin:.7rem 0 0}
+.ct-c{margin-top:.3rem;opacity:.85}
+.ct-r{font:400 .7rem/1.25 var(--font-body);opacity:.65;margin-top:auto;padding-top:.3rem}
