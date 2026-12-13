@@ -22,9 +22,9 @@ html.bf-on .bf-root{display:block}
 .bf-fix .bf-cu{color:var(--on-ink);font-size:.8rem}
 .bf-x{background:transparent;border:var(--hair) solid var(--on-ink-muted);color:var(--on-ink);font:600 .85rem/1 var(--font-body);padding:.5rem .9rem;cursor:pointer;border-radius:0}
 .bf-x:hover{border-color:var(--on-ink)}
-.bf-body{flex:1;min-height:0;display:grid;grid-template-columns:22rem minmax(0,1fr)}
-.bf-ctl{overflow-y:auto;border-right:var(--hair) solid var(--rule-strong);background:var(--parchment)}
-.bf-prev{overflow:auto;background:var(--rule);padding:var(--space-5);display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-3)}
+.bf-body{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 22rem}
+.bf-ctl{overflow-y:auto;border-left:var(--hair) solid var(--rule-strong);background:var(--parchment);grid-column:2;grid-row:1}
+.bf-prev{overflow:auto;background:var(--rule);padding:var(--space-5);display:flex;flex-direction:column;align-items:flex-start;gap:var(--space-3);grid-column:1;grid-row:1}
 .bf-prev-bar{display:flex;gap:var(--space-4);align-items:center;font-size:.8rem;color:var(--meta);min-height:1.2rem}
 .bf-prev-bar b{color:var(--ink);font-weight:600}
 .bf-scaler{width:calc(var(--sw,794) * var(--sc,1) * 1px);height:calc(var(--shh,1123) * var(--sc,1) * 1px);flex:none;position:relative}
