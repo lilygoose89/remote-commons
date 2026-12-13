@@ -133,6 +133,14 @@
    "html": "<p class=\"measure\">The Index grid shows one score for each cluster of related facts. The arrow beside a cluster opens its inputs sideways, and each country page lists every input with its source and check date.</p><p class=\"measure\"><strong>Community</strong> is my Community Score, 0 to 100, which already combines Who’s There, Coliving, Coworking, Nomad Association and Nomad Festival with the weights described in Community and Coworking above. Its inputs open as Crowd, Coworking, Coliving, Association and Festival.</p><p class=\"measure\"><strong>Entrepreneurship</strong> is the plain average of the 0 to 100 scores of the inputs a country has, out of StartupBlink startup activity, startup or founder visa, talent visa, B-READY Business Entry and foreign ownership. It shows only when at least two inputs have data. It is the same number the score already uses, so ranks do not change.</p><p class=\"measure\">The bar and the columns share five colours: Policy, Infrastructure, Given, Community and Entrepreneurship. A column takes the colour of the part of the bar it feeds, and a stronger tint means a higher score on that fact.</p>"
   },
   {
+   "title": "Neutrality and Selection Bias",
+   "html": "<p class=\"measure\">Apart from my own proprietary work, my advisory on nomad visas and remote-work immigration, and my own judgments, I have tried to keep this methodology neutral and as transparent as possible. Instead of putting my own opinions into the raw data, I rely as much as possible on reputable data sources from others. But my choice of those sources may itself carry a bias, which is why I publish my reasoning for each choice.</p>"
+  },
+  {
+   "title": "Assumptions Behind the Judgments",
+   "html": "<p class=\"measure\">These assumptions shape my judgments on nomad visas and on long-term settlement paths:</p><ul class=\"measure\"><li>Digital nomads tend to be net contributors, and they are worth making policy for.</li><li>In the short term, their biggest positive impact comes from spending on local services.</li><li>Over longer timelines, they contribute through taxes.</li><li>The biggest return comes from talent. That is itself a gamble and, in the end, a numbers game.</li></ul>"
+  },
+  {
    "title": "Use the Data",
    "html": "<p class=\"measure\">The full dataset, with every value, source and check date and the score and rank in each view, is open at <a href=\"data.json\">data.json</a>, for researchers, journalists and AI agents. I built the first version with a team at the Grok Bot Hackathon Chiang Mai on 12 December 2026.</p><p class=\"measure\"><strong>This is research, not legal, tax or immigration advice.</strong> Check official sources before acting.</p>"
   }
