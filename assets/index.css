@@ -186,7 +186,7 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .gz i{font-style:normal;font-weight:400;font-size:.68rem}
  .gz.gz-sc{font:var(--font-heading-weight) 1.3rem/1 var(--font-heading);border-left:0}
  .gz.gz-cn{font-size:1rem;border-left:0}
- .gz .fm{margin-left:.35rem;font:600 .62rem/1 var(--font-body);border:1px solid transparent;padding:.08rem .2rem}
+ .gz .fm{display:inline;white-space:nowrap;vertical-align:.12rem;margin-left:.35rem;font:600 .62rem/1 var(--font-body);border:1px solid transparent;padding:.08rem .2rem}
  .nci-tbl tbody th.g-cn .g-n{white-space:nowrap}
  .ng-hk{padding:.5rem var(--gut)}
  .nci-tbl .f{font-size:.72rem}
