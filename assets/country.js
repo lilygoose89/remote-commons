@@ -7,7 +7,7 @@
     var x='<span class="ng-tip-h">'+h(t||'')+'</span>';
     if(l)x+='<span class="ng-tip-s">'+h(l)+'</span>';
     if(w)x+='<span class="ng-tip-s">'+h(w)+'</span>';
-    if(s)x+='<span class="ng-tip-s">Source: '+(u?'<a href="'+h(u)+'" target="_blank" rel="noopener">'+h(s)+'</a>':h(s))+(c?', checked '+h(c):'')+'</span>';
+    if(s)x+='<span class="ng-tip-s">Source: '+(u?'<a href="'+h(u)+'" target="_blank" rel="noopener">'+h(s)+'</a>':h(s))+(c?(c==='Unchecked'?', unchecked':', checked '+h(c)):'')+'</span>';
     tip.innerHTML=x;tip.hidden=false;cur=el;
     var r=el.getBoundingClientRect(),sx=window.pageXOffset,sy=window.pageYOffset,tw=tip.offsetWidth;
     var left=Math.max(8,Math.min(r.left+sx,sx+document.documentElement.clientWidth-tw-8));

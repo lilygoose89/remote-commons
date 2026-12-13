@@ -158,7 +158,7 @@ render();
 var TIP=document.createElement('div');TIP.className='ng-tip';TIP.id='ng-tip';TIP.setAttribute('role','tooltip');TIP.hidden=true;document.body.appendChild(TIP);
 var tipFor=null,tipTimer=null,DESK=window.matchMedia('(min-width:1024px)');
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function srcLine(el){var n=el.getAttribute('data-src'),u=el.getAttribute('data-surl'),ck=el.getAttribute('data-ck');if(!n)return '';return 'Source: '+(u?'<a href="'+esc(u)+'" rel="noopener">'+esc(n)+'</a>':esc(n))+(ck?' \u00b7 Checked '+esc(ck):'')}
+function srcLine(el){var n=el.getAttribute('data-src'),u=el.getAttribute('data-surl'),ck=el.getAttribute('data-ck');if(!n)return '';return 'Source: '+(u?'<a href="'+esc(u)+'" rel="noopener">'+esc(n)+'</a>':esc(n))+(ck?(ck==='Unchecked'?' \u00b7 Unchecked':' \u00b7 Checked '+esc(ck)):'')}
 function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
  if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of 100 in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
  else line=h.def+' Weight '+round1(w)+' of 100 in this view.';
@@ -190,7 +190,7 @@ function slBox(t){return t&&t.closest?(t.closest('.nci-sub[data-p]')||t.closest(
 function subTip(box){var k=box.getAttribute('data-p'),t=box.closest('.nci-subs').getAttribute('data-t'),p=SB[t].p.filter(function(q){return q.k===k})[0],sh=t==='p'?pshares()[k]:subShare(t)[k],gn=t==='c'?'Community':t==='e'?'Entrepreneurship':'Policy';if(t==='p'&&!pactive(k)){var why=(p.z&&p.z[VIEW])||'Not counted in this view.';return '<b class="ng-tip-h">'+esc(p.n)+'</b><span>'+esc(why)+'</span>'}
  var psh3=t==='p'?pshares():null,pt2=1,dv2=p.w;
  if(t==='p'){pt2=PKEYS.reduce(function(a,q){return a+(pactive(q)?(psh3[q]||0):0)},0);var d3=pdef(VIEW),dt3=PKEYS.reduce(function(a,q){return a+(pactive(q)?(d3[q]||0):0)},0);dv2=dt3>0?(d3[k]||0)/dt3:0}
- var l='Share of '+gn+': '+Math.round(100*(t==='p'?(pt2>0?(sh||0)/pt2:0):(sh||0)))+'%. Default '+Math.round(100*dv2)+'%.';var src=p.s?'Source: '+esc(p.s)+(p.ck?' \u00b7 Checked '+esc(p.ck):''):'';return '<b class="ng-tip-h">'+esc(p.n)+'</b>'+(p.d?'<span>'+esc(p.d)+'</span>':'')+'<span>'+esc(l)+'</span>'+(src?'<span class="ng-tip-s">'+src+'</span>':'')}
+ var l='Share of '+gn+': '+Math.round(100*(t==='p'?(pt2>0?(sh||0)/pt2:0):(sh||0)))+'%. Default '+Math.round(100*dv2)+'%.';var src=p.s?'Source: '+esc(p.s)+(p.ck?(p.ck==='Unchecked'?' \u00b7 Unchecked':' \u00b7 Checked '+esc(p.ck)):''):'';return '<b class="ng-tip-h">'+esc(p.n)+'</b>'+(p.d?'<span>'+esc(p.d)+'</span>':'')+'<span>'+esc(l)+'</span>'+(src?'<span class="ng-tip-s">'+src+'</span>':'')}
 if(wpn){wpn.addEventListener('mouseover',function(ev){var b=slBox(ev.target);if(b&&b!==tipFor)showTip(b,b.classList.contains('nci-sub')?subTip(b):sliderTip(b))});
  wpn.addEventListener('mouseout',function(ev){var b=slBox(ev.target);if(b&&!(ev.relatedTarget&&(b.contains(ev.relatedTarget)||TIP.contains(ev.relatedTarget))))hideTip()});
  wpn.addEventListener('focusin',function(ev){var b=slBox(ev.target);if(b)showTip(b,b.classList.contains('nci-sub')?subTip(b):sliderTip(b))});
