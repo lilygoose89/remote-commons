@@ -4,18 +4,26 @@
  "full": "Talent Visa",
  "tag": "Entrepreneurship",
  "group": "entre",
- "measures": "Whether the country offers one.",
+ "measures": "A visa or permit for skilled or talented people without a local job offer, excluding permanent-residence points programmes and investment visas.",
  "raw": {
   "type": "category"
  },
  "codes": {
   "Yes": {
    "show": "Yes",
-   "meaning": "the country offers a talent route that does not need a local job offer",
+   "meaning": "the country offers a visa or permit for skilled or talented people without a local job offer (permanent-residence points programmes and investment visas do not count)",
    "points": 1.0,
    "step": null,
    "gloss": "",
    "num": 1.0
+  },
+  "No": {
+   "show": "No",
+   "meaning": "the official list of visa or permit types documents no such route",
+   "points": 0.0,
+   "step": null,
+   "gloss": "",
+   "num": 0.0
   }
  },
  "missing": {
@@ -37,9 +45,9 @@
   "url": "#sources"
  },
  "text": {
-  "header_hover": "Whether the country offers one.",
+  "header_hover": "A visa or permit for skilled or talented people without a local job offer, excluding permanent-residence points programmes and investment visas. Yes only where an official page shows one; a dash means not yet researched, not a No.",
   "cell_hover": "{country} · {full}: {show}, {meaning}.",
-  "methodology": "",
+  "methodology": "<p class=\"measure\"><strong>Talent</strong> counts a country as Yes when an official government page shows a visa or permit for skilled or talented people who do not need a local job offer. It leaves out permanent-residence points programmes and investment visas. I checked all 20 Yes values against that definition on 13 Dec 2026 and removed three: Canada’s Federal Skilled Worker Program (a permanent-residence points programme), the United States O-1A (a U.S. employer or agent must file the petition) and Thailand’s SMART Visa Smart T (it needs an employment or service contract with a Thai entity). I record No only where an official list of visa types documents no such route; otherwise the cell stays blank and reads not yet researched. So far no country has a Talent No.</p>",
   "header_after": "",
   "weight_line": true,
   "missing_reason": "not yet researched, so not a No"
