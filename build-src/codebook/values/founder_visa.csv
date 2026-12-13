@@ -1,6 +1,6 @@
 code,raw,val,show,note,ctx,source_url,last_checked,verified,extra
 AD,Yes,visat emprenedor,"Yes, visat emprenedor",Dedicated startup or founder route: visat emprenedor (official page).,,https://www.govern.ad/ca/w/s-aprova-una-quota-de-100-autoritzacions-de-residencia-per-a-nomades-digitals-i-per-a-participants-en-el-programa-per-a-emprenedors-1,2026-12-12,true,"{""show"": ""Yes, visat emprenedor""}"
-AE,,,,not yet researched,,,,,
+AE,Yes,"Golden visa, Entrepreneurs category","Yes, Golden visa, Entrepreneurs category","Dedicated startup or founder route: Golden visa, Entrepreneurs category, from the official UAE government platform. Eligible categories include “Entrepreneurs | 5 years | Proof of innovative or technical projects, documents proving project value, letter from a business incubator or relevant authority in the emirate”. The investor categories are listed separately. The earlier coding treated the Golden visa as a general route only (founder_route). Checked 2026-12-13.",,https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa,2026-12-13,true,"{""show"": ""Yes, Golden visa, Entrepreneurs category""}"
 AF,,,,,,,,,
 AG,,,,,,,,,
 AI,,,,,,,,,
@@ -110,7 +110,7 @@ LR,,,,,,,,,
 LS,,,,,,,,,
 LT,Yes,Residence permit to establish and carry out the activities of a startup in Lithuania,"Yes, Residence permit to establish and carry out the activities of a startup in Lithuania",Dedicated startup or founder route: Residence permit to establish and carry out the activities of a startup in Lithuania (official page).,,https://www.migracija.lt/teis%C4%97ta-veikla1,2026-12-12,true,"{""show"": ""Yes, Residence permit to establish and carry out the activities of a startup in Lithuania""}"
 LU,,,,,,,,,
-LV,,,,not yet researched,,,,,
+LV,Yes,Residence permit for innovative product creation or development (start-up activities),"Yes, Residence permit for innovative product creation or development (start-up activities)","Dedicated startup or founder route: residence permit for a person who intends to create or develop innovative products (start-up activities), from the Office of Citizenship and Migration Affairs: “The documents you must submit if you wish to obtain a residence permit in the Republic of Latvia as a person who intends to carry out activities in order to create or develop innovative products in the Republic of Latvia”. The OCMA also says the first of its video guides “is designed to explain how a start-up founder can obtain a residence permit in Latvia”. Checked 2026-12-13.",,https://www.pmlp.gov.lv/en/innovative-product-creation-or-development-start-activities,2026-12-13,true,"{""show"": ""Yes, Residence permit for innovative product creation or development (start-up activities)""}"
 LY,,,,,,,,,
 MA,,,,not yet researched,,,,,
 MD,,,,not yet researched,,,,,
