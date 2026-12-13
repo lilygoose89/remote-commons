@@ -494,7 +494,7 @@
     },
     "visa_fee": {
      "value": "73.26 EUR for initial applications (holder and family) on the UGE FAQ payment gateway; consular visa fee not confirmed on this page.",
-     "display": "73.26 EUR for initial applications on the UGE FAQ payment ga",
+     "display": "73.26 EUR for initial applications on the UGE FAQ payment gateway; consular visa fee not confirmed on this page.",
      "normalised": null,
      "scored": false,
      "note": "Fees for the Spain international telework residence (Startup Act): 73.26 EUR for initial applications (holder and family) on the UGE FAQ payment gateway; consular visa fee not confirmed on this page. Shown, not scored.",
@@ -3554,7 +3554,7 @@
     },
     "founder_route": {
      "value": "Private Business Residence Permit for Foreigners (Endorsed with Entrepreneur)",
-     "display": "General Route, Private Business Residence Permit for Fo",
+     "display": "General Route, Private Business Residence Permit for Foreigners (Endorsed with Entrepreneur)",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Private Business Residence Permit for Foreigners (Endorsed with Entrepreneur) (official page). Shown, not scored.",
@@ -4774,7 +4774,7 @@
     },
     "founder_route": {
      "value": "Special Temporary Visa as a Partner or Owner of a Commercial Establishment or Commercial Company or as the Owner of Real Property",
-     "display": "General Route, Special Temporary Visa as a Partner or O",
+     "display": "General Route, Special Temporary Visa as a Partner or Owner of a Commercial Establishment or Commercial Company or as the Owner of Real Property",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Special Temporary Visa as a Partner or Owner of a Commercial Establishment or Commercial Company or as the Owner of Real Property (official page). Shown, not scored.",
@@ -6234,7 +6234,7 @@
     },
     "talent_visa": {
      "value": "Visa de residencia temporal de profesional, técnico, tecnólogo o artesano",
-     "display": "Yes, Visa de residencia temporal de profesional, técn",
+     "display": "Yes, Visa de residencia temporal de profesional, técnico, tecnólogo o artesano",
      "normalised": 1.0,
      "scored": true,
      "note": "Talent route that does not need a local job offer: Visa de residencia temporal de profesional, técnico, tecnólogo o artesano (official page).",
@@ -6264,7 +6264,7 @@
     },
     "founder_route": {
      "value": "Visa de residencia temporal inversionista",
-     "display": "General Route, Visa de residencia temporal inversionist",
+     "display": "General Route, Visa de residencia temporal inversionista",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Visa de residencia temporal inversionista (official page). Shown, not scored.",
@@ -6274,7 +6274,7 @@
     },
     "visa_fee": {
      "value": "USD 50 application + USD 270 grant (official); 50% exemption at age 65+; 100% exemption for disability of 30% or more with the official disability card",
-     "display": "USD 50 application + USD 270 grant; 50% exemption at age 65+",
+     "display": "USD 50 application + USD 270 grant; 50% exemption at age 65+; 100% exemption for disability of 30% or more with the official disability card",
      "normalised": null,
      "scored": false,
      "note": "Fees for the Visa de residencia temporal rentista para trabajo remoto (Visa Nómada): USD 50 application + USD 270 grant (official); 50% exemption at age 65+; 100% exemption for disability of 30% or more with the official disability card Shown, not scored.",
@@ -6544,7 +6544,7 @@
     },
     "founder_route": {
      "value": "Residence permit for guest self-employment",
-     "display": "General Route, Residence permit for guest self-employme",
+     "display": "General Route, Residence permit for guest self-employment",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Residence permit for guest self-employment (official page). Shown, not scored.",
@@ -8264,7 +8264,7 @@
     },
     "visa_fee": {
      "value": "Processing fee RM1,080.00 per applicant (incl. 8% SST) and RM540.00 per dependent (incl. 8% SST), non-refundable. Separate Immigration Pass fee RM90 per three months or RM360 per year, payable at endorsement.",
-     "display": "Processing fee RM1,080.00 per applicant and RM540.00 per dep",
+     "display": "Processing fee RM1,080.00 per applicant and RM540.00 per dependent, non-refundable. Separate Immigration Pass fee RM90 per three months or RM360 per year, payable at endorsement.",
      "normalised": null,
      "scored": false,
      "note": "Fees for the DE Rantau Nomad Pass: Processing fee RM1,080.00 per applicant (incl. 8% SST) and RM540.00 per dependent (incl. 8% SST), non-refundable. Separate Immigration Pass fee RM90 per three months or RM360 per year, payable at endorsement. Shown, not scored.",
@@ -9124,7 +9124,7 @@
     },
     "founder_route": {
      "value": "Residence permit for self-employment under Section 21 of the Residence Act (AufenthG)",
-     "display": "General Route, Residence permit for self-employment und",
+     "display": "General Route, Residence permit for self-employment under Section 21 of the Residence Act (AufenthG)",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Residence permit for self-employment under Section 21 of the Residence Act (AufenthG) (official page). Shown, not scored.",
@@ -10584,7 +10584,7 @@
     },
     "founder_visa": {
      "value": "Residence permit to establish and carry out the activities of a startup in Lithuania",
-     "display": "Yes, Residence permit to establish and carry out the ",
+     "display": "Yes, Residence permit to establish and carry out the activities of a startup in Lithuania",
      "normalised": 1.0,
      "scored": true,
      "note": "Dedicated startup or founder route: Residence permit to establish and carry out the activities of a startup in Lithuania (official page).",
@@ -10894,7 +10894,7 @@
     },
     "talent_visa": {
      "value": "Residence permit for highly qualified individuals to look for work or explore the possibilities of starting a business in Sweden",
-     "display": "Yes, Residence permit for highly qualified individual",
+     "display": "Yes, Residence permit for highly qualified individuals to look for work or explore the possibilities of starting a business in Sweden",
      "normalised": 1.0,
      "scored": true,
      "note": "Talent route that does not need a local job offer: Residence permit for highly qualified individuals to look for work or explore the possibilities of starting a business in Sweden (official page).",
@@ -10904,7 +10904,7 @@
     },
     "founder_route": {
      "value": "Residence permit to run your own business in Sweden",
-     "display": "General Route, Residence permit to run your own busines",
+     "display": "General Route, Residence permit to run your own business in Sweden",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Residence permit to run your own business in Sweden (official page). Shown, not scored.",
@@ -11194,7 +11194,7 @@
     },
     "founder_route": {
      "value": "Professional card for foreign entrepreneurs",
-     "display": "General Route, Professional card for foreign entreprene",
+     "display": "General Route, Professional card for foreign entrepreneurs",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Professional card for foreign entrepreneurs (official page). Shown, not scored.",
@@ -11504,7 +11504,7 @@
     },
     "founder_route": {
      "value": "Stay and work permit for self-employed workers",
-     "display": "General Route, Stay and work permit for self-employed w",
+     "display": "General Route, Stay and work permit for self-employed workers",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Stay and work permit for self-employed workers (official page). Shown, not scored.",
@@ -11784,7 +11784,7 @@
     },
     "founder_visa": {
      "value": "Innovation Visa for a Foreign Technology Entrepreneur",
-     "display": "Yes, Innovation Visa for a Foreign Technology Entrepr",
+     "display": "Yes, Innovation Visa for a Foreign Technology Entrepreneur",
      "normalised": 1.0,
      "scored": true,
      "note": "Dedicated startup or founder route: Innovation Visa for a Foreign Technology Entrepreneur (official page).",
@@ -12634,7 +12634,7 @@
     },
     "founder_route": {
      "value": "On the Basis of Conducting Business Activities",
-     "display": "General Route, On the Basis of Conducting Business Acti",
+     "display": "General Route, On the Basis of Conducting Business Activities",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: On the Basis of Conducting Business Activities (official page). Shown, not scored.",
@@ -15884,7 +15884,7 @@
     },
     "visa_fee": {
      "value": "Issuance or renewal of a temporary residence permit: 70 EUR. Registration in the Aliens Registry (initial registration only): 70 EUR.",
-     "display": "Issuance or renewal of a temporary residence permit: 70 EUR.",
+     "display": "Issuance or renewal of a temporary residence permit: 70 EUR. Registration in the Aliens Registry: 70 EUR.",
      "normalised": null,
      "scored": false,
      "note": "Fees for the Cyprus Digital Nomad Visa Scheme: Issuance or renewal of a temporary residence permit: 70 EUR. Registration in the Aliens Registry (initial registration only): 70 EUR. Shown, not scored.",
@@ -17034,7 +17034,7 @@
     },
     "founder_route": {
      "value": "Unique Permit — Self-Employment and Investors",
-     "display": "General Route, Unique Permit — Self-Employment and Inve",
+     "display": "General Route, Unique Permit — Self-Employment and Investors",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Unique Permit — Self-Employment and Investors (official page). Shown, not scored.",
@@ -17334,7 +17334,7 @@
     },
     "founder_visa": {
      "value": "Podnikateľský zámer na realizáciu inovatívneho projektu",
-     "display": "Yes, Podnikateľský zámer na realizáciu inovatívneho p",
+     "display": "Yes, Podnikateľský zámer na realizáciu inovatívneho projektu",
      "normalised": 1.0,
      "scored": true,
      "note": "Dedicated startup or founder route: Podnikateľský zámer na realizáciu inovatívneho projektu (official page).",
@@ -19594,7 +19594,7 @@
     },
     "founder_route": {
      "value": "Permisos Temporales por Políticas Especiales en Calidad de Empresario o Ejecutivo Fundación del Saber",
-     "display": "General Route, Permisos Temporales por Políticas Especi",
+     "display": "General Route, Permisos Temporales por Políticas Especiales en Calidad de Empresario o Ejecutivo Fundación del Saber",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Permisos Temporales por Políticas Especiales en Calidad de Empresario o Ejecutivo Fundación del Saber (official page). Shown, not scored.",
@@ -21494,7 +21494,7 @@
     },
     "visa_fee": {
      "value": "55.71 U.I. (official [gub.uy](http://gub.uy); payment cannot be made from abroad)",
-     "display": "55.71 U.I.; payment cannot be made from abroad)",
+     "display": "55.71 U.I.",
      "normalised": null,
      "scored": false,
      "note": "Fees for the Hoja de identidad provisoria de nómada digital (Provisional Identity Sheet for Digital Nomads): 55.71 U.I. (official gub.uy; payment cannot be made from abroad) Shown, not scored.",
@@ -22574,7 +22574,7 @@
     },
     "founder_route": {
      "value": "Residencia Temporal Inversionista; Residencia Temporal Negocios; Residencia Temporal Comerciantes Individuales",
-     "display": "General Route, Residencia Temporal Inversionista; Resid",
+     "display": "General Route, Residencia Temporal Inversionista; Residencia Temporal Negocios; Residencia Temporal Comerciantes Individuales",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Residencia Temporal Inversionista; Residencia Temporal Negocios; Residencia Temporal Comerciantes Individuales (official page). Shown, not scored.",
@@ -22844,7 +22844,7 @@
     },
     "visa_fee": {
      "value": "USD 500 per year for the main applicant; USD 500 per year for a spouse; USD 500 per year for each dependant",
-     "display": "USD 500 per year for the main applicant; USD 500 per year fo",
+     "display": "USD 500 per year for the main applicant; USD 500 per year for a spouse; USD 500 per year for each dependant",
      "normalised": null,
      "scored": false,
      "note": "Fees for the Digital Nomad Visa (DNV): USD 500 per year for the main applicant; USD 500 per year for a spouse; USD 500 per year for each dependant Shown, not scored.",
@@ -23104,7 +23104,7 @@
     },
     "founder_route": {
      "value": "Investor Visa (Small Scale Enterprise) – N3A; Investor Visa (Medium Scale Enterprise) – N3B; Investor Visa (Large Scale Corporations) – N3C; Investor Visa (Ultra Large Scale Corporations) – N3D; Investor Visa (Oil, Gas & Power Sector) – N3E",
-     "display": "General Route, Investor Visa (Small Scale Enterprise) –",
+     "display": "General Route, Investor Visa (Small Scale Enterprise) – N3A; Investor Visa (Medium Scale Enterprise) – N3B; Investor Visa (Large Scale Corporations) – N3C; Investor Visa (Ultra Large Scale Corporations) – N3D; Investor Visa (Oil, Gas & Power Sector) – N3E",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Investor Visa (Small Scale Enterprise) – N3A; Investor Visa (Medium Scale Enterprise) – N3B; Investor Visa (Large Scale Corporations) – N3C; Investor Visa (Ultra Large Scale Corporations) – N3D; Investor Visa (Oil, Gas & Power Sector) – N3E (official page). Shown, not scored.",
@@ -25264,7 +25264,7 @@
     },
     "founder_route": {
      "value": "Occupation Permit (Investor for innovative start-up)",
-     "display": "General Route, Occupation Permit (Investor for innovati",
+     "display": "General Route, Occupation Permit (Investor for innovative start-up)",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Occupation Permit (Investor for innovative start-up) (official page). Shown, not scored.",
@@ -27604,7 +27604,7 @@
     },
     "founder_route": {
      "value": "Work without work permit — founders of company",
-     "display": "General Route, Work without work permit — founders of c",
+     "display": "General Route, Work without work permit — founders of company",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Work without work permit — founders of company (official page). Shown, not scored.",
@@ -29614,7 +29614,7 @@
     },
     "founder_route": {
      "value": "Actividade de investimento ou actividade económica relevante",
-     "display": "General Route, Actividade de investimento ou actividade",
+     "display": "General Route, Actividade de investimento ou actividade económica relevante",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Actividade de investimento ou actividade económica relevante (official page). Shown, not scored.",
@@ -34464,7 +34464,7 @@
     },
     "talent_visa": {
      "value": "High-end Talents Programme; Outstanding Talents Programme; Advanced Professionals Programme",
-     "display": "Yes, High-end Talents Programme; Outstanding Talents ",
+     "display": "Yes, High-end Talents Programme; Outstanding Talents Programme; Advanced Professionals Programme",
      "normalised": 1.0,
      "scored": true,
      "note": "Talent route that does not need a local job offer: High-end Talents Programme; Outstanding Talents Programme; Advanced Professionals Programme (official page).",
@@ -34984,7 +34984,7 @@
     },
     "founder_route": {
      "value": "Investment as Entrepreneurs under the General Employment Policy (GEP)",
-     "display": "General Route, Investment as Entrepreneurs under the Ge",
+     "display": "General Route, Investment as Entrepreneurs under the General Employment Policy (GEP)",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Investment as Entrepreneurs under the General Employment Policy (GEP) (official page). Shown, not scored.",
@@ -36704,7 +36704,7 @@
     },
     "founder_route": {
      "value": "residence permit for 'self-employed workers'",
-     "display": "General Route, residence permit for 'self-employed work",
+     "display": "General Route, residence permit for 'self-employed workers'",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: residence permit for 'self-employed workers' (official page). Shown, not scored.",
@@ -38324,7 +38324,7 @@
     },
     "founder_route": {
      "value": "Program for Cooperation with International Experts and Entrepreneurs",
-     "display": "General Route, Program for Cooperation with Internation",
+     "display": "General Route, Program for Cooperation with International Experts and Entrepreneurs",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Program for Cooperation with International Experts and Entrepreneurs (official page). Shown, not scored.",
@@ -38544,7 +38544,7 @@
     },
     "founder_route": {
      "value": "Residence permit at the Government department administering alien policy, admission and Integration (DIMAS)",
-     "display": "General Route, Residence permit at the Government depar",
+     "display": "General Route, Residence permit at the Government department administering alien policy, admission and Integration (DIMAS)",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Residence permit at the Government department administering alien policy, admission and Integration (DIMAS) (official page). Shown, not scored.",
@@ -38804,7 +38804,7 @@
     },
     "visa_fee": {
      "value": "USD 2,000 individual; USD 3,000 family bundle. Non-refundable; due within 28 days of approval.",
-     "display": "USD 2,000 individual; USD 3,000 family bundle. Non-refundabl",
+     "display": "USD 2,000 individual; USD 3,000 family bundle. Non-refundable; due within 28 days of approval.",
      "normalised": null,
      "scored": false,
      "note": "Fees for the Barbados Welcome Stamp: USD 2,000 individual; USD 3,000 family bundle. Non-refundable; due within 28 days of approval. Shown, not scored.",
@@ -39044,7 +39044,7 @@
     },
     "founder_route": {
      "value": "Investor Permit for Non-Citizen Investors",
-     "display": "General Route, Investor Permit for Non-Citizen Investor",
+     "display": "General Route, Investor Permit for Non-Citizen Investors",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Investor Permit for Non-Citizen Investors (official page). Shown, not scored.",
@@ -39204,7 +39204,7 @@
     },
     "founder_route": {
      "value": "Rib’e Lugá — eigen bedrijf/zelfstandige ondernemer",
-     "display": "General Route, Rib’e Lugá — eigen bedrijf/zelfstandige ",
+     "display": "General Route, Rib’e Lugá — eigen bedrijf/zelfstandige ondernemer",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Rib’e Lugá — eigen bedrijf/zelfstandige ondernemer (official page). Shown, not scored.",
@@ -41604,7 +41604,7 @@
     },
     "founder_route": {
      "value": "Business visa for foreign investors (NI – B2 or I – B2)",
-     "display": "General Route, Business visa for foreign investors (NI ",
+     "display": "General Route, Business visa for foreign investors (NI – B2 or I – B2)",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Business visa for foreign investors (NI – B2 or I – B2) (official page). Shown, not scored.",
@@ -42274,7 +42274,7 @@
     },
     "founder_route": {
      "value": "Persons intending to establish themselves in business",
-     "display": "General Route, Persons intending to establish themselve",
+     "display": "General Route, Persons intending to establish themselves in business",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: Persons intending to establish themselves in business (official page). Shown, not scored.",
@@ -46914,7 +46914,7 @@
     },
     "founder_route": {
      "value": "SIFC – Investor Visa; SIFC – Business Visa",
-     "display": "General Route, SIFC – Investor Visa; SIFC – Business Vi",
+     "display": "General Route, SIFC – Investor Visa; SIFC – Business Visa",
      "normalised": null,
      "scored": false,
      "note": "No dedicated startup visa found; a general entrepreneur or business route exists: SIFC – Investor Visa; SIFC – Business Visa (official page). Shown, not scored.",
