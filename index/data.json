@@ -1019,7 +1019,7 @@
    "url": "/index/japan/",
    "rank": 3,
    "score": 76,
-   "policyScore": 7,
+   "policyScore": 23,
    "coverage": 100,
    "views": {
     "visit": {
@@ -1028,13 +1028,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 19,
-     "score": 67,
+     "rank": 9,
+     "score": 69,
      "coverage": 100
     },
     "settle": {
-     "rank": 23,
-     "score": 67,
+     "rank": 14,
+     "score": 69,
      "coverage": 100
     }
    },
@@ -1042,7 +1042,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page lists requirements for foreign customers, including a residence (zairyu) card, personal seal, and documents confirming My Number; non-residents are also subject to some banking-service restrictions. It says non-Japanese customers are treated as non-residents except when working in Japan (excluding part-time and temporary work) or having resided in Japan for 6 or more months. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.bk.mufg.jp/global/productsandservices/p_banking/pb_account.html",
@@ -1357,12 +1357,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 30,
+     "rank": 34,
      "score": 65,
      "coverage": 100
     },
     "settle": {
-     "rank": 32,
+     "rank": 39,
      "score": 65,
      "coverage": 100
     }
@@ -1980,7 +1980,7 @@
      "coverage": 95
     },
     "settle": {
-     "rank": 9,
+     "rank": 10,
      "score": 70,
      "coverage": 95
     }
@@ -2528,7 +2528,7 @@
      "coverage": 100
     },
     "settle": {
-     "rank": 8,
+     "rank": 9,
      "score": 70,
      "coverage": 100
     }
@@ -2847,7 +2847,7 @@
      "coverage": 100
     },
     "settle": {
-     "rank": 16,
+     "rank": 18,
      "score": 68,
      "coverage": 100
     }
@@ -3181,12 +3181,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 12,
+     "rank": 14,
      "score": 68,
      "coverage": 95
     },
     "settle": {
-     "rank": 18,
+     "rank": 20,
      "score": 68,
      "coverage": 95
     }
@@ -3480,12 +3480,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 13,
+     "rank": 15,
      "score": 68,
      "coverage": 95
     },
     "settle": {
-     "rank": 19,
+     "rank": 21,
      "score": 68,
      "coverage": 95
     }
@@ -3799,12 +3799,12 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 14,
+     "rank": 16,
      "score": 68,
      "coverage": 94
     },
     "settle": {
-     "rank": 6,
+     "rank": 7,
      "score": 71,
      "coverage": 94
     }
@@ -4099,7 +4099,7 @@
    "url": "/index/thailand/",
    "rank": 13,
    "score": 72,
-   "policyScore": 30,
+   "policyScore": 47,
    "coverage": 100,
    "views": {
     "visit": {
@@ -4108,13 +4108,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 22,
-     "score": 67,
+     "rank": 11,
+     "score": 69,
      "coverage": 100
     },
     "settle": {
-     "rank": 10,
-     "score": 70,
+     "rank": 6,
+     "score": 73,
      "coverage": 100
     }
    },
@@ -4122,7 +4122,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "Each Thai bank sets its own rules. Many ask foreigners for a work permit; some accept a passport plus a supporting document such as an embassy letter or a foreign bank SWIFT request. The government page was last updated 17 Jan 2023. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://thailand.go.th/issue-focus-detail/006_049",
@@ -4697,7 +4697,7 @@
    "url": "/index/ecuador/",
    "rank": 15,
    "score": 71,
-   "policyScore": 18,
+   "policyScore": 35,
    "coverage": 100,
    "views": {
     "visit": {
@@ -4706,13 +4706,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 44,
-     "score": 63,
+     "rank": 24,
+     "score": 66,
      "coverage": 100
     },
     "settle": {
-     "rank": 27,
-     "score": 66,
+     "rank": 16,
+     "score": 68,
      "coverage": 100
     }
    },
@@ -4720,7 +4720,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "Quienes no tienen cédula ecuatoriana solo pueden abrir una cuenta presencialmente. Deben presentar pasaporte vigente con el sello de su última entrada a Ecuador, visa o documento que indique su estado migratorio y una planilla de servicios básicos emitida en los últimos 3 meses. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://ayuda.bancoguayaquil.com/hc/es/articles/42282340532244--Puedo-abrir-una-cuenta-si-vivo-en-el-extranjero",
@@ -5016,7 +5016,7 @@
    "url": "/index/south-korea/",
    "rank": 16,
    "score": 71,
-   "policyScore": 25,
+   "policyScore": 42,
    "coverage": 100,
    "views": {
     "visit": {
@@ -5025,13 +5025,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 47,
-     "score": 63,
+     "rank": 27,
+     "score": 66,
      "coverage": 100
     },
     "settle": {
-     "rank": 50,
-     "score": 63,
+     "rank": 33,
+     "score": 65,
      "coverage": 95
     }
    },
@@ -5039,7 +5039,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page says resident foreigners can open a bank account, but lists a resident foreigner registration certificate and passport as required documents. It defines a resident foreigner as someone who has been in Korea for more than 6 months. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://english.seoul.go.kr/service/living/convenience/1-banking/",
@@ -5355,7 +5355,7 @@
    "url": "/index/nepal/",
    "rank": 17,
    "score": 71,
-   "policyScore": 7,
+   "policyScore": 23,
    "coverage": 100,
    "views": {
     "visit": {
@@ -5364,13 +5364,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 77,
-     "score": 60,
+     "rank": 51,
+     "score": 63,
      "coverage": 100
     },
     "settle": {
-     "rank": 81,
-     "score": 60,
+     "rank": 58,
+     "score": 63,
      "coverage": 100
     }
    },
@@ -5378,7 +5378,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The bank says accounts can be opened from any country, subject to its current guidelines and policies, and additional documentation may be required. Listed prerequisites include a passport and visa or visa documents. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.globalimebank.com/blog/how-to-open-a-bank-account-online-in-nepal-a-step-by-step-guide/",
@@ -5663,12 +5663,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 15,
+     "rank": 17,
      "score": 67,
      "coverage": 100
     },
     "settle": {
-     "rank": 7,
+     "rank": 8,
      "score": 70,
      "coverage": 100
     }
@@ -5972,12 +5972,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 16,
+     "rank": 18,
      "score": 67,
      "coverage": 100
     },
     "settle": {
-     "rank": 21,
+     "rank": 23,
      "score": 67,
      "coverage": 100
     }
@@ -6311,12 +6311,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 10,
+     "rank": 12,
      "score": 68,
      "coverage": 95
     },
     "settle": {
-     "rank": 14,
+     "rank": 15,
      "score": 68,
      "coverage": 95
     }
@@ -6620,12 +6620,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 20,
+     "rank": 21,
      "score": 67,
      "coverage": 100
     },
     "settle": {
-     "rank": 24,
+     "rank": 25,
      "score": 67,
      "coverage": 100
     }
@@ -6899,12 +6899,12 @@
      "coverage": 87
     },
     "stay": {
-     "rank": 21,
+     "rank": 22,
      "score": 67,
      "coverage": 84
     },
     "settle": {
-     "rank": 25,
+     "rank": 26,
      "score": 67,
      "coverage": 84
     }
@@ -7098,12 +7098,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 31,
+     "rank": 35,
      "score": 64,
      "coverage": 100
     },
     "settle": {
-     "rank": 33,
+     "rank": 40,
      "score": 64,
      "coverage": 100
     }
@@ -7407,12 +7407,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 39,
+     "rank": 43,
      "score": 63,
      "coverage": 100
     },
     "settle": {
-     "rank": 38,
+     "rank": 46,
      "score": 63,
      "coverage": 100
     }
@@ -7736,7 +7736,7 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 25,
+     "rank": 26,
      "score": 66,
      "coverage": 100
     },
@@ -8065,7 +8065,7 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 27,
+     "rank": 29,
      "score": 65,
      "coverage": 100
     },
@@ -8384,12 +8384,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 18,
+     "rank": 20,
      "score": 67,
      "coverage": 95
     },
     "settle": {
-     "rank": 22,
+     "rank": 24,
      "score": 67,
      "coverage": 95
     }
@@ -8683,12 +8683,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 28,
+     "rank": 30,
      "score": 65,
      "coverage": 100
     },
     "settle": {
-     "rank": 30,
+     "rank": 34,
      "score": 65,
      "coverage": 100
     }
@@ -8983,7 +8983,7 @@
    "url": "/index/malta/",
    "rank": 29,
    "score": 69,
-   "policyScore": 28,
+   "policyScore": 45,
    "coverage": 98,
    "views": {
     "visit": {
@@ -8992,13 +8992,13 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 48,
-     "score": 63,
+     "rank": 31,
+     "score": 65,
      "coverage": 99
     },
     "settle": {
-     "rank": 64,
-     "score": 62,
+     "rank": 35,
+     "score": 65,
      "coverage": 99
     }
    },
@@ -9006,7 +9006,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page says a Maltese Residence Permit is required for non-EU citizens and lists documents confirming a link with Malta, such as a work contract, study acceptance letter, or rental agreement. It does not state that non-residents can open an account. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.hsbc.com.mt/international/open-an-account/",
@@ -9291,12 +9291,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 9,
+     "rank": 10,
      "score": 69,
      "coverage": 100
     },
     "settle": {
-     "rank": 26,
+     "rank": 27,
      "score": 67,
      "coverage": 100
     }
@@ -9620,12 +9620,12 @@
      "coverage": 95
     },
     "stay": {
-     "rank": 42,
+     "rank": 46,
      "score": 63,
      "coverage": 91
     },
     "settle": {
-     "rank": 42,
+     "rank": 50,
      "score": 63,
      "coverage": 91
     }
@@ -9884,7 +9884,7 @@
      "coverage": 95
     },
     "settle": {
-     "rank": 43,
+     "rank": 51,
      "score": 63,
      "coverage": 95
     }
@@ -10169,7 +10169,7 @@
    "url": "/index/cyprus/",
    "rank": 33,
    "score": 68,
-   "policyScore": 10,
+   "policyScore": 27,
    "coverage": 98,
    "views": {
     "visit": {
@@ -10178,13 +10178,13 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 83,
-     "score": 59,
+     "rank": 56,
+     "score": 62,
      "coverage": 99
     },
     "settle": {
-     "rank": 45,
-     "score": 63,
+     "rank": 32,
+     "score": 65,
      "coverage": 99
     }
    },
@@ -10192,7 +10192,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The guide is for non-EU citizens and requires a passport plus an ARC, entry permit, or visa confirming the legal right to stay, study, or work in Cyprus. Applications are subject to the Bank’s review and may be declined. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.bankofcyprus.com/contentassets/f0dd61ab3fa245258279bc02bce1e96b/non_eu_citizens_application_guide_final.pdf",
@@ -10508,7 +10508,7 @@
    "url": "/index/czechia/",
    "rank": 34,
    "score": 68,
-   "policyScore": 7,
+   "policyScore": 23,
    "coverage": 100,
    "views": {
     "visit": {
@@ -10517,13 +10517,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 84,
-     "score": 59,
+     "rank": 57,
+     "score": 62,
      "coverage": 100
     },
     "settle": {
-     "rank": 46,
-     "score": 63,
+     "rank": 28,
+     "score": 66,
      "coverage": 100
     }
    },
@@ -10531,7 +10531,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page says EU citizens can open an account with a national ID card or passport, while non-EU citizens must also provide a passport and a temporary or permanent residence permit. Opening an account requires an in-person branch visit. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.partnersbanka.cz/bankovni-ucet-pro-cizince",
@@ -10836,12 +10836,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 45,
+     "rank": 48,
      "score": 63,
      "coverage": 100
     },
     "settle": {
-     "rank": 48,
+     "rank": 54,
      "score": 63,
      "coverage": 100
     }
@@ -11105,12 +11105,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 33,
+     "rank": 37,
      "score": 64,
      "coverage": 100
     },
     "settle": {
-     "rank": 34,
+     "rank": 41,
      "score": 64,
      "coverage": 100
     }
@@ -11415,7 +11415,7 @@
    "url": "/index/new-zealand/",
    "rank": 37,
    "score": 68,
-   "policyScore": 20,
+   "policyScore": 37,
    "coverage": 100,
    "views": {
     "visit": {
@@ -11424,13 +11424,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 59,
-     "score": 62,
+     "rank": 32,
+     "score": 65,
      "coverage": 100
     },
     "settle": {
-     "rank": 66,
-     "score": 62,
+     "rank": 36,
+     "score": 65,
      "coverage": 100
     }
    },
@@ -11438,7 +11438,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "People living overseas may apply if they plan to move to New Zealand within the next 180 days, and non-New Zealand citizens must hold an eligible visa. Applicants need certified copies of their passport and proof of address. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.westpac.co.nz/accounts-cards/open-a-new-zealand-bank-account-from-overseas/",
@@ -11714,7 +11714,7 @@
    "url": "/index/t-rkiye/",
    "rank": 38,
    "score": 68,
-   "policyScore": 8,
+   "policyScore": 25,
    "coverage": 100,
    "views": {
     "visit": {
@@ -11723,13 +11723,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 90,
-     "score": 59,
+     "rank": 66,
+     "score": 62,
      "coverage": 100
     },
     "settle": {
-     "rank": 56,
-     "score": 63,
+     "rank": 31,
+     "score": 66,
      "coverage": 100
     }
    },
@@ -11737,7 +11737,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page says applicants need a valid passport or, if applicable, a valid residence permit, a Foreigner’s Identification Number or Tax Identification Number, and proof of a valid residence address in Turkey. It does not state that non-residents can open an account. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.isbank.com.tr/en/become-our-customer",
@@ -12052,12 +12052,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 32,
+     "rank": 36,
      "score": 64,
      "coverage": 100
     },
     "settle": {
-     "rank": 41,
+     "rank": 49,
      "score": 63,
      "coverage": 95
     }
@@ -12371,12 +12371,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 43,
+     "rank": 47,
      "score": 63,
      "coverage": 100
     },
     "settle": {
-     "rank": 47,
+     "rank": 53,
      "score": 63,
      "coverage": 100
     }
@@ -12690,12 +12690,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 93,
+     "rank": 101,
      "score": 58,
      "coverage": 100
     },
     "settle": {
-     "rank": 94,
+     "rank": 101,
      "score": 58,
      "coverage": 100
     }
@@ -13039,12 +13039,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 17,
+     "rank": 19,
      "score": 67,
      "coverage": 95
     },
     "settle": {
-     "rank": 15,
+     "rank": 17,
      "score": 68,
      "coverage": 95
     }
@@ -13338,7 +13338,7 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 24,
+     "rank": 25,
      "score": 66,
      "coverage": 95
     },
@@ -13657,12 +13657,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 73,
+     "rank": 82,
      "score": 60,
      "coverage": 100
     },
     "settle": {
-     "rank": 59,
+     "rank": 64,
      "score": 62,
      "coverage": 100
     }
@@ -14006,12 +14006,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 49,
+     "rank": 50,
      "score": 63,
      "coverage": 100
     },
     "settle": {
-     "rank": 52,
+     "rank": 57,
      "score": 63,
      "coverage": 100
     }
@@ -14325,12 +14325,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 35,
+     "rank": 39,
      "score": 64,
      "coverage": 100
     },
     "settle": {
-     "rank": 35,
+     "rank": 43,
      "score": 64,
      "coverage": 100
     }
@@ -14624,12 +14624,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 26,
+     "rank": 28,
      "score": 66,
      "coverage": 95
     },
     "settle": {
-     "rank": 29,
+     "rank": 30,
      "score": 66,
      "coverage": 95
     }
@@ -14903,12 +14903,12 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 29,
+     "rank": 33,
      "score": 65,
      "coverage": 92
     },
     "settle": {
-     "rank": 31,
+     "rank": 38,
      "score": 65,
      "coverage": 92
     }
@@ -15192,12 +15192,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 51,
+     "rank": 53,
      "score": 63,
      "coverage": 100
     },
     "settle": {
-     "rank": 55,
+     "rank": 60,
      "score": 63,
      "coverage": 100
     }
@@ -15521,12 +15521,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 37,
+     "rank": 41,
      "score": 64,
      "coverage": 100
     },
     "settle": {
-     "rank": 37,
+     "rank": 45,
      "score": 64,
      "coverage": 100
     }
@@ -15820,12 +15820,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 63,
+     "rank": 68,
      "score": 61,
      "coverage": 100
     },
     "settle": {
-     "rank": 70,
+     "rank": 72,
      "score": 61,
      "coverage": 100
     }
@@ -16099,12 +16099,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 38,
+     "rank": 42,
      "score": 63,
      "coverage": 100
     },
     "settle": {
-     "rank": 20,
+     "rank": 22,
      "score": 67,
      "coverage": 100
     }
@@ -16398,12 +16398,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 40,
+     "rank": 44,
      "score": 63,
      "coverage": 95
     },
     "settle": {
-     "rank": 39,
+     "rank": 47,
      "score": 63,
      "coverage": 95
     }
@@ -16678,7 +16678,7 @@
    "url": "/index/bahrain/",
    "rank": 54,
    "score": 66,
-   "policyScore": 33,
+   "policyScore": 50,
    "coverage": 98,
    "views": {
     "visit": {
@@ -16687,13 +16687,13 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 72,
-     "score": 60,
+     "rank": 55,
+     "score": 62,
      "coverage": 99
     },
     "settle": {
-     "rank": 77,
-     "score": 60,
+     "rank": 62,
+     "score": 62,
      "coverage": 99
     }
    },
@@ -16701,7 +16701,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page describes conditions for opening accounts for non-resident customers, including documented acceptance criteria, enhanced due diligence where required, and evidence of banking relationships in their country of residence. It does not state that a passport alone is sufficient. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://cbben.thomsonreuters.com/entiresection/2301794",
@@ -16996,12 +16996,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 109,
+     "rank": 113,
      "score": 57,
      "coverage": 100
     },
     "settle": {
-     "rank": 107,
+     "rank": 112,
      "score": 57,
      "coverage": 100
     }
@@ -17315,12 +17315,12 @@
      "coverage": 92
     },
     "stay": {
-     "rank": 46,
+     "rank": 49,
      "score": 63,
      "coverage": 88
     },
     "settle": {
-     "rank": 49,
+     "rank": 55,
      "score": 63,
      "coverage": 88
     }
@@ -17564,12 +17564,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 54,
+     "rank": 59,
      "score": 62,
      "coverage": 100
     },
     "settle": {
-     "rank": 60,
+     "rank": 65,
      "score": 62,
      "coverage": 100
     }
@@ -17883,12 +17883,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 11,
+     "rank": 13,
      "score": 68,
      "coverage": 95
     },
     "settle": {
-     "rank": 17,
+     "rank": 19,
      "score": 68,
      "coverage": 95
     }
@@ -18143,7 +18143,7 @@
    "url": "/index/latvia/",
    "rank": 59,
    "score": 66,
-   "policyScore": 7,
+   "policyScore": 23,
    "coverage": 100,
    "views": {
     "visit": {
@@ -18152,13 +18152,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 111,
-     "score": 57,
+     "rank": 85,
+     "score": 60,
      "coverage": 100
     },
     "settle": {
-     "rank": 61,
-     "score": 62,
+     "rank": 42,
+     "score": 64,
      "coverage": 100
     }
    },
@@ -18166,7 +18166,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "Individuals from Latvia, the EU, EEA, Switzerland, or the United Kingdom can apply to open an account remotely; clients from other countries are invited to the bank’s Client Service Centre. For an individual, the listed documents include a passport or ID card and, if the client is not a resident of Latvia, proof of the country of tax residence; additional documents may be requested. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://bluorbank.lv/en/frequently-asked-questions/opening-a-bank-account",
@@ -18491,12 +18491,12 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 56,
+     "rank": 61,
      "score": 62,
      "coverage": 99
     },
     "settle": {
-     "rank": 62,
+     "rank": 66,
      "score": 62,
      "coverage": 99
     }
@@ -18761,7 +18761,7 @@
    "url": "/index/montenegro/",
    "rank": 61,
    "score": 66,
-   "policyScore": 7,
+   "policyScore": 23,
    "coverage": 98,
    "views": {
     "visit": {
@@ -18770,13 +18770,13 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 112,
-     "score": 57,
+     "rank": 86,
+     "score": 60,
      "coverage": 99
     },
     "settle": {
-     "rank": 109,
-     "score": 57,
+     "rank": 83,
+     "score": 60,
      "coverage": 99
     }
    },
@@ -18784,7 +18784,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The bank says non-residents can open a transaction account. Foreign citizens must submit a passport or other identity document and a certified copy of a temporary residence permit, a temporary residence and work permit, or another document proving uninterrupted residence in Montenegro of less than one year. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://ucbank.me/en/frequently-asked-questions/individuals/accounts",
@@ -19029,12 +19029,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 50,
+     "rank": 52,
      "score": 63,
      "coverage": 95
     },
     "settle": {
-     "rank": 54,
+     "rank": 59,
      "score": 63,
      "coverage": 95
     }
@@ -19328,12 +19328,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 60,
+     "rank": 64,
      "score": 62,
      "coverage": 100
     },
     "settle": {
-     "rank": 67,
+     "rank": 69,
      "score": 62,
      "coverage": 100
     }
@@ -19657,12 +19657,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 61,
+     "rank": 65,
      "score": 62,
      "coverage": 95
     },
     "settle": {
-     "rank": 68,
+     "rank": 70,
      "score": 62,
      "coverage": 95
     }
@@ -19986,12 +19986,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 52,
+     "rank": 54,
      "score": 63,
      "coverage": 100
     },
     "settle": {
-     "rank": 57,
+     "rank": 61,
      "score": 63,
      "coverage": 100
     }
@@ -20315,12 +20315,12 @@
      "coverage": 95
     },
     "stay": {
-     "rank": 62,
+     "rank": 67,
      "score": 62,
      "coverage": 96
     },
     "settle": {
-     "rank": 69,
+     "rank": 71,
      "score": 62,
      "coverage": 96
     }
@@ -20554,12 +20554,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 64,
+     "rank": 69,
      "score": 61,
      "coverage": 95
     },
     "settle": {
-     "rank": 71,
+     "rank": 73,
      "score": 61,
      "coverage": 95
     }
@@ -20863,12 +20863,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 41,
+     "rank": 45,
      "score": 63,
      "coverage": 95
     },
     "settle": {
-     "rank": 40,
+     "rank": 48,
      "score": 63,
      "coverage": 95
     }
@@ -21132,12 +21132,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 66,
+     "rank": 71,
      "score": 61,
      "coverage": 95
     },
     "settle": {
-     "rank": 72,
+     "rank": 74,
      "score": 61,
      "coverage": 95
     }
@@ -21451,12 +21451,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 69,
+     "rank": 74,
      "score": 61,
      "coverage": 100
     },
     "settle": {
-     "rank": 74,
+     "rank": 76,
      "score": 61,
      "coverage": 100
     }
@@ -21771,7 +21771,7 @@
    "url": "/index/kyrgyzstan/",
    "rank": 71,
    "score": 65,
-   "policyScore": 20,
+   "policyScore": 37,
    "coverage": 97,
    "views": {
     "visit": {
@@ -21780,13 +21780,13 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 96,
-     "score": 58,
+     "rank": 75,
+     "score": 61,
      "coverage": 97
     },
     "settle": {
-     "rank": 119,
-     "score": 56,
+     "rank": 91,
+     "score": 59,
      "coverage": 92
     }
    },
@@ -21794,7 +21794,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "For a non-resident, the page lists a foreign passport or other recognized identification document, with a certified translation. It also lists a document confirming the right to stay or reside in Kyrgyzstan, if necessary. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://ksbc.kg/media/cash_services/useful/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%B4%D0%BE%D0%BA_%D0%B4%D0%BB%D1%8F_%D0%A4%D0%9B_Eng.pdf",
@@ -22040,7 +22040,7 @@
    "url": "/index/kazakhstan/",
    "rank": 72,
    "score": 65,
-   "policyScore": 22,
+   "policyScore": 38,
    "coverage": 100,
    "views": {
     "visit": {
@@ -22049,13 +22049,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 97,
-     "score": 58,
+     "rank": 76,
+     "score": 61,
      "coverage": 100
     },
     "settle": {
-     "rank": 121,
-     "score": 56,
+     "rank": 92,
+     "score": 59,
      "coverage": 95
     }
    },
@@ -22063,7 +22063,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page lists a foreign passport and documents confirming a ЖСН and the right to stay in Kazakhstan as required items for opening a bank account. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.gov.kz/service-card/548/step/562",
@@ -22348,12 +22348,12 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 57,
+     "rank": 62,
      "score": 62,
      "coverage": 99
     },
     "settle": {
-     "rank": 63,
+     "rank": 67,
      "score": 62,
      "coverage": 99
     }
@@ -22648,7 +22648,7 @@
    "url": "/index/mauritius/",
    "rank": 74,
    "score": 65,
-   "policyScore": 23,
+   "policyScore": 40,
    "coverage": 98,
    "views": {
     "visit": {
@@ -22657,13 +22657,13 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 99,
-     "score": 58,
+     "rank": 77,
+     "score": 61,
      "coverage": 99
     },
     "settle": {
-     "rank": 98,
-     "score": 58,
+     "rank": 77,
+     "score": 61,
      "coverage": 99
     }
    },
@@ -22671,7 +22671,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The checklist lists a valid residence permit, occupation permit or UID card for a Foreigner Resident. It also lists a valid passport and additional requirements for a Foreigner Non-Resident, including certified documents. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.sbmgroup.mu/sites/default/files/2025-11/KYC%20-%20Document%20Checklist.pdf",
@@ -22917,7 +22917,7 @@
    "url": "/index/mexico/",
    "rank": 75,
    "score": 65,
-   "policyScore": 7,
+   "policyScore": 23,
    "coverage": 100,
    "views": {
     "visit": {
@@ -22926,13 +22926,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 113,
-     "score": 57,
+     "rank": 96,
+     "score": 59,
      "coverage": 100
     },
     "settle": {
-     "rank": 110,
-     "score": 57,
+     "rank": 96,
+     "score": 59,
      "coverage": 100
     }
    },
@@ -22940,7 +22940,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "Scotiabank Mexico opens accounts for non-resident foreigners at bilingual branches with a current passport and a migratory document. The bank's own page. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.scotiabank.com.mx/servicios-bancarios/bank-account-non-resident-foreigners.aspx",
@@ -23255,12 +23255,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 71,
+     "rank": 81,
      "score": 60,
      "coverage": 95
     },
     "settle": {
-     "rank": 76,
+     "rank": 80,
      "score": 60,
      "coverage": 95
     }
@@ -23574,12 +23574,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 53,
+     "rank": 58,
      "score": 62,
      "coverage": 95
     },
     "settle": {
-     "rank": 58,
+     "rank": 63,
      "score": 62,
      "coverage": 95
     }
@@ -23833,12 +23833,12 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 67,
+     "rank": 72,
      "score": 61,
      "coverage": 99
     },
     "settle": {
-     "rank": 78,
+     "rank": 81,
      "score": 60,
      "coverage": 99
     }
@@ -24182,12 +24182,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 55,
+     "rank": 60,
      "score": 62,
      "coverage": 100
     },
     "settle": {
-     "rank": 28,
+     "rank": 29,
      "score": 66,
      "coverage": 100
     }
@@ -24481,12 +24481,12 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 87,
+     "rank": 95,
      "score": 59,
      "coverage": 92
     },
     "settle": {
-     "rank": 90,
+     "rank": 95,
      "score": 59,
      "coverage": 92
     }
@@ -24750,12 +24750,12 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 76,
+     "rank": 87,
      "score": 60,
      "coverage": 92
     },
     "settle": {
-     "rank": 80,
+     "rank": 84,
      "score": 60,
      "coverage": 92
     }
@@ -25029,12 +25029,12 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 34,
+     "rank": 38,
      "score": 64,
      "coverage": 99
     },
     "settle": {
-     "rank": 51,
+     "rank": 56,
      "score": 63,
      "coverage": 94
     }
@@ -25298,12 +25298,12 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 58,
+     "rank": 63,
      "score": 62,
      "coverage": 97
     },
     "settle": {
-     "rank": 65,
+     "rank": 68,
      "score": 62,
      "coverage": 97
     }
@@ -25558,7 +25558,7 @@
    "url": "/index/panama/",
    "rank": 84,
    "score": 64,
-   "policyScore": 25,
+   "policyScore": 42,
    "coverage": 100,
    "views": {
     "visit": {
@@ -25567,13 +25567,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 88,
-     "score": 59,
+     "rank": 78,
+     "score": 61,
      "coverage": 100
     },
     "settle": {
-     "rank": 53,
-     "score": 63,
+     "rank": 37,
+     "score": 65,
      "coverage": 100
     }
    },
@@ -25581,7 +25581,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "For foreign customers, the guide lists a passport page with the customer’s data, picture, and signature, plus the page bearing the “Entry” stamp. It also lists identification options for foreigners with Panamanian residence or permanent resident status as refugees or asylees. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.superbancos.gob.pa/documents/prevention_il_op/guide/debida-diligencia.pdf",
@@ -25816,12 +25816,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 36,
+     "rank": 40,
      "score": 64,
      "coverage": 100
     },
     "settle": {
-     "rank": 36,
+     "rank": 44,
      "score": 64,
      "coverage": 100
     }
@@ -26126,7 +26126,7 @@
    "url": "/index/singapore/",
    "rank": 86,
    "score": 64,
-   "policyScore": 23,
+   "policyScore": 40,
    "coverage": 100,
    "views": {
     "visit": {
@@ -26135,13 +26135,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 114,
-     "score": 57,
+     "rank": 98,
+     "score": 59,
      "coverage": 100
     },
     "settle": {
-     "rank": 111,
-     "score": 57,
+     "rank": 98,
+     "score": 59,
      "coverage": 100
     }
    },
@@ -26149,7 +26149,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "DBS lists the documents a foreigner who is not using Singpass must provide to open a personal account: a passport, plus “Proof of Employment/ Study in Singapore/ Dependent or Long Term visit pass”, such as an Employment, S Pass, Student, Dependant’s or Long-Term Visit Pass. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.dbs.com.sg/personal/support/bank-account-opening-documents-required.html",
@@ -26474,12 +26474,12 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 79,
+     "rank": 89,
      "score": 60,
      "coverage": 94
     },
     "settle": {
-     "rank": 83,
+     "rank": 86,
      "score": 60,
      "coverage": 94
     }
@@ -26743,12 +26743,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 91,
+     "rank": 99,
      "score": 59,
      "coverage": 95
     },
     "settle": {
-     "rank": 92,
+     "rank": 99,
      "score": 59,
      "coverage": 95
     }
@@ -27022,12 +27022,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 81,
+     "rank": 91,
      "score": 60,
      "coverage": 95
     },
     "settle": {
-     "rank": 85,
+     "rank": 88,
      "score": 60,
      "coverage": 95
     }
@@ -27292,7 +27292,7 @@
    "url": "/index/uruguay/",
    "rank": 90,
    "score": 64,
-   "policyScore": 23,
+   "policyScore": 40,
    "coverage": 100,
    "views": {
     "visit": {
@@ -27301,13 +27301,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 103,
-     "score": 58,
+     "rank": 79,
+     "score": 61,
      "coverage": 100
     },
     "settle": {
-     "rank": 102,
-     "score": 58,
+     "rank": 78,
+     "score": 61,
      "coverage": 95
     }
    },
@@ -27315,7 +27315,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "Foreigners and/or non-residents must provide a valid identity document, proof of address, and proof of activity and monthly income. New foreign non-resident clients must contract a fixed-term deposit of at least U$S 5.000 for a minimum term of 181 days. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.brou.com.uy/sk/personas/requisitos-para-operar-con-el-banco",
@@ -27590,12 +27590,12 @@
      "coverage": 84
     },
     "stay": {
-     "rank": 68,
+     "rank": 73,
      "score": 61,
      "coverage": 81
     },
     "settle": {
-     "rank": 73,
+     "rank": 75,
      "score": 61,
      "coverage": 81
     }
@@ -27839,12 +27839,12 @@
      "coverage": 89
     },
     "stay": {
-     "rank": 74,
+     "rank": 83,
      "score": 60,
      "coverage": 85
     },
     "settle": {
-     "rank": 79,
+     "rank": 82,
      "score": 60,
      "coverage": 85
     }
@@ -28098,12 +28098,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 75,
+     "rank": 84,
      "score": 60,
      "coverage": 100
     },
     "settle": {
-     "rank": 88,
+     "rank": 93,
      "score": 59,
      "coverage": 100
     }
@@ -28387,12 +28387,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 89,
+     "rank": 97,
      "score": 59,
      "coverage": 95
     },
     "settle": {
-     "rank": 91,
+     "rank": 97,
      "score": 59,
      "coverage": 95
     }
@@ -28686,12 +28686,12 @@
      "coverage": 95
     },
     "stay": {
-     "rank": 78,
+     "rank": 88,
      "score": 60,
      "coverage": 91
     },
     "settle": {
-     "rank": 82,
+     "rank": 85,
      "score": 60,
      "coverage": 91
     }
@@ -28925,12 +28925,12 @@
      "coverage": 85
     },
     "stay": {
-     "rank": 80,
+     "rank": 90,
      "score": 60,
      "coverage": 86
     },
     "settle": {
-     "rank": 84,
+     "rank": 87,
      "score": 60,
      "coverage": 86
     }
@@ -29214,12 +29214,12 @@
      "coverage": 95
     },
     "stay": {
-     "rank": 70,
+     "rank": 80,
      "score": 61,
      "coverage": 91
     },
     "settle": {
-     "rank": 75,
+     "rank": 79,
      "score": 61,
      "coverage": 91
     }
@@ -29463,12 +29463,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 94,
+     "rank": 102,
      "score": 58,
      "coverage": 95
     },
     "settle": {
-     "rank": 95,
+     "rank": 102,
      "score": 58,
      "coverage": 95
     }
@@ -29742,12 +29742,12 @@
      "coverage": 90
     },
     "stay": {
-     "rank": 86,
+     "rank": 94,
      "score": 59,
      "coverage": 87
     },
     "settle": {
-     "rank": 89,
+     "rank": 94,
      "score": 59,
      "coverage": 87
     }
@@ -30011,12 +30011,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 101,
+     "rank": 106,
      "score": 58,
      "coverage": 95
     },
     "settle": {
-     "rank": 100,
+     "rank": 106,
      "score": 58,
      "coverage": 95
     }
@@ -30290,12 +30290,12 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 92,
+     "rank": 100,
      "score": 58,
      "coverage": 99
     },
     "settle": {
-     "rank": 93,
+     "rank": 100,
      "score": 58,
      "coverage": 99
     }
@@ -30594,7 +30594,7 @@
      "coverage": 87
     },
     "settle": {
-     "rank": 118,
+     "rank": 120,
      "score": 56,
      "coverage": 87
     }
@@ -30828,12 +30828,12 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 100,
+     "rank": 105,
      "score": 58,
      "coverage": 92
     },
     "settle": {
-     "rank": 99,
+     "rank": 105,
      "score": 58,
      "coverage": 92
     }
@@ -31087,12 +31087,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 104,
+     "rank": 108,
      "score": 58,
      "coverage": 100
     },
     "settle": {
-     "rank": 103,
+     "rank": 108,
      "score": 58,
      "coverage": 100
     }
@@ -31411,7 +31411,7 @@
      "coverage": 95
     },
     "settle": {
-     "rank": 114,
+     "rank": 116,
      "score": 56,
      "coverage": 95
     }
@@ -31700,7 +31700,7 @@
      "coverage": 95
     },
     "settle": {
-     "rank": 116,
+     "rank": 118,
      "score": 56,
      "coverage": 95
     }
@@ -31994,12 +31994,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 65,
+     "rank": 70,
      "score": 61,
      "coverage": 100
     },
     "settle": {
-     "rank": 44,
+     "rank": 52,
      "score": 63,
      "coverage": 100
     }
@@ -32308,7 +32308,7 @@
      "coverage": 95
     },
     "settle": {
-     "rank": 117,
+     "rank": 119,
      "score": 56,
      "coverage": 95
     }
@@ -32567,7 +32567,7 @@
      "coverage": 92
     },
     "settle": {
-     "rank": 113,
+     "rank": 115,
      "score": 57,
      "coverage": 92
     }
@@ -32831,12 +32831,12 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 106,
+     "rank": 110,
      "score": 57,
      "coverage": 92
     },
     "settle": {
-     "rank": 105,
+     "rank": 110,
      "score": 57,
      "coverage": 92
     }
@@ -33100,12 +33100,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 107,
+     "rank": 111,
      "score": 57,
      "coverage": 95
     },
     "settle": {
-     "rank": 106,
+     "rank": 111,
      "score": 57,
      "coverage": 95
     }
@@ -33379,12 +33379,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 85,
+     "rank": 93,
      "score": 59,
      "coverage": 95
     },
     "settle": {
-     "rank": 87,
+     "rank": 90,
      "score": 59,
      "coverage": 95
     }
@@ -33658,12 +33658,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 110,
+     "rank": 114,
      "score": 57,
      "coverage": 95
     },
     "settle": {
-     "rank": 108,
+     "rank": 113,
      "score": 57,
      "coverage": 95
     }
@@ -33918,7 +33918,7 @@
    "url": "/index/iceland/",
    "rank": 114,
    "score": 59,
-   "policyScore": 7,
+   "policyScore": 23,
    "coverage": 98,
    "views": {
     "visit": {
@@ -33927,13 +33927,13 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 134,
-     "score": 50,
+     "rank": 129,
+     "score": 53,
      "coverage": 99
     },
     "settle": {
-     "rank": 134,
-     "score": 50,
+     "rank": 129,
+     "score": 53,
      "coverage": 99
     }
    },
@@ -33941,7 +33941,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "An Icelandic ID number is required to open a bank account. Customers from outside the EEA/EFTA must also have a residence permit; applicants without electronic ID can apply at a branch and should bring a passport. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.islandsbanki.is/en/milestone/banking-in-iceland",
@@ -34251,7 +34251,7 @@
      "coverage": 100
     },
     "settle": {
-     "rank": 120,
+     "rank": 121,
      "score": 56,
      "coverage": 100
     }
@@ -34525,12 +34525,12 @@
      "coverage": 85
     },
     "stay": {
-     "rank": 98,
+     "rank": 104,
      "score": 58,
      "coverage": 81
     },
     "settle": {
-     "rank": 97,
+     "rank": 104,
      "score": 58,
      "coverage": 81
     }
@@ -35307,7 +35307,7 @@
      "coverage": 95
     },
     "settle": {
-     "rank": 112,
+     "rank": 114,
      "score": 57,
      "coverage": 95
     }
@@ -35581,12 +35581,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 105,
+     "rank": 109,
      "score": 58,
      "coverage": 95
     },
     "settle": {
-     "rank": 104,
+     "rank": 109,
      "score": 58,
      "coverage": 95
     }
@@ -35850,12 +35850,12 @@
      "coverage": 95
     },
     "stay": {
-     "rank": 82,
+     "rank": 92,
      "score": 59,
      "coverage": 91
     },
     "settle": {
-     "rank": 86,
+     "rank": 89,
      "score": 59,
      "coverage": 91
     }
@@ -36099,12 +36099,12 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 95,
+     "rank": 103,
      "score": 58,
      "coverage": 100
     },
     "settle": {
-     "rank": 96,
+     "rank": 103,
      "score": 58,
      "coverage": 100
     }
@@ -37275,12 +37275,12 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 102,
+     "rank": 107,
      "score": 58,
      "coverage": 92
     },
     "settle": {
-     "rank": 101,
+     "rank": 107,
      "score": 58,
      "coverage": 92
     }
@@ -37813,12 +37813,12 @@
      "coverage": 95
     },
     "stay": {
-     "rank": 108,
+     "rank": 112,
      "score": 57,
      "coverage": 96
     },
     "settle": {
-     "rank": 115,
+     "rank": 117,
      "score": 56,
      "coverage": 91
     }
@@ -38072,12 +38072,12 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 130,
+     "rank": 131,
      "score": 52,
      "coverage": 92
     },
     "settle": {
-     "rank": 130,
+     "rank": 131,
      "score": 52,
      "coverage": 92
     }
@@ -38331,12 +38331,12 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 129,
+     "rank": 130,
      "score": 53,
      "coverage": 94
     },
     "settle": {
-     "rank": 129,
+     "rank": 130,
      "score": 53,
      "coverage": 94
     }
@@ -38849,12 +38849,12 @@
      "coverage": 95
     },
     "stay": {
-     "rank": 131,
+     "rank": 132,
      "score": 52,
      "coverage": 91
     },
     "settle": {
-     "rank": 131,
+     "rank": 132,
      "score": 52,
      "coverage": 91
     }
@@ -39367,12 +39367,12 @@
      "coverage": 97
     },
     "stay": {
-     "rank": 132,
+     "rank": 133,
      "score": 52,
      "coverage": 92
     },
     "settle": {
-     "rank": 132,
+     "rank": 133,
      "score": 52,
      "coverage": 92
     }
@@ -39626,12 +39626,12 @@
      "coverage": 98
     },
     "stay": {
-     "rank": 133,
+     "rank": 134,
      "score": 51,
      "coverage": 99
     },
     "settle": {
-     "rank": 133,
+     "rank": 134,
      "score": 51,
      "coverage": 99
     }
@@ -40882,7 +40882,7 @@
    "url": "/index/bermuda/",
    "rank": 140,
    "score": 45,
-   "policyScore": 33,
+   "policyScore": 50,
    "coverage": 81,
    "views": {
     "visit": {
@@ -40892,12 +40892,12 @@
     },
     "stay": {
      "rank": 138,
-     "score": 41,
+     "score": 44,
      "coverage": 87
     },
     "settle": {
-     "rank": 138,
-     "score": 41,
+     "rank": 137,
+     "score": 44,
      "coverage": 87
     }
    },
@@ -40905,7 +40905,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "Non-Bermudians must provide a valid passport, proof of an acceptable tie to Bermuda, and a completed FATCA and CRS individual self-certification form. Acceptable ties include employment, property ownership, studying, residency, or pension payment in Bermuda. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.hsbc.bm/accounts/apply-online/",
@@ -41111,7 +41111,7 @@
    "url": "/index/bahamas/",
    "rank": 141,
    "score": 45,
-   "policyScore": 40,
+   "policyScore": 57,
    "coverage": 95,
    "views": {
     "visit": {
@@ -41121,12 +41121,12 @@
     },
     "stay": {
      "rank": 137,
-     "score": 43,
+     "score": 45,
      "coverage": 96
     },
     "settle": {
-     "rank": 137,
-     "score": 42,
+     "rank": 138,
+     "score": 44,
      "coverage": 91
     }
    },
@@ -41134,7 +41134,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page lists a passport as one form of valid ID and gives additional requirements for non-resident clients: a reference letter or current account statement from a reputable bank, and a valid work permit if applicable. It also requires proof of residential address. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.rbcroyalbank.com/caribbean/personal/banking-accounts.html?country=bahamas",
@@ -41598,12 +41598,12 @@
      "coverage": 86
     },
     "stay": {
-     "rank": 139,
+     "rank": 140,
      "score": 41,
      "coverage": 82
     },
     "settle": {
-     "rank": 139,
+     "rank": 140,
      "score": 41,
      "coverage": 82
     }
@@ -42091,7 +42091,7 @@
      "coverage": 55
     },
     "settle": {
-     "rank": 143,
+     "rank": 144,
      "score": 68,
      "coverage": 55
     }
@@ -42469,7 +42469,7 @@
      "coverage": 43
     },
     "settle": {
-     "rank": 144,
+     "rank": 145,
      "score": 68,
      "coverage": 43
     }
@@ -42618,7 +42618,7 @@
      "coverage": 43
     },
     "settle": {
-     "rank": 142,
+     "rank": 143,
      "score": 68,
      "coverage": 38
     }
@@ -42747,7 +42747,7 @@
      "coverage": 65
     },
     "settle": {
-     "rank": 145,
+     "rank": 146,
      "score": 67,
      "coverage": 60
     }
@@ -43012,7 +43012,7 @@
    "url": "/index/dominica/",
    "rank": 150,
    "score": 68,
-   "policyScore": 38,
+   "policyScore": 55,
    "coverage": 42,
    "views": {
     "visit": {
@@ -43021,13 +43021,13 @@
      "coverage": 42
     },
     "stay": {
-     "rank": 150,
-     "score": 63,
+     "rank": 147,
+     "score": 66,
      "coverage": 48
     },
     "settle": {
-     "rank": 146,
-     "score": 66,
+     "rank": 142,
+     "score": 69,
      "coverage": 48
     }
    },
@@ -43035,7 +43035,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "For non-Dominican residents, the page lists a valid work permit and a written declaration explaining the reason for opening an account in Dominica. For non-Dominican non-residents, it requires face-to-face contact, a passport and other documents, and the same written declaration. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://nbdominica.com/download/deposit-account-requirements/?refresh=614b3058e5fa31632317528&wpdmdl=2786",
@@ -43201,7 +43201,7 @@
    "url": "/index/grenada/",
    "rank": 151,
    "score": 68,
-   "policyScore": 23,
+   "policyScore": 40,
    "coverage": 50,
    "views": {
     "visit": {
@@ -43210,13 +43210,13 @@
      "coverage": 50
     },
     "stay": {
-     "rank": 151,
-     "score": 62,
+     "rank": 150,
+     "score": 64,
      "coverage": 55
     },
     "settle": {
-     "rank": 151,
-     "score": 62,
+     "rank": 150,
+     "score": 64,
      "coverage": 55
     }
    },
@@ -43224,7 +43224,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page lists requirements for “NON-NATIONALS AND NON-RESIDENTS,” including a valid machine-readable passport, two bank reference letters, and a signed Source of Funds Declaration with supporting evidence. It also lists proof of temporary residency among the documents. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://gd.acbonline.com/wp-content/uploads/sites/3/2021/11/ACBGrenada_NewAccounts-1.pdf",
@@ -43379,7 +43379,7 @@
      "coverage": 53
     },
     "stay": {
-     "rank": 147,
+     "rank": 148,
      "score": 65,
      "coverage": 53
     },
@@ -43787,7 +43787,7 @@
      "coverage": 50
     },
     "stay": {
-     "rank": 148,
+     "rank": 149,
      "score": 64,
      "coverage": 50
     },
@@ -44016,12 +44016,12 @@
      "coverage": 71
     },
     "stay": {
-     "rank": 149,
+     "rank": 151,
      "score": 64,
      "coverage": 74
     },
     "settle": {
-     "rank": 150,
+     "rank": 151,
      "score": 64,
      "coverage": 74
     }
@@ -45350,12 +45350,12 @@
      "coverage": 63
     },
     "stay": {
-     "rank": 166,
+     "rank": 167,
      "score": 58,
      "coverage": 61
     },
     "settle": {
-     "rank": 166,
+     "rank": 167,
      "score": 58,
      "coverage": 61
     }
@@ -45590,7 +45590,7 @@
    "url": "/index/antigua-and-barbuda/",
    "rank": 162,
    "score": 62,
-   "policyScore": 33,
+   "policyScore": 50,
    "coverage": 39,
    "views": {
     "visit": {
@@ -45599,13 +45599,13 @@
      "coverage": 39
     },
     "stay": {
-     "rank": 170,
-     "score": 56,
+     "rank": 162,
+     "score": 58,
      "coverage": 46
     },
     "settle": {
-     "rank": 170,
-     "score": 56,
+     "rank": 162,
+     "score": 58,
      "coverage": 46
     }
    },
@@ -45613,7 +45613,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The bank lists requirements for non-nationals residing in Antigua and Barbuda, including proof of temporary residency, a job letter or evidence of a work permit, and a bank reference. It also lists documents for non-residents who are nationals, but does not state that non-national non-residents can open accounts. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://ecabank.com/home/assets/files/ECAB%20New%20Accounts_email.pdf",
@@ -45818,12 +45818,12 @@
      "coverage": 50
     },
     "stay": {
-     "rank": 163,
+     "rank": 164,
      "score": 58,
      "coverage": 50
     },
     "settle": {
-     "rank": 163,
+     "rank": 164,
      "score": 58,
      "coverage": 50
     }
@@ -46455,12 +46455,12 @@
      "coverage": 50
     },
     "stay": {
-     "rank": 167,
+     "rank": 168,
      "score": 58,
      "coverage": 50
     },
     "settle": {
-     "rank": 167,
+     "rank": 168,
      "score": 58,
      "coverage": 50
     }
@@ -46694,12 +46694,12 @@
      "coverage": 42
     },
     "stay": {
-     "rank": 168,
+     "rank": 169,
      "score": 57,
      "coverage": 43
     },
     "settle": {
-     "rank": 168,
+     "rank": 169,
      "score": 57,
      "coverage": 43
     }
@@ -47072,12 +47072,12 @@
      "coverage": 50
     },
     "stay": {
-     "rank": 165,
+     "rank": 166,
      "score": 58,
      "coverage": 50
     },
     "settle": {
-     "rank": 165,
+     "rank": 166,
      "score": 58,
      "coverage": 50
     }
@@ -47699,12 +47699,12 @@
      "coverage": 74
     },
     "stay": {
-     "rank": 169,
+     "rank": 170,
      "score": 57,
      "coverage": 71
     },
     "settle": {
-     "rank": 169,
+     "rank": 170,
      "score": 57,
      "coverage": 71
     }
@@ -48416,12 +48416,12 @@
      "coverage": 37
     },
     "stay": {
-     "rank": 164,
+     "rank": 165,
      "score": 58,
      "coverage": 37
     },
     "settle": {
-     "rank": 164,
+     "rank": 165,
      "score": 58,
      "coverage": 37
     }
@@ -50536,12 +50536,12 @@
      "coverage": 35
     },
     "stay": {
-     "rank": 162,
+     "rank": 163,
      "score": 58,
      "coverage": 36
     },
     "settle": {
-     "rank": 162,
+     "rank": 163,
      "score": 58,
      "coverage": 36
     }
@@ -52259,7 +52259,7 @@
    "url": "/index/cayman-islands/",
    "rank": 193,
    "score": 43,
-   "policyScore": 33,
+   "policyScore": 50,
    "coverage": 73,
    "views": {
     "visit": {
@@ -52268,13 +52268,13 @@
      "coverage": 73
     },
     "stay": {
-     "rank": 140,
-     "score": 40,
+     "rank": 139,
+     "score": 43,
      "coverage": 80
     },
     "settle": {
-     "rank": 140,
-     "score": 40,
+     "rank": 139,
+     "score": 43,
      "coverage": 80
     }
    },
@@ -52282,7 +52282,7 @@
     "bank_account": {
      "value": "Needs Residence or Extra Conditions",
      "display": "No, Needs Residence or Extra Conditions",
-     "normalised": 0.0,
+     "normalised": 0.5,
      "scored": true,
      "note": "The page lists a passport as an acceptable form of ID and says non-resident clients need a reference letter or current account statement from a reputable bank; a valid work permit is required if applicable. It also requires proof of residential address. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
      "source": "https://www.rbcroyalbank.com/caribbean/personal/banking-accounts.html?country=cayman",
