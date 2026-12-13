@@ -28,8 +28,10 @@
   "style": "index"
  },
  "source": {
-  "name": "Numbeo",
-  "url": "https://www.numbeo.com/health-care/rankings_by_country.jsp"
+  "name": "Numbeo Health Care Index by Country 2026 Mid-Year",
+  "url": "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+  "edition": "2026 Mid-Year",
+  "retrieved": "2026-12-12"
  },
  "text": {
   "header_hover": "Numbeo Health Care Index. Higher is better.",
@@ -39,7 +41,9 @@
   "weight_line": true,
   "missing_reason": "no data"
  },
- "calls": [],
+ "calls": [
+  "2026-12-13: Dataset attribution (Lily: attribute the dataset, do not check each figure). Edition and retrieval date taken from the saved 12 Dec 2026 source snapshots; stored values match those snapshots."
+ ],
  "grid": {
   "order": 6,
   "role": "single",

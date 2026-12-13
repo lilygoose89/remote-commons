@@ -30,8 +30,10 @@
   "style": "index"
  },
  "source": {
-  "name": "Speedtest Global Index",
-  "url": "https://www.speedtest.net/global-index"
+  "name": "Speedtest Global Index, October 2026",
+  "url": "https://www.speedtest.net/global-index",
+  "edition": "October 2026",
+  "retrieved": "2026-12-12"
  },
  "text": {
   "header_hover": "Median fixed broadband download speed in Mbps (Speedtest Global Index).",
@@ -42,7 +44,9 @@
   "weight_line": true,
   "missing_reason": "no data"
  },
- "calls": [],
+ "calls": [
+  "2026-12-13: Dataset attribution (Lily: attribute the dataset, do not check each figure). Edition and retrieval date taken from the saved 12 Dec 2026 source snapshots; stored values match those snapshots."
+ ],
  "grid": {
   "order": 4,
   "role": "single",

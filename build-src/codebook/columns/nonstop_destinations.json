@@ -28,8 +28,10 @@
   "style": "index"
  },
  "source": {
-  "name": "Wikipedia airport tables",
-  "url": "#sources"
+  "name": "Wikipedia airport pages (Airlines and Destinations tables), as of 12 Dec 2026",
+  "url": "#sources",
+  "edition": "Wikipedia pages as of 12 Dec 2026",
+  "retrieved": "2026-12-12"
  },
  "text": {
   "header_hover": "Nonstop destinations from the main airport.",
@@ -39,7 +41,9 @@
   "weight_line": true,
   "missing_reason": "no airport destination table found"
  },
- "calls": [],
+ "calls": [
+  "2026-12-13: Dataset attribution (Lily: attribute the dataset, do not check each figure). Edition and retrieval date taken from the saved 12 Dec 2026 source snapshots; stored values match those snapshots."
+ ],
  "grid": {
   "order": 7,
   "role": "single",
