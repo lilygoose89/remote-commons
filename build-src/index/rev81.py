@@ -170,6 +170,7 @@ def _crowd(x):
     return ('%s <em>visits</em>'%_compact(int(m.group(1).replace(',','')))) if m else None
 _STEP={'Permanent Residence':'Permanent','Unlimited Renewals':'Unlimited','No Path':'No Path','No Renewal or Residence Path':'No Path','No Programme':'None'}
 _TAX={'No Personal Income Tax':'No Income Tax','Exempt Under a Remote Work Visa':'Visa Exempt','Remittance Basis':'Remittance','Territorial, Foreign Income Not Taxed':'Territorial','Special Regime for Newcomers':'Special Regime','Taxed on Worldwide Income If Resident':'Worldwide'}
+_TAXSTEP={'Worldwide':('1/5','Taxed on Worldwide Income if Resident'),'Special Regime':('2/5','Special Regime for Newcomers'),'Remittance':('3/5','Remittance Basis'),'Territorial':('3/5','Territorial, Foreign Income Not Taxed'),'Visa Exempt':('4/5','Exempt Under a Remote Work Visa'),'No Income Tax':('5/5','No Personal Income Tax')}
 def _yn(x): return 'Yes' if x['show'].startswith('Yes') else 'No'
 # key, header label, weight group (None for parts of Community), cell formatter (returns html or None for No Data), sort direction
 # rev85: cluster columns. Community and Entrepreneurship show one 0-100 score; their inputs open sideways. Labels are one word; full names and definitions are in the tooltips.
@@ -201,7 +202,8 @@ GRID=[
  ('visitor_access','Visa','visafree',lambda x:'%d%%'%round(x['share'])+((' \u00b7 %d<em>d</em>'%round(x['med'])) if x.get('med') else ''),1,'single',None),
  ('visa_wp','Visa','visa',lambda x:e('None' if x['show'].startswith('No Programme') else ('Closed' if x['show']=='Programme Closed' else '%d'%x['val'])),1,'single',None),
  ('settle_step','Path','ladder',lambda x:e(_STEP.get(x['show'],x['show'])),1,'single',None),
- ('tax_cat','Tax','tax',lambda x:e(_TAX.get(x['show'],x['show'])),1,'single',None),
+ # ROR-143 (13 Dec 2026): Tax shows its existing tier as a step of 5, lowest to highest score; the tier meaning goes in data-mean for the cell hover.
+ ('tax_cat','Tax','tax',lambda x:_TAXSTEP[_TAX.get(x['show'],x['show'])][0],1,'single',None),
  ('bank_account','Bank','bank',_yn,1,'single',None)
 ]
 COLDEF={
@@ -371,6 +373,7 @@ def dense_row(c,r,names,slugs,C,raw,prov):
         off='' if (_on(g,'visit') and role!='part') else ' off'
         sx=_src85(X,k)
         a='class="f t-%s%s%s%s" data-g="%s" data-k="%s"%s%s'%(t,' nd' if v is None else '',off,' part' if role=='part' else '',g,k,(' data-cl="%s"'%cl) if cl else '',(' data-src="%s" data-surl="%s" data-ck="%s"'%(e(sx[0]),e(sx[1]),e(sx[2]))) if sx else '')
+        if k=='tax_cat' and v is not None: a+=' data-mean="%s"'%e(_TAXSTEP[_TAX.get(x['show'],x['show'])][1])  # ROR-143
         if v is None: tds+='<td %s><i role="img" aria-label="No Data">\u2014</i></td>'%a
         else:
             p=x.get('norm'); st=(' style="--p:%.2f"'%max(0.0,min(1.0,p))) if p is not None else ''
