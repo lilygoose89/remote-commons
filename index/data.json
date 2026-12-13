@@ -1212,7 +1212,7 @@
    "rank": 4,
    "belowInternetFloor": false,
    "score": 74,
-   "policyScore": 34,
+   "policyScore": 29,
    "coverage": 100,
    "views": {
     "visit": {
@@ -1221,13 +1221,13 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 5,
-     "score": 64,
+     "rank": 6,
+     "score": 62,
      "coverage": 100
     },
     "settle": {
      "rank": 6,
-     "score": 73,
+     "score": 72,
      "coverage": 80
     }
    },
@@ -1373,12 +1373,12 @@
      "lastChecked": "2026-12-12"
     },
     "tax_cat": {
-     "value": "Exempt Under a Remote Work Visa",
-     "display": "Exempt Under a Remote Work Visa",
-     "normalised": 0.9,
+     "value": "Remittance Basis",
+     "display": "Remittance Basis",
+     "normalised": 0.7,
      "scored": true,
-     "note": "The LTR Visa — Work-from-Thailand Professional exempts holders’ foreign income from tax, per its official page. Category scores (my tax scale): no income tax 100, exempt under a remote work visa 90, remittance or territorial 70, special regime 60, taxed if resident 20.",
-     "source": "https://ltr.boi.go.th/",
+     "note": "Thailand taxes residents on foreign income only when it is brought into the country. The page says: “Furthermore, as a tax resident earning assessable income from outside Thailand, you will only be subject to tax if such income is earned in any tax year starting from January 1, 2024 onwards and is remitted to Thailand, either fully or partially, in the same or a later tax year.” Category scores (my tax scale): no income tax 100, exempt under a remote work visa 90, remittance or territorial 70, special regime 60, taxed if resident 20.",
+     "source": "https://www.rd.go.th/fileadmin/download/english_form/2024/GUIDE_90_67_Complete.pdf",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
@@ -1393,12 +1393,12 @@
      "lastChecked": "2026-12-12"
     },
     "stay_visa": {
-     "value": 120,
-     "display": "Yes, up to 120 Months",
+     "value": 12,
+     "display": "Yes, up to 12 Months",
      "normalised": 1.0,
      "scored": true,
-     "note": "LTR Visa — Work-from-Thailand Professional: LTR: 5 years, extendable for 5 more (the DTV gives 180 days per entry plus one 180-day extension), so 120 months in total with renewals. Read on the official programme page today. Shown, not scored: whether a remote work visa exists and how long it allows in total, including renewals. Yes, 100.",
-     "source": "https://ltr.boi.go.th/",
+     "note": "Destination Thailand Visa (DTV) — workcation / remote-work category: 180 days per entry, plus one extension of stay of not more than 180 days per entry, so 12 months in total with that extension. After 180 + 180 days the holder must depart and may re-enter on the same DTV within the 5-year visa validity. From my Nomad Visa Directory, read on the official Ministry of Foreign Affairs DTV infographic. Shown, not scored: whether a remote work visa exists and how long it allows in total, including renewals. Yes, 12 months or more.",
+     "source": "https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/DTV_Infographic.pdf",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
@@ -1409,16 +1409,6 @@
      "scored": true,
      "note": "Destination Thailand Visa (DTV) — workcation / remote-work category lets dependants join the holder.",
      "source": "https://www.thaievisa.go.th/visa/dtv-visa",
-     "verified": true,
-     "lastChecked": "2026-12-12"
-    },
-    "set_tax": {
-     "value": "Yes",
-     "display": "Yes",
-     "normalised": 1.0,
-     "scored": true,
-     "note": "The official LTR Visa — Work-from-Thailand Professional page states the holder’s tax position (foreign income exempt).",
-     "source": "https://ltr.boi.go.th/",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
@@ -1453,12 +1443,12 @@
      "lastChecked": "2026-12-12"
     },
     "stay_months": {
-     "value": 120,
-     "display": "120 Months",
+     "value": 12,
+     "display": "12 Months",
      "normalised": null,
      "scored": false,
-     "note": "Longest total stay on the remote work visa, including renewals. Shown, not scored. LTR Visa — Work-from-Thailand Professional: LTR: 5 years, extendable for 5 more (the DTV gives 180 days per entry plus one 180-day extension), so 120 months in total with renewals. Read on the official programme page today.",
-     "source": "https://ltr.boi.go.th/",
+     "note": "Longest total stay on the remote work visa, including renewals. Shown, not scored. Destination Thailand Visa (DTV) — workcation / remote-work category: 180 days per entry, plus one extension of stay of not more than 180 days per entry, so 12 months in total with that extension. After 180 + 180 days the holder must depart and may re-enter on the same DTV within the 5-year visa validity. From my Nomad Visa Directory, read on the official Ministry of Foreign Affairs DTV infographic.",
+     "source": "https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/DTV_Infographic.pdf",
      "verified": true,
      "lastChecked": "2026-12-12"
     },
@@ -1469,16 +1459,6 @@
      "scored": false,
      "note": "Fees for the Destination Thailand Visa (DTV) — workcation / remote-work category: 10,000 THB (official MFA infographic, July 2024) Shown, not scored.",
      "source": "https://www.thaievisa.go.th/visa/dtv-visa",
-     "verified": true,
-     "lastChecked": "2026-12-03"
-    },
-    "visa_income": {
-     "value": 6667,
-     "display": "US$6,667 a Month",
-     "normalised": null,
-     "scored": false,
-     "note": "Minimum income for the LTR Visa — Work-from-Thailand Professional: 80,000 USD per year, about US$6,667 a month at the European Central Bank reference rate of 2026-12-11. Shown, not scored.",
-     "source": "https://ltr.boi.go.th/",
      "verified": true,
      "lastChecked": "2026-12-03"
     },
@@ -4581,7 +4561,7 @@
      "coverage": 100
     },
     "stay": {
-     "rank": 6,
+     "rank": 5,
      "score": 62,
      "coverage": 98
     },
