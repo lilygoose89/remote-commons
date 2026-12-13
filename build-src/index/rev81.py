@@ -371,7 +371,7 @@ def dense_row(c,r,names,slugs,C,raw,prov):
         off='' if (_on(g,'visit') and role!='part') else ' off'
         sx=_src85(X,k)
         a='class="f t-%s%s%s%s" data-g="%s" data-k="%s"%s%s'%(t,' nd' if v is None else '',off,' part' if role=='part' else '',g,k,(' data-cl="%s"'%cl) if cl else '',(' data-src="%s" data-surl="%s" data-ck="%s"'%(e(sx[0]),e(sx[1]),e(sx[2]))) if sx else '')
-        if v is None: tds+='<td %s><i aria-hidden="true">\u2014</i><span class="vh">No Data</span></td>'%a
+        if v is None: tds+='<td %s><i role="img" aria-label="No Data">\u2014</i></td>'%a
         else:
             p=x.get('norm'); st=(' style="--p:%.2f"'%max(0.0,min(1.0,p))) if p is not None else ''
             tds+='<td %s%s><b>%s</b></td>'%(a,st,v)
