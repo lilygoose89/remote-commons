@@ -154,7 +154,7 @@ def cb_section(c,names,raw):
             blocks+=('<div class="cb-sub"><h4>%s</h4></div>'%sub if sub else '')+rows
         out+=('<div class="cb-cl t-%s"><div class="cb-hd"><h3><i class="nci-sw s-%s"></i>%s</h3><p>%s</p><span class="cb-chg">%s</span></div><div class="cb-rows">%s</div></div>')%(tg,tg,title,e(note),chg,blocks)
     return ('<section class="nci-sec cb" id="breakdown"><h2>%s, Fact by Fact</h2>'
-      '<p class="cb-lede">Each bar shows where %s stands among all 194 countries on one fact, and further right is better for a nomad. Hover a row for its full name, what it adds to the score and where the number came from.</p>'
+      '<p class="cb-lede">Each row gives %s’s rank among all 194 countries on one fact. Hover a row for its full name, what it adds to the score and where the number came from.</p>'
       '%s'
       '<p class="cb-more"><a href="../methodology/">Methodology</a></p></section>')%(e(nm),e(nm),out)
 _country85d=country_body
