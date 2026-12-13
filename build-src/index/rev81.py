@@ -199,7 +199,7 @@ GRID=[
  ('biz_entry','Business','entre',lambda x:'%d'%round(x['val']),1,'part','entre'),
  ('foreign_ownership','Foreign','entre',_yn,1,'part','entre'),
  ('visitor_access','Visa','visafree',lambda x:'%d%%'%round(x['share'])+((' \u00b7 %d<em>d</em>'%round(x['med'])) if x.get('med') else ''),1,'single',None),
- ('visa_wp','Nomad','visa',lambda x:e('None' if x['show'].startswith('No Programme') else ('Closed' if x['show']=='Programme Closed' else '%d'%x['val'])),1,'single',None),
+ ('visa_wp','Visa','visa',lambda x:e('None' if x['show'].startswith('No Programme') else ('Closed' if x['show']=='Programme Closed' else '%d'%x['val'])),1,'single',None),
  ('settle_step','Path','ladder',lambda x:e(_STEP.get(x['show'],x['show'])),1,'single',None),
  ('tax_cat','Tax','tax',lambda x:e(_TAX.get(x['show'],x['show'])),1,'single',None),
  ('bank_account','Bank','bank',_yn,1,'single',None)
@@ -371,7 +371,7 @@ def dense_row(c,r,names,slugs,C,raw,prov):
         off='' if (_on(g,'visit') and role!='part') else ' off'
         sx=_src85(X,k)
         a='class="f t-%s%s%s%s" data-g="%s" data-k="%s"%s%s'%(t,' nd' if v is None else '',off,' part' if role=='part' else '',g,k,(' data-cl="%s"'%cl) if cl else '',(' data-src="%s" data-surl="%s" data-ck="%s"'%(e(sx[0]),e(sx[1]),e(sx[2]))) if sx else '')
-        if v is None: tds+='<td %s><i>No Data</i></td>'%a
+        if v is None: tds+='<td %s><i aria-hidden="true">\u2014</i><span class="vh">No Data</span></td>'%a
         else:
             p=x.get('norm'); st=(' style="--p:%.2f"'%max(0.0,min(1.0,p))) if p is not None else ''
             tds+='<td %s%s><b>%s</b></td>'%(a,st,v)
@@ -381,7 +381,7 @@ def dense_row(c,r,names,slugs,C,raw,prov):
     return ('<tr class="gr%s" data-c="%s" data-r="%s"%s data-href="%s/"><td class="g-rk">%d</td><th scope="row" class="g-cn"><a class="g-n" href="%s/">%s</a><small><span class="rg">%s</span><span class="fl">%s</span></small>%s</th>'
             '<td class="g-sc">%s</td>%s%s</tr>')%(
             (' is-prov' if prov else '')+(' is-gated' if r.get('gated') else ''),c,e(C[c]['region']),' hidden' if r['rank']>20 else '',slugs[c],r['rank'],slugs[c],e(names[c]),e(C[c]['region']),e(fl),('&nbsp;<span class="fm" tabindex="0" role="img" aria-label="'+e(fl)+'" data-note="'+e(fl)+'">'+('P' if prov else '')+('!' if r.get('gated') else '')+'</span>' if fl else ''),
-            r['score'] if r['score'] is not None else 'No Data',bar,tds+'<td class="g-sp" aria-hidden="true"></td>')
+            r['score'] if r['score'] is not None else '—',bar,tds+'<td class="g-sp" aria-hidden="true"></td>')
 def _xs(rc):
     d={k:sortval(k,rc.get(k)) for k,_l,_d in SORTX if rc.get(k) is not None and sortval(k,rc.get(k)) is not None}
     es=entre_score(rc)
