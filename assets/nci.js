@@ -19,7 +19,7 @@ var HEAD={};Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),func
 function round1(x){return Math.round(x*10)/10}
 function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),part=el.classList.contains('part'),cl=el.getAttribute('data-cl');el.classList.toggle('off',!(W[g]>0)||(part&&!OPEN[cl]))});
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-w'),function(el){el.textContent=round1(W[el.getAttribute('data-g')]||0)});
- Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0;th.title=h.full+'. '+h.def+(th.classList.contains('part')?'':' Weight '+round1(w)+' of 100 points in this view.')});
+  Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){th.removeAttribute('title')});
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-tg'),function(b){var cl=b.getAttribute('data-cl'),o=!!OPEN[cl];b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'\u2039':'\u203a';var nm=cl==='entre'?'Entrepreneurship':'Community';b.setAttribute('aria-label',(o?'Hide ':'Show ')+nm+' Inputs');b.title=(o?'Hide ':'Show ')+nm+' Inputs'})}
 function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  G.forEach(function(g){var w=W[g.k];if(!w)return;var n=g.f.filter(function(k){return c.v[k]!=null}).length;if(n&&n>=(MP[g.k]||1))ng[g.k]=n});
@@ -31,7 +31,7 @@ function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
    else if(td.classList.contains('part')){if(g==='entre'){if(ng[g]&&c.v[k]!=null){pts=(w/ng[g])*c.v[k]*100/av;wt=w/ng[g]}}else t+=' An input to the Community score.'}
    else if(ng[g]&&c.v[k]!=null){pts=w*c.v[k]*100/av;wt=w}
    if(pts!=null)t+=' Adds '+round1(pts)+' points. Weight '+round1(wt)+'.'}
-  td.title=t})}
+  td._tip=t})}
 var BARS=TAGS.map(function(t){return t[1]});
 function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
  R.forEach(function(r){r.gt=GATE&&r.c.mb!=null&&r.c.mb<FL;r.pv=r.cov<TH});
@@ -82,4 +82,30 @@ if(adj&&wp)adj.addEventListener('click',function(){var o=wp.hidden;wp.hidden=!o;
 var gbx=document.getElementById('nci-gate');if(gbx)gbx.addEventListener('change',function(){GATE=gbx.checked;CUSTOM=CUSTOM||!GATE;render();hash()});
 parse();
 render();
+var TIP=document.createElement('div');TIP.className='ng-tip';TIP.id='ng-tip';TIP.setAttribute('role','tooltip');TIP.hidden=true;document.body.appendChild(TIP);
+var tipFor=null,tipTimer=null,DESK=window.matchMedia('(min-width:1024px)');
+function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function srcLine(el){var n=el.getAttribute('data-src'),u=el.getAttribute('data-surl'),ck=el.getAttribute('data-ck');if(!n)return '';return 'Source: '+(u?'<a href="'+esc(u)+'" rel="noopener">'+esc(n)+'</a>':esc(n))+(ck?' \u00b7 Checked '+esc(ck):'')}
+function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
+ if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of 100 in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
+ else line=h.def+' Weight '+round1(w)+' of 100 in this view.';
+ return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(line)+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
+function cellTip(td){var t=td._tip||'';var i=t.indexOf('. ');var first=i<0?t:t.slice(0,i),pts=i<0?'':t.slice(i+2);
+ return '<b class="ng-tip-h">'+esc(first)+'</b>'+(pts?'<span>'+esc(pts)+'</span>':'')+'<span class="ng-tip-s">'+srcLine(td)+'</span>'}
+function showTip(el,html){if(!DESK.matches)return;clearTimeout(tipTimer);TIP.innerHTML=html;TIP.hidden=false;tipFor=el;el.setAttribute('aria-describedby','ng-tip');
+ var r=el.getBoundingClientRect(),b=TIP.getBoundingClientRect(),x=r.left,y=r.bottom+6;
+ if(x+b.width>innerWidth-8)x=innerWidth-8-b.width;if(x<8)x=8;
+ if(y+b.height>innerHeight-8)y=r.top-6-b.height;
+ TIP.style.left=Math.round(x+scrollX)+'px';TIP.style.top=Math.round(y+scrollY)+'px'}
+function hideTip(now){clearTimeout(tipTimer);var f=function(){if(tipFor)tipFor.removeAttribute('aria-describedby');tipFor=null;TIP.hidden=true};if(now)f();else tipTimer=setTimeout(f,180)}
+function tipTarget(t){if(!t||!t.closest)return null;if(t.closest('.ng-tg'))return null;var th=t.closest('thead th.f');if(th)return th;var td=t.closest('td.f');return td}
+tbl.addEventListener('mouseover',function(ev){var el=tipTarget(ev.target);if(el&&el!==tipFor)showTip(el,el.tagName==='TH'?headTip(el):cellTip(el))});
+tbl.addEventListener('mouseout',function(ev){var el=tipTarget(ev.target);if(el&&!(ev.relatedTarget&&(el.contains(ev.relatedTarget)||TIP.contains(ev.relatedTarget))))hideTip()});
+TIP.addEventListener('mouseenter',function(){clearTimeout(tipTimer)});
+TIP.addEventListener('mouseleave',function(){hideTip()});
+tbl.addEventListener('focusin',function(ev){var el=tipTarget(ev.target);if(el)showTip(el,el.tagName==='TH'?headTip(el):cellTip(el))});
+tbl.addEventListener('focusout',function(ev){if(tipFor&&!(ev.relatedTarget&&TIP.contains(ev.relatedTarget)))hideTip(true)});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape')hideTip(true)});
+window.addEventListener('scroll',function(){if(tipFor)hideTip(true)},{passive:true});
+
 })();
