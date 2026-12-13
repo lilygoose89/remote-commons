@@ -14,23 +14,23 @@ function pshares(){if(PSHARE)return PSHARE;var o={},tot=gtot('p');
  if(tot>0){PKEYS.forEach(function(k){o[k]=(W[k]||0)/tot})}else{o=pdef(VIEW)}return o}
 function applyPShare(sh){var tot=gtot('p');PKEYS.forEach(function(k){W[k]=pactive(k)?tot*(sh[k]||0):0})}
 function pdefaultNow(){var d=pdef(VIEW),sh=pshares();return PKEYS.every(function(k){return Math.abs((sh[k]||0)-(d[k]||0))<0.0005})}
-var W={},OPEN={};function setView(v){VIEW=v;CUSTOM=false;BASEW=null;PSHARE=null;resetSubs();G.forEach(function(g){W[g.k]=+(VW[v][g.k]||0)})}
+var W={},OPEN={};function setView(v){VIEW=v;CUSTOM=false;BASEW=null;PSHARE=null;resetSubs();G.forEach(function(g){W[g.k]=+(VW[v][g.k]||0)});W.walk=0}
 setView('visit');
 function parse(){var h=location.hash.replace(/^#/,'');if(!h)return false;var ok=false;
  h.split('&').forEach(function(p){var kv=p.split('=');if(kv[0]==='v'&&VW[kv[1]]){setView(kv[1]);ok=true}
   if(kv[0]==='s'&&(kv[1]===''||SD[kv[1]]!=null)){SORT=kv[1]||'';REV=false;ok=true}
   if(kv[0]==='d'&&kv[1]==='r'){REV=true;ok=true}
   if(kv[0]==='o'&&kv[1]){kv[1].split(',').forEach(function(x){OPEN[x]=true});ok=true}
-  if(kv[0]==='w'&&kv[1]){kv[1].split(',').forEach(function(q){var a=q.split(':');if(a[0]==='gate'){GATE=a[1]!=='0';return}if(a[0] in SDEF&&!isNaN(+a[1])){SW[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true;return}if(a[0] in W&&!isNaN(+a[1])){W[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true}});ok=true}});
+  if(kv[0]==='w'&&kv[1]){kv[1].split(',').forEach(function(q){var a=q.split(':');if(a[0]==='gate'){GATE=a[1]!=='0';return}if(a[0] in SDEF&&!isNaN(+a[1])){SW[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true;return}if(a[0] in W&&a[0]!=='walk'&&!isNaN(+a[1])){W[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true}});ok=true}});
  if(CUSTOM)BASEW=clone(W);return ok}
 function clone(o){var r={};for(var k in o)r[k]=o[k];return r}
 function clusterVal(c,t){var ps=SB[t].p,sh=subShare(t),n=0,sw=0,acc=0;ps.forEach(function(p){var v=c.v[p.k];if(v==null)return;n++;sw+=sh[p.k];acc+=sh[p.k]*v});if(!n||n<(t==='e'?2:1))return null;return sw>0?acc/sw:null}
-function score(c){var got=0,av=0,al=0,tg={};G.forEach(function(g){var w=W[g.k];if(!w)return;if(g.k==='flights'&&!g.f.some(function(k){return c.v[k]!=null}))return;al+=w;var n=0,t=0;if((g.k==='community'||g.k==='entre')&&!subsDefault()){var cv=clusterVal(c,g.k==='community'?'c':'e');if(cv==null)return;av+=w;got+=w*cv;tg[g.t]=(tg[g.t]||0)+w*cv;return}g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});if(!n||n<(MP[g.k]||1))return;av+=w;got+=w*t/n;tg[g.t]=(tg[g.t]||0)+w*t/n});return {s:av?Math.round(100*got/av):null,cov:al?Math.round(100*av/al):0,av:av,tg:tg}}
+function score(c){var got=0,av=0,al=0,tg={};G.forEach(function(g){var w=W[g.k];if(!w)return;if(g.k==='flights'&&!g.f.some(function(k){return c.v[k]!=null}))return;al+=w;var n=0,t=0;if((g.k==='community'||g.k==='entre')&&!subsDefault()){var cv=clusterVal(c,g.k==='community'?'c':'e');if(cv==null)return;av+=w;got+=w*cv;tg[g.t]=(tg[g.t]||0)+w*cv;return}g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});if(!n||n<(MP[g.k]||1))return;av+=w;got+=w*t/n;tg[g.t]=(tg[g.t]||0)+w*t/n});var s=av?Math.round(100*got/av):null,bon=0;if(VIEW==='visit'&&s!=null){var wk=c.v.walk;bon=wk!=null?3*Math.max(0,wk-0.5)/0.5:0;var s2=Math.min(100,Math.round(s+bon));bon=s2-s;s=s2;if(bon&&av)tg.Given=(tg.Given||0)+bon/100*av}return {s:s,cov:al?Math.round(100*av/al):0,av:av,tg:tg}}
 var tbl=document.getElementById('nci-tbl');var list=document.getElementById('nci-list');var rows={};Array.prototype.forEach.call(list.children,function(tr){rows[tr.getAttribute('data-c')]=tr});
 var cols=Array.prototype.slice.call(tbl.querySelectorAll('.f'));
 var HEAD={};Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){HEAD[th.getAttribute('data-k')]={full:th.getAttribute('data-full'),def:th.getAttribute('data-def'),g:th.getAttribute('data-g')}});
 function round1(x){return Math.round(x*10)/10}
-function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),part=el.classList.contains('part'),cl=el.getAttribute('data-cl');el.classList.toggle('off',el.classList.contains('ph')?VIEW!=='visit':(!(W[g]>0)||(part&&!OPEN[cl])))});
+function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),part=el.classList.contains('part'),cl=el.getAttribute('data-cl');el.classList.toggle('off',(el.classList.contains('ph')||g==='walk')?VIEW!=='visit':(!(W[g]>0)||(part&&!OPEN[cl])))});
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-w'),function(el){el.textContent=round1(W[el.getAttribute('data-g')]||0)});
   Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){th.removeAttribute('title')});
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-tg'),function(b){var cl=b.getAttribute('data-cl'),o=!!OPEN[cl];b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'\u2039':'\u203a';var nm=cl==='entre'?'Entrepreneurship':'Community';b.setAttribute('aria-label',(o?'Hide ':'Show ')+nm+' Inputs');b.title=(o?'Hide ':'Show ')+nm+' Inputs'});fitMin()}
@@ -162,6 +162,7 @@ function srcLine(el){var n=el.getAttribute('data-src'),u=el.getAttribute('data-s
 function WT(){var t=0;for(var q in W)t+=W[q]||0;return t}
 function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
  if(th.classList.contains('ph')){return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>The data is coming.</span>'}
+ if(k==='walk'){return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(h.def+' A bonus in Visit only: a score above 50 adds up to 3 points, and a missing or low score never lowers a country.')+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
  if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of '+round1(WT())+' in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
  else line=h.def+' Weight '+round1(w)+' of '+round1(WT())+' in this view.';
  if(k==='nomad_event'&&h.def)line=h.def+' '+line;

@@ -179,17 +179,17 @@
     "name": "Visit",
     "note": "Visit ranks where you can land on a tourist entry and work for up to about three months. It values community, cost, internet, safety, climate, English proficiency, walkability, flights and how open its visitor rules are. Its bias: popular hubs and easy entry do well, and visas and residency do not count.",
     "weights": {
-     "community": 25,
-     "cost": 20,
-     "internet": 15,
-     "safety": 10,
-     "nature": 10,
-     "english": 10,
-     "walk": 10,
+     "community": 23,
+     "cost": 18,
+     "internet": 14,
+     "safety": 9,
+     "nature": 9,
+     "english": 9,
+     "walk": 0,
      "flights": 5,
      "visafree": 5,
-     "entre": 5,
-     "health": 5,
+     "entre": 4,
+     "health": 4,
      "clarity": 0,
      "stay": 0,
      "visa": 0,
@@ -263,6 +263,10 @@
     },
     "decided": []
    }
+  },
+  "walkBonus": {
+   "view": "visit",
+   "rule": "Walkability is a bonus only in Visit. Bonus = 3 x max(0, (Walkability - 50) / 50) points, added after the weighted score is rounded; the final score is capped at 100 and rounded to a whole number. Missing or low Walkability never lowers a score and is not counted in coverage or Provisional."
   }
  },
  "scoring": "score = sum(weight x normalised value) / sum(weight of facts with data) x 100, per view. Stay visa: my 2023 Digital Nomad Visa Scoring System points, capped 0-100, no programme 0. Settle: deepest sourced step, unlimited renewals 0.6, permanent residence 0.85, citizenship path 1.0 (proposed, open to tuning), no programme 0, unclear missing. Other policy levers are yes/no facts (yes 1, no 0). Tax on foreign income: none 1, exempt under a remote work visa 0.9, remittance or territorial 0.7, special regime 0.6, worldwide if resident 0.2. Visitor Access = half Openness (share of all passports with visa-free, visa on arrival, e-visa or ETA entry) and half Default Stay (median stay of passports with a stated number of days, 30 days 50, 90 days 80, 180 days or more 100, straight line between; fewer than 3 such passports means No Data and Openness alone), Passport Index dataset, my method. Climate = mean of the 12 monthly Holiday Climate Index for cities values (0 to 100) in the highest-ranked Nomad List city, or the capital where Nomad List has no city, rounded to one decimal, divided by 100. Safety = plain average of whichever of these a country has, each 0 to 100: Safest Countries Index (TravelSafe Abroad, via World Population Review), Numbeo Safety Index, U.S. News public safety rank turned into 0 to 100. Internet = min(1, Mbps/400), gate at 50 Mbps. Community Score = 50% Who’s There, 20% Coliving, 20% Coworking, 5% association, 5% festival. Entrepreneurship = equal fifths of StartupBlink Quantity (log scale), startup or founder visa, talent visa, B-READY Business Entry / 100, foreign ownership open. Values shown but not scored: income floor, fees, longest stay, tax treaties, MIPEX, remote work on a tourist stay, short-stay tax. Provisional below 80% of a view’s weight with data.",
@@ -275,13 +279,13 @@
    "url": "/index/spain/",
    "rank": 1,
    "belowInternetFloor": false,
-   "score": 81,
+   "score": 83,
    "policyScore": 33,
    "coverage": 100,
    "views": {
     "visit": {
      "rank": 1,
-     "score": 81,
+     "score": 83,
      "coverage": 100
     },
     "stay": {
@@ -610,7 +614,7 @@
      "value": 93,
      "display": "93 of 100",
      "normalised": 0.933,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9329, shown as 93 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -625,13 +629,13 @@
    "url": "/index/portugal/",
    "rank": 2,
    "belowInternetFloor": false,
-   "score": 79,
+   "score": 80,
    "policyScore": 14,
    "coverage": 100,
    "views": {
     "visit": {
      "rank": 2,
-     "score": 79,
+     "score": 80,
      "coverage": 100
     },
     "stay": {
@@ -950,7 +954,7 @@
      "value": 97,
      "display": "97 of 100",
      "normalised": 0.971,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9714, shown as 97 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -965,13 +969,13 @@
    "url": "/index/japan/",
    "rank": 3,
    "belowInternetFloor": false,
-   "score": 77,
+   "score": 78,
    "policyScore": 4,
    "coverage": 100,
    "views": {
     "visit": {
      "rank": 3,
-     "score": 77,
+     "score": 78,
      "coverage": 100
     },
     "stay": {
@@ -1280,7 +1284,7 @@
      "value": 93,
      "display": "93 of 100",
      "normalised": 0.934,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9337, shown as 93 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -1630,7 +1634,7 @@
      "value": 91,
      "display": "91 of 100",
      "normalised": 0.91,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9098, shown as 91 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -1643,14 +1647,14 @@
    "name": "France",
    "region": "Europe",
    "url": "/index/france/",
-   "rank": 5,
+   "rank": 7,
    "belowInternetFloor": false,
    "score": 75,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 5,
+     "rank": 7,
      "score": 75,
      "coverage": 100
     },
@@ -1950,7 +1954,7 @@
      "value": 97,
      "display": "97 of 100",
      "normalised": 0.974,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9739, shown as 97 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -1963,15 +1967,15 @@
    "name": "United Kingdom",
    "region": "Europe",
    "url": "/index/united-kingdom/",
-   "rank": 6,
+   "rank": 5,
    "belowInternetFloor": false,
-   "score": 75,
+   "score": 76,
    "policyScore": 4,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 6,
-     "score": 75,
+     "rank": 5,
+     "score": 76,
      "coverage": 100
     },
     "stay": {
@@ -2300,7 +2304,7 @@
      "value": 98,
      "display": "98 of 100",
      "normalised": 0.979,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9793, shown as 98 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -2313,15 +2317,15 @@
    "name": "United States",
    "region": "North America",
    "url": "/index/united-states/",
-   "rank": 7,
+   "rank": 6,
    "belowInternetFloor": false,
-   "score": 75,
+   "score": 76,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 7,
-     "score": 75,
+     "rank": 6,
+     "score": 76,
      "coverage": 100
     },
     "stay": {
@@ -2640,7 +2644,7 @@
      "value": 57,
      "display": "57 of 100",
      "normalised": 0.574,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5738, shown as 57 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -2655,13 +2659,13 @@
    "url": "/index/south-korea/",
    "rank": 8,
    "belowInternetFloor": false,
-   "score": 73,
+   "score": 74,
    "policyScore": 19,
    "coverage": 100,
    "views": {
     "visit": {
      "rank": 8,
-     "score": 73,
+     "score": 74,
      "coverage": 100
     },
     "stay": {
@@ -2980,7 +2984,7 @@
      "value": 93,
      "display": "93 of 100",
      "normalised": 0.93,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9301, shown as 93 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -2993,14 +2997,14 @@
    "name": "Australia",
    "region": "Oceania",
    "url": "/index/australia/",
-   "rank": 9,
+   "rank": 11,
    "belowInternetFloor": false,
    "score": 72,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 9,
+     "rank": 11,
      "score": 72,
      "coverage": 100
     },
@@ -3310,7 +3314,7 @@
      "value": 84,
      "display": "84 of 100",
      "normalised": 0.84,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8395, shown as 84 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -3325,13 +3329,13 @@
    "url": "/index/italy/",
    "rank": 10,
    "belowInternetFloor": false,
-   "score": 72,
+   "score": 73,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
      "rank": 10,
-     "score": 72,
+     "score": 73,
      "coverage": 100
     },
     "stay": {
@@ -3630,7 +3634,7 @@
      "value": 93,
      "display": "93 of 100",
      "normalised": 0.934,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9341, shown as 93 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -3643,14 +3647,14 @@
    "name": "Slovenia",
    "region": "Europe",
    "url": "/index/slovenia/",
-   "rank": 11,
+   "rank": 14,
    "belowInternetFloor": false,
    "score": 72,
    "policyScore": 12,
    "coverage": 91,
    "views": {
     "visit": {
-     "rank": 11,
+     "rank": 14,
      "score": 72,
      "coverage": 91
     },
@@ -3940,7 +3944,7 @@
      "value": 97,
      "display": "97 of 100",
      "normalised": 0.971,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9714, shown as 97 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -3953,15 +3957,15 @@
    "name": "Hungary",
    "region": "Europe",
    "url": "/index/hungary/",
-   "rank": 13,
+   "rank": 12,
    "belowInternetFloor": false,
-   "score": 71,
+   "score": 72,
    "policyScore": 19,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 13,
-     "score": 71,
+     "rank": 12,
+     "score": 72,
      "coverage": 100
     },
     "stay": {
@@ -4270,7 +4274,7 @@
      "value": 96,
      "display": "96 of 100",
      "normalised": 0.959,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.959, shown as 96 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -4283,14 +4287,14 @@
    "name": "Ireland",
    "region": "Europe",
    "url": "/index/ireland/",
-   "rank": 14,
+   "rank": 17,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 14,
+     "rank": 17,
      "score": 71,
      "coverage": 100
     },
@@ -4600,7 +4604,7 @@
      "value": 98,
      "display": "98 of 100",
      "normalised": 0.975,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9752, shown as 98 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -4613,14 +4617,14 @@
    "name": "Netherlands",
    "region": "Europe",
    "url": "/index/netherlands/",
-   "rank": 15,
+   "rank": 18,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 15,
+     "rank": 18,
      "score": 71,
      "coverage": 100
     },
@@ -4920,7 +4924,7 @@
      "value": 94,
      "display": "94 of 100",
      "normalised": 0.942,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9419, shown as 94 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -4933,15 +4937,15 @@
    "name": "Poland",
    "region": "Europe",
    "url": "/index/poland/",
-   "rank": 16,
+   "rank": 13,
    "belowInternetFloor": false,
-   "score": 71,
+   "score": 72,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 16,
-     "score": 71,
+     "rank": 13,
+     "score": 72,
      "coverage": 100
     },
     "stay": {
@@ -5240,7 +5244,7 @@
      "value": 95,
      "display": "95 of 100",
      "normalised": 0.954,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9537, shown as 95 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -5253,14 +5257,14 @@
    "name": "Romania",
    "region": "Europe",
    "url": "/index/romania/",
-   "rank": 17,
+   "rank": 20,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 29,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 17,
+     "rank": 20,
      "score": 71,
      "coverage": 100
     },
@@ -5510,7 +5514,7 @@
      "value": 90,
      "display": "90 of 100",
      "normalised": 0.899,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8987, shown as 90 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -5523,14 +5527,14 @@
    "name": "Colombia",
    "region": "Latin America and the Caribbean",
    "url": "/index/colombia/",
-   "rank": 18,
+   "rank": 21,
    "belowInternetFloor": false,
    "score": 70,
    "policyScore": 43,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 18,
+     "rank": 21,
      "score": 70,
      "coverage": 100
     },
@@ -5810,7 +5814,7 @@
      "value": 86,
      "display": "86 of 100",
      "normalised": 0.859,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8592, shown as 86 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -5823,14 +5827,14 @@
    "name": "Germany",
    "region": "Europe",
    "url": "/index/germany/",
-   "rank": 19,
+   "rank": 22,
    "belowInternetFloor": false,
    "score": 70,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 19,
+     "rank": 22,
      "score": 70,
      "coverage": 100
     },
@@ -6130,7 +6134,7 @@
      "value": 98,
      "display": "98 of 100",
      "normalised": 0.975,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9752, shown as 98 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -6143,15 +6147,15 @@
    "name": "Peru",
    "region": "Latin America and the Caribbean",
    "url": "/index/peru/",
-   "rank": 20,
+   "rank": 19,
    "belowInternetFloor": false,
-   "score": 70,
+   "score": 71,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 20,
-     "score": 70,
+     "rank": 19,
+     "score": 71,
      "coverage": 100
     },
     "stay": {
@@ -6430,7 +6434,7 @@
      "value": 85,
      "display": "85 of 100",
      "normalised": 0.852,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8522, shown as 85 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -6443,15 +6447,15 @@
    "name": "United Arab Emirates",
    "region": "Middle East and North Africa",
    "url": "/index/united-arab-emirates/",
-   "rank": 21,
+   "rank": 9,
    "belowInternetFloor": false,
-   "score": 69,
+   "score": 73,
    "policyScore": 43,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 21,
-     "score": 69,
+     "rank": 9,
+     "score": 73,
      "coverage": 100
     },
     "stay": {
@@ -6720,7 +6724,7 @@
      "value": 38,
      "display": "38 of 100",
      "normalised": 0.376,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3758, shown as 38 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -6733,14 +6737,14 @@
    "name": "Bulgaria",
    "region": "Europe",
    "url": "/index/bulgaria/",
-   "rank": 22,
+   "rank": 24,
    "belowInternetFloor": false,
    "score": 69,
    "policyScore": 22,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 22,
+     "rank": 24,
      "score": 69,
      "coverage": 100
     },
@@ -7020,7 +7024,7 @@
      "value": 89,
      "display": "89 of 100",
      "normalised": 0.886,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8862, shown as 89 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -7033,14 +7037,14 @@
    "name": "Switzerland",
    "region": "Europe",
    "url": "/index/switzerland/",
-   "rank": 23,
+   "rank": 25,
    "belowInternetFloor": false,
    "score": 69,
    "policyScore": 5,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 23,
+     "rank": 25,
      "score": 69,
      "coverage": 96
     },
@@ -7320,7 +7324,7 @@
      "value": 99,
      "display": "99 of 100",
      "normalised": 0.99,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9897, shown as 99 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -7333,14 +7337,14 @@
    "name": "Chile",
    "region": "Latin America and the Caribbean",
    "url": "/index/chile/",
-   "rank": 24,
+   "rank": 26,
    "belowInternetFloor": false,
    "score": 69,
    "policyScore": 14,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 24,
+     "rank": 26,
      "score": 69,
      "coverage": 96
     },
@@ -7630,7 +7634,7 @@
      "value": 90,
      "display": "90 of 100",
      "normalised": 0.905,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9049, shown as 90 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -7643,14 +7647,14 @@
    "name": "Denmark",
    "region": "Europe",
    "url": "/index/denmark/",
-   "rank": 25,
+   "rank": 28,
    "belowInternetFloor": false,
    "score": 69,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 25,
+     "rank": 28,
      "score": 69,
      "coverage": 100
     },
@@ -7950,7 +7954,7 @@
      "value": 98,
      "display": "98 of 100",
      "normalised": 0.976,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9755, shown as 98 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -7963,14 +7967,14 @@
    "name": "Belgium",
    "region": "Europe",
    "url": "/index/belgium/",
-   "rank": 26,
+   "rank": 30,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 26,
+     "rank": 30,
      "score": 68,
      "coverage": 100
     },
@@ -8260,7 +8264,7 @@
      "value": 95,
      "display": "95 of 100",
      "normalised": 0.953,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9526, shown as 95 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -8275,13 +8279,13 @@
    "url": "/index/china/",
    "rank": 27,
    "belowInternetFloor": false,
-   "score": 68,
+   "score": 69,
    "policyScore": 11,
    "coverage": 96,
    "views": {
     "visit": {
      "rank": 27,
-     "score": 68,
+     "score": 69,
      "coverage": 96
     },
     "stay": {
@@ -8580,7 +8584,7 @@
      "value": 57,
      "display": "57 of 100",
      "normalised": 0.566,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5658, shown as 57 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -8593,14 +8597,14 @@
    "name": "Ecuador",
    "region": "Latin America and the Caribbean",
    "url": "/index/ecuador/",
-   "rank": 28,
+   "rank": 32,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 29,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 28,
+     "rank": 32,
      "score": 68,
      "coverage": 100
     },
@@ -8890,7 +8894,7 @@
      "value": 86,
      "display": "86 of 100",
      "normalised": 0.86,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8602, shown as 86 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -8903,14 +8907,14 @@
    "name": "New Zealand",
    "region": "Oceania",
    "url": "/index/new-zealand/",
-   "rank": 29,
+   "rank": 33,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 13,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 29,
+     "rank": 33,
      "score": 68,
      "coverage": 100
     },
@@ -9190,7 +9194,7 @@
      "value": 97,
      "display": "97 of 100",
      "normalised": 0.969,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.969, shown as 97 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -9203,15 +9207,15 @@
    "name": "Sweden",
    "region": "Europe",
    "url": "/index/sweden/",
-   "rank": 30,
+   "rank": 29,
    "belowInternetFloor": false,
-   "score": 68,
+   "score": 69,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 30,
-     "score": 68,
+     "rank": 29,
+     "score": 69,
      "coverage": 100
     },
     "stay": {
@@ -9520,7 +9524,7 @@
      "value": 94,
      "display": "94 of 100",
      "normalised": 0.938,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9381, shown as 94 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -9533,15 +9537,15 @@
    "name": "Thailand",
    "region": "Southeast Asia",
    "url": "/index/thailand/",
-   "rank": 31,
+   "rank": 15,
    "belowInternetFloor": false,
-   "score": 68,
+   "score": 72,
    "policyScore": 29,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 31,
-     "score": 68,
+     "rank": 15,
+     "score": 72,
      "coverage": 100
     },
     "stay": {
@@ -9840,7 +9844,7 @@
      "value": 32,
      "display": "32 of 100",
      "normalised": 0.316,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3164, shown as 32 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -9853,15 +9857,15 @@
    "name": "Vietnam",
    "region": "Southeast Asia",
    "url": "/index/vietnam/",
-   "rank": 32,
+   "rank": 23,
    "belowInternetFloor": false,
-   "score": 68,
+   "score": 70,
    "policyScore": 4,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 32,
-     "score": 68,
+     "rank": 23,
+     "score": 70,
      "coverage": 100
     },
     "stay": {
@@ -10160,7 +10164,7 @@
      "value": 55,
      "display": "55 of 100",
      "normalised": 0.554,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5541, shown as 55 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -10173,14 +10177,14 @@
    "name": "Argentina",
    "region": "Latin America and the Caribbean",
    "url": "/index/argentina/",
-   "rank": 33,
+   "rank": 34,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 11,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 33,
+     "rank": 34,
      "score": 67,
      "coverage": 96
     },
@@ -10450,7 +10454,7 @@
      "value": 84,
      "display": "84 of 100",
      "normalised": 0.842,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8417, shown as 84 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -10463,14 +10467,14 @@
    "name": "Austria",
    "region": "Europe",
    "url": "/index/austria/",
-   "rank": 34,
+   "rank": 35,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 34,
+     "rank": 35,
      "score": 67,
      "coverage": 100
     },
@@ -10770,7 +10774,7 @@
      "value": 98,
      "display": "98 of 100",
      "normalised": 0.976,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9758, shown as 98 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -10783,15 +10787,15 @@
    "name": "Brazil",
    "region": "Latin America and the Caribbean",
    "url": "/index/brazil/",
-   "rank": 35,
+   "rank": 31,
    "belowInternetFloor": false,
-   "score": 67,
+   "score": 68,
    "policyScore": 15,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 35,
-     "score": 67,
+     "rank": 31,
+     "score": 68,
      "coverage": 100
     },
     "stay": {
@@ -11090,7 +11094,7 @@
      "value": 70,
      "display": "70 of 100",
      "normalised": 0.704,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7044, shown as 70 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -11410,7 +11414,7 @@
      "value": 94,
      "display": "94 of 100",
      "normalised": 0.942,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9419, shown as 94 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -11730,7 +11734,7 @@
      "value": 97,
      "display": "97 of 100",
      "normalised": 0.975,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9747, shown as 97 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -12050,7 +12054,7 @@
      "value": 89,
      "display": "89 of 100",
      "normalised": 0.894,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8945, shown as 89 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -12360,7 +12364,7 @@
      "value": 87,
      "display": "87 of 100",
      "normalised": 0.867,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8673, shown as 87 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -12660,7 +12664,7 @@
      "value": 99,
      "display": "99 of 100",
      "normalised": 0.985,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.985, shown as 99 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -12673,14 +12677,14 @@
    "name": "Türkiye",
    "region": "Europe",
    "url": "/index/t-rkiye/",
-   "rank": 41,
+   "rank": 43,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 8,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 41,
+     "rank": 43,
      "score": 67,
      "coverage": 100
     },
@@ -12980,7 +12984,7 @@
      "value": 75,
      "display": "75 of 100",
      "normalised": 0.747,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7474, shown as 75 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -12993,14 +12997,14 @@
    "name": "Finland",
    "region": "Europe",
    "url": "/index/finland/",
-   "rank": 42,
+   "rank": 44,
    "belowInternetFloor": false,
    "score": 66,
    "policyScore": 4,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 42,
+     "rank": 44,
      "score": 66,
      "coverage": 100
     },
@@ -13300,7 +13304,7 @@
      "value": 97,
      "display": "97 of 100",
      "normalised": 0.966,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9659, shown as 97 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -13313,14 +13317,14 @@
    "name": "Israel",
    "region": "Middle East and North Africa",
    "url": "/index/israel/",
-   "rank": 43,
+   "rank": 45,
    "belowInternetFloor": false,
    "score": 66,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 43,
+     "rank": 45,
      "score": 66,
      "coverage": 100
     },
@@ -13620,7 +13624,7 @@
      "value": 88,
      "display": "88 of 100",
      "normalised": 0.878,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.878, shown as 88 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -13633,14 +13637,14 @@
    "name": "Montenegro",
    "region": "Europe",
    "url": "/index/montenegro/",
-   "rank": 44,
+   "rank": 46,
    "belowInternetFloor": false,
    "score": 66,
    "policyScore": 4,
    "coverage": 91,
    "views": {
     "visit": {
-     "rank": 44,
+     "rank": 46,
      "score": 66,
      "coverage": 91
     },
@@ -13880,7 +13884,7 @@
      "value": 88,
      "display": "88 of 100",
      "normalised": 0.884,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8838, shown as 88 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -13893,15 +13897,15 @@
    "name": "Malaysia",
    "region": "Southeast Asia",
    "url": "/index/malaysia/",
-   "rank": 45,
+   "rank": 41,
    "belowInternetFloor": false,
-   "score": 66,
+   "score": 67,
    "policyScore": 54,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 45,
-     "score": 66,
+     "rank": 41,
+     "score": 67,
      "coverage": 100
     },
     "stay": {
@@ -14210,7 +14214,7 @@
      "value": 55,
      "display": "55 of 100",
      "normalised": 0.549,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5494, shown as 55 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -14223,14 +14227,14 @@
    "name": "Armenia",
    "region": "Caucasus and Central Asia",
    "url": "/index/armenia/",
-   "rank": 46,
+   "rank": 47,
    "belowInternetFloor": false,
    "score": 65,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 46,
+     "rank": 47,
      "score": 65,
      "coverage": 100
     },
@@ -14520,7 +14524,7 @@
      "value": 80,
      "display": "80 of 100",
      "normalised": 0.795,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7953, shown as 80 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -14533,14 +14537,14 @@
    "name": "Latvia",
    "region": "Europe",
    "url": "/index/latvia/",
-   "rank": 47,
+   "rank": 48,
    "belowInternetFloor": false,
    "score": 65,
    "policyScore": 4,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 47,
+     "rank": 48,
      "score": 65,
      "coverage": 100
     },
@@ -14840,7 +14844,7 @@
      "value": 93,
      "display": "93 of 100",
      "normalised": 0.926,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9263, shown as 93 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -14853,14 +14857,14 @@
    "name": "Slovakia",
    "region": "Europe",
    "url": "/index/slovakia/",
-   "rank": 48,
+   "rank": 50,
    "belowInternetFloor": false,
    "score": 65,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 48,
+     "rank": 50,
      "score": 65,
      "coverage": 100
     },
@@ -15170,7 +15174,7 @@
      "value": 96,
      "display": "96 of 100",
      "normalised": 0.962,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9615, shown as 96 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -15183,14 +15187,14 @@
    "name": "Cyprus",
    "region": "Europe",
    "url": "/index/cyprus/",
-   "rank": 49,
+   "rank": 51,
    "belowInternetFloor": false,
    "score": 64,
    "policyScore": 11,
    "coverage": 91,
    "views": {
     "visit": {
-     "rank": 49,
+     "rank": 51,
      "score": 64,
      "coverage": 91
     },
@@ -15500,7 +15504,7 @@
      "value": 91,
      "display": "91 of 100",
      "normalised": 0.91,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9102, shown as 91 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -15513,16 +15517,16 @@
    "name": "Paraguay",
    "region": "Latin America and the Caribbean",
    "url": "/index/paraguay/",
-   "rank": 50,
+   "rank": 49,
    "belowInternetFloor": false,
-   "score": 64,
+   "score": 65,
    "policyScore": 16,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 50,
-     "score": 64,
-     "coverage": 91
+     "rank": 49,
+     "score": 65,
+     "coverage": 92
     },
     "stay": {
      "rank": 44,
@@ -15770,7 +15774,7 @@
      "value": 76,
      "display": "76 of 100",
      "normalised": 0.76,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7601, shown as 76 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -15783,15 +15787,15 @@
    "name": "Qatar",
    "region": "Middle East and North Africa",
    "url": "/index/qatar/",
-   "rank": 51,
+   "rank": 42,
    "belowInternetFloor": false,
-   "score": 64,
+   "score": 67,
    "policyScore": 16,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 51,
-     "score": 64,
+     "rank": 42,
+     "score": 67,
      "coverage": 96
     },
     "stay": {
@@ -16040,7 +16044,7 @@
      "value": 35,
      "display": "35 of 100",
      "normalised": 0.354,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3539, shown as 35 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -16053,14 +16057,14 @@
    "name": "Serbia",
    "region": "Europe",
    "url": "/index/serbia/",
-   "rank": 52,
+   "rank": 53,
    "belowInternetFloor": false,
    "score": 64,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 52,
+     "rank": 53,
      "score": 64,
      "coverage": 100
     },
@@ -16370,7 +16374,7 @@
      "value": 86,
      "display": "86 of 100",
      "normalised": 0.86,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8602, shown as 86 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -16383,16 +16387,16 @@
    "name": "Estonia",
    "region": "Europe",
    "url": "/index/estonia/",
-   "rank": 53,
+   "rank": 56,
    "belowInternetFloor": false,
-   "score": 63,
+   "score": 62,
    "policyScore": 29,
-   "coverage": 92,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 53,
-     "score": 63,
-     "coverage": 92
+     "rank": 56,
+     "score": 62,
+     "coverage": 91
     },
     "stay": {
      "rank": 31,
@@ -16720,7 +16724,7 @@
      "value": 96,
      "display": "96 of 100",
      "normalised": 0.959,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9588, shown as 96 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -16733,15 +16737,15 @@
    "name": "Norway",
    "region": "Europe",
    "url": "/index/norway/",
-   "rank": 54,
+   "rank": 60,
    "belowInternetFloor": false,
-   "score": 63,
+   "score": 62,
    "policyScore": 5,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 54,
-     "score": 63,
+     "rank": 60,
+     "score": 62,
      "coverage": 96
     },
     "stay": {
@@ -17040,7 +17044,7 @@
      "value": 97,
      "display": "97 of 100",
      "normalised": 0.974,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9736, shown as 97 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -17053,15 +17057,15 @@
    "name": "Philippines",
    "region": "Southeast Asia",
    "url": "/index/philippines/",
-   "rank": 55,
+   "rank": 52,
    "belowInternetFloor": false,
-   "score": 63,
+   "score": 64,
    "policyScore": 9,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 55,
-     "score": 63,
+     "rank": 52,
+     "score": 64,
      "coverage": 100
     },
     "stay": {
@@ -17340,7 +17344,7 @@
      "value": 77,
      "display": "77 of 100",
      "normalised": 0.77,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7705, shown as 77 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -17353,14 +17357,14 @@
    "name": "Albania",
    "region": "Europe",
    "url": "/index/albania/",
-   "rank": 56,
+   "rank": 55,
    "belowInternetFloor": false,
    "score": 62,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 56,
+     "rank": 55,
      "score": 62,
      "coverage": 100
     },
@@ -17620,7 +17624,7 @@
      "value": 82,
      "display": "82 of 100",
      "normalised": 0.822,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8222, shown as 82 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -17633,14 +17637,14 @@
    "name": "Moldova",
    "region": "Europe",
    "url": "/index/moldova/",
-   "rank": 57,
+   "rank": 58,
    "belowInternetFloor": false,
    "score": 62,
    "policyScore": 22,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 57,
+     "rank": 58,
      "score": 62,
      "coverage": 100
     },
@@ -17900,7 +17904,7 @@
      "value": 91,
      "display": "91 of 100",
      "normalised": 0.913,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9126, shown as 91 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -17913,16 +17917,16 @@
    "name": "Bolivia",
    "region": "Latin America and the Caribbean",
    "url": "/index/bolivia/",
-   "rank": 58,
+   "rank": 62,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 16,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 58,
+     "rank": 62,
      "score": 61,
-     "coverage": 91
+     "coverage": 92
     },
     "stay": {
      "rank": 68,
@@ -18160,7 +18164,7 @@
      "value": 79,
      "display": "79 of 100",
      "normalised": 0.788,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7884, shown as 79 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -18173,15 +18177,15 @@
    "name": "Georgia",
    "region": "Caucasus and Central Asia",
    "url": "/index/georgia/",
-   "rank": 59,
+   "rank": 67,
    "belowInternetFloor": false,
-   "score": 61,
+   "score": 60,
    "policyScore": 58,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 59,
-     "score": 61,
+     "rank": 67,
+     "score": 60,
      "coverage": 100
     },
     "stay": {
@@ -18450,7 +18454,7 @@
      "value": 85,
      "display": "85 of 100",
      "normalised": 0.847,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8471, shown as 85 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -18463,15 +18467,15 @@
    "name": "Indonesia",
    "region": "Southeast Asia",
    "url": "/index/indonesia/",
-   "rank": 60,
+   "rank": 57,
    "belowInternetFloor": false,
-   "score": 61,
+   "score": 62,
    "policyScore": 40,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 60,
-     "score": 61,
+     "rank": 57,
+     "score": 62,
      "coverage": 100
     },
     "stay": {
@@ -18790,7 +18794,7 @@
      "value": 44,
      "display": "44 of 100",
      "normalised": 0.444,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4436, shown as 44 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -18803,15 +18807,15 @@
    "name": "India",
    "region": "South Asia",
    "url": "/index/india/",
-   "rank": 61,
+   "rank": 54,
    "belowInternetFloor": false,
-   "score": 61,
+   "score": 63,
    "policyScore": 11,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 61,
-     "score": 61,
+     "rank": 54,
+     "score": 63,
      "coverage": 96
     },
     "stay": {
@@ -19110,7 +19114,7 @@
      "value": 46,
      "display": "46 of 100",
      "normalised": 0.459,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.459, shown as 46 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -19123,15 +19127,15 @@
    "name": "Iceland",
    "region": "Europe",
    "url": "/index/iceland/",
-   "rank": 62,
+   "rank": 68,
    "belowInternetFloor": false,
-   "score": 61,
+   "score": 60,
    "policyScore": 4,
    "coverage": 91,
    "views": {
     "visit": {
-     "rank": 62,
-     "score": 61,
+     "rank": 68,
+     "score": 60,
      "coverage": 91
     },
     "stay": {
@@ -19430,7 +19434,7 @@
      "value": 97,
      "display": "97 of 100",
      "normalised": 0.972,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9719, shown as 97 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -19443,15 +19447,15 @@
    "name": "Nepal",
    "region": "South Asia",
    "url": "/index/nepal/",
-   "rank": 63,
+   "rank": 61,
    "belowInternetFloor": false,
-   "score": 61,
+   "score": 62,
    "policyScore": 4,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 63,
-     "score": 61,
+     "rank": 61,
+     "score": 62,
      "coverage": 100
     },
     "stay": {
@@ -19730,7 +19734,7 @@
      "value": 77,
      "display": "77 of 100",
      "normalised": 0.765,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7653, shown as 77 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -19743,16 +19747,16 @@
    "name": "Ukraine",
    "region": "Europe",
    "url": "/index/ukraine/",
-   "rank": 64,
+   "rank": 65,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 11,
-   "coverage": 87,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 64,
+     "rank": 65,
      "score": 61,
-     "coverage": 87
+     "coverage": 96
     },
     "stay": {
      "rank": 65,
@@ -20043,14 +20047,14 @@
    "name": "Uruguay",
    "region": "Latin America and the Caribbean",
    "url": "/index/uruguay/",
-   "rank": 65,
+   "rank": 66,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 15,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 65,
+     "rank": 66,
      "score": 61,
      "coverage": 100
     },
@@ -20320,7 +20324,7 @@
      "value": 85,
      "display": "85 of 100",
      "normalised": 0.852,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8523, shown as 85 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -20333,16 +20337,16 @@
    "name": "Kyrgyzstan",
    "region": "Caucasus and Central Asia",
    "url": "/index/kyrgyzstan/",
-   "rank": 66,
+   "rank": 69,
    "belowInternetFloor": false,
    "score": 60,
    "policyScore": 33,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 66,
+     "rank": 69,
      "score": 60,
-     "coverage": 91
+     "coverage": 92
     },
     "stay": {
      "rank": 39,
@@ -20590,7 +20594,7 @@
      "value": 82,
      "display": "82 of 100",
      "normalised": 0.818,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8179, shown as 82 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -20603,16 +20607,16 @@
    "name": "Nicaragua",
    "region": "Latin America and the Caribbean",
    "url": "/index/nicaragua/",
-   "rank": 67,
+   "rank": 70,
    "belowInternetFloor": false,
    "score": 60,
    "policyScore": 22,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 67,
+     "rank": 70,
      "score": 60,
-     "coverage": 91
+     "coverage": 92
     },
     "stay": {
      "rank": 79,
@@ -20860,7 +20864,7 @@
      "value": 92,
      "display": "92 of 100",
      "normalised": 0.922,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9224, shown as 92 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -20873,15 +20877,15 @@
    "name": "Panama",
    "region": "Latin America and the Caribbean",
    "url": "/index/panama/",
-   "rank": 68,
+   "rank": 64,
    "belowInternetFloor": false,
-   "score": 60,
+   "score": 61,
    "policyScore": 19,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 68,
-     "score": 60,
+     "rank": 64,
+     "score": 61,
      "coverage": 100
     },
     "stay": {
@@ -21100,7 +21104,7 @@
      "value": 63,
      "display": "63 of 100",
      "normalised": 0.633,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6327, shown as 63 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -21113,16 +21117,16 @@
    "name": "Egypt",
    "region": "Middle East and North Africa",
    "url": "/index/egypt/",
-   "rank": 69,
+   "rank": 72,
    "belowInternetFloor": false,
    "score": 59,
    "policyScore": 11,
-   "coverage": 87,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 69,
+     "rank": 72,
      "score": 59,
-     "coverage": 87
+     "coverage": 96
     },
     "stay": {
      "rank": 70,
@@ -21383,15 +21387,15 @@
    "name": "Jordan",
    "region": "Middle East and North Africa",
    "url": "/index/jordan/",
-   "rank": 70,
+   "rank": 63,
    "belowInternetFloor": false,
-   "score": 59,
+   "score": 61,
    "policyScore": 16,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 70,
-     "score": 59,
+     "rank": 63,
+     "score": 61,
      "coverage": 100
     },
     "stay": {
@@ -21670,7 +21674,7 @@
      "value": 37,
      "display": "37 of 100",
      "normalised": 0.369,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.369, shown as 37 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -21683,15 +21687,15 @@
    "name": "Mexico",
    "region": "Latin America and the Caribbean",
    "url": "/index/mexico/",
-   "rank": 71,
+   "rank": 59,
    "belowInternetFloor": false,
-   "score": 59,
+   "score": 62,
    "policyScore": 4,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 71,
-     "score": 59,
+     "rank": 59,
+     "score": 62,
      "coverage": 100
     },
     "stay": {
@@ -22000,7 +22004,7 @@
      "value": 35,
      "display": "35 of 100",
      "normalised": 0.347,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3469, shown as 35 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -22013,16 +22017,16 @@
    "name": "Bahrain",
    "region": "Middle East and North Africa",
    "url": "/index/bahrain/",
-   "rank": 72,
+   "rank": 71,
    "belowInternetFloor": false,
-   "score": 58,
+   "score": 59,
    "policyScore": 21,
-   "coverage": 87,
+   "coverage": 86,
    "views": {
     "visit": {
-     "rank": 72,
-     "score": 58,
-     "coverage": 87
+     "rank": 71,
+     "score": 59,
+     "coverage": 86
     },
     "stay": {
      "rank": 60,
@@ -22300,7 +22304,7 @@
      "value": 48,
      "display": "48 of 100",
      "normalised": 0.481,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.481, shown as 48 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -22600,7 +22604,7 @@
      "value": 94,
      "display": "94 of 100",
      "normalised": 0.939,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9392, shown as 94 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -22880,7 +22884,7 @@
      "value": 71,
      "display": "71 of 100",
      "normalised": 0.71,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7103, shown as 71 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -22897,12 +22901,12 @@
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 76,
      "score": 58,
-     "coverage": 91
+     "coverage": 100
     },
     "stay": {
      "rank": 93,
@@ -23173,15 +23177,15 @@
    "name": "Russia",
    "region": "Europe",
    "url": "/index/russia/",
-   "rank": 77,
+   "rank": 82,
    "belowInternetFloor": false,
-   "score": 58,
+   "score": 57,
    "policyScore": 5,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 77,
-     "score": 58,
+     "rank": 82,
+     "score": 57,
      "coverage": 96
     },
     "stay": {
@@ -23470,7 +23474,7 @@
      "value": 85,
      "display": "85 of 100",
      "normalised": 0.849,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8492, shown as 85 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -23487,12 +23491,12 @@
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 16,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
      "rank": 78,
      "score": 58,
-     "coverage": 91
+     "coverage": 92
     },
     "stay": {
      "rank": 85,
@@ -23740,7 +23744,7 @@
      "value": 61,
      "display": "61 of 100",
      "normalised": 0.614,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6142, shown as 61 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -23753,15 +23757,15 @@
    "name": "North Macedonia",
    "region": "Europe",
    "url": "/index/north-macedonia/",
-   "rank": 79,
+   "rank": 87,
    "belowInternetFloor": false,
-   "score": 57,
+   "score": 56,
    "policyScore": 11,
    "coverage": 91,
    "views": {
     "visit": {
-     "rank": 79,
-     "score": 57,
+     "rank": 87,
+     "score": 56,
      "coverage": 91
     },
     "stay": {
@@ -24050,7 +24054,7 @@
      "value": 71,
      "display": "71 of 100",
      "normalised": 0.707,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7069, shown as 71 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -24063,16 +24067,16 @@
    "name": "Mauritius",
    "region": "Sub-Saharan Africa",
    "url": "/index/mauritius/",
-   "rank": 80,
+   "rank": 88,
    "belowInternetFloor": false,
-   "score": 57,
+   "score": 56,
    "policyScore": 15,
-   "coverage": 87,
+   "coverage": 86,
    "views": {
     "visit": {
-     "rank": 80,
-     "score": 57,
-     "coverage": 87
+     "rank": 88,
+     "score": 56,
+     "coverage": 86
     },
     "stay": {
      "rank": 89,
@@ -24310,7 +24314,7 @@
      "value": 79,
      "display": "79 of 100",
      "normalised": 0.792,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.792, shown as 79 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -24323,14 +24327,14 @@
    "name": "Guatemala",
    "region": "Latin America and the Caribbean",
    "url": "/index/guatemala/",
-   "rank": 81,
+   "rank": 84,
    "belowInternetFloor": false,
    "score": 56,
    "policyScore": 22,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 81,
+     "rank": 84,
      "score": 56,
      "coverage": 96
     },
@@ -24580,7 +24584,7 @@
      "value": 62,
      "display": "62 of 100",
      "normalised": 0.624,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.624, shown as 62 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -24593,14 +24597,14 @@
    "name": "Sri Lanka",
    "region": "South Asia",
    "url": "/index/sri-lanka/",
-   "rank": 82,
+   "rank": 86,
    "belowInternetFloor": false,
    "score": 56,
    "policyScore": 29,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 82,
+     "rank": 86,
      "score": 56,
      "coverage": 100
     },
@@ -24860,7 +24864,7 @@
      "value": 56,
      "display": "56 of 100",
      "normalised": 0.565,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5647, shown as 56 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -24873,16 +24877,16 @@
    "name": "Madagascar",
    "region": "Sub-Saharan Africa",
    "url": "/index/madagascar/",
-   "rank": 83,
+   "rank": 93,
    "belowInternetFloor": false,
-   "score": 56,
+   "score": 55,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 83,
-     "score": 56,
-     "coverage": 91
+     "rank": 93,
+     "score": 55,
+     "coverage": 92
     },
     "stay": {
      "rank": 110,
@@ -25130,7 +25134,7 @@
      "value": 65,
      "display": "65 of 100",
      "normalised": 0.654,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6544, shown as 65 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -25143,15 +25147,15 @@
    "name": "Oman",
    "region": "Middle East and North Africa",
    "url": "/index/oman/",
-   "rank": 84,
+   "rank": 77,
    "belowInternetFloor": false,
-   "score": 56,
+   "score": 58,
    "policyScore": 11,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 84,
-     "score": 56,
+     "rank": 77,
+     "score": 58,
      "coverage": 96
     },
     "stay": {
@@ -25430,7 +25434,7 @@
      "value": 37,
      "display": "37 of 100",
      "normalised": 0.374,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3738, shown as 37 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -25443,15 +25447,15 @@
    "name": "Uzbekistan",
    "region": "Caucasus and Central Asia",
    "url": "/index/uzbekistan/",
-   "rank": 85,
+   "rank": 79,
    "belowInternetFloor": false,
-   "score": 56,
+   "score": 58,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 85,
-     "score": 56,
+     "rank": 79,
+     "score": 58,
      "coverage": 100
     },
     "stay": {
@@ -25730,7 +25734,7 @@
      "value": 34,
      "display": "34 of 100",
      "normalised": 0.341,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.341, shown as 34 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -25743,14 +25747,14 @@
    "name": "Azerbaijan",
    "region": "Caucasus and Central Asia",
    "url": "/index/azerbaijan/",
-   "rank": 86,
+   "rank": 89,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 86,
+     "rank": 89,
      "score": 55,
      "coverage": 100
     },
@@ -26020,7 +26024,7 @@
      "value": 52,
      "display": "52 of 100",
      "normalised": 0.518,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5185, shown as 52 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -26033,14 +26037,14 @@
    "name": "Bosnia and Herzegovina",
    "region": "Europe",
    "url": "/index/bosnia-and-herzegovina/",
-   "rank": 87,
+   "rank": 90,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 11,
    "coverage": 91,
    "views": {
     "visit": {
-     "rank": 87,
+     "rank": 90,
      "score": 55,
      "coverage": 91
     },
@@ -26320,7 +26324,7 @@
      "value": 75,
      "display": "75 of 100",
      "normalised": 0.754,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7544, shown as 75 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -26333,14 +26337,14 @@
    "name": "Bangladesh",
    "region": "South Asia",
    "url": "/index/bangladesh/",
-   "rank": 88,
+   "rank": 91,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 88,
+     "rank": 91,
      "score": 55,
      "coverage": 100
     },
@@ -26610,7 +26614,7 @@
      "value": 65,
      "display": "65 of 100",
      "normalised": 0.646,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6465, shown as 65 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -26623,14 +26627,14 @@
    "name": "Dominican Republic",
    "region": "Latin America and the Caribbean",
    "url": "/index/dominican-republic/",
-   "rank": 89,
+   "rank": 92,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 16,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 89,
+     "rank": 92,
      "score": 55,
      "coverage": 96
     },
@@ -26890,7 +26894,7 @@
      "value": 62,
      "display": "62 of 100",
      "normalised": 0.615,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6151, shown as 62 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -26903,15 +26907,15 @@
    "name": "Cambodia",
    "region": "Southeast Asia",
    "url": "/index/cambodia/",
-   "rank": 90,
+   "rank": 85,
    "belowInternetFloor": false,
-   "score": 55,
+   "score": 56,
    "policyScore": 11,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 90,
-     "score": 55,
+     "rank": 85,
+     "score": 56,
      "coverage": 96
     },
     "stay": {
@@ -27170,7 +27174,7 @@
      "value": 61,
      "display": "61 of 100",
      "normalised": 0.612,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6121, shown as 61 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -27183,16 +27187,16 @@
    "name": "Mongolia",
    "region": "East Asia",
    "url": "/index/mongolia/",
-   "rank": 91,
+   "rank": 94,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 9,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 91,
+     "rank": 94,
      "score": 55,
-     "coverage": 91
+     "coverage": 92
     },
     "stay": {
      "rank": 83,
@@ -27450,7 +27454,7 @@
      "value": 61,
      "display": "61 of 100",
      "normalised": 0.609,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6093, shown as 61 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -27463,16 +27467,16 @@
    "name": "Tanzania",
    "region": "Sub-Saharan Africa",
    "url": "/index/tanzania/",
-   "rank": 92,
+   "rank": 95,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 92,
+     "rank": 95,
      "score": 55,
-     "coverage": 91
+     "coverage": 92
     },
     "stay": {
      "rank": 106,
@@ -27720,7 +27724,7 @@
      "value": 58,
      "display": "58 of 100",
      "normalised": 0.577,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5769, shown as 58 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -27733,15 +27737,15 @@
    "name": "South Africa",
    "region": "Sub-Saharan Africa",
    "url": "/index/south-africa/",
-   "rank": 93,
+   "rank": 80,
    "belowInternetFloor": false,
-   "score": 55,
+   "score": 58,
    "policyScore": 11,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 93,
-     "score": 55,
+     "rank": 80,
+     "score": 58,
      "coverage": 100
     },
     "stay": {
@@ -28040,7 +28044,7 @@
      "value": 29,
      "display": "29 of 100",
      "normalised": 0.288,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.2883, shown as 29 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -28053,15 +28057,15 @@
    "name": "Belarus",
    "region": "Europe",
    "url": "/index/belarus/",
-   "rank": 94,
+   "rank": 105,
    "belowInternetFloor": false,
-   "score": 54,
+   "score": 52,
    "policyScore": 5,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 94,
-     "score": 54,
+     "rank": 105,
+     "score": 52,
      "coverage": 96
     },
     "stay": {
@@ -28320,7 +28324,7 @@
      "value": 91,
      "display": "91 of 100",
      "normalised": 0.913,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9127, shown as 91 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -28333,16 +28337,16 @@
    "name": "Honduras",
    "region": "Latin America and the Caribbean",
    "url": "/index/honduras/",
-   "rank": 95,
+   "rank": 97,
    "belowInternetFloor": false,
    "score": 54,
    "policyScore": 11,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 95,
+     "rank": 97,
      "score": 54,
-     "coverage": 91
+     "coverage": 92
     },
     "stay": {
      "rank": 96,
@@ -28590,7 +28594,7 @@
      "value": 57,
      "display": "57 of 100",
      "normalised": 0.567,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.567, shown as 57 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -28603,15 +28607,15 @@
    "name": "Kuwait",
    "region": "Middle East and North Africa",
    "url": "/index/kuwait/",
-   "rank": 96,
+   "rank": 81,
    "belowInternetFloor": false,
-   "score": 54,
+   "score": 57,
    "policyScore": 23,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 96,
-     "score": 54,
+     "rank": 81,
+     "score": 57,
      "coverage": 96
     },
     "stay": {
@@ -28860,7 +28864,7 @@
      "value": 24,
      "display": "24 of 100",
      "normalised": 0.241,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.2415, shown as 24 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -28873,14 +28877,14 @@
    "name": "Kazakhstan",
    "region": "Caucasus and Central Asia",
    "url": "/index/kazakhstan/",
-   "rank": 97,
+   "rank": 98,
    "belowInternetFloor": false,
    "score": 54,
    "policyScore": 36,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 97,
+     "rank": 98,
      "score": 54,
      "coverage": 100
     },
@@ -29160,7 +29164,7 @@
      "value": 55,
      "display": "55 of 100",
      "normalised": 0.554,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5538, shown as 55 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -29173,15 +29177,15 @@
    "name": "Algeria",
    "region": "Middle East and North Africa",
    "url": "/index/algeria/",
-   "rank": 98,
+   "rank": 106,
    "belowInternetFloor": false,
-   "score": 53,
+   "score": 52,
    "policyScore": 5,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 98,
-     "score": 53,
+     "rank": 106,
+     "score": 52,
      "coverage": 96
     },
     "stay": {
@@ -29420,7 +29424,7 @@
      "value": 67,
      "display": "67 of 100",
      "normalised": 0.673,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6731, shown as 67 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -29433,15 +29437,15 @@
    "name": "Saudi Arabia",
    "region": "Middle East and North Africa",
    "url": "/index/saudi-arabia/",
-   "rank": 99,
+   "rank": 83,
    "belowInternetFloor": false,
-   "score": 53,
+   "score": 57,
    "policyScore": 22,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 99,
-     "score": 53,
+     "rank": 83,
+     "score": 57,
      "coverage": 100
     },
     "stay": {
@@ -29740,7 +29744,7 @@
      "value": 13,
      "display": "13 of 100",
      "normalised": 0.128,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.1278, shown as 13 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -29753,16 +29757,16 @@
    "name": "Uganda",
    "region": "Sub-Saharan Africa",
    "url": "/index/uganda/",
-   "rank": 102,
+   "rank": 103,
    "belowInternetFloor": false,
-   "score": 52,
+   "score": 53,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 102,
-     "score": 52,
-     "coverage": 91
+     "rank": 103,
+     "score": 53,
+     "coverage": 92
     },
     "stay": {
      "rank": 117,
@@ -30010,7 +30014,7 @@
      "value": 47,
      "display": "47 of 100",
      "normalised": 0.469,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4694, shown as 47 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -30023,15 +30027,15 @@
    "name": "Ghana",
    "region": "Sub-Saharan Africa",
    "url": "/index/ghana/",
-   "rank": 105,
+   "rank": 107,
    "belowInternetFloor": false,
-   "score": 51,
+   "score": 52,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 105,
-     "score": 51,
+     "rank": 107,
+     "score": 52,
      "coverage": 100
     },
     "stay": {
@@ -30290,7 +30294,7 @@
      "value": 47,
      "display": "47 of 100",
      "normalised": 0.472,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4724, shown as 47 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -30303,15 +30307,15 @@
    "name": "Rwanda",
    "region": "Sub-Saharan Africa",
    "url": "/index/rwanda/",
-   "rank": 106,
+   "rank": 101,
    "belowInternetFloor": false,
-   "score": 51,
+   "score": 53,
    "policyScore": 14,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 106,
-     "score": 51,
+     "rank": 101,
+     "score": 53,
      "coverage": 96
     },
     "stay": {
@@ -30580,7 +30584,7 @@
      "value": 36,
      "display": "36 of 100",
      "normalised": 0.365,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3647, shown as 36 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -30593,16 +30597,16 @@
    "name": "Tajikistan",
    "region": "Caucasus and Central Asia",
    "url": "/index/tajikistan/",
-   "rank": 107,
+   "rank": 110,
    "belowInternetFloor": false,
-   "score": 51,
+   "score": 50,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 107,
-     "score": 51,
-     "coverage": 91
+     "rank": 110,
+     "score": 50,
+     "coverage": 92
     },
     "stay": {
      "rank": 122,
@@ -30850,7 +30854,7 @@
      "value": 68,
      "display": "68 of 100",
      "normalised": 0.677,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6773, shown as 68 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -30865,13 +30869,13 @@
    "url": "/index/venezuela/",
    "rank": 108,
    "belowInternetFloor": false,
-   "score": 51,
+   "score": 52,
    "policyScore": 11,
    "coverage": 96,
    "views": {
     "visit": {
      "rank": 108,
-     "score": 51,
+     "score": 52,
      "coverage": 96
     },
     "stay": {
@@ -31130,7 +31134,7 @@
      "value": 43,
      "display": "43 of 100",
      "normalised": 0.428,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.428, shown as 43 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -31400,7 +31404,7 @@
      "value": 75,
      "display": "75 of 100",
      "normalised": 0.754,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7538, shown as 75 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -31413,16 +31417,16 @@
    "name": "Côte d'Ivoire",
    "region": "Sub-Saharan Africa",
    "url": "/index/c-te-d-ivoire/",
-   "rank": 110,
+   "rank": 117,
    "belowInternetFloor": false,
-   "score": 49,
+   "score": 48,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 110,
-     "score": 49,
-     "coverage": 91
+     "rank": 117,
+     "score": 48,
+     "coverage": 92
     },
     "stay": {
      "rank": 124,
@@ -31660,7 +31664,7 @@
      "value": 78,
      "display": "78 of 100",
      "normalised": 0.782,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.782, shown as 78 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -31673,14 +31677,14 @@
    "name": "Iraq",
    "region": "Middle East and North Africa",
    "url": "/index/iraq/",
-   "rank": 112,
+   "rank": 114,
    "belowInternetFloor": false,
    "score": 49,
    "policyScore": 16,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 112,
+     "rank": 114,
      "score": 49,
      "coverage": 96
     },
@@ -31930,7 +31934,7 @@
      "value": 58,
      "display": "58 of 100",
      "normalised": 0.585,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5846, shown as 58 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -31943,16 +31947,16 @@
    "name": "Jamaica",
    "region": "Latin America and the Caribbean",
    "url": "/index/jamaica/",
-   "rank": 114,
+   "rank": 119,
    "belowInternetFloor": false,
    "score": 48,
    "policyScore": 5,
-   "coverage": 87,
+   "coverage": 86,
    "views": {
     "visit": {
-     "rank": 114,
+     "rank": 119,
      "score": 48,
-     "coverage": 87
+     "coverage": 86
     },
     "stay": {
      "rank": 120,
@@ -32190,7 +32194,7 @@
      "value": 50,
      "display": "50 of 100",
      "normalised": 0.497,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4969, shown as 50 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -32203,16 +32207,16 @@
    "name": "Trinidad and Tobago",
    "region": "Latin America and the Caribbean",
    "url": "/index/trinidad-and-tobago/",
-   "rank": 115,
+   "rank": 116,
    "belowInternetFloor": false,
-   "score": 48,
+   "score": 49,
    "policyScore": 11,
-   "coverage": 87,
+   "coverage": 86,
    "views": {
     "visit": {
-     "rank": 115,
-     "score": 48,
-     "coverage": 87
+     "rank": 116,
+     "score": 49,
+     "coverage": 86
     },
     "stay": {
      "rank": 116,
@@ -32470,7 +32474,7 @@
      "value": 42,
      "display": "42 of 100",
      "normalised": 0.415,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4151, shown as 42 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -32483,16 +32487,16 @@
    "name": "Mozambique",
    "region": "Sub-Saharan Africa",
    "url": "/index/mozambique/",
-   "rank": 116,
+   "rank": 115,
    "belowInternetFloor": false,
-   "score": 47,
+   "score": 49,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 116,
-     "score": 47,
-     "coverage": 91
+     "rank": 115,
+     "score": 49,
+     "coverage": 92
     },
     "stay": {
      "rank": 121,
@@ -32730,7 +32734,7 @@
      "value": 30,
      "display": "30 of 100",
      "normalised": 0.302,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3023, shown as 30 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -32743,16 +32747,16 @@
    "name": "Zimbabwe",
    "region": "Sub-Saharan Africa",
    "url": "/index/zimbabwe/",
-   "rank": 119,
+   "rank": 112,
    "belowInternetFloor": false,
-   "score": 46,
+   "score": 50,
    "policyScore": 16,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 119,
-     "score": 46,
-     "coverage": 91
+     "rank": 112,
+     "score": 50,
+     "coverage": 92
     },
     "stay": {
      "rank": 118,
@@ -32990,7 +32994,7 @@
      "value": 8,
      "display": "8 of 100",
      "normalised": 0.077,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.0767, shown as 8 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -33003,16 +33007,16 @@
    "name": "DR Congo",
    "region": "Sub-Saharan Africa",
    "url": "/index/dr-congo/",
-   "rank": 122,
+   "rank": 123,
    "belowInternetFloor": false,
-   "score": 40,
+   "score": 42,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 122,
-     "score": 40,
-     "coverage": 91
+     "rank": 123,
+     "score": 42,
+     "coverage": 92
     },
     "stay": {
      "rank": 126,
@@ -33260,7 +33264,7 @@
      "value": 26,
      "display": "26 of 100",
      "normalised": 0.265,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.2645, shown as 26 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -33273,16 +33277,16 @@
    "name": "Dominica",
    "region": "Latin America and the Caribbean",
    "url": "/index/dominica/",
-   "rank": 123,
+   "rank": 124,
    "belowInternetFloor": false,
    "score": 79,
    "policyScore": 37,
-   "coverage": 22,
+   "coverage": 24,
    "views": {
     "visit": {
-     "rank": 123,
+     "rank": 124,
      "score": 79,
-     "coverage": 22
+     "coverage": 24
     },
     "stay": {
      "rank": 132,
@@ -33453,16 +33457,16 @@
    "name": "Macao",
    "region": "East Asia",
    "url": "/index/macao/",
-   "rank": 124,
+   "rank": 125,
    "belowInternetFloor": false,
    "score": 79,
    "policyScore": 16,
-   "coverage": 52,
+   "coverage": 58,
    "views": {
     "visit": {
-     "rank": 124,
+     "rank": 125,
      "score": 79,
-     "coverage": 52
+     "coverage": 58
     },
     "stay": {
      "rank": 130,
@@ -33653,16 +33657,16 @@
    "name": "Anguilla",
    "region": "Latin America and the Caribbean",
    "url": "/index/anguilla/",
-   "rank": 125,
+   "rank": 126,
    "belowInternetFloor": false,
    "score": 78,
    "policyScore": 23,
-   "coverage": 17,
+   "coverage": 19,
    "views": {
     "visit": {
-     "rank": 125,
+     "rank": 126,
      "score": 78,
-     "coverage": 17
+     "coverage": 19
     },
     "stay": {
      "rank": 140,
@@ -33783,16 +33787,16 @@
    "name": "Montserrat",
    "region": "Latin America and the Caribbean",
    "url": "/index/montserrat/",
-   "rank": 126,
+   "rank": 127,
    "belowInternetFloor": false,
    "score": 77,
    "policyScore": 51,
-   "coverage": 17,
+   "coverage": 19,
    "views": {
     "visit": {
-     "rank": 126,
+     "rank": 127,
      "score": 77,
-     "coverage": 17
+     "coverage": 19
     },
     "stay": {
      "rank": 129,
@@ -33933,16 +33937,16 @@
    "name": "Singapore",
    "region": "Southeast Asia",
    "url": "/index/singapore/",
-   "rank": 127,
+   "rank": 128,
    "belowInternetFloor": false,
-   "score": 75,
+   "score": 76,
    "policyScore": 16,
-   "coverage": 78,
+   "coverage": 76,
    "views": {
     "visit": {
-     "rank": 127,
-     "score": 75,
-     "coverage": 78
+     "rank": 128,
+     "score": 76,
+     "coverage": 76
     },
     "stay": {
      "rank": 135,
@@ -34210,7 +34214,7 @@
      "value": 84,
      "display": "84 of 100",
      "normalised": 0.838,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8382, shown as 84 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -34223,16 +34227,16 @@
    "name": "Hong Kong",
    "region": "East Asia",
    "url": "/index/hong-kong/",
-   "rank": 128,
+   "rank": 130,
    "belowInternetFloor": false,
    "score": 74,
    "policyScore": 16,
-   "coverage": 70,
+   "coverage": 76,
    "views": {
     "visit": {
-     "rank": 128,
+     "rank": 130,
      "score": 74,
-     "coverage": 70
+     "coverage": 76
     },
     "stay": {
      "rank": 133,
@@ -34473,16 +34477,16 @@
    "name": "Saint Lucia",
    "region": "Latin America and the Caribbean",
    "url": "/index/saint-lucia/",
-   "rank": 129,
+   "rank": 131,
    "belowInternetFloor": false,
    "score": 74,
    "policyScore": 11,
-   "coverage": 22,
+   "coverage": 24,
    "views": {
     "visit": {
-     "rank": 129,
+     "rank": 131,
      "score": 74,
-     "coverage": 22
+     "coverage": 24
     },
     "stay": {
      "rank": 144,
@@ -34673,16 +34677,16 @@
    "name": "Taiwan",
    "region": "East Asia",
    "url": "/index/taiwan/",
-   "rank": 12,
+   "rank": 16,
    "belowInternetFloor": false,
    "score": 72,
    "policyScore": 51,
-   "coverage": 83,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 12,
+     "rank": 16,
      "score": 72,
-     "coverage": 83
+     "coverage": 91
     },
     "stay": {
      "rank": 2,
@@ -34943,16 +34947,16 @@
    "name": "Luxembourg",
    "region": "Europe",
    "url": "/index/luxembourg/",
-   "rank": 130,
+   "rank": 135,
    "belowInternetFloor": false,
-   "score": 71,
+   "score": 70,
    "policyScore": 5,
-   "coverage": 65,
+   "coverage": 62,
    "views": {
     "visit": {
-     "rank": 130,
-     "score": 71,
-     "coverage": 65
+     "rank": 135,
+     "score": 70,
+     "coverage": 62
     },
     "stay": {
      "rank": 139,
@@ -35200,7 +35204,7 @@
      "value": 99,
      "display": "99 of 100",
      "normalised": 0.994,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9935, shown as 99 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -35213,16 +35217,16 @@
    "name": "Seychelles",
    "region": "Sub-Saharan Africa",
    "url": "/index/seychelles/",
-   "rank": 131,
+   "rank": 132,
    "belowInternetFloor": false,
-   "score": 71,
+   "score": 72,
    "policyScore": 33,
-   "coverage": 39,
+   "coverage": 43,
    "views": {
     "visit": {
-     "rank": 131,
-     "score": 71,
-     "coverage": 39
+     "rank": 132,
+     "score": 72,
+     "coverage": 43
     },
     "stay": {
      "rank": 134,
@@ -35403,16 +35407,16 @@
    "name": "Gibraltar",
    "region": "Europe",
    "url": "/index/gibraltar/",
-   "rank": 132,
+   "rank": 134,
    "belowInternetFloor": false,
    "score": 70,
    "policyScore": 16,
-   "coverage": 35,
+   "coverage": 38,
    "views": {
     "visit": {
-     "rank": 132,
+     "rank": 134,
      "score": 70,
-     "coverage": 35
+     "coverage": 38
     },
     "stay": {
      "rank": 138,
@@ -35593,16 +35597,16 @@
    "name": "Andorra",
    "region": "Europe",
    "url": "/index/andorra/",
-   "rank": 133,
+   "rank": 137,
    "belowInternetFloor": false,
-   "score": 68,
+   "score": 67,
    "policyScore": 11,
-   "coverage": 61,
+   "coverage": 67,
    "views": {
     "visit": {
-     "rank": 133,
-     "score": 68,
-     "coverage": 61
+     "rank": 137,
+     "score": 67,
+     "coverage": 67
     },
     "stay": {
      "rank": 137,
@@ -35833,16 +35837,16 @@
    "name": "Isle of Man",
    "region": "Europe",
    "url": "/index/isle-of-man/",
-   "rank": 134,
+   "rank": 136,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 5,
-   "coverage": 43,
+   "coverage": 47,
    "views": {
     "visit": {
-     "rank": 134,
+     "rank": 136,
      "score": 68,
-     "coverage": 43
+     "coverage": 47
     },
     "stay": {
      "rank": 143,
@@ -36033,16 +36037,16 @@
    "name": "Guernsey",
    "region": "Europe",
    "url": "/index/guernsey/",
-   "rank": 135,
+   "rank": 138,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 5,
-   "coverage": 35,
+   "coverage": 38,
    "views": {
     "visit": {
-     "rank": 135,
+     "rank": 138,
      "score": 67,
-     "coverage": 35
+     "coverage": 38
     },
     "stay": {
      "rank": 150,
@@ -36223,16 +36227,16 @@
    "name": "Djibouti",
    "region": "Sub-Saharan Africa",
    "url": "/index/djibouti/",
-   "rank": 136,
+   "rank": 133,
    "belowInternetFloor": false,
-   "score": 66,
+   "score": 70,
    "policyScore": 16,
-   "coverage": 30,
+   "coverage": 24,
    "views": {
     "visit": {
-     "rank": 136,
-     "score": 66,
-     "coverage": 30
+     "rank": 133,
+     "score": 70,
+     "coverage": 24
     },
     "stay": {
      "rank": 147,
@@ -36410,7 +36414,7 @@
      "value": 62,
      "display": "62 of 100",
      "normalised": 0.615,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6151, shown as 62 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -36423,16 +36427,16 @@
    "name": "Saint Kitts and Nevis",
    "region": "Latin America and the Caribbean",
    "url": "/index/saint-kitts-and-nevis/",
-   "rank": 137,
+   "rank": 141,
    "belowInternetFloor": false,
    "score": 63,
    "policyScore": 16,
-   "coverage": 35,
+   "coverage": 39,
    "views": {
     "visit": {
-     "rank": 137,
+     "rank": 141,
      "score": 63,
-     "coverage": 35
+     "coverage": 39
     },
     "stay": {
      "rank": 141,
@@ -36623,16 +36627,16 @@
    "name": "Burundi",
    "region": "Sub-Saharan Africa",
    "url": "/index/burundi/",
-   "rank": 138,
+   "rank": 140,
    "belowInternetFloor": false,
-   "score": 62,
+   "score": 63,
    "policyScore": 5,
-   "coverage": 22,
+   "coverage": 24,
    "views": {
     "visit": {
-     "rank": 138,
-     "score": 62,
-     "coverage": 22
+     "rank": 140,
+     "score": 63,
+     "coverage": 24
     },
     "stay": {
      "rank": 160,
@@ -36803,16 +36807,16 @@
    "name": "Equatorial Guinea",
    "region": "Sub-Saharan Africa",
    "url": "/index/equatorial-guinea/",
-   "rank": 139,
+   "rank": 129,
    "belowInternetFloor": false,
-   "score": 59,
+   "score": 74,
    "policyScore": 5,
-   "coverage": 30,
+   "coverage": 24,
    "views": {
     "visit": {
-     "rank": 139,
-     "score": 59,
-     "coverage": 30
+     "rank": 129,
+     "score": 74,
+     "coverage": 24
     },
     "stay": {
      "rank": 152,
@@ -37000,7 +37004,7 @@
      "value": 21,
      "display": "21 of 100",
      "normalised": 0.205,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.205, shown as 21 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -37013,16 +37017,16 @@
    "name": "Barbados",
    "region": "Latin America and the Caribbean",
    "url": "/index/barbados/",
-   "rank": 140,
+   "rank": 144,
    "belowInternetFloor": false,
-   "score": 58,
+   "score": 56,
    "policyScore": 59,
-   "coverage": 70,
+   "coverage": 67,
    "views": {
     "visit": {
-     "rank": 140,
-     "score": 58,
-     "coverage": 70
+     "rank": 144,
+     "score": 56,
+     "coverage": 67
     },
     "stay": {
      "rank": 131,
@@ -37280,7 +37284,7 @@
      "value": 80,
      "display": "80 of 100",
      "normalised": 0.804,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.804, shown as 80 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -37297,12 +37301,12 @@
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 5,
-   "coverage": 83,
+   "coverage": 81,
    "views": {
     "visit": {
      "rank": 74,
      "score": 58,
-     "coverage": 83
+     "coverage": 81
     },
     "stay": {
      "rank": 97,
@@ -37540,7 +37544,7 @@
      "value": 76,
      "display": "76 of 100",
      "normalised": 0.761,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7607, shown as 76 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -37553,16 +37557,16 @@
    "name": "Maldives",
    "region": "South Asia",
    "url": "/index/maldives/",
-   "rank": 141,
+   "rank": 143,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 5,
-   "coverage": 61,
+   "coverage": 67,
    "views": {
     "visit": {
-     "rank": 141,
+     "rank": 143,
      "score": 58,
-     "coverage": 61
+     "coverage": 67
     },
     "stay": {
      "rank": 103,
@@ -37783,16 +37787,16 @@
    "name": "Aruba",
    "region": "Latin America and the Caribbean",
    "url": "/index/aruba/",
-   "rank": 142,
+   "rank": 146,
    "belowInternetFloor": false,
-   "score": 55,
+   "score": 54,
    "policyScore": 11,
-   "coverage": 39,
+   "coverage": 43,
    "views": {
     "visit": {
-     "rank": 142,
-     "score": 55,
-     "coverage": 39
+     "rank": 146,
+     "score": 54,
+     "coverage": 43
     },
     "stay": {
      "rank": 142,
@@ -37993,16 +37997,16 @@
    "name": "Cabo Verde",
    "region": "Sub-Saharan Africa",
    "url": "/index/cabo-verde/",
-   "rank": 143,
+   "rank": 148,
    "belowInternetFloor": false,
-   "score": 55,
+   "score": 53,
    "policyScore": 19,
-   "coverage": 78,
+   "coverage": 77,
    "views": {
     "visit": {
-     "rank": 143,
-     "score": 55,
-     "coverage": 78
+     "rank": 148,
+     "score": 53,
+     "coverage": 77
     },
     "stay": {
      "rank": 101,
@@ -38220,7 +38224,7 @@
      "value": 100,
      "display": "100 of 100",
      "normalised": 0.997,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.9966, shown as 100 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -38233,16 +38237,16 @@
    "name": "Kosovo",
    "region": "Europe",
    "url": "/index/kosovo/",
-   "rank": 144,
+   "rank": 96,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 11,
-   "coverage": 74,
+   "coverage": 82,
    "views": {
     "visit": {
-     "rank": 144,
+     "rank": 96,
      "score": 55,
-     "coverage": 74
+     "coverage": 82
     },
     "stay": {
      "rank": 95,
@@ -38475,14 +38479,14 @@
    "url": "/index/fiji/",
    "rank": 145,
    "belowInternetFloor": false,
-   "score": 54,
+   "score": 55,
    "policyScore": 14,
-   "coverage": 70,
+   "coverage": 67,
    "views": {
     "visit": {
      "rank": 145,
-     "score": 54,
-     "coverage": 70
+     "score": 55,
+     "coverage": 67
     },
     "stay": {
      "rank": 92,
@@ -38710,7 +38714,7 @@
      "value": 45,
      "display": "45 of 100",
      "normalised": 0.447,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4467, shown as 45 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -38723,16 +38727,16 @@
    "name": "Cayman Islands",
    "region": "Latin America and the Caribbean",
    "url": "/index/cayman-islands/",
-   "rank": 146,
+   "rank": 147,
    "belowInternetFloor": false,
    "score": 54,
    "policyScore": 21,
-   "coverage": 43,
+   "coverage": 47,
    "views": {
     "visit": {
-     "rank": 146,
+     "rank": 147,
      "score": 54,
-     "coverage": 43
+     "coverage": 47
     },
     "stay": {
      "rank": 148,
@@ -38943,16 +38947,16 @@
    "name": "Syria",
    "region": "Middle East and North Africa",
    "url": "/index/syria/",
-   "rank": 100,
+   "rank": 102,
    "belowInternetFloor": false,
    "score": 53,
    "policyScore": 16,
-   "coverage": 83,
+   "coverage": 81,
    "views": {
     "visit": {
-     "rank": 100,
+     "rank": 102,
      "score": 53,
-     "coverage": 83
+     "coverage": 81
     },
     "stay": {
      "rank": 105,
@@ -39180,7 +39184,7 @@
      "value": 64,
      "display": "64 of 100",
      "normalised": 0.637,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6368, shown as 64 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -39193,16 +39197,16 @@
    "name": "Curaçao",
    "region": "Latin America and the Caribbean",
    "url": "/index/cura-ao/",
-   "rank": 147,
+   "rank": 149,
    "belowInternetFloor": false,
    "score": 52,
    "policyScore": 44,
-   "coverage": 39,
+   "coverage": 43,
    "views": {
     "visit": {
-     "rank": 147,
+     "rank": 149,
      "score": 52,
-     "coverage": 39
+     "coverage": 43
     },
     "stay": {
      "rank": 136,
@@ -39363,16 +39367,16 @@
    "name": "Guinea-Bissau",
    "region": "Sub-Saharan Africa",
    "url": "/index/guinea-bissau/",
-   "rank": 148,
+   "rank": 139,
    "belowInternetFloor": false,
-   "score": 52,
+   "score": 66,
    "policyScore": 5,
-   "coverage": 30,
+   "coverage": 24,
    "views": {
     "visit": {
-     "rank": 148,
-     "score": 52,
-     "coverage": 30
+     "rank": 139,
+     "score": 66,
+     "coverage": 24
     },
     "stay": {
      "rank": 162,
@@ -39550,7 +39554,7 @@
      "value": 21,
      "display": "21 of 100",
      "normalised": 0.212,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.2121, shown as 21 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -39563,16 +39567,16 @@
    "name": "Suriname",
    "region": "Latin America and the Caribbean",
    "url": "/index/suriname/",
-   "rank": 101,
+   "rank": 99,
    "belowInternetFloor": false,
-   "score": 52,
+   "score": 54,
    "policyScore": 5,
-   "coverage": 83,
+   "coverage": 82,
    "views": {
     "visit": {
-     "rank": 101,
-     "score": 52,
-     "coverage": 83
+     "rank": 99,
+     "score": 54,
+     "coverage": 82
     },
     "stay": {
      "rank": 99,
@@ -39790,7 +39794,7 @@
      "value": 33,
      "display": "33 of 100",
      "normalised": 0.332,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3316, shown as 33 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -39803,16 +39807,16 @@
    "name": "Brunei",
    "region": "Southeast Asia",
    "url": "/index/brunei/",
-   "rank": 103,
+   "rank": 100,
    "belowInternetFloor": false,
-   "score": 51,
+   "score": 53,
    "policyScore": 23,
-   "coverage": 83,
+   "coverage": 82,
    "views": {
     "visit": {
-     "rank": 103,
-     "score": 51,
-     "coverage": 83
+     "rank": 100,
+     "score": 53,
+     "coverage": 82
     },
     "stay": {
      "rank": 74,
@@ -40040,7 +40044,7 @@
      "value": 32,
      "display": "32 of 100",
      "normalised": 0.317,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3166, shown as 32 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -40053,16 +40057,16 @@
    "name": "Belize",
    "region": "Latin America and the Caribbean",
    "url": "/index/belize/",
-   "rank": 104,
+   "rank": 113,
    "belowInternetFloor": false,
-   "score": 51,
+   "score": 49,
    "policyScore": 33,
-   "coverage": 83,
+   "coverage": 82,
    "views": {
     "visit": {
-     "rank": 104,
-     "score": 51,
-     "coverage": 83
+     "rank": 113,
+     "score": 49,
+     "coverage": 82
     },
     "stay": {
      "rank": 80,
@@ -40300,7 +40304,7 @@
      "value": 85,
      "display": "85 of 100",
      "normalised": 0.846,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8459, shown as 85 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -40313,16 +40317,16 @@
    "name": "Eswatini",
    "region": "Sub-Saharan Africa",
    "url": "/index/eswatini/",
-   "rank": 149,
+   "rank": 142,
    "belowInternetFloor": false,
-   "score": 51,
+   "score": 60,
    "policyScore": 16,
-   "coverage": 30,
+   "coverage": 24,
    "views": {
     "visit": {
-     "rank": 149,
-     "score": 51,
-     "coverage": 30
+     "rank": 142,
+     "score": 60,
+     "coverage": 24
     },
     "stay": {
      "rank": 146,
@@ -40500,7 +40504,7 @@
      "value": 29,
      "display": "29 of 100",
      "normalised": 0.286,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.2865, shown as 29 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -40517,12 +40521,12 @@
    "belowInternetFloor": false,
    "score": 50,
    "policyScore": 15,
-   "coverage": 43,
+   "coverage": 48,
    "views": {
     "visit": {
      "rank": 150,
      "score": 50,
-     "coverage": 43
+     "coverage": 48
     },
     "stay": {
      "rank": 145,
@@ -40683,16 +40687,16 @@
    "name": "Guyana",
    "region": "Latin America and the Caribbean",
    "url": "/index/guyana/",
-   "rank": 111,
+   "rank": 118,
    "belowInternetFloor": false,
-   "score": 49,
+   "score": 48,
    "policyScore": 5,
-   "coverage": 83,
+   "coverage": 82,
    "views": {
     "visit": {
-     "rank": 111,
-     "score": 49,
-     "coverage": 83
+     "rank": 118,
+     "score": 48,
+     "coverage": 82
     },
     "stay": {
      "rank": 119,
@@ -40920,7 +40924,7 @@
      "value": 58,
      "display": "58 of 100",
      "normalised": 0.58,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5804, shown as 58 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -40933,16 +40937,16 @@
    "name": "Palestine",
    "region": "Middle East and North Africa",
    "url": "/index/palestine/",
-   "rank": 151,
+   "rank": 152,
    "belowInternetFloor": false,
-   "score": 49,
+   "score": 47,
    "policyScore": 5,
-   "coverage": 74,
+   "coverage": 73,
    "views": {
     "visit": {
-     "rank": 151,
-     "score": 49,
-     "coverage": 74
+     "rank": 152,
+     "score": 47,
+     "coverage": 73
     },
     "stay": {
      "rank": 154,
@@ -41170,7 +41174,7 @@
      "value": 78,
      "display": "78 of 100",
      "normalised": 0.781,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7812, shown as 78 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -41183,16 +41187,16 @@
    "name": "Botswana",
    "region": "Sub-Saharan Africa",
    "url": "/index/botswana/",
-   "rank": 113,
+   "rank": 104,
    "belowInternetFloor": false,
-   "score": 48,
+   "score": 52,
    "policyScore": 5,
-   "coverage": 83,
+   "coverage": 82,
    "views": {
     "visit": {
-     "rank": 113,
-     "score": 48,
-     "coverage": 83
+     "rank": 104,
+     "score": 52,
+     "coverage": 82
     },
     "stay": {
      "rank": 111,
@@ -41430,7 +41434,7 @@
      "value": 17,
      "display": "17 of 100",
      "normalised": 0.168,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.1683, shown as 17 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -41443,16 +41447,16 @@
    "name": "Puerto Rico",
    "region": "Latin America and the Caribbean",
    "url": "/index/puerto-rico/",
-   "rank": 117,
+   "rank": 120,
    "belowInternetFloor": false,
-   "score": 47,
+   "score": 46,
    "policyScore": 5,
-   "coverage": 83,
+   "coverage": 81,
    "views": {
     "visit": {
-     "rank": 117,
-     "score": 47,
-     "coverage": 83
+     "rank": 120,
+     "score": 46,
+     "coverage": 81
     },
     "stay": {
      "rank": 123,
@@ -41670,7 +41674,7 @@
      "value": 66,
      "display": "66 of 100",
      "normalised": 0.661,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6607, shown as 66 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -41683,16 +41687,16 @@
    "name": "Zambia",
    "region": "Sub-Saharan Africa",
    "url": "/index/zambia/",
-   "rank": 118,
+   "rank": 111,
    "belowInternetFloor": false,
-   "score": 47,
+   "score": 50,
    "policyScore": 16,
-   "coverage": 83,
+   "coverage": 82,
    "views": {
     "visit": {
-     "rank": 118,
-     "score": 47,
-     "coverage": 83
+     "rank": 111,
+     "score": 50,
+     "coverage": 82
     },
     "stay": {
      "rank": 108,
@@ -41920,7 +41924,7 @@
      "value": 20,
      "display": "20 of 100",
      "normalised": 0.198,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.1981, shown as 20 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -41933,16 +41937,16 @@
    "name": "Benin",
    "region": "Sub-Saharan Africa",
    "url": "/index/benin/",
-   "rank": 152,
+   "rank": 151,
    "belowInternetFloor": false,
-   "score": 46,
+   "score": 47,
    "policyScore": 5,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 152,
-     "score": 46,
-     "coverage": 52
+     "rank": 151,
+     "score": 47,
+     "coverage": 48
     },
     "stay": {
      "rank": 164,
@@ -42150,7 +42154,7 @@
      "value": 42,
      "display": "42 of 100",
      "normalised": 0.423,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4232, shown as 42 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -42163,16 +42167,16 @@
    "name": "Bhutan",
    "region": "South Asia",
    "url": "/index/bhutan/",
-   "rank": 153,
+   "rank": 158,
    "belowInternetFloor": false,
-   "score": 46,
+   "score": 42,
    "policyScore": 16,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 153,
-     "score": 46,
-     "coverage": 52
+     "rank": 158,
+     "score": 42,
+     "coverage": 48
     },
     "stay": {
      "rank": 149,
@@ -42380,7 +42384,7 @@
      "value": 68,
      "display": "68 of 100",
      "normalised": 0.685,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6848, shown as 68 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -42393,16 +42397,16 @@
    "name": "Jersey",
    "region": "Europe",
    "url": "/index/jersey/",
-   "rank": 154,
+   "rank": 153,
    "belowInternetFloor": false,
    "score": 46,
    "policyScore": 5,
-   "coverage": 57,
+   "coverage": 62,
    "views": {
     "visit": {
-     "rank": 154,
+     "rank": 153,
      "score": 46,
-     "coverage": 57
+     "coverage": 62
     },
     "stay": {
      "rank": 159,
@@ -42603,16 +42607,16 @@
    "name": "Laos",
    "region": "Southeast Asia",
    "url": "/index/laos/",
-   "rank": 155,
+   "rank": 156,
    "belowInternetFloor": false,
-   "score": 45,
+   "score": 44,
    "policyScore": 0,
-   "coverage": 74,
+   "coverage": 73,
    "views": {
     "visit": {
-     "rank": 155,
-     "score": 45,
-     "coverage": 74
+     "rank": 156,
+     "score": 44,
+     "coverage": 73
     },
     "stay": {
      "rank": 153,
@@ -42840,7 +42844,7 @@
      "value": 61,
      "display": "61 of 100",
      "normalised": 0.606,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6062, shown as 61 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -42853,16 +42857,16 @@
    "name": "Papua New Guinea",
    "region": "Oceania",
    "url": "/index/papua-new-guinea/",
-   "rank": 120,
+   "rank": 122,
    "belowInternetFloor": false,
-   "score": 45,
+   "score": 44,
    "policyScore": 5,
-   "coverage": 83,
+   "coverage": 82,
    "views": {
     "visit": {
-     "rank": 120,
-     "score": 45,
-     "coverage": 83
+     "rank": 122,
+     "score": 44,
+     "coverage": 82
     },
     "stay": {
      "rank": 125,
@@ -43100,7 +43104,7 @@
      "value": 56,
      "display": "56 of 100",
      "normalised": 0.563,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5634, shown as 56 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -43113,16 +43117,16 @@
    "name": "Timor-Leste",
    "region": "Southeast Asia",
    "url": "/index/timor-leste/",
-   "rank": 156,
+   "rank": 160,
    "belowInternetFloor": false,
-   "score": 45,
+   "score": 42,
    "policyScore": 5,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 156,
-     "score": 45,
-     "coverage": 52
+     "rank": 160,
+     "score": 42,
+     "coverage": 48
     },
     "stay": {
      "rank": 166,
@@ -43340,7 +43344,7 @@
      "value": 68,
      "display": "68 of 100",
      "normalised": 0.676,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6756, shown as 68 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -43357,12 +43361,12 @@
    "belowInternetFloor": false,
    "score": 44,
    "policyScore": 14,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
      "rank": 157,
      "score": 44,
-     "coverage": 52
+     "coverage": 48
     },
     "stay": {
      "rank": 155,
@@ -43570,7 +43574,7 @@
      "value": 47,
      "display": "47 of 100",
      "normalised": 0.47,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4702, shown as 47 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -43583,16 +43587,16 @@
    "name": "The Gambia",
    "region": "Sub-Saharan Africa",
    "url": "/index/the-gambia/",
-   "rank": 158,
+   "rank": 154,
    "belowInternetFloor": false,
-   "score": 43,
+   "score": 45,
    "policyScore": 5,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 158,
-     "score": 43,
-     "coverage": 52
+     "rank": 154,
+     "score": 45,
+     "coverage": 48
     },
     "stay": {
      "rank": 157,
@@ -43800,7 +43804,7 @@
      "value": 32,
      "display": "32 of 100",
      "normalised": 0.32,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3203, shown as 32 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -43813,16 +43817,16 @@
    "name": "Malawi",
    "region": "Sub-Saharan Africa",
    "url": "/index/malawi/",
-   "rank": 159,
+   "rank": 155,
    "belowInternetFloor": false,
-   "score": 43,
+   "score": 45,
    "policyScore": 16,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 159,
-     "score": 43,
-     "coverage": 52
+     "rank": 155,
+     "score": 45,
+     "coverage": 48
     },
     "stay": {
      "rank": 158,
@@ -44030,7 +44034,7 @@
      "value": 31,
      "display": "31 of 100",
      "normalised": 0.314,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3138, shown as 31 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -44043,16 +44047,16 @@
    "name": "Bermuda",
    "region": "North America",
    "url": "/index/bermuda/",
-   "rank": 160,
+   "rank": 161,
    "belowInternetFloor": false,
    "score": 41,
    "policyScore": 21,
-   "coverage": 65,
+   "coverage": 72,
    "views": {
     "visit": {
-     "rank": 160,
+     "rank": 161,
      "score": 41,
-     "coverage": 65
+     "coverage": 72
     },
     "stay": {
      "rank": 127,
@@ -44275,14 +44279,14 @@
    "url": "/index/bahamas/",
    "rank": 121,
    "belowInternetFloor": false,
-   "score": 41,
+   "score": 44,
    "policyScore": 36,
-   "coverage": 83,
+   "coverage": 82,
    "views": {
     "visit": {
      "rank": 121,
-     "score": 41,
-     "coverage": 83
+     "score": 44,
+     "coverage": 82
     },
     "stay": {
      "rank": 109,
@@ -44510,7 +44514,7 @@
      "value": 20,
      "display": "20 of 100",
      "normalised": 0.201,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.2013, shown as 20 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -44523,16 +44527,16 @@
    "name": "Lesotho",
    "region": "Sub-Saharan Africa",
    "url": "/index/lesotho/",
-   "rank": 161,
+   "rank": 159,
    "belowInternetFloor": false,
-   "score": 41,
+   "score": 42,
    "policyScore": 5,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 161,
-     "score": 41,
-     "coverage": 52
+     "rank": 159,
+     "score": 42,
+     "coverage": 48
     },
     "stay": {
      "rank": 165,
@@ -44760,7 +44764,7 @@
      "value": 38,
      "display": "38 of 100",
      "normalised": 0.378,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3776, shown as 38 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -44773,16 +44777,16 @@
    "name": "Mauritania",
    "region": "Sub-Saharan Africa",
    "url": "/index/mauritania/",
-   "rank": 162,
+   "rank": 164,
    "belowInternetFloor": false,
-   "score": 41,
+   "score": 37,
    "policyScore": 5,
-   "coverage": 65,
+   "coverage": 63,
    "views": {
     "visit": {
-     "rank": 162,
-     "score": 41,
-     "coverage": 65
+     "rank": 164,
+     "score": 37,
+     "coverage": 63
     },
     "stay": {
      "rank": 167,
@@ -44980,7 +44984,7 @@
      "value": 74,
      "display": "74 of 100",
      "normalised": 0.74,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7396, shown as 74 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -44995,14 +44999,14 @@
    "url": "/index/haiti/",
    "rank": 163,
    "belowInternetFloor": false,
-   "score": 40,
+   "score": 37,
    "policyScore": 5,
-   "coverage": 74,
+   "coverage": 73,
    "views": {
     "visit": {
      "rank": 163,
-     "score": 40,
-     "coverage": 74
+     "score": 37,
+     "coverage": 73
     },
     "stay": {
      "rank": 172,
@@ -45230,7 +45234,7 @@
      "value": 71,
      "display": "71 of 100",
      "normalised": 0.709,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7088, shown as 71 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -45243,16 +45247,16 @@
    "name": "Antigua and Barbuda",
    "region": "Latin America and the Caribbean",
    "url": "/index/antigua-and-barbuda/",
-   "rank": 164,
+   "rank": 162,
    "belowInternetFloor": false,
-   "score": 39,
+   "score": 40,
    "policyScore": 21,
-   "coverage": 48,
+   "coverage": 54,
    "views": {
     "visit": {
-     "rank": 164,
-     "score": 39,
-     "coverage": 48
+     "rank": 162,
+     "score": 40,
+     "coverage": 54
     },
     "stay": {
      "rank": 151,
@@ -45465,14 +45469,14 @@
    "url": "/index/burkina-faso/",
    "rank": 165,
    "belowInternetFloor": false,
-   "score": 38,
+   "score": 36,
    "policyScore": 5,
-   "coverage": 74,
+   "coverage": 73,
    "views": {
     "visit": {
      "rank": 165,
-     "score": 38,
-     "coverage": 74
+     "score": 36,
+     "coverage": 73
     },
     "stay": {
      "rank": 168,
@@ -45700,7 +45704,7 @@
      "value": 49,
      "display": "49 of 100",
      "normalised": 0.494,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4936, shown as 49 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -45713,16 +45717,16 @@
    "name": "Niger",
    "region": "Sub-Saharan Africa",
    "url": "/index/niger/",
-   "rank": 166,
+   "rank": 170,
    "belowInternetFloor": false,
-   "score": 37,
+   "score": 34,
    "policyScore": 5,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 166,
-     "score": 37,
-     "coverage": 52
+     "rank": 170,
+     "score": 34,
+     "coverage": 48
     },
     "stay": {
      "rank": 173,
@@ -45920,7 +45924,7 @@
      "value": 61,
      "display": "61 of 100",
      "normalised": 0.609,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6094, shown as 61 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -45933,16 +45937,16 @@
    "name": "Sudan",
    "region": "Middle East and North Africa",
    "url": "/index/sudan/",
-   "rank": 167,
+   "rank": 166,
    "belowInternetFloor": false,
-   "score": 37,
+   "score": 36,
    "policyScore": 5,
-   "coverage": 52,
+   "coverage": 58,
    "views": {
     "visit": {
-     "rank": 167,
-     "score": 37,
-     "coverage": 52
+     "rank": 166,
+     "score": 36,
+     "coverage": 58
     },
     "stay": {
      "rank": 163,
@@ -46155,14 +46159,14 @@
    "url": "/index/turkmenistan/",
    "rank": 168,
    "belowInternetFloor": false,
-   "score": 37,
+   "score": 35,
    "policyScore": 5,
-   "coverage": 78,
+   "coverage": 77,
    "views": {
     "visit": {
      "rank": 168,
-     "score": 37,
-     "coverage": 78
+     "score": 35,
+     "coverage": 77
     },
     "stay": {
      "rank": 128,
@@ -46390,7 +46394,7 @@
      "value": 59,
      "display": "59 of 100",
      "normalised": 0.585,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5852, shown as 59 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -46403,16 +46407,16 @@
    "name": "Somalia",
    "region": "Sub-Saharan Africa",
    "url": "/index/somalia/",
-   "rank": 169,
+   "rank": 167,
    "belowInternetFloor": false,
    "score": 35,
    "policyScore": 0,
-   "coverage": 65,
+   "coverage": 73,
    "views": {
     "visit": {
-     "rank": 169,
+     "rank": 167,
      "score": 35,
-     "coverage": 65
+     "coverage": 73
     },
     "stay": {
      "rank": 174,
@@ -46623,16 +46627,16 @@
    "name": "South Sudan",
    "region": "Sub-Saharan Africa",
    "url": "/index/south-sudan/",
-   "rank": 170,
+   "rank": 171,
    "belowInternetFloor": false,
    "score": 34,
    "policyScore": 5,
-   "coverage": 43,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 170,
+     "rank": 171,
      "score": 34,
-     "coverage": 43
+     "coverage": 48
     },
     "stay": {
      "rank": 179,
@@ -46843,16 +46847,16 @@
    "name": "Mali",
    "region": "Sub-Saharan Africa",
    "url": "/index/mali/",
-   "rank": 171,
+   "rank": 176,
    "belowInternetFloor": false,
-   "score": 33,
+   "score": 29,
    "policyScore": 0,
-   "coverage": 65,
+   "coverage": 63,
    "views": {
     "visit": {
-     "rank": 171,
-     "score": 33,
-     "coverage": 65
+     "rank": 176,
+     "score": 29,
+     "coverage": 63
     },
     "stay": {
      "rank": 175,
@@ -47070,7 +47074,7 @@
      "value": 66,
      "display": "66 of 100",
      "normalised": 0.659,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.659, shown as 66 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -47083,16 +47087,16 @@
    "name": "Republic of the Congo",
    "region": "Sub-Saharan Africa",
    "url": "/index/republic-of-the-congo/",
-   "rank": 172,
+   "rank": 175,
    "belowInternetFloor": false,
-   "score": 32,
+   "score": 29,
    "policyScore": 5,
-   "coverage": 65,
+   "coverage": 63,
    "views": {
     "visit": {
-     "rank": 172,
-     "score": 32,
-     "coverage": 65
+     "rank": 175,
+     "score": 29,
+     "coverage": 63
     },
     "stay": {
      "rank": 171,
@@ -47300,7 +47304,7 @@
      "value": 50,
      "display": "50 of 100",
      "normalised": 0.503,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5031, shown as 50 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -47313,16 +47317,16 @@
    "name": "Gabon",
    "region": "Sub-Saharan Africa",
    "url": "/index/gabon/",
-   "rank": 173,
+   "rank": 169,
    "belowInternetFloor": false,
-   "score": 32,
+   "score": 34,
    "policyScore": 5,
-   "coverage": 65,
+   "coverage": 63,
    "views": {
     "visit": {
-     "rank": 173,
-     "score": 32,
-     "coverage": 65
+     "rank": 169,
+     "score": 34,
+     "coverage": 63
     },
     "stay": {
      "rank": 169,
@@ -47540,7 +47544,7 @@
      "value": 24,
      "display": "24 of 100",
      "normalised": 0.241,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.2411, shown as 24 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -47553,16 +47557,16 @@
    "name": "North Korea",
    "region": "East Asia",
    "url": "/index/north-korea/",
-   "rank": 174,
+   "rank": 172,
    "belowInternetFloor": false,
    "score": 31,
    "policyScore": 16,
-   "coverage": 43,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 174,
+     "rank": 172,
      "score": 31,
-     "coverage": 43
+     "coverage": 48
     },
     "stay": {
      "rank": 156,
@@ -47743,16 +47747,16 @@
    "name": "Chad",
    "region": "Sub-Saharan Africa",
    "url": "/index/chad/",
-   "rank": 175,
+   "rank": 177,
    "belowInternetFloor": false,
-   "score": 30,
+   "score": 29,
    "policyScore": 5,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 175,
-     "score": 30,
-     "coverage": 52
+     "rank": 177,
+     "score": 29,
+     "coverage": 48
     },
     "stay": {
      "rank": 178,
@@ -47960,7 +47964,7 @@
      "value": 36,
      "display": "36 of 100",
      "normalised": 0.364,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3641, shown as 36 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -47973,16 +47977,16 @@
    "name": "Solomon Islands",
    "region": "Oceania",
    "url": "/index/solomon-islands/",
-   "rank": 176,
+   "rank": 178,
    "belowInternetFloor": false,
-   "score": 29,
+   "score": 28,
    "policyScore": 5,
-   "coverage": 61,
+   "coverage": 58,
    "views": {
     "visit": {
-     "rank": 176,
-     "score": 29,
-     "coverage": 61
+     "rank": 178,
+     "score": 28,
+     "coverage": 58
     },
     "stay": {
      "rank": 177,
@@ -48170,7 +48174,7 @@
      "value": 36,
      "display": "36 of 100",
      "normalised": 0.355,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3554, shown as 36 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -48183,16 +48187,16 @@
    "name": "Eritrea",
    "region": "Sub-Saharan Africa",
    "url": "/index/eritrea/",
-   "rank": 177,
+   "rank": 179,
    "belowInternetFloor": false,
-   "score": 28,
+   "score": 26,
    "policyScore": 16,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 177,
-     "score": 28,
-     "coverage": 52
+     "rank": 179,
+     "score": 26,
+     "coverage": 48
     },
     "stay": {
      "rank": 161,
@@ -48380,7 +48384,7 @@
      "value": 37,
      "display": "37 of 100",
      "normalised": 0.371,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3714, shown as 37 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -48393,16 +48397,16 @@
    "name": "Central African Republic",
    "region": "Sub-Saharan Africa",
    "url": "/index/central-african-republic/",
-   "rank": 178,
+   "rank": 174,
    "belowInternetFloor": false,
-   "score": 26,
+   "score": 29,
    "policyScore": 5,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 178,
-     "score": 26,
-     "coverage": 52
+     "rank": 174,
+     "score": 29,
+     "coverage": 48
     },
     "stay": {
      "rank": 176,
@@ -48600,7 +48604,7 @@
      "value": 14,
      "display": "14 of 100",
      "normalised": 0.141,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.1414, shown as 14 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -48613,16 +48617,16 @@
    "name": "Liberia",
    "region": "Sub-Saharan Africa",
    "url": "/index/liberia/",
-   "rank": 179,
+   "rank": 173,
    "belowInternetFloor": false,
-   "score": 26,
+   "score": 30,
    "policyScore": 5,
-   "coverage": 52,
+   "coverage": 48,
    "views": {
     "visit": {
-     "rank": 179,
-     "score": 26,
-     "coverage": 52
+     "rank": 173,
+     "score": 30,
+     "coverage": 48
     },
     "stay": {
      "rank": 170,
@@ -48810,7 +48814,7 @@
      "value": 7,
      "display": "7 of 100",
      "normalised": 0.068,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.068, shown as 7 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -48823,16 +48827,16 @@
    "name": "Namibia",
    "region": "Sub-Saharan Africa",
    "url": "/index/namibia/",
-   "rank": 180,
+   "rank": 181,
    "belowInternetFloor": true,
-   "score": 56,
+   "score": 55,
    "policyScore": 29,
-   "coverage": 87,
+   "coverage": 86,
    "views": {
     "visit": {
-     "rank": 180,
-     "score": 56,
-     "coverage": 87
+     "rank": 181,
+     "score": 55,
+     "coverage": 86
     },
     "stay": {
      "rank": 180,
@@ -49070,7 +49074,7 @@
      "value": 76,
      "display": "76 of 100",
      "normalised": 0.761,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7612, shown as 76 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -49083,14 +49087,14 @@
    "name": "Kenya",
    "region": "Sub-Saharan Africa",
    "url": "/index/kenya/",
-   "rank": 181,
+   "rank": 180,
    "belowInternetFloor": true,
    "score": 55,
    "policyScore": 22,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 181,
+     "rank": 180,
      "score": 55,
      "coverage": 100
     },
@@ -49350,7 +49354,7 @@
      "value": 64,
      "display": "64 of 100",
      "normalised": 0.638,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6384, shown as 64 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -49363,16 +49367,16 @@
    "name": "Cuba",
    "region": "Latin America and the Caribbean",
    "url": "/index/cuba/",
-   "rank": 182,
+   "rank": 184,
    "belowInternetFloor": true,
-   "score": 54,
+   "score": 52,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 182,
-     "score": 54,
-     "coverage": 91
+     "rank": 184,
+     "score": 52,
+     "coverage": 92
     },
     "stay": {
      "rank": 186,
@@ -49600,7 +49604,7 @@
      "value": 87,
      "display": "87 of 100",
      "normalised": 0.873,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.8727, shown as 87 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -49613,15 +49617,15 @@
    "name": "Pakistan",
    "region": "South Asia",
    "url": "/index/pakistan/",
-   "rank": 183,
+   "rank": 182,
    "belowInternetFloor": true,
-   "score": 54,
+   "score": 53,
    "policyScore": 5,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 183,
-     "score": 54,
+     "rank": 182,
+     "score": 53,
      "coverage": 100
     },
     "stay": {
@@ -49900,7 +49904,7 @@
      "value": 58,
      "display": "58 of 100",
      "normalised": 0.582,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5821, shown as 58 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -49913,14 +49917,14 @@
    "name": "Tunisia",
    "region": "Middle East and North Africa",
    "url": "/index/tunisia/",
-   "rank": 184,
+   "rank": 183,
    "belowInternetFloor": true,
    "score": 53,
    "policyScore": 5,
    "coverage": 91,
    "views": {
     "visit": {
-     "rank": 184,
+     "rank": 183,
      "score": 53,
      "coverage": 91
     },
@@ -50170,7 +50174,7 @@
      "value": 62,
      "display": "62 of 100",
      "normalised": 0.619,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.6192, shown as 62 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -50183,15 +50187,15 @@
    "name": "Lebanon",
    "region": "Middle East and North Africa",
    "url": "/index/lebanon/",
-   "rank": 185,
+   "rank": 186,
    "belowInternetFloor": true,
-   "score": 51,
+   "score": 49,
    "policyScore": 16,
    "coverage": 96,
    "views": {
     "visit": {
-     "rank": 185,
-     "score": 51,
+     "rank": 186,
+     "score": 49,
      "coverage": 96
     },
     "stay": {
@@ -50440,7 +50444,7 @@
      "value": 74,
      "display": "74 of 100",
      "normalised": 0.745,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7447, shown as 74 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -50457,12 +50461,12 @@
    "belowInternetFloor": true,
    "score": 48,
    "policyScore": 16,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
      "rank": 187,
      "score": 48,
-     "coverage": 91
+     "coverage": 92
     },
     "stay": {
      "rank": 185,
@@ -50690,7 +50694,7 @@
      "value": 47,
      "display": "47 of 100",
      "normalised": 0.47,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4696, shown as 47 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -50705,14 +50709,14 @@
    "url": "/index/myanmar/",
    "rank": 188,
    "belowInternetFloor": true,
-   "score": 47,
+   "score": 46,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
      "rank": 188,
-     "score": 47,
-     "coverage": 91
+     "score": 46,
+     "coverage": 92
     },
     "stay": {
      "rank": 188,
@@ -50950,7 +50954,7 @@
      "value": 56,
      "display": "56 of 100",
      "normalised": 0.561,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.5611, shown as 56 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -50965,14 +50969,14 @@
    "url": "/index/angola/",
    "rank": 189,
    "belowInternetFloor": true,
-   "score": 44,
+   "score": 45,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
      "rank": 189,
-     "score": 44,
-     "coverage": 91
+     "score": 45,
+     "coverage": 92
     },
     "stay": {
      "rank": 189,
@@ -51220,7 +51224,7 @@
      "value": 22,
      "display": "22 of 100",
      "normalised": 0.219,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.2188, shown as 22 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -51237,12 +51241,12 @@
    "belowInternetFloor": true,
    "score": 44,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
      "rank": 190,
      "score": 44,
-     "coverage": 91
+     "coverage": 92
     },
     "stay": {
      "rank": 191,
@@ -51480,7 +51484,7 @@
      "value": 46,
      "display": "46 of 100",
      "normalised": 0.46,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4599, shown as 46 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -51495,14 +51499,14 @@
    "url": "/index/yemen/",
    "rank": 192,
    "belowInternetFloor": true,
-   "score": 39,
+   "score": 36,
    "policyScore": 5,
-   "coverage": 91,
+   "coverage": 92,
    "views": {
     "visit": {
      "rank": 192,
-     "score": 39,
-     "coverage": 91
+     "score": 36,
+     "coverage": 92
     },
     "stay": {
      "rank": 192,
@@ -51720,7 +51724,7 @@
      "value": 73,
      "display": "73 of 100",
      "normalised": 0.729,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.7287, shown as 73 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -51733,16 +51737,16 @@
    "name": "Ethiopia",
    "region": "Sub-Saharan Africa",
    "url": "/index/ethiopia/",
-   "rank": 186,
+   "rank": 185,
    "belowInternetFloor": true,
-   "score": 50,
+   "score": 49,
    "policyScore": 0,
-   "coverage": 83,
+   "coverage": 92,
    "views": {
     "visit": {
-     "rank": 186,
-     "score": 50,
-     "coverage": 83
+     "rank": 185,
+     "score": 49,
+     "coverage": 92
     },
     "stay": {
      "rank": 187,
@@ -51975,14 +51979,14 @@
    "url": "/index/togo/",
    "rank": 193,
    "belowInternetFloor": true,
-   "score": 42,
+   "score": 41,
    "policyScore": 5,
-   "coverage": 74,
+   "coverage": 73,
    "views": {
     "visit": {
      "rank": 193,
-     "score": 42,
-     "coverage": 74
+     "score": 41,
+     "coverage": 73
     },
     "stay": {
      "rank": 193,
@@ -52210,7 +52214,7 @@
      "value": 49,
      "display": "49 of 100",
      "normalised": 0.49,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.4896, shown as 49 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
@@ -52225,14 +52229,14 @@
    "url": "/index/afghanistan/",
    "rank": 191,
    "belowInternetFloor": true,
-   "score": 41,
+   "score": 40,
    "policyScore": 5,
-   "coverage": 83,
+   "coverage": 92,
    "views": {
     "visit": {
      "rank": 191,
-     "score": 41,
-     "coverage": 83
+     "score": 40,
+     "coverage": 92
     },
     "stay": {
      "rank": 190,
@@ -52467,12 +52471,12 @@
    "belowInternetFloor": true,
    "score": 31,
    "policyScore": 5,
-   "coverage": 65,
+   "coverage": 63,
    "views": {
     "visit": {
      "rank": 194,
      "score": 31,
-     "coverage": 65
+     "coverage": 63
     },
     "stay": {
      "rank": 194,
@@ -52680,7 +52684,7 @@
      "value": 33,
      "display": "33 of 100",
      "normalised": 0.326,
-     "scored": true,
+     "scored": false,
      "note": "UN SDSN pedestrian accessibility indicators: share of urban residents within a 15-minute walk of key services 0.3262, shown as 33 of 100.",
      "source": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
      "verified": true,
