@@ -162,6 +162,7 @@ function srcLine(el){var n=el.getAttribute('data-src'),u=el.getAttribute('data-s
 function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
  if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of 100 in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
  else line=h.def+' Weight '+round1(w)+' of 100 in this view.';
+ if(k==='visa_wp')line+=' Provisional. My Nomad Visa Database is still being filled in, so these scores will change.';
  if(k==='tax_cat')line+=' Steps, lowest to highest: 1/5 taxed on worldwide income if resident, 2/5 special regime for newcomers, 3/5 remittance basis or territorial, 4/5 exempt under a remote work visa, 5/5 no personal income tax.';
  if(k==='nomad_event'&&h.def)line=h.def+' '+line;
  return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(line)+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
