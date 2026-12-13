@@ -52,9 +52,9 @@ function calc(W){
     B.g.forEach(function(g){var w=W[g.k]||0;if(!w)return;if(g.k==='flights'&&!g.f.some(function(k){return c.v[k]!=null}))return;al+=w;var n=0,t=0;
       g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});
       if(!n||n<(B.mp[g.k]||1))return;av+=w;got+=w*t/n});
-    return {c:c,s:av?Math.round(100*got/av):null,cov:al?Math.round(100*av/al):0,gt:c.mb!=null&&c.mb<B.fl}});
+    return {c:c,s:av?Math.round(100*got/av):null,cov:al?Math.round(100*av/al):0,gt:false}});
   R.forEach(function(r){r.pv=r.cov<B.th});
-  R.sort(function(a,b){return ((a.gt|0)-(b.gt|0))||((a.pv|0)-(b.pv|0))||((b.s||0)-(a.s||0))});
+  R.sort(function(a,b){return ((a.pv|0)-(b.pv|0))||((b.s||0)-(a.s||0))});
   var o={};R.forEach(function(r,i){o[r.c.c]={rank:i+1,score:r.s,cov:r.cov,gt:r.gt,pv:r.pv}});return o}
 function offW(st){var o={};B.g.forEach(function(g){o[g.k]=+(B.vw[st][g.k]||0)});return o}
 function shown(){return B.g.filter(function(g){return B.gl[g.k]})}
@@ -96,7 +96,7 @@ function byline(){return S.anon||!S.author.trim()?'Anonymous Author':S.author.tr
 function sheet(){
   var st=S.stage,ch=changed(),cu=ch?calc(S.w)[CODE]:null,tot=B.c.length;
   var cells=STAGES.map(function(k){var o=ME.o[k],on=k===st,x='';
-    var flag=[];if(o[2]<B.th)flag.push('Provisional');if(ME.mb!=null&&ME.mb<B.fl)flag.push('Below Internet Floor');
+    var flag=[];if(o[2]<B.th)flag.push('Provisional');
     if(on&&ch&&cu)x='<span class="bf-aw">Author’s Weights: '+ord(cu.rank)+' of '+tot+' · '+(cu.score==null?'No Data':'Score '+cu.score)+'</span>';
     return '<div class="bf-cell'+(on?' is-on':'')+'"><span class="bf-cn">'+(on?'<i></i>':'')+SN[k]+'<span>Official'+(on?', Selected':'')+'</span></span><span class="bf-r">'+ord(o[0])+'<small>of '+tot+' · Score '+o[1]+' of 100</small></span>'+(flag.length&&on?'<span class="bf-fl">'+esc(flag.join(' · '))+'</span>':'')+x+'</div>'}).join('');
   /* facts that count in this stage */
