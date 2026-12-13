@@ -33,7 +33,7 @@ function round1(x){return Math.round(x*10)/10}
 function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),part=el.classList.contains('part'),cl=el.getAttribute('data-cl');el.classList.toggle('off',el.classList.contains('ph')?VIEW!=='visit':(!(W[g]>0)||(part&&!OPEN[cl])))});
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-w'),function(el){el.textContent=round1(W[el.getAttribute('data-g')]||0)});
   Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){th.removeAttribute('title')});
- Array.prototype.forEach.call(tbl.querySelectorAll('.ng-tg'),function(b){var cl=b.getAttribute('data-cl'),o=!!OPEN[cl];b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'\u2039':'\u203a';var nm=cl==='entre'?'Entrepreneurship':'Community';b.setAttribute('aria-label',(o?'Hide ':'Show ')+nm+' Inputs');b.title=(o?'Hide ':'Show ')+nm+' Inputs'})}
+ Array.prototype.forEach.call(tbl.querySelectorAll('.ng-tg'),function(b){var cl=b.getAttribute('data-cl'),o=!!OPEN[cl];b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'\u2039':'\u203a';var nm=cl==='entre'?'Entrepreneurship':'Community';b.setAttribute('aria-label',(o?'Hide ':'Show ')+nm+' Inputs');b.title=(o?'Hide ':'Show ')+nm+' Inputs'});fitMin()}
 function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  G.forEach(function(g){var w=W[g.k];if(!w)return;var n=g.f.filter(function(k){return c.v[k]!=null}).length;if(n&&n>=(MP[g.k]||1))ng[g.k]=n});
  Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.textContent.trim(),t=c.n+' \u00b7 '+h.full+': '+val+'.';
@@ -201,5 +201,21 @@ if(wpn){wpn.addEventListener('mouseover',function(ev){var b=slBox(ev.target);if(
 wpn.addEventListener('input',function(){if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sl'))TIP.innerHTML=sliderTip(tipFor);if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sub'))TIP.innerHTML=subTip(tipFor)})}
 var rst=document.getElementById('nci-reset');
 if(rst)rst.addEventListener('click',function(){setView(VIEW);GATE=true;render();hash()});
+
+
+/* rev108: one width rule. Each column is as wide as its widest header or value across all rows and every view, measured once fonts load and locked with a fixed layout, so sorting, Show All, search and expanding never move a column. Mix takes the rest. Desktop only. */
+function fitMin(){if(!tbl.classList.contains('is-fit'))return;var s=0;Array.prototype.forEach.call(tbl.querySelectorAll('thead th'),function(th){if(th.classList.contains('off'))return;s+=parseFloat(th.style.getPropertyValue('--w'))||0});
+ var rem=parseFloat(getComputedStyle(document.documentElement).fontSize)||16,mm=parseFloat(getComputedStyle(tbl).getPropertyValue('--mix-min'))||6;tbl.style.minWidth=Math.ceil(s+mm*rem)+'px'}
+function fit(){var ths=Array.prototype.slice.call(tbl.querySelectorAll('thead th'));
+ tbl.classList.remove('is-fit');tbl.style.minWidth='';ths.forEach(function(th){th.style.removeProperty('--w')});
+ if(!DESK.matches)return;
+ tbl.classList.add('is-measure');
+ var ws=ths.map(function(th){return th.classList.contains('g-bar')||th.classList.contains('g-sp')?0:Math.ceil(th.getBoundingClientRect().width)+1});
+ tbl.classList.remove('is-measure');
+ ths.forEach(function(th,i){if(ws[i])th.style.setProperty('--w',ws[i]+'px')});
+ tbl.classList.add('is-fit');fitMin()}
+fit();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
+if(DESK.addEventListener)DESK.addEventListener('change',fit);else if(DESK.addListener)DESK.addListener(fit);
 
 })();

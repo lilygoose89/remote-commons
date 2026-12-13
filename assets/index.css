@@ -1,179 +1,203 @@
-/* Nomad Countries Index (rev72). Tokens only; sharp corners; coral only as solid fills (numeral blocks, primary button). */
-.nci-app,.nci-sec,.nci-how{max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
-.nci-sec+.nci-sec,.nci-sec+.nci-how,.nci-app+.nci-how{margin-top:var(--section-space)}
-.nci-how{border-top:var(--hair) solid var(--ink);padding-top:var(--section-space)}
+/* Nomad Countries Index, the one stylesheet for /index/ (rev108). Values come from tokens.css; sharp corners; coral only as a solid fill.
+   Column widths: one rule. Every column is as wide as its widest header or value across all rows and views (measured once in nci.js after
+   fonts load, then locked with a fixed layout so sorting, Show All, search and expanding never move a column). Mix takes the rest. */
+
+/* Page frame */
+.nci-app,.nci-how{max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+.nci-lead{display:block}
+.nci-how{border-top:var(--hair) solid var(--ink);margin-top:var(--space-8);padding-top:var(--space-8)}
 .nci-how h3{font-size:1.3rem;margin:var(--space-8) 0 var(--space-3)}
 .nci-how ul{padding-left:1.1em}
 .nci-how li{margin-bottom:var(--space-2)}
-/* ranking app: priorities left, ranking right from 1024; stacked below, priorities first */
-.nci-app{display:grid;gap:var(--space-8)}
-@media(min-width:1024px){.nci-app{grid-template-columns:22rem minmax(0,1fr);align-items:start}
- .nci-panel{position:sticky;top:calc(var(--header-h) + var(--space-4))}}
-.nci-panel{background:var(--raised);border:var(--hair) solid var(--ink);border-radius:var(--radius);padding:var(--space-6)}
-.nci-panel h2,.nci-rank h2{margin:0 0 var(--space-3)}
-.nci-pre{font:600 var(--t-small)/1.2 var(--font-body);padding:.55em .9em;background:transparent;cursor:pointer;border-radius:var(--radius)}
-.nci-pre.is-on{background:var(--ink);color:var(--parchment);border-color:var(--ink)}
-.nci-sl{display:grid;grid-template-columns:minmax(0,1fr) 2.2rem;grid-template-areas:"lab out" "rng rng";align-items:end;gap:0 var(--space-2);padding:var(--space-3) 0;border-top:var(--hair) solid var(--rule)}
-.nci-sl label{grid-area:lab;display:flex;flex-direction:column;font-weight:600;color:var(--ink);line-height:1.25}
-.nci-sl output{grid-area:out;font:var(--font-heading-weight) 1.35rem/1 var(--font-heading);color:var(--ink);text-align:right}
-.nci-sl input{grid-area:rng;width:100%;height:2.25rem;margin:var(--space-1) 0 0;accent-color:var(--ink);cursor:pointer}
-.nci-sl input::-webkit-slider-thumb{width:1.6rem;height:1.6rem}
-/* ranking list */
-.nci-list{list-style:none;margin:0 0 var(--space-4);padding:0;border-top:var(--hair) solid var(--ink)}
-.nci-track{display:block;height:.9rem;background:var(--rule);border-radius:0;overflow:hidden}
-.nci-fill{display:block;height:100%;background:var(--ink);transition:width .2s ease}
-@media(prefers-reduced-motion:reduce){.nci-fill{transition:none}}
-/* factor and change bars */
-.nci-bars{border-top:var(--hair) solid var(--ink)}
-.nci-bar{display:grid;grid-template-columns:minmax(10rem,15rem) minmax(0,1fr) 3.5rem minmax(6rem,12rem);align-items:center;gap:var(--space-4);padding:var(--space-3) 0;border-bottom:var(--hair) solid var(--rule);color:inherit;text-decoration:none}
-.nci-bn{display:flex;flex-direction:column;font-weight:600;color:var(--ink);line-height:1.25}
-.nci-bn small{font-weight:400;font-size:var(--t-small);color:var(--meta)}
-.nci-bp{font:var(--font-heading-weight) 1.35rem/1 var(--font-heading);color:var(--ink);text-align:right}
-.nci-tbar{grid-template-columns:minmax(10rem,15rem) minmax(0,1fr) 3.5rem}
-.nci-tbar .nci-bn{flex-direction:row;gap:var(--space-3);align-items:baseline}
-.nci-tbar:hover .nci-bn{text-decoration:underline}
-.nci-tk{font:var(--font-heading-weight) 1.2rem/1 var(--font-heading);color:var(--ink);min-width:1.5rem}
-@media(max-width:767.98px){
- .nci-bar{grid-template-columns:minmax(0,1fr) 3rem;grid-template-areas:"bn bp" "tr tr" "rw rw";gap:var(--space-2) var(--space-3)}
- .nci-bar .nci-bn{grid-area:bn}.nci-bar .nci-track{grid-area:tr}.nci-bar .nci-bp{grid-area:bp}
- .nci-tbar{grid-template-areas:"bn bp" "tr tr"}}
-/* action plans, folded */
-.nci-sec h3{font-size:1.3rem;margin:var(--space-8) 0 var(--space-3)}
-.nci-plans{border-top:var(--hair) solid var(--ink)}
-.nci-plan{border-bottom:var(--hair) solid var(--rule)}
-.nci-plan summary{cursor:pointer;display:flex;align-items:baseline;gap:var(--space-3);padding:var(--space-3) 0;font:var(--font-heading-weight) 1.2rem/1.3 var(--font-heading);color:var(--ink)}
-.nci-pp{margin-left:auto;font:var(--t-small)/1.3 var(--font-body);color:var(--meta)}
-.nci-plan dl{margin:0 0 var(--space-4);display:grid;grid-template-columns:11rem minmax(0,1fr);gap:var(--space-2) var(--space-4)}
-.nci-plan dt{font-weight:600;color:var(--ink)}
-.nci-plan dd{margin:0}
-.nci-plan dd ul{margin:0;padding-left:1.1em}
-@media(max-width:639.98px){.nci-plan dl{grid-template-columns:1fr}.nci-plan dt{margin-top:var(--space-2)}}
-
-/* rev73: search, region filter, top 20 with Show All */
-.nci-tools{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,14rem);gap:var(--space-3);margin:0 0 var(--space-3)}
-.nci-fld{display:flex;flex-direction:column;gap:var(--space-1);font:600 var(--t-small)/1.2 var(--font-body);color:var(--ink)}
-.nci-fld input,.nci-fld select{font:400 var(--t-body)/1.3 var(--font-body);color:var(--ink);background:var(--raised);border:var(--hair) solid var(--ink);border-radius:var(--radius);padding:.6em .7em;min-height:2.75rem;width:100%}
-.nci-count{margin:0 0 var(--space-2)}
-.nci-more{margin:0 0 var(--space-4)}
-.nci-more .btn2{font:600 var(--t-body)/1.2 var(--font-body);padding:.7em 1.1em;cursor:pointer;border-radius:var(--radius)}
-@media(max-width:639.98px){.nci-tools{grid-template-columns:1fr}}
-
-/* rev75: index data leads; rows open to the raw figures and the three groups */
-.nci-hero{padding-block:var(--space-4) var(--space-3);margin-bottom:var(--space-3)}
-.nci-hero h1{font-size:clamp(1.6rem,3vw,2.2rem);margin:0}
-main:has(.nci-lead) .nci-hero h1{font-size:var(--t-display)}
+main:has(.nci-lead) .nci-hero h1{font-size:var(--t-display);margin:0}
 main>.nci-hero+*{margin-top:0}
-.nci-lead{display:block}
-.nci-lead .nci-tools{display:flex;gap:var(--space-2);margin:0;flex:1 1 20rem}
-.nci-lead .nci-fld{flex:1 1 0;min-width:0}
-.nci-lead .nci-fld input,.nci-lead .nci-fld select{min-height:2.25rem;padding:.35em .6em;font-size:var(--t-small)}
-.nci-modes{display:flex;flex-wrap:wrap;gap:var(--space-2)}
-.nci-mode{font:600 var(--t-small)/1.2 var(--font-body);color:var(--ink);background:transparent;border:var(--hair) solid var(--rule-strong,var(--ink));border-radius:var(--radius);padding:.45em .8em;cursor:pointer;min-height:2.25rem}
-.nci-mode:hover{border-color:var(--ink)}
-.nci-mode.is-on{background:var(--ink);color:var(--parchment);border-color:var(--ink)}
+
+/* Toolbar: Visit, Stay and Settle, Set Your Own Weights (solid coral, same shape and size), search on the right */
+.nci-primary{display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-3);margin:0 0 var(--space-2)}
+.nci-views{display:inline-flex;flex-wrap:nowrap;gap:0;margin:0;border:var(--hair) solid var(--ink)}
+.nci-mode{font:600 var(--t-small)/1.2 var(--font-body);color:var(--ink);background:transparent;border:0;border-radius:0;height:var(--ctl-h);min-height:var(--ctl-h);padding:.3em 1.1em;cursor:pointer;white-space:nowrap;box-sizing:border-box}
 .nci-mode[hidden]{display:none}
-.nci-lead .nci-panel{position:static;margin:0 0 var(--space-3);padding:var(--space-4)}
-.nci-lead .nci-panel[hidden]{display:none}
-.nci-lead .nci-panel h2{font-size:1.25rem}
-.nci-lead .nci-count{margin:0 0 var(--space-1)}
-.nci-lead .nci-list{border-top:0}
-[data-gs] i{font-style:normal;font-weight:400;color:var(--meta);font-size:.75rem}
-.nci-lead .nci-track{height:.45rem}
-@media(max-width:639.98px){
- .nci-hero{padding-block:var(--space-3) var(--space-2)}
- .nci-lead .nci-tools{flex-basis:100%}}
-/* rev75 mobile: keep every figure readable */
-@media(max-width:1023.98px){
- .nci-cells{grid-template-columns:1.25fr .8fr .8fr 1fr}
- .nci-cell b{white-space:normal;overflow:visible;text-overflow:clip}
- .nci-cell small{white-space:normal;overflow:visible}
- .nci-btr{grid-template-columns:repeat(3,minmax(0,1fr))}
- .nci-btr>span:nth-child(n+3):nth-child(-n+5){background:transparent}
-}
-
-/* rev76: group colours (tints of the ink), quieter rows, stacked bar, factor tiles. Coral is reserved for weak values. */
-.s-p{background:#00272b}.s-i{background:#3d7378}.s-g{background:#9fc0bf}.s-c{background:#d8c9a8}
-.nci-sw{display:inline-block;width:.8rem;height:.8rem;margin-right:.35rem;vertical-align:-.1rem}
+.nci-view{flex:1 1 auto;min-width:5.5rem;font-weight:400}
+.nci-view+.nci-view{border-left:var(--hair) solid var(--ink)}
+.nci-view:hover{background:var(--hover-tint-strong)}
+.nci-view.is-on{background:var(--ink);color:var(--parchment);font-weight:600}
+.nci-modes{display:flex;margin:0}
+#nci-adj{height:calc(var(--ctl-h) + 2*var(--hair));min-height:calc(var(--ctl-h) + 2*var(--hair));background:var(--coral);color:var(--ink)}
+#nci-adj:hover{box-shadow:inset 0 0 0 100vmax var(--hover-tint-strong)}
+#nci-adj:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.nci-primary>.nci-fld{order:2;flex:0 1 16rem;min-width:0;margin:0 0 0 auto;display:flex;flex-direction:column}
+.nci-fld input{width:100%;min-width:0;height:var(--ctl-h);min-height:var(--ctl-h);padding:.3em .6em;font:400 var(--t-small)/1.3 var(--font-body);color:var(--ink);background:transparent;border:var(--hair) solid var(--rule-strong);border-radius:0;box-sizing:border-box}
+.nci-fld input:focus{border-color:var(--ink)}
+.nci-count{margin:0 0 var(--space-1)}
 .nci-legend{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;margin:0 0 var(--space-2);color:var(--ink)}
-.nci-lg[hidden]{display:none}
-.nci-lg b{font-weight:600}
-.nci-stack{display:flex;height:.85rem;background:var(--rule);overflow:hidden;min-width:0}
+.nci-lg{white-space:nowrap}
+.nci-sw{display:inline-block;width:.8rem;height:.8rem;margin-right:.35rem;vertical-align:-.1rem}
+.nci-desknote{display:none}
+.nci-more{margin:var(--space-4) 0}
+.nci-more .btn2{font:600 var(--t-body)/1.2 var(--font-body);padding:.7em 1.1em;cursor:pointer;border-radius:var(--radius)}
+
+/* Group colours: bar segments, swatches, slider fills, column tints */
+.s-g{background:var(--grp-given)}.s-i{background:var(--grp-infra)}.s-c{background:var(--grp-community)}.s-e{background:var(--grp-entre)}.s-p{background:var(--grp-policy)}
+.wc-g{--c:var(--grp-given)}.wc-i{--c:var(--grp-infra)}.wc-c{--c:var(--grp-community)}.wc-e{--c:var(--grp-entre)}.wc-p{--c:var(--grp-policy)}
+.t-g{--h:var(--grp-given-rgb);--m:.6;--bc:var(--grp-given)}
+.t-i{--h:var(--grp-infra-rgb);--m:.4;--bc:var(--grp-infra)}
+.t-c{--h:var(--grp-community-rgb);--m:.7;--bc:var(--grp-community)}
+.t-e{--h:var(--grp-entre-rgb);--m:.3;--bc:var(--grp-entre)}
+.t-p{--h:var(--grp-policy-rgb);--m:.34;--bc:var(--grp-policy)}
+.nci-stack{display:flex;height:.8rem;background:var(--rule);overflow:hidden;min-width:0}
 .nci-seg{display:block;height:100%;flex:none;transition:width .2s ease}
-.nci-gate{margin:.75rem 0 0;display:flex;flex-wrap:wrap;gap:.25rem .75rem;align-items:center}
-.nci-gate label{display:inline-flex;gap:.5rem;align-items:center;cursor:pointer}
 @media(prefers-reduced-motion:reduce){.nci-seg{transition:none}}
-.nci-back{margin:var(--space-3) 0 0;font-size:var(--t-small)}
-.nci-back a{color:var(--parchment)}
 
-@media(min-width:768px){.nci-sec .nci-bars .nci-bar:not(.nci-tbar){grid-template-columns:minmax(10rem,15rem) minmax(0,1fr) 3.5rem minmax(11rem,22rem)}}
-
-/* rev81: views, sort by any fact, Entrepreneurship */
-.s-e{background:#fe5f54;opacity:.55}
-.nci-views{display:flex;flex-wrap:wrap;gap:var(--space-2);margin:0 0 var(--space-3)}
-.nci-view{min-width:6.5rem;font-size:1rem}
-.nci-vnote{margin:0 0 var(--space-4);font-size:.95rem;line-height:1.5;color:var(--ink);max-width:52rem}
-.nci-tools{grid-template-columns:minmax(0,1fr) minmax(0,12rem) minmax(0,15rem)}
-@media(max-width:639.98px){
- .nci-tools{grid-template-columns:1fr}
- .nci-view{min-width:0;flex:1 1 22%}}
-
-
-/* rev85: the Index list is a data grid (desktop) with cluster columns, a compact rank, country, score list (mobile). Colours match the bar legend. */
-.t-p{--h:0,39,43;--m:.34;--bc:#00272b}.t-i{--h:61,115,120;--m:.4;--bc:#3d7378}.t-g{--h:159,192,191;--m:.6;--bc:#9fc0bf}.t-c{--h:216,201,168;--m:.7;--bc:#d8c9a8}.t-e{--h:254,95,84;--m:.3;--bc:rgba(254,95,84,.55)}
+/* Table */
 .ng-wrap{overflow-x:auto;border-top:var(--hair) solid var(--ink)}
-.nci-tbl{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+.nci-tbl{--gut:.1875rem;--mix-min:6rem;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
 .nci-tbl th,.nci-tbl td{padding:.2rem .45rem;border-bottom:var(--hair) solid var(--rule);text-align:left;vertical-align:middle;font-weight:400;white-space:nowrap}
-.nci-tbl .off,.nci-tbl tr[hidden]{display:none}
+.nci-tbl .off,.nci-tbl tr[hidden],.nci-tbl .g-sp{display:none}
 .nci-tbl tbody td{background:transparent;border:0;border-bottom:var(--hair) solid var(--rule);border-radius:0}
-.nci-tbl tbody td.f{border-left:var(--hair) solid var(--rule)}
 .nci-tbl thead th{border-bottom:var(--hair) solid var(--ink);font:600 .74rem/1.1 var(--font-body);color:var(--ink);vertical-align:bottom}
-.nci-tbl thead th.f{padding:0;background:rgba(var(--h),.16);border-top:3px solid var(--bc)}
-.nci-tbl thead th.g-cn,.nci-tbl thead th.g-bar{padding:.45rem .5rem;font:600 .74rem/1.1 var(--font-body)}
-.nci-tbl thead th.g-sc{padding:0}
-.g-n{font:var(--font-heading-weight) 1.05rem/1.1 var(--font-heading);color:var(--ink);text-decoration:none}
-.g-n:hover,.g-n:visited{text-decoration:none;color:var(--ink);background:none;box-shadow:none}
-.g-n:focus-visible{text-decoration:none;color:var(--ink);outline:2px solid var(--ink);outline-offset:2px}
-.g-cn small{font:400 .68rem/1 var(--font-body);color:var(--meta);margin-left:.45rem}
-.g-cn .rg{display:none}
-.g-sc{font:var(--font-heading-weight) 1.3rem/1 var(--font-heading);color:var(--ink)}
-.g-bar .nci-stack{height:.8rem;background:var(--rule)}
-.gr.is-prov .nci-seg,.gr.is-gated .nci-seg{opacity:.5}
-.nci-tbl .f{border-left:var(--hair) solid var(--rule);font-size:.76rem;line-height:1.2}
-.nci-tbl tbody td.f{background:rgba(var(--h),calc(.1 + var(--p,0)*(var(--m) - .1)))}
-.nci-tbl td.f b{font-weight:600;color:var(--ink)}
-.nci-tbl td.f em{font-style:normal;font-weight:400;font-size:.66rem;color:var(--ink);opacity:.75}
-.nci-tbl tbody td.nd{background:transparent}
-.nci-tbl td.nd i{font-style:normal;font-weight:400;font-size:.68rem;color:var(--meta)}
+.nci-tbl thead th.f{padding:0;background-color:var(--parchment);background-image:linear-gradient(rgba(var(--h),.16),rgba(var(--h),.16));border-top:3px solid var(--bc)}
+.nci-tbl thead th.g-bar{padding:.45rem .5rem}
+.nci-tbl thead th.g-sc,.nci-tbl thead th.g-cn{padding:0}
 .ng-h{display:flex;align-items:stretch;min-height:2rem}
-.ng-hk{flex:1 1 auto;background:none;border:0;margin:0;padding:.5rem .5rem;font:inherit;color:inherit;text-align:left;cursor:pointer;white-space:nowrap;text-decoration:none}
-.ng-hk small{font-weight:400;font-size:.64rem;color:var(--meta);margin-left:.3rem}
+.g-cn .ng-h{min-height:0}
+.ng-hk{flex:1 1 auto;background:none;border:0;margin:0;padding:.5rem;font:inherit;color:inherit;text-align:left;cursor:pointer;white-space:nowrap}
+.g-cn .ng-hk{display:block;width:100%;padding:.45rem .5rem}
 .ng-hk:focus-visible,.ng-tg:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
 .ng-s{cursor:pointer}
 .ng-s:hover{background-image:linear-gradient(var(--hover-tint-strong),var(--hover-tint-strong))}
 .ng-s.is-on{box-shadow:inset 0 -3px 0 var(--ink)}
-.ng-s.is-on:hover{box-shadow:inset 0 -3px 0 var(--ink);background-image:linear-gradient(var(--hover-tint-strong),var(--hover-tint-strong))}
-.ng-tg{flex:0 0 1.6rem;background:none;border:0;border-left:var(--hair) solid rgba(0,39,43,.2);font:600 1.05rem/1 var(--font-body);color:var(--ink);cursor:pointer;padding:0}
-.ng-tg:hover{background:rgba(0,39,43,.1)}
+.ng-s .ng-hk::after{content:"";display:inline-block;width:.375rem;height:.25rem;margin-left:var(--space-1);vertical-align:.1em;background:var(--ink-30);clip-path:polygon(0 0,100% 0,50% 100%)}
+.ng-s[aria-sort="descending"] .ng-hk::after{background:var(--ink)}
+.ng-s[aria-sort="ascending"] .ng-hk::after{background:var(--ink);clip-path:polygon(50% 0,100% 100%,0 100%)}
+.nci-tbl.by-fact thead th.g-sc .ng-hk{color:var(--meta)}
+.ng-tg{flex:0 0 .75rem;background:none;border:0;border-left:var(--hair) solid var(--ink-20);padding:0;font:600 1.05rem/1 var(--font-body);color:var(--ink);cursor:pointer}
+.ng-tg:hover{background:var(--ink-10)}
 tr.gr{cursor:pointer}
 @media(hover:hover){tr.gr:hover>*{background-image:linear-gradient(var(--hover-tint),var(--hover-tint))}}
 tr.gr:focus-within{outline:2px solid var(--ink);outline-offset:-2px}
 tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--hover-tint))}
+.g-n{font:var(--font-heading-weight) 1.05rem/1.1 var(--font-heading);color:var(--ink);text-decoration:none}
+.g-n:hover,.g-n:visited{text-decoration:none;color:var(--ink);background:none;box-shadow:none}
+.g-n:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.g-cn small{font:400 .68rem/1 var(--font-body);color:var(--meta);margin-left:.45rem}
+.g-cn .rg,.nci-tbl .fm{display:none}
+.g-sc{font:var(--font-heading-weight) 1.3rem/1 var(--font-heading);color:var(--ink)}
 .gr.is-prov .g-sc,.gr.is-gated .g-sc,.nci-tbl.by-fact td.g-sc{color:var(--meta)}
-.nci-tbl.by-fact thead th.g-sc .ng-hk{color:var(--meta)}
+.gr.is-prov .nci-seg,.gr.is-gated .nci-seg{opacity:.5}
+.nci-tbl .f{border-left:var(--hair) solid var(--rule);font-size:.76rem;line-height:1.2}
+.nci-tbl tbody td.f{border-left:var(--hair) solid var(--rule);background:rgba(var(--h),calc(.1 + var(--p,0)*(var(--m) - .1)))}
+.nci-tbl tbody td.nd{background:transparent}
+.nci-tbl td.f b{font-weight:600;color:var(--ink)}
+.nci-tbl td.f em{font-style:normal;font-weight:400;font-size:.66rem;color:var(--ink);opacity:.75}
+.nci-tbl td.nd i{font-style:normal;font-weight:400;font-size:.68rem;color:var(--meta)}
 .gr.is-gated td.f{opacity:.55}
-.nci-lead .nci-more{margin-top:var(--space-4)}
+
+/* Hover info box */
+.ng-tip{position:absolute;z-index:60;max-width:19rem;display:flex;flex-direction:column;gap:.25rem;padding:.5rem .65rem;background:var(--parchment);color:var(--ink);border:1px solid var(--ink-35);border-radius:0;box-shadow:var(--tip-shadow);font:400 .76rem/1.35 var(--font-body)}
+.ng-tip[hidden]{display:none}
+.ng-tip-h{font:var(--font-heading-weight) .95rem/1.2 var(--font-heading);color:inherit}
+.ng-tip-s{color:inherit;opacity:.8;font-size:.72rem}
+.ng-tip a{color:inherit;text-decoration:underline}
+
+/* Set Your Own Weights rail */
+.nci-panel{background:var(--raised);border:var(--hair) solid var(--ink);border-radius:var(--radius);padding:var(--space-4);margin:0 0 var(--space-3)}
+.nci-panel[hidden]{display:none}
+.nci-app.w-open .nci-rail{padding:.7rem .9rem .75rem}
+.nci-rail .nci-wh{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem;margin:0 0 .25rem}
+.nci-rail h2{margin:0;font-size:1.25rem;line-height:1.15;white-space:nowrap}
+.nci-x{background:none;border:0;font:400 1.4rem/1 var(--font-body);color:var(--ink);cursor:pointer;padding:0 .1rem}
+.nci-wbar{margin:0 0 .2rem}
+.nci-wtrack{display:flex;height:.55rem;background:var(--rule)}
+.nci-wtot{margin:.3rem 0 0;color:var(--meta);text-align:right}
+.nci-wsls{display:flex;flex-direction:column;gap:.15rem}
+.nci-sl{display:block;padding:0;cursor:default}
+.nci-slh{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
+.nci-sl .nci-sln{font-weight:600;font-size:var(--t-small);color:var(--ink)}
+.nci-sl output{font:var(--font-heading-weight) 1.15rem/1 var(--font-heading);font-variant-numeric:tabular-nums;color:var(--ink);text-align:right}
+.nci-rng{position:relative;height:1rem;margin-top:.05rem}
+.nci-rng input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:1rem;margin:0;background:transparent;cursor:pointer}
+.nci-rng input::-webkit-slider-runnable-track{height:6px;border-radius:0;background:linear-gradient(to right,var(--c) var(--f,0%),var(--rule) var(--f,0%))}
+.nci-rng input::-moz-range-track{height:6px;border-radius:0;background:linear-gradient(to right,var(--c) var(--f,0%),var(--rule) var(--f,0%))}
+.nci-rng input::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:14px;height:14px;margin-top:-4px;border:0;border-radius:0;background:var(--ink)}
+.nci-rng input::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:0;background:var(--ink)}
+.nci-rng input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.nci-dm{position:absolute;top:-3px;width:2px;height:17px;margin-left:-1px;left:calc(7px + (100% - 14px) * var(--d,0));background:var(--ink);pointer-events:none}
+.nci-sl.is-zero .nci-sln,.nci-sl.is-zero output{color:var(--meta);opacity:.7}
+.nci-sl.is-zero input::-webkit-slider-thumb{background:var(--raised);box-shadow:inset 0 0 0 2px var(--meta)}
+.nci-sl.is-zero input::-moz-range-thumb{background:var(--raised);box-shadow:inset 0 0 0 2px var(--meta)}
+.nci-subs{margin:0 0 .1rem .55rem;padding-left:.6rem;border-left:2px solid var(--c)}
+.nci-sub{display:grid;grid-template-columns:4.6rem minmax(0,1fr) 2rem;align-items:center;gap:0 .4rem;padding:0}
+.nci-sub .nci-sln{font-weight:400;font-size:.74rem;color:var(--meta)}
+.nci-sub output{font:400 .74rem/1 var(--font-body);color:var(--meta);font-variant-numeric:tabular-nums;text-align:right}
+.nci-sub .nci-rng,.nci-sub .nci-rng input{height:.8rem;margin:0}
+.nci-sub .nci-rng input::-webkit-slider-runnable-track{height:3px}
+.nci-sub .nci-rng input::-moz-range-track{height:3px}
+.nci-sub .nci-rng input::-webkit-slider-thumb{width:9px;height:9px;margin-top:-3px;background:var(--meta)}
+.nci-sub .nci-rng input::-moz-range-thumb{width:9px;height:9px;background:var(--meta)}
+.nci-sub .nci-dm{top:-2px;height:13px;width:1px;background:var(--meta);left:calc(4.5px + (100% - 9px) * var(--d,0))}
+.nci-sub.is-zero .nci-sln,.nci-sub.is-zero output{opacity:.55}
+.nci-sub.is-off{opacity:.45}
+.nci-sub.is-off input{cursor:not-allowed}
+.nci-sub.is-off .nci-dm{display:none}
+.nci-sub input:disabled::-webkit-slider-thumb{background:var(--rule-strong)}
+.nci-sub input:disabled::-moz-range-thumb{background:var(--rule-strong)}
+.nci-rail .nci-reset{width:100%;margin:.25rem 0 0;padding:.2rem .8em;border:var(--hair) solid var(--rule-strong)}
+.nci-reset:not(:disabled):hover{border-color:var(--ink)}
+.nci-reset:disabled{opacity:.4;cursor:default}
+.nci-gate{display:flex;flex-wrap:nowrap;align-items:center;gap:.35rem;margin:.3rem 0 0;white-space:nowrap;font-size:var(--t-small)}
+.nci-gate label{display:inline-flex;gap:.5rem;align-items:center;cursor:pointer}
+.nci-rail .nci-copyb{width:100%;margin:.3rem 0 0;padding:.3em .6em;font-size:var(--t-small)}
+#nci-msg{margin:.4rem 0 0}
+#nci-msg:empty{display:none}
+
+/* Desktop (1024px and up) */
 @media(min-width:1024px){
  main>.hero.nci-hero{padding-block:1.1rem .9rem;margin-bottom:var(--space-3)}
- .nci-lead .nci-rank{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem}
- .nci-lead .nci-views{order:1}
- .nci-lead .nci-vnote{order:3;flex:1 1 100%;max-width:none;margin:0}
- .nci-lead .nci-panel{order:4;flex:1 1 100%}
- .nci-lead .nci-count{order:5;margin:0;flex:0 0 auto}
- .nci-lead .nci-legend{order:6;flex:1 1 0;margin:0;align-items:center}
- .nci-lead .ng-wrap{order:7;flex:0 0 min(96rem,calc(100vw - 2rem));position:relative;left:50%;transform:translateX(-50%)}
- .nci-lead .nci-more{order:8;flex:1 1 100%;margin:var(--space-3) 0 0}
- .nci-lead .nci-rank>p.small:last-child{order:9;flex:1 1 100%;margin:0}}
+ .nci-lead .nci-rank{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem;align-items:start}
+ .nci-rank>*{grid-column:1/-1}
+ .nci-rank>.nci-primary,.nci-rank>.ng-wrap{width:calc(100% + 3.25rem);margin-inline:-1.625rem}
+ .nci-rank>.nci-primary{flex-wrap:nowrap}
+ .nci-rank>.nci-count{grid-column:1;margin:.2rem 0}
+ .nci-rank>.nci-legend{grid-column:2;margin:.2rem 0;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:.2rem 1rem;min-width:0}
+ .nci-rank>.nci-more{margin:var(--space-3) 0 0}
+ /* weights open: the rail sits right of the table, starting on the table header row */
+ main>section.nci-app.w-open{max-width:min(88rem,100%);padding-inline:1.5rem}
+ .nci-app.w-open .nci-rank{grid-template-columns:minmax(0,1fr) 14.5rem;column-gap:1.25rem}
+ .nci-app.w-open .nci-rank>*{grid-column:1}
+ .nci-app.w-open .nci-rank>.nci-rail{grid-column:2;grid-row:4/span 4;position:sticky;top:calc(var(--header-h) + 1rem);align-self:start;margin:0;padding:.9rem 1rem 1rem;max-height:calc(100vh - var(--header-h) - 2rem);overflow-y:auto}
+ /* table: sticky labels, the one width rule */
+ .nci-lead .ng-wrap{overflow-x:visible}
+ .nci-tbl{margin-top:0}
+ .nci-tbl th,.nci-tbl td{padding-inline:var(--gut);overflow:hidden}
+ .nci-tbl thead th.f,.nci-tbl thead th.g-sc,.nci-tbl thead th.g-cn{padding-inline:0}
+ .nci-tbl thead th{position:sticky;top:var(--header-h);z-index:5;background-color:var(--parchment)}
+ .nci-tbl thead th.g-bar{width:100%}
+ .nci-tbl.is-fit{table-layout:fixed}
+ .nci-tbl.is-fit thead th{width:var(--w,auto)}
+ .nci-tbl.is-measure{table-layout:auto;width:1px;min-width:0}
+ .nci-tbl.is-measure thead th.g-bar{width:auto}
+ .nci-tbl.is-measure .off{display:table-cell}
+ .nci-tbl.is-measure tbody tr[hidden]{display:table-row}
+ .nci-tbl.is-measure tbody th.g-cn{white-space:nowrap}
+ .nci-tbl.is-measure tbody th.g-cn .fm{display:none}
+ .ng-hk{padding:.5rem var(--gut)}
+ .nci-tbl .f{font-size:.72rem}
+ .g-n{font-size:1rem}
+ .nci-tbl tbody th.g-cn{white-space:normal}
+ .nci-tbl tbody th.g-cn small{display:none}
+ .nci-tbl tbody th.g-cn .fm{display:inline;white-space:nowrap;margin-left:.35rem;font:600 .62rem/1 var(--font-body);color:var(--meta);border:1px solid var(--rule-strong);padding:.08rem .2rem;vertical-align:.12rem;cursor:help}
+ .nci-tbl tbody th.g-cn .fm[hidden]{display:none}
+ .nci-tbl .fm:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+ /* Tax, Path and Nomad values wrap between words, so those columns need only their longest word */
+ .nci-tbl tbody td[data-k=tax_cat],.nci-tbl tbody td[data-k=settle_step],.nci-tbl tbody td[data-k=visa_wp]{white-space:normal}
+}
+
+/* Below 1024px: rank, country and score; the data columns are desktop only */
 @media(max-width:1023.98px){
+ .nci-primary .nci-views{flex:1 1 100%}
+ .nci-primary>.nci-fld{flex:1 1 0;margin-left:0}
+ .nci-primary .nci-modes{order:3}
+ .nci-legend{display:none}
  .nci-tbl .f,.nci-tbl .g-bar{display:none}
  .nci-tbl th,.nci-tbl td{padding:.5rem .4rem;white-space:normal}
  .nci-tbl thead th.g-sc{font-size:.72rem}
@@ -183,341 +207,45 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .g-cn .fl:not(:empty)::before{content:" \00b7 "}
  .g-sc{width:3.2rem;text-align:right;font-size:1.35rem}
  .nci-tbl thead th.g-sc .ng-hk{text-align:right}
- .nci-legend{display:none}
- tr.gr{cursor:pointer}}
-@media(max-width:639.98px){.nci-lead .nci-tools{flex-wrap:wrap}.nci-lead .nci-tools .nci-fld:first-child{flex:1 1 100%}}
-
-/* rev85 polish: columns sized to content, spare width goes to an empty trailing cell (desktop only) */
-.nci-tbl .g-sp{display:none}
-
-/* rev85 polish: grid inside the normal content container, columns sized to content (desktop only) */
-@media(min-width:1024px){
- .nci-lead .ng-wrap{flex:1 1 100%;position:static;left:auto;transform:none}
- .nci-tbl .f{font-size:.72rem}
- .g-n{font-size:1rem}
 }
-
-/* rev85 polish: one control row, count left and legend right (desktop only) */
-@media(min-width:1024px){
- .nci-lead .nci-rank{display:grid;grid-template-columns:auto minmax(0,1.4fr) minmax(0,1fr) minmax(0,1.1fr) auto auto;gap:.5rem;align-items:center}
- .nci-lead .nci-bar2,.nci-lead .nci-tools{display:contents}
- .nci-lead .nci-views{order:1;margin:0;flex-wrap:nowrap;gap:0}
- .nci-lead .nci-views .nci-mode+.nci-mode{margin-left:-1px}
- .nci-lead .nci-tools>.nci-fld{order:1;min-width:0}
- .nci-lead .nci-fld input,.nci-lead .nci-fld select{width:100%;min-width:0}
- .nci-lead .nci-modes{order:1;display:contents}
- .nci-lead .nci-modes>*{order:1}
- .nci-lead .nci-rank .nci-mode,.nci-lead .nci-fld input,.nci-lead .nci-fld select{height:2.25rem;min-height:2.25rem;box-sizing:border-box;border-radius:0}
- .nci-lead .nci-rank .nci-mode{white-space:nowrap}
- .nci-lead .nci-vnote{grid-column:1/-1;order:2;margin:.45rem 0 0;font-size:var(--t-small)}
- .nci-lead .nci-panel{grid-column:1/-1;order:3}
- .nci-lead .nci-count{grid-column:1/3;order:4;margin:.35rem 0 .3rem}
- .nci-lead .nci-legend{grid-column:3/-1;order:4;margin:.35rem 0 .3rem;justify-content:flex-end;flex-wrap:nowrap;gap:.2rem 1rem;min-width:0}
- .nci-lead .nci-legend .nci-lg{white-space:nowrap}
- .nci-lead .ng-wrap{grid-column:1/-1;order:5}
- .nci-lead .nci-more{grid-column:1/-1;order:6}
- .nci-lead .nci-rank>p.small:last-child{grid-column:1/-1;order:7}
-}
-@media(min-width:1024px){
- .nci-lead .nci-views .nci-view{min-width:0;padding-inline:.9rem}
- .nci-lead .nci-modes .nci-mode{padding-inline:.8rem}
- .nci-lead .nci-fld input,.nci-lead .nci-fld select{padding-inline:.5rem}}
-/* rev85 polish: hover info box (desktop) */
-.ng-tip{position:absolute;z-index:60;max-width:19rem;background:var(--ink);color:var(--parchment,#f8f5f0);border:1px solid var(--ink);border-radius:0;padding:.5rem .65rem;font:400 .76rem/1.35 var(--font-body);display:flex;flex-direction:column;gap:.25rem;box-shadow:none}
-.ng-tip[hidden]{display:none}
-.ng-tip-h{font:var(--font-heading-weight) .95rem/1.2 var(--font-heading);color:inherit}
-.ng-tip-s{color:inherit;opacity:.85;font-size:.72rem}
-.ng-tip a{color:inherit;text-decoration:underline}
-
-
-
-/* rev85b: collapsed grid fills the content width; spare width goes to the Mix bar (desktop only) */
-.nci-tbl .fm{display:none}
-@media(min-width:1024px){
- .g-cn .fl{display:none}
- .nci-tbl .fm{display:inline-block;margin-left:.35rem;font:600 .62rem/1 var(--font-body);color:var(--meta);border:1px solid var(--rule-strong,var(--meta));padding:.08rem .2rem;vertical-align:.12rem;cursor:help}
- .nci-tbl .fm[hidden]{display:none}
- .nci-tbl .fm:focus-visible{outline:2px solid var(--ink);outline-offset:1px}}
-
-/* weights rail v2 (13 Dec 2026): five group sliders in a sticky column on the right of the table (desktop only) */
-.wc-g{--c:#9fc0bf}.wc-i{--c:#3d7378}.wc-c{--c:#d8c9a8}.wc-e{--c:rgba(254,95,84,.55)}.wc-p{--c:#00272b}
-.nci-rail .nci-wh{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem;margin:0 0 .6rem}
-.nci-rail h2{margin:0;font-size:1.15rem;line-height:1.15}
-.nci-x{background:none;border:0;font:400 1.4rem/1 var(--font-body);color:var(--ink);cursor:pointer;padding:0 .1rem}
-.nci-wbar{margin:0 0 .9rem}
-.nci-wtrack{display:flex;height:.7rem;background:var(--rule)}
-.nci-wtot{margin:.3rem 0 0;color:var(--meta);text-align:right}
-.nci-wsls{display:flex;flex-direction:column;gap:.15rem}
-.nci-rail .nci-sl{display:block;padding:.35rem 0 .1rem;border-top:0;cursor:default}
-.nci-rail .nci-slh{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
-.nci-rail .nci-sln{font-weight:600;font-size:var(--t-small);color:var(--ink)}
-.nci-rail .nci-sl output{font:var(--font-heading-weight) 1.15rem/1 var(--font-heading);font-variant-numeric:tabular-nums;color:var(--ink)}
-.nci-rng{position:relative;height:1.4rem;margin-top:.05rem}
-.nci-rng input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:1.4rem;margin:0;background:transparent;cursor:pointer}
-.nci-rng input::-webkit-slider-runnable-track{height:6px;border-radius:0;background:linear-gradient(to right,var(--c) var(--f,0%),var(--rule) var(--f,0%))}
-.nci-rng input::-moz-range-track{height:6px;border-radius:0;background:linear-gradient(to right,var(--c) var(--f,0%),var(--rule) var(--f,0%))}
-.nci-rng input::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:14px;height:14px;margin-top:-4px;border:0;border-radius:0;background:var(--ink)}
-.nci-rng input::-moz-range-thumb{width:14px;height:14px;border:0;border-radius:0;background:var(--ink)}
-.nci-rng input:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.nci-dm{position:absolute;top:-2px;width:2px;height:22px;margin-left:-1px;left:calc(7px + (100% - 14px) * var(--d,0));background:var(--ink);pointer-events:none}
-.nci-rail .nci-sl.is-zero .nci-sln,.nci-rail .nci-sl.is-zero output{color:var(--meta);opacity:.7}
-.nci-rail .nci-sl.is-zero input::-webkit-slider-thumb{background:var(--raised);box-shadow:inset 0 0 0 2px var(--meta)}
-.nci-rail .nci-sl.is-zero input::-moz-range-thumb{background:var(--raised);box-shadow:inset 0 0 0 2px var(--meta)}
-.nci-rail .nci-reset{width:100%;margin:.8rem 0 0}
-.nci-reset:disabled{opacity:.4;cursor:default}
-.nci-rail .nci-gate{margin:.8rem 0 0;display:flex;flex-wrap:wrap;gap:.1rem .5rem;align-items:center;font-size:var(--t-small)}
-.nci-rail .nci-copyb{width:100%;margin:.8rem 0 0;font-size:var(--t-small);padding:.6em .6em}
-.nci-rail #nci-msg{margin:.4rem 0 0}
-.nci-rail #nci-msg:empty{display:none}
-@media(min-width:1024px){
- main>section.nci-app.w-open{max-width:min(88rem,100%);padding-inline:1.5rem}
- .nci-app.w-open .nci-lead .nci-rank,.nci-app.w-open .nci-rank{grid-template-columns:minmax(0,1fr) 14.5rem;column-gap:1.25rem;align-items:start}
- .nci-app.w-open .nci-rank>*{grid-column:1 !important}
- .nci-app.w-open .nci-rank>.nci-rail{grid-column:2 !important;grid-row:1/span 9;position:sticky;top:calc(var(--header-h) + 1rem);margin:0;padding:.9rem 1rem 1rem;align-self:start}}
-/* sub-sliders for Community and Entrepreneurship parts */
-.nci-subs{margin:.1rem 0 .35rem .55rem;padding-left:.6rem;border-left:2px solid var(--c)}
-.nci-sub{padding:.05rem 0}
-.nci-sub .nci-slh{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
-.nci-sub .nci-sln{font-weight:400;font-size:.74rem;color:var(--meta)}
-.nci-sub output{font:400 .74rem/1 var(--font-body);color:var(--meta);font-variant-numeric:tabular-nums}
-.nci-sub .nci-rng{height:1rem}
-.nci-sub .nci-rng input{height:1rem}
-.nci-sub .nci-rng input::-webkit-slider-runnable-track{height:3px;background:linear-gradient(to right,var(--c) var(--f,0%),var(--rule) var(--f,0%))}
-.nci-sub .nci-rng input::-moz-range-track{height:3px;background:linear-gradient(to right,var(--c) var(--f,0%),var(--rule) var(--f,0%))}
-.nci-sub .nci-rng input::-webkit-slider-thumb{width:9px;height:9px;margin-top:-3px;background:var(--meta)}
-.nci-sub .nci-rng input::-moz-range-thumb{width:9px;height:9px;background:var(--meta)}
-.nci-sub .nci-dm{top:-2px;height:13px;width:1px;background:var(--meta);left:calc(4.5px + (100% - 9px) * var(--d,0))}
-.nci-sub.is-zero .nci-sln,.nci-sub.is-zero output{opacity:.55}
-
-/* compact rail: sub-sliders on one line, heading on one line */
-.nci-rail h2{white-space:nowrap;font-size:1.1rem}
-.nci-sub{display:grid;grid-template-columns:4.6rem minmax(0,1fr) 2rem;align-items:center;gap:0 .4rem;padding:0}
-.nci-sub .nci-rng{margin:0;height:.9rem}
-.nci-sub .nci-rng input{height:.9rem}
-.nci-sub output{text-align:right}
-.nci-rail .nci-sl{padding:.2rem 0 0}
-.nci-wbar{margin:0 0 .4rem}
-.nci-rail .nci-wh{margin:0 0 .4rem}
-.nci-rail .nci-reset{margin:.5rem 0 0}
-.nci-rail .nci-gate{margin:.5rem 0 0}
-.nci-rail .nci-copyb{margin:.5rem 0 0}
-
-@media(min-width:1024px){
- .nci-app.w-open .nci-rail{max-height:calc(100vh - var(--header-h) - 2rem);overflow-y:auto}}
-
-/* tighter rail so Copy My Ranking Link stays in view */
-.nci-app.w-open .nci-rail{padding:.7rem .9rem .75rem}
-.nci-rail .nci-sl{padding:.1rem 0 0}
-.nci-rail .nci-rng{height:1.2rem}
-.nci-rail .nci-rng input{height:1.2rem}
-.nci-rail .nci-sl .nci-dm{height:19px}
-.nci-subs{margin:.05rem 0 .2rem .55rem}
-.nci-rail .nci-reset{margin:.4rem 0 0}
-.nci-rail .nci-gate{margin:.4rem 0 0}
-.nci-rail .nci-copyb{margin:.4rem 0 0;padding:.45em .6em}
-
-/* 1280x800: rail fits the first screen */
-.nci-rail .nci-gate{flex-wrap:nowrap;white-space:nowrap;gap:.35rem}
-.nci-rail .nci-gate .small{font-size:.7rem}
-.nci-rail .nci-wh{margin:0 0 .25rem}
-.nci-wbar{margin:0 0 .2rem}
-.nci-rail .nci-reset{margin:.3rem 0 0;min-height:0;height:2rem}
-.nci-rail .nci-copyb{margin:.35rem 0 0}
-.nci-sub .nci-rng,.nci-sub .nci-rng input{height:.8rem}
-
-.nci-rail .nci-sl .nci-rng,.nci-rail .nci-sl .nci-rng input{height:1rem}
-.nci-rail .nci-sl .nci-dm{top:-3px;height:17px}
-.nci-rail .nci-reset{height:1.8rem;margin:.25rem 0 0}
-.nci-rail .nci-copyb{margin:.3rem 0 0;padding:.35em .6em}
-.nci-rail .nci-gate{margin:.3rem 0 0}
-.nci-wtrack{height:.55rem}
-.nci-rail .nci-reset{min-height:0 !important;height:1.7rem;padding-block:.2rem}
-.nci-rail .nci-copyb{padding:.3em .6em}
-.nci-rail .nci-sl{padding:0}
-.nci-subs{margin:0 0 .1rem .55rem}
-/* v3: rail starts flush with the table header row */
-@media(min-width:1024px){
- .nci-app.w-open .nci-rank>.nci-rail{grid-row:6/span 4 !important}
-}
-/* v3: light info boxes on the Index page */
-.ng-tip{background:var(--parchment,#f8f5f0);color:var(--ink,#00272b);border:1px solid rgba(0,39,43,.35);box-shadow:0 1px 3px rgba(0,39,43,.08)}
-.ng-tip-s{opacity:.8}
-.nci-sub.is-off{opacity:.45}
-.nci-sub.is-off input{cursor:not-allowed}
-.nci-sub.is-off .nci-dm{display:none}
-.nci-sub input:disabled::-webkit-slider-thumb{background:var(--rule-strong,#aeb7b5)}
-.nci-sub input:disabled::-moz-range-thumb{background:var(--rule-strong,#aeb7b5)}
-
-/* rev98: controls rework. Primary row: Visit, Stay, Settle and Set Your Own Weights. Secondary row: search and region. Sort dropdown and Policy Only removed. Relative spacing only. */
-@media(min-width:1024px){
- .nci-lead .nci-rank{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);row-gap:.5rem;align-items:start}
- .nci-lead .nci-rank>.ng-wrap,.nci-lead .nci-rank>.nci-more,.nci-lead .nci-rank>p.small:last-child{grid-column:1/-1}
- .nci-lead .nci-primary{grid-column:1/-1;order:1;display:flex;align-items:stretch;gap:1.5rem;margin:0}
- .nci-lead .nci-primary .nci-views{display:inline-flex;flex-wrap:nowrap;gap:0;margin:0;border:0.125rem solid var(--ink,#00272b)}
- .nci-lead .nci-primary .nci-views .nci-view{min-width:7.5rem;height:2.9rem;min-height:2.9rem;padding:.4em 1.6em;font:600 1.1rem/1.2 var(--font-body);border:0;border-radius:0;background:transparent;color:var(--ink,#00272b)}
- .nci-lead .nci-primary .nci-views .nci-view+.nci-view{margin-left:0;border-left:0.125rem solid var(--ink,#00272b)}
- .nci-lead .nci-primary .nci-views .nci-view:hover{background:rgba(0,39,43,.08)}
- .nci-lead .nci-primary .nci-views .nci-view.is-on{background:var(--ink,#00272b);color:var(--parchment,#f8f5f0)}
- .nci-lead .nci-primary .nci-modes{display:flex;margin:0}
- .nci-lead .nci-primary #nci-adj{height:2.9rem;min-height:2.9rem;padding:.4em 1.4em;font:600 1.1rem/1.2 var(--font-body);border:0.125rem solid var(--ink,#00272b);border-radius:0;background:transparent;color:var(--ink,#00272b);white-space:nowrap}
- .nci-lead .nci-primary #nci-adj:hover{background:rgba(0,39,43,.08)}
- .nci-lead .nci-primary #nci-adj.is-on{background:var(--ink,#00272b);color:var(--parchment,#f8f5f0)}
- .nci-lead .nci-secondary{grid-column:1/-1;order:2;display:flex;margin:.35rem 0 0}
- .nci-lead .nci-secondary .nci-tools{display:flex;gap:.6rem;margin:0;flex:0 1 46%;min-width:0}
- .nci-lead .nci-secondary .nci-fld{flex:1 1 0;min-width:0}
- .nci-lead .nci-secondary .nci-fld:first-child{flex:1.6 1 0}
- .nci-lead .nci-secondary .nci-fld input,.nci-lead .nci-secondary .nci-fld select{height:2.1rem;min-height:2.1rem;padding:.3em .6em;font:400 .85rem/1.3 var(--font-body);border:.0625rem solid rgba(0,39,43,.4);border-radius:0;background:transparent;box-sizing:border-box;width:100%;min-width:0}
- .nci-lead .nci-secondary .nci-fld input:focus,.nci-lead .nci-secondary .nci-fld select:focus{border-color:var(--ink,#00272b)}
- .nci-lead .nci-panel{grid-column:1/-1;order:3}
- .nci-lead .nci-count{grid-column:1;order:4;margin:.2rem 0 .2rem}
- .nci-lead .nci-legend{grid-column:2;order:4;margin:.2rem 0 .2rem;justify-content:flex-end}
- .nci-app.w-open .nci-lead .nci-rank,.nci-app.w-open .nci-rank{grid-template-columns:minmax(0,1fr) 14.5rem;column-gap:1.25rem;align-items:start}
- .nci-app.w-open .nci-rank>*{grid-column:1 !important}
- .nci-app.w-open .nci-rank>.nci-rail{grid-column:2 !important;grid-row:5/span 4 !important;position:sticky;top:calc(var(--header-h) + 1rem);margin:0;align-self:start}
- .nci-app.w-open .nci-secondary .nci-tools{flex-basis:70%}
-}
-
-/* rev99c: one column grid for the Index table (desktop). Fixed layout, so sorting, expanding and collapsing never move a column.
-   Every column is its content (the "fit" tokens, in tiers) plus one gutter on each side. Mix is the only flexible column and takes the spare width. */
-@media(min-width:1024px){
- .nci-tbl{--gut:.1875rem;--fit-country:7.625rem;--fit-score:3.125rem;--mix-min:2.5rem;
-  --fit-1:3rem;--fit-2:3.375rem;--fit-3:3.875rem;--fit-4:4.375rem;--fit-5:4.25rem;--fit-6:4.25rem;--fit-tax:4rem;--fit-path:3.875rem;--fit-nomad:3.125rem;
-  --base:calc(var(--fit-country) + var(--fit-score) + var(--mix-min) + 3*var(--fit-1) + 3*var(--fit-2) + var(--fit-3) + var(--fit-5) + var(--fit-6) + 24*var(--gut));
-  --add-c:calc(2*var(--fit-2) + var(--fit-colive,3.625rem) + var(--fit-4) + var(--fit-assoc,4.875rem) + 10*var(--gut) + var(--mix-exp) - var(--mix-min));
-  --add-e:calc(3*var(--fit-3) + var(--fit-1) + var(--fit-2) + 10*var(--gut) + var(--mix-exp) - var(--mix-min));
-  --min:calc(var(--base) + var(--ph));--mix-exp:10rem;
-  table-layout:fixed;width:max(100%,var(--min))}
- .nci-tbl:has(th.part.t-c:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--ph))}
- .nci-tbl:has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-e) + var(--ph))}
-  .nci-tbl:has(th.part.t-c:not(.off)):has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--add-e) - var(--mix-exp) + var(--mix-min) + var(--ph))}
- /* rev99r: Stay and Settle show Nomad/Path, Tax and Bank instead of Visa, so their minimum width adds those columns (minus the hidden Visa column). */
- .nci-tbl:has(th[data-k=visa_wp]:not(.off)){--pv:calc(var(--fit-nomad) + var(--fit-tax) + var(--fit-1) + 6*var(--gut) - var(--fit-3) - 2*var(--gut))}
- .nci-tbl:has(th[data-k=settle_step]:not(.off)){--pv:calc(var(--fit-path) + var(--fit-tax) + var(--fit-1) + 6*var(--gut) - var(--fit-3) - 2*var(--gut))}
- .nci-tbl:has(th.part.t-c:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--pv, 0rem) + var(--ph))}
- .nci-tbl:has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-e) + var(--pv, 0rem) + var(--ph))}
- .nci-tbl:has(th.part.t-c:not(.off)):has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--add-e) + var(--pv, 0rem) - var(--mix-exp) + var(--mix-min) + var(--ph))}
- .nci-tbl th,.nci-tbl td{padding-inline:var(--gut);overflow:hidden}
- .nci-tbl thead th.f,.nci-tbl thead th.g-sc{padding-inline:0}
- .nci-tbl thead th.g-cn{width:calc(var(--fit-country) + 2*var(--gut))}
- .nci-tbl thead th.g-sc{width:calc(var(--fit-score) + 2*var(--gut))}
- .nci-tbl thead th.g-bar{width:auto}
- .nci-tbl thead th.f{width:calc(var(--fit) + 2*var(--gut))}
- .nci-tbl thead th[data-k=cost],.nci-tbl thead th[data-k=safety],.nci-tbl thead th[data-k=healthcare],.nci-tbl thead th[data-k=talent_visa]{--fit:var(--fit-1)}
- .nci-tbl thead th[data-k=coliving]{--fit:var(--fit-colive,3.625rem)}
- .nci-tbl thead th[data-k=climate],.nci-tbl thead th[data-k=internet],.nci-tbl thead th[data-k=nonstop_destinations],.nci-tbl thead th[data-k=crowd_size],.nci-tbl thead th[data-k=nomad_event],.nci-tbl thead th[data-k=foreign_ownership]{--fit:var(--fit-2)}
- .nci-tbl thead th[data-k=visitor_access],.nci-tbl thead th[data-k=sb_quantity],.nci-tbl thead th[data-k=founder_visa],.nci-tbl thead th[data-k=biz_entry]{--fit:var(--fit-3)}
- .nci-tbl thead th[data-k=coworking]{--fit:var(--fit-4)}
- .nci-tbl thead th[data-k=nomad_association]{--fit:var(--fit-assoc,4.875rem)}
- .nci-tbl thead th[data-k=comm_score]{--fit:var(--fit-5)}
- .nci-tbl thead th[data-k=entre]{--fit:var(--fit-6)}
- .nci-tbl thead th[data-k=tax_cat]{--fit:var(--fit-tax)}
- .nci-tbl thead th[data-k=settle_step]{--fit:var(--fit-path)}
- .nci-tbl thead th[data-k=visa_wp]{--fit:var(--fit-nomad)}
- .nci-tbl thead th[data-k=bank_account]{--fit:var(--fit-1)}
- /* placeholder columns: English and Walk (Visit only), not scored yet */
- .nci-tbl thead th[data-k=english]{--fit:var(--fit-2)}
- .nci-tbl thead th[data-k=walk]{--fit:var(--fit-1)}
- .nci-tbl{--ph:0rem}
- .nci-tbl:has(thead th[data-k=english]:not(.off)){--ph:calc(var(--fit-2) + var(--fit-1) + 4*var(--gut))}
- .ng-hk{padding:.5rem var(--gut)}
- .ng-tg{flex:0 0 1rem}
- .nci-tbl thead th.ng-s .ng-hk::after{content:"";display:inline-block;width:.375rem;height:.25rem;margin-left:.25rem;vertical-align:.1em;background:rgba(0,39,43,.3);clip-path:polygon(0 0,100% 0,50% 100%)}
- .nci-tbl thead th.ng-s[aria-sort="descending"] .ng-hk::after{background:var(--ink)}
- .nci-tbl thead th.ng-s[aria-sort="ascending"] .ng-hk::after{background:var(--ink);clip-path:polygon(50% 0,100% 100%,0 100%)}
-}
-/* country-sort: the Country header sorts A to Z; its button keeps the header's own padding so the label and row height stay put */
-.nci-tbl thead th.g-cn.ng-s{padding:0}
-.nci-tbl thead th.g-cn.ng-s .ng-h{min-height:0}
-.nci-tbl thead th.g-cn.ng-s .ng-hk{display:block;width:100%;padding:.45rem .5rem;text-align:left}
-
-/* phone layout (rev99h: country column fits typical names, long names and regions wrap, the bar fills the rest): below 760px a row shows only the rank, the country and the score bar; every raw data column and the score number are hidden. Tapping a row opens the country page. Desktop (1024px and up) is untouched. */
-.nci-desknote{display:none}
+/* Phones: a row is the country and its score bar; tapping it opens the country page */
 @media(max-width:759.98px){
  .nci-desknote{display:block;margin:0 0 var(--space-2);color:var(--meta)}
  .nci-tbl{table-layout:fixed;width:100%}
  .nci-tbl .g-sc{display:none}
- .nci-tbl thead th.g-sc{display:table-cell}
- .nci-tbl tbody .g-bar{display:table-cell}
+ .nci-tbl thead th.g-sc,.nci-tbl tbody .g-bar{display:table-cell}
  .nci-tbl thead th.g-cn{width:8.25rem}
  .nci-tbl tbody .g-cn .g-n{white-space:normal;overflow-wrap:normal}
- .nci-tbl tbody .g-cn small{white-space:normal;overflow:visible;text-overflow:clip}
+ .nci-tbl tbody .g-cn small{white-space:normal;overflow:visible;text-overflow:clip;max-width:100%}
  .nci-tbl thead th.g-sc{width:auto;padding:0}
  .nci-tbl thead th.g-sc .ng-hk{display:block;width:100%;text-align:left;padding:var(--space-2) var(--space-3)}
- .nci-tbl thead th.g-cn.ng-s .ng-hk{padding:var(--space-2) var(--space-2)}
- .nci-tbl thead th.ng-s .ng-hk::after{content:"";display:inline-block;width:.375rem;height:.25rem;margin-left:var(--space-1);vertical-align:.1em;background:rgba(0,39,43,.3);clip-path:polygon(0 0,100% 0,50% 100%)}
- .nci-tbl thead th.ng-s[aria-sort="descending"] .ng-hk::after{background:var(--ink)}
- .nci-tbl thead th.ng-s[aria-sort="ascending"] .ng-hk::after{background:var(--ink);clip-path:polygon(50% 0,100% 100%,0 100%)}
+ .nci-tbl thead th.g-cn .ng-hk{padding:var(--space-2)}
  .nci-tbl tbody td.g-bar{padding-inline:var(--space-3)}
  .nci-tbl tbody .g-bar .nci-stack{width:100%}
  .nci-tbl tbody tr.gr>*{padding-block:var(--space-3)}
- .nci-tbl tbody tr.gr{min-height:3rem}
- .g-cn small{max-width:100%}
 }
-/* country width: the Country column fits typical names with their badge (e.g. Antigua and Barbuda) with a small gap; the few longer names wrap onto two lines. The freed width goes to Mix. Desktop only. */
-@media(min-width:1024px){
- .nci-tbl tbody th.g-cn{white-space:normal}
- .nci-tbl tbody th.g-cn small{display:none}
- .nci-tbl tbody th.g-cn .fm{display:inline;white-space:nowrap}
-}
+@media(max-width:479.98px){.nci-primary>.nci-fld{flex:1 1 100%}}
 
-/* rev99r: Tax values wrap between words (e.g. Special Regime) so the Tax column only needs its longest single word. Desktop only. */
-@media(min-width:1024px){
- .nci-tbl tbody td[data-k=tax_cat]{white-space:normal}
-}
-
-/* rev99r: Path and Nomad visa values wrap between words so those columns only need their longest word. Desktop only. */
-@media(min-width:1024px){
- .nci-tbl tbody td[data-k=settle_step],.nci-tbl tbody td[data-k=visa_wp]{white-space:normal}
-}
-
-/* rev99r: one top line for the whole header row. The site table margin pushed the Index table 8px below the wrapper's top line, so the data headers' colour bars floated above the header cells. Desktop only. */
-@media(min-width:1024px){
- .nci-lead .ng-wrap .nci-tbl{margin-top:0}
- /* rev99r: the table runs 52px wider than the text column (26px each side) so the Stay Mix bar reaches about 160px. The toolbar above is unchanged. */
- .nci-lead .nci-rank>.ng-wrap{width:calc(100% + 3.25rem);margin-inline:-1.625rem}
-}
-
-/* rev101: Index toolbar on one row. Visit, Stay and Settle, then Set Your Own Weights as a solid coral button with the tabs' shape, height, padding and text size, then Search Countries at the right edge.
-   The All Regions filter is removed. Lighter tabs: 1px outline, small text, filled ink active state. Desktop edges line up with the table (26px wider than the text column on each side). */
-.nci-lead .nci-primary{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;margin:0 0 var(--space-2)}
-.nci-lead .nci-primary .nci-views{display:inline-flex;flex-wrap:nowrap;gap:0;margin:0;border:var(--hair) solid var(--ink)}
-.nci-lead .nci-primary .nci-views .nci-view{flex:1 1 auto;min-width:5.5rem;height:2.25rem;min-height:2.25rem;padding:.3em 1.1em;font:400 var(--t-small)/1.2 var(--font-body);border:0;border-radius:0;background:transparent;color:var(--ink);box-sizing:border-box;white-space:nowrap}
-.nci-lead .nci-primary .nci-views .nci-view+.nci-view{margin-left:0;border-left:var(--hair) solid var(--ink)}
-.nci-lead .nci-primary .nci-views .nci-view:hover{background:var(--hover-tint-strong)}
-.nci-lead .nci-primary .nci-views .nci-view.is-on{background:var(--ink);color:var(--parchment);font-weight:600}
-.nci-lead .nci-primary .nci-modes{display:flex;margin:0}
-.nci-lead .nci-primary #nci-adj{height:calc(2.25rem + 2*var(--hair));min-height:calc(2.25rem + 2*var(--hair));padding:.3em 1.1em;font:600 var(--t-small)/1.2 var(--font-body);border:0;border-radius:0;background:var(--coral);color:var(--ink);white-space:nowrap;box-sizing:border-box}
-.nci-lead .nci-primary #nci-adj:hover{background:var(--coral);box-shadow:inset 0 0 0 100vmax rgba(0,39,43,.08)}
-.nci-lead .nci-primary #nci-adj.is-on{background:var(--coral);color:var(--ink);font-weight:600}
-.nci-lead .nci-primary #nci-adj:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.nci-lead .nci-primary>.nci-fld{order:2;flex:0 1 16rem;min-width:0;margin:0 0 0 auto}
-.nci-lead .nci-primary>.nci-fld input{height:2.25rem;min-height:2.25rem;padding:.3em .6em;font:400 var(--t-small)/1.3 var(--font-body);color:var(--ink);border:var(--hair) solid var(--rule-strong);border-radius:0;background:transparent;box-sizing:border-box;width:100%;min-width:0}
-.nci-lead .nci-primary>.nci-fld input:focus{border-color:var(--ink)}
-@media(min-width:1024px){
- .nci-lead .nci-rank>.nci-primary{width:calc(100% + 3.25rem);margin-inline:-1.625rem;flex-wrap:nowrap}
-}
-@media(max-width:1023.98px){
- .nci-lead .nci-primary .nci-views{flex:1 1 100%}
- .nci-lead .nci-primary>.nci-fld{order:2;flex:1 1 0;margin-left:0}
- .nci-lead .nci-primary .nci-modes{order:3}
-}
-/* rev101: with the secondary row (search and region) gone, the open weights rail starts on the table header row again (it was row 5, now row 4). Desktop only. */
-@media(min-width:1024px){
- .nci-app.w-open .nci-rank>.nci-rail{grid-row:4/span 4 !important}
-}
-/* rev101: on narrow phones the search box and Set Your Own Weights cannot share a line without cutting off "Search Countries", so each takes its own line. */
-@media(max-width:479.98px){
- .nci-lead .nci-primary>.nci-fld{flex:1 1 100%}
-}
-
-/* rev105: sticky column labels. The header row stays pinned just under the sticky site header (4rem) while scrolling the countries. Desktop only: the table wrapper's overflow-x is released so sticky is relative to the viewport; below 1024px the wrapper keeps its horizontal scroll. Header cells get an opaque page background so tinted group headers don't show rows through. */
-@media(min-width:1024px){
- .nci-lead .ng-wrap{overflow-x:visible}
- .nci-tbl thead th{position:sticky;top:var(--header-h,4rem);z-index:5;background-color:var(--parchment,#f8f5f0)}
- .nci-tbl thead th.f{background-color:var(--parchment,#f8f5f0);background-image:linear-gradient(rgba(var(--h),.16),rgba(var(--h),.16))}
-}
-
-/* rev105: Country fits typical names (United Kingdom) and long names break at chosen word boundaries; the expand arrow on Nomads and Startups takes 0.75rem instead of 1rem, so those columns shrink to their header. Desktop only. */
-@media(min-width:1024px){
- .nci-tbl thead th[data-k=comm_score] .ng-tg,.nci-tbl thead th[data-k=entre] .ng-tg{flex-basis:.75rem}
-}
+/* Generated value classes (replace inline style attributes): pNN sets a cell's tint level, wNN a bar segment's width */
+.p0{--p:.00}.p1{--p:.01}.p2{--p:.02}.p3{--p:.03}.p4{--p:.04}.p5{--p:.05}.p6{--p:.06}.p7{--p:.07}.p8{--p:.08}.p9{--p:.09}
+.p10{--p:.10}.p11{--p:.11}.p12{--p:.12}.p13{--p:.13}.p14{--p:.14}.p15{--p:.15}.p16{--p:.16}.p17{--p:.17}.p18{--p:.18}.p19{--p:.19}
+.p20{--p:.20}.p21{--p:.21}.p22{--p:.22}.p23{--p:.23}.p24{--p:.24}.p25{--p:.25}.p26{--p:.26}.p27{--p:.27}.p28{--p:.28}.p29{--p:.29}
+.p30{--p:.30}.p31{--p:.31}.p32{--p:.32}.p33{--p:.33}.p34{--p:.34}.p35{--p:.35}.p36{--p:.36}.p37{--p:.37}.p38{--p:.38}.p39{--p:.39}
+.p40{--p:.40}.p41{--p:.41}.p42{--p:.42}.p43{--p:.43}.p44{--p:.44}.p45{--p:.45}.p46{--p:.46}.p47{--p:.47}.p48{--p:.48}.p49{--p:.49}
+.p50{--p:.50}.p51{--p:.51}.p52{--p:.52}.p53{--p:.53}.p54{--p:.54}.p55{--p:.55}.p56{--p:.56}.p57{--p:.57}.p58{--p:.58}.p59{--p:.59}
+.p60{--p:.60}.p61{--p:.61}.p62{--p:.62}.p63{--p:.63}.p64{--p:.64}.p65{--p:.65}.p66{--p:.66}.p67{--p:.67}.p68{--p:.68}.p69{--p:.69}
+.p70{--p:.70}.p71{--p:.71}.p72{--p:.72}.p73{--p:.73}.p74{--p:.74}.p75{--p:.75}.p76{--p:.76}.p77{--p:.77}.p78{--p:.78}.p79{--p:.79}
+.p80{--p:.80}.p81{--p:.81}.p82{--p:.82}.p83{--p:.83}.p84{--p:.84}.p85{--p:.85}.p86{--p:.86}.p87{--p:.87}.p88{--p:.88}.p89{--p:.89}
+.p90{--p:.90}.p91{--p:.91}.p92{--p:.92}.p93{--p:.93}.p94{--p:.94}.p95{--p:.95}.p96{--p:.96}.p97{--p:.97}.p98{--p:.98}.p99{--p:.99}
+.p100{--p:1.00}
+.w0{width:0%}.w1{width:1%}.w2{width:2%}.w3{width:3%}.w4{width:4%}.w5{width:5%}.w6{width:6%}.w7{width:7%}.w8{width:8%}.w9{width:9%}
+.w10{width:10%}.w11{width:11%}.w12{width:12%}.w13{width:13%}.w14{width:14%}.w15{width:15%}.w16{width:16%}.w17{width:17%}.w18{width:18%}.w19{width:19%}
+.w20{width:20%}.w21{width:21%}.w22{width:22%}.w23{width:23%}.w24{width:24%}.w25{width:25%}.w26{width:26%}.w27{width:27%}.w28{width:28%}.w29{width:29%}
+.w30{width:30%}.w31{width:31%}.w32{width:32%}.w33{width:33%}.w34{width:34%}.w35{width:35%}.w36{width:36%}.w37{width:37%}.w38{width:38%}.w39{width:39%}
+.w40{width:40%}.w41{width:41%}.w42{width:42%}.w43{width:43%}.w44{width:44%}.w45{width:45%}.w46{width:46%}.w47{width:47%}.w48{width:48%}.w49{width:49%}
+.w50{width:50%}.w51{width:51%}.w52{width:52%}.w53{width:53%}.w54{width:54%}.w55{width:55%}.w56{width:56%}.w57{width:57%}.w58{width:58%}.w59{width:59%}
+.w60{width:60%}.w61{width:61%}.w62{width:62%}.w63{width:63%}.w64{width:64%}.w65{width:65%}.w66{width:66%}.w67{width:67%}.w68{width:68%}.w69{width:69%}
+.w70{width:70%}.w71{width:71%}.w72{width:72%}.w73{width:73%}.w74{width:74%}.w75{width:75%}.w76{width:76%}.w77{width:77%}.w78{width:78%}.w79{width:79%}
+.w80{width:80%}.w81{width:81%}.w82{width:82%}.w83{width:83%}.w84{width:84%}.w85{width:85%}.w86{width:86%}.w87{width:87%}.w88{width:88%}.w89{width:89%}
+.w90{width:90%}.w91{width:91%}.w92{width:92%}.w93{width:93%}.w94{width:94%}.w95{width:95%}.w96{width:96%}.w97{width:97%}.w98{width:98%}.w99{width:99%}
+.w100{width:100%}
