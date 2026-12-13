@@ -99,12 +99,11 @@ def index_body(order,res,names,slugs,C,raw):
     tabs=''.join('<button type="button" class="nci-mode nci-view%s" data-v="%s" aria-pressed="%s">%s</button>'%(' is-on' if v=='visit' else '',v,'true' if v=='visit' else 'false',VNAME[v]) for v in VORDER)
     return ('<section class="hero nci-hero"><div class="in"><h1>Nomad Countries Index</h1></div><span class="hero-sentinel" aria-hidden="true"></span></section>'
       '<section class="nci-app nci-lead" aria-label="Ranking">'
-      '<div class="nci-rank"><div class="nci-primary"><div class="nci-views" role="group" aria-label="Views">'+tabs+'</div>'
-      '<div class="nci-modes"><button type="button" class="nci-mode" id="nci-adj" aria-expanded="false" aria-controls="nci-wpanel">Set Your Own Weights</button></div>'
+      '<div class="nci-rank"><div class="nci-primary"><div class="nci-views" role="group" aria-label="Weighting">'+tabs+'<button type="button" class="nci-mode nci-custom" id="nci-adj" aria-expanded="false" aria-pressed="false" aria-controls="nci-wpanel">Set Your Own Weights</button></div>'
       '<label class="nci-fld"><span class="vh">Search</span><input type="search" id="nci-q" placeholder="Search Countries" autocomplete="off" aria-label="Search Countries"></label></div>'
-      '<div class="nci-panel nci-rail" id="nci-wpanel" aria-labelledby="sp-h" hidden><div class="nci-wh"><h2 id="sp-h">Set Your Own Weights</h2><button type="button" class="nci-x" id="nci-wclose" aria-label="Close Weights">\u00d7</button></div>'
+      '<div class="nci-panel nci-rail" id="nci-wpanel" aria-labelledby="sp-h" hidden><div class="nci-wh"><div class="nci-wt"><h2 id="sp-h">Set Your Own Weights</h2><p class="nci-from small" id="nci-from">Starts From Visit</p></div><button type="button" class="nci-x" id="nci-wclose" aria-label="Close Weights">\u00d7</button></div>'
       +sl+
-      '<button type="button" class="nci-mode nci-reset" id="nci-reset" disabled>Reset to Default</button>'
+      '<button type="button" class="nci-mode nci-reset" id="nci-reset" disabled>Reset to Visit</button>'
       '<p class="nci-gate" title="Hold Countries Below the Internet Floor (%d Mbps) at the Bottom"><label><input type="checkbox" id="nci-gate" checked> Internet Floor</label></p>'%(INTERNET_FLOOR)
       +'<button type="button" class="btn nci-copyb" id="nci-copy">Copy My Ranking Link</button><p class="small" id="nci-msg" aria-live="polite"></p></div>'
       '<p class="small nci-count" id="nci-count" aria-live="polite">Top 20 of %d countries and territories.</p>'%N+grid_legend()+'<p class="small nci-desknote">The full table is best viewed on desktop.</p>'+
@@ -131,7 +130,7 @@ def _nci_order(js):
     # The weights panel and hovers in window.NCI keep their published text: the slider for the Stay visa score is
     # labelled Nomad, and Visitor Access keeps its short definition (the table header changes in rev114, rev117 and
     # 2e462f9e were made to the header cells only).
-    PANEL={'visa':{'l':'Nomad'},'visafree':{'d':'Share of passports that can enter visa-free, on arrival or with an e-visa, and the median stay in days.'}}
+    PANEL={'visa':{'l':'Visa'},'visafree':{'d':'Share of passports that can enter visa-free, on arrival or with an e-visa, and the median stay in days.'}}
     for k,o in PANEL.items():
         if k in js.get('pm',{}): js['pm'][k].update(o)
     for gm in js.get('gm',{}).values():
