@@ -1,0 +1,31 @@
+/* rev85c: country page top */
+.ct-hero{padding-block:var(--space-4) var(--space-3);margin-bottom:var(--space-4)}
+.ct-hero .in{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap}
+.ct-hero h1{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:0}
+.ct-region{margin:.2rem 0 0;font:400 var(--t-small)/1.3 var(--font-body);color:var(--parchment);opacity:.7}
+.ct-hero .nci-back{margin:0}
+.ct-top{padding-top:0;padding-bottom:var(--space-3)}
+.ct-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5rem,1fr));gap:.4rem}
+.ct-tile{display:flex;flex-direction:column;gap:.15rem;padding:.6rem .65rem .7rem;min-height:7.4rem;border-top:3px solid rgb(var(--bc,0,39,43));background:rgba(var(--h,0,39,43),calc(.1 + var(--p,0)*(var(--m,.5) - .1)));color:var(--ink)}
+.ct-tile:focus-visible,.ct-stage:focus-visible,.ct-flag:focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+.ct-l{font:600 .78rem/1.1 var(--font-body)}
+.ct-v{display:block;margin-top:.15rem}
+.ct-v b{font:var(--font-heading-weight) 2rem/1 var(--font-heading);letter-spacing:-.01em}
+.ct-v i{display:block;font:400 .72rem/1.1 var(--font-body);font-style:normal;margin-top:.25rem}
+.ct-c{font:400 .7rem/1.25 var(--font-body);opacity:.8;margin-top:auto}
+.ct-tile.nd{background:transparent;border:1px solid var(--rule,rgba(0,39,43,.2));border-top:3px solid rgb(var(--bc,0,39,43))}
+.ct-tile.nd .ct-v b{font:400 .95rem/1.2 var(--font-body);opacity:.55}
+.ct-stages{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.6rem;margin-top:.8rem}
+.ct-stage{display:flex;flex-direction:column;gap:.5rem;padding:.85rem 1rem 1rem;border:1px solid var(--ink);color:var(--ink);text-decoration:none;background:transparent}
+.ct-stage:hover{background:rgba(0,39,43,.05)}
+.ct-sn{display:flex;align-items:center;gap:.6rem;font:600 .95rem/1 var(--font-body)}
+.ct-flag{font:600 .7rem/1 var(--font-body);padding:.2rem .4rem;border:1px solid var(--coral);color:var(--ink);cursor:default}
+.ct-rk b{font:var(--font-heading-weight) 3.2rem/1 var(--font-heading);letter-spacing:-.02em}
+.ct-rk i{font:400 .95rem/1 var(--font-body);font-style:normal;margin-left:.4rem}
+.ct-stage .nci-stack{height:1.4rem;width:100%;display:flex}
+.ct-top .nci-legend{margin:.7rem 0 0}
+.ct-c{margin-top:.3rem;opacity:.85}
+.ct-r{font:400 .7rem/1.25 var(--font-body);opacity:.65;margin-top:auto;padding-top:.3rem}
+/* rev92: light hover boxes on country pages (tiles and breakdown), overriding the dark .ng-tip from index.css */
+.ng-tip{background:#f8f5f0;color:#00272b;border:1px solid rgba(0,39,43,.35);border-radius:0;box-shadow:0 2px 8px rgba(0,39,43,.10)}
+.ng-tip .ng-tip-h,.ng-tip .ng-tip-s,.ng-tip a{color:#00272b}

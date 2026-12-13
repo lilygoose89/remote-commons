@@ -1,0 +1,968 @@
+{
+ "TH": {
+  "name": "Thailand",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Destination Thailand Visa (DTV) for digital nomads, remote workers and freelancers working for entities outside Thailand. Multiple entry for 5 years, up to 180 days per entry.",
+    "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+    true
+   ],
+   "long_stay": [
+    1,
+    "One 180-day extension per stay without leaving Thailand. Classed as a long-term tourist visa, not residence.",
+    "https://london.thaiembassy.org/en/page/dtv-for-workcation",
+    true
+   ],
+   "startup_visa": [
+    2,
+    "SMART S visa for technology-based startup entrepreneurs, run by the Board of Investment.",
+    "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+    true
+   ],
+   "bank_account": [
+    1,
+    "Government guide to the documents foreigners need to open a bank account.",
+    "https://thailand.go.th/issue-focus-detail/006_049",
+    true
+   ],
+   "business_registration": [
+    1,
+    "Board of Investment One Start One Stop guide to registering a business.",
+    "https://osos.boi.go.th/EN/how-to/135/Registering-a-Business/",
+    true
+   ],
+   "tax_clarity": [
+    1,
+    "Revenue Department guidance on how foreigners pay tax.",
+    "https://rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf",
+    true
+   ],
+   "nomad_event": [
+    2,
+    "Nomad Summit, an annual gathering: the Chiang Mai 2027 edition is listed for 15–24 Jan 2027. The organiser reports 10+ editions since 2015.",
+    "https://www.nomadsummit.com/",
+    true
+   ],
+   "community": [
+    2,
+    "Bangkok Digital Nomads runs weekly meetups for nomads and locals; its next meetup is listed for 13 Dec.",
+    "https://bangkokdigitalnomads.org/",
+    true
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #107, score 406.",
+    "https://www.ef.com/wwen/epi/regions/asia/thailand/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "35.5 million international tourist arrivals in 2024 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 36.8 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 26.85 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ]
+  }
+ },
+ "VN": {
+  "name": "Vietnam",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    null,
+    "No dedicated remote work visa found in official sources yet.",
+    "",
+    false
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    null,
+    "Founder routes found only on third-party sites so far.",
+    "",
+    false
+   ],
+   "bank_account": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "business_registration": [
+    1,
+    "National Business Registration Portal.",
+    "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
+    true
+   ],
+   "tax_clarity": [
+    1,
+    "Law on Personal Income Tax No. 109/2025/QH15, in force from 1 July 2026 (official Government gazette).",
+    "https://congbao.chinhphu.vn/van-ban/luat-so-109-2025-qh15-468671.htm",
+    true
+   ],
+   "nomad_event": [
+    2,
+    "Da Nang Nomad Fest, listed for 19–28 March 2027.",
+    "https://www.danangnomadfest.com/",
+    true
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #62, score 489.",
+    "https://www.ef.com/wwen/epi/regions/asia/vietnam/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "17.5 million international tourist arrivals in 2024 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 26.9 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 24.79 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ]
+  }
+ },
+ "ID": {
+  "name": "Indonesia",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    2,
+    "E33G remote worker visa: 1 year, multiple re-entry, no local sponsor. Requires USD 60,000 a year in income and a USD 2,000 balance. Estimated cost IDR 7,000,000.",
+    "https://ngurahrai.imigrasi.go.id/web/wp-content/uploads/2026/10/e33g-visa-guide-en.pdf",
+    true
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "bank_account": [
+    1,
+    "Law-firm guide to opening an account without a KITAS (third-party source).",
+    "https://thebalilawyer.com/opening-bank-account-in-indonesia-without-kitas/",
+    true
+   ],
+   "business_registration": [
+    1,
+    "Ministry of Investment (BKPM) licensing process for foreign-owned companies (PT PMA).",
+    "https://newyork.bkpm.go.id/online-single-submission",
+    true
+   ],
+   "tax_clarity": [
+    1,
+    "Directorate General of Taxes guidance on tax returns for foreign citizens.",
+    "https://www.pajak.go.id/index.php/en/artikel/tax-return-reporting-foreign-citizens-indonesia",
+    true
+   ],
+   "nomad_event": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "community": [
+    1,
+    "Coworking Indonesia, an association of coworking spaces.",
+    "https://coworking.id/",
+    true
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #73, score 469.",
+    "https://www.ef.com/wwen/epi/regions/asia/indonesia/",
+    false
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 24.7 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 25.96 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ],
+   "tourism_profile": [
+    1,
+    "15,386,646 foreign visits in 2025 (Indonesian Ministry of Tourism, December 2025 report).",
+    "https://api.kemenpar.go.id/storage/app/uploads/public/698/180/df0/698180df04ab8549764797.pdf",
+    true
+   ]
+  }
+ },
+ "MY": {
+  "name": "Malaysia",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    2,
+    "DE Rantau Nomad Pass. Minimum annual income USD 36,000 for tech talent and USD 60,000 for non-tech.",
+    "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+    true
+   ],
+   "long_stay": [
+    2,
+    "Initial stay of 3 to 12 months, with up to three 12-month renewals, for a maximum of 48 months.",
+    "https://www.mdec.my/api/media/file/DE-Rantau_Pass_FAQ_Version-11_%2029102026.pdf",
+    true
+   ],
+   "startup_visa": [
+    2,
+    "Malaysia Tech Entrepreneur Programme, run by MDEC.",
+    "https://www.mdec.my/api/media/file/MTEP_FAQ_2026.pdf",
+    true
+   ],
+   "bank_account": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "business_registration": [
+    1,
+    "Company and business registration (SSM) through the government portal.",
+    "https://www.malaysia.gov.my/en/digital-services/ssm-company-and-business-registration",
+    true
+   ],
+   "tax_clarity": [
+    1,
+    "Inland Revenue Board rules on residence status.",
+    "https://www.hasil.gov.my/en/individu/taraf-mastautin/",
+    true
+   ],
+   "nomad_event": [
+    1,
+    "Work Anywhere Fest Malaysia lists 29 Aug–9 Sep 2025 (TBC) in Kuala Lumpur. No later edition found.",
+    "https://fest.workanywhere.my/",
+    true
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #23, score 574.",
+    "https://www.ef.com/wwen/epi/regions/asia/malaysia/",
+    true
+   ],
+   "tourism_profile": [
+    1,
+    "25.0 million international tourist arrivals in 2024 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 34 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 26.38 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ]
+  }
+ },
+ "PH": {
+  "name": "Philippines",
+  "region": "Southeast Asia",
+  "f": {
+   "nomad_visa": [
+    1,
+    "Executive Order No. 86 (April 2025) authorizes the Department of Foreign Affairs to issue Digital Nomad Visas.",
+    "https://www.lawphil.net/executive/execord/eo2025/eo_86_2025.html",
+    true
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    1,
+    "Republic Act No. 11337, the Innovative Startup Act.",
+    "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/88693",
+    true
+   ],
+   "bank_account": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "business_registration": [
+    1,
+    "OneSEC one-day e-registration of companies.",
+    "https://esparc.sec.gov.ph/application/select-one-sec",
+    true
+   ],
+   "tax_clarity": [
+    null,
+    "Only third-party sources found so far.",
+    "",
+    false
+   ],
+   "nomad_event": [
+    2,
+    "Nomads in Paradise festival, El Nido, listed for 30 April–9 May 2027.",
+    "https://nomads-in-paradise.com/",
+    true
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #25, score 565.",
+    "https://www.ef.com/wwen/epi/regions/asia/philippines/",
+    false
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 29.1 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 27.10 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ],
+   "tourism_profile": [
+    1,
+    "Over 6.4 million foreign visitor arrivals in 2025 (Department of Tourism, via the Philippine Information Agency).",
+    "https://pia.gov.ph/news/dot-ph-tourism-tells-story-of-resilience-amid-headwinds/",
+    true
+   ]
+  }
+ },
+ "PT": {
+  "name": "Portugal",
+  "region": "Europe",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Residence permit for remote professional activity, with a matching residence visa (AIMA).",
+    "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+    true
+   ],
+   "long_stay": [
+    2,
+    "The remote work route leads to a residence permit, not only a visa.",
+    "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+    true
+   ],
+   "startup_visa": [
+    2,
+    "StartUP Visa residence permit for immigrant entrepreneurs (Art. 89, no. 4).",
+    "https://aima.gov.pt/pt/viver/autorizacao-de-residencia-para-imigrantes-empreendedores-startup-visa-art-89-o-n-o-4",
+    true
+   ],
+   "bank_account": [
+    1,
+    "Bank guide to opening an account as a foreigner.",
+    "https://www.santander.pt/salto/como-abrir-conta-bancaria-em-portugal-sendo-estrangeiro",
+    true
+   ],
+   "business_registration": [
+    2,
+    "Empresa 2.0: create a company online in a few steps.",
+    "https://registo.justica.gov.pt/Empresa/Criar-empresa",
+    true
+   ],
+   "tax_clarity": [
+    1,
+    "Tax Authority guide to tax residency rules.",
+    "https://info.portaldasfinancas.gov.pt/pt/informacao_fiscal/codigos_tributarios/irs/Pages/irs16.aspx",
+    true
+   ],
+   "nomad_event": [
+    2,
+    "The Nomad World, Porto.",
+    "https://www.thenomadworld.org/",
+    true
+   ],
+   "community": [
+    2,
+    "Digital Nomads Association Portugal.",
+    "https://dnaportugal.pt/en/",
+    true
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #7, score 605.",
+    "https://www.ef.com/wwen/epi/regions/europe/portugal/",
+    true
+   ],
+   "tourism_profile": [
+    1,
+    "29.0 million international tourist arrivals in 2024 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 48.7 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 15.85 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ]
+  }
+ },
+ "ES": {
+  "name": "Spain",
+  "region": "Europe",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Law 28/2022 (Startups Law) creates a visa and residence permit for international teleworkers.",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+    true
+   ],
+   "long_stay": [
+    2,
+    "The teleworker route is a residence permit, not only a visa.",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+    true
+   ],
+   "startup_visa": [
+    2,
+    "Law 28/2022 extends entrepreneur residence permits from two to three years.",
+    "https://www.boe.es/buscar/act.php?id=BOE-A-2022-21739",
+    true
+   ],
+   "bank_account": [
+    1,
+    "Bank offers a non-resident online account opened with a passport.",
+    "https://www.bancosantander.es/en/particulares/cuentas-bancarias/cuenta-online-con-pasaporte/",
+    true
+   ],
+   "business_registration": [
+    1,
+    "Government guide to creating a company and starting activity.",
+    "https://sedepyme.serviciosmin.gob.es/en-us/ComienzoActividadEmpresa/Pages/Home.aspx",
+    true
+   ],
+   "tax_clarity": [
+    1,
+    "Tax Agency rules for when an individual is resident in Spain.",
+    "https://sede.agenciatributaria.gob.es/Sede/en_gb/no-residentes/residencia-personas-fisicas-juridicas/persona-fisica-residente-espana.html",
+    true
+   ],
+   "nomad_event": [
+    2,
+    "Alicante Nomad Summit.",
+    "https://alicantenomadsummit.com/editions/2026/",
+    true
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #33, score 539.",
+    "https://www.ef.com/wwen/epi/regions/europe/spain/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "96.8 million international tourist arrivals in 2025 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 51.4 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 13.07 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ]
+  }
+ },
+ "EE": {
+  "name": "Estonia",
+  "region": "Europe",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Digital Nomad Visa: up to 1 year. Income of at least €4,500 a month (gross) over the previous six months. State fee €120.",
+    "https://washington.mfa.ee/digital-nomad-visa/",
+    true
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    2,
+    "Residence permit for start-up entrepreneurs (Police and Border Guard Board).",
+    "https://www.politsei.ee/en/instructions/residence-permit-for-business/for-start-up-entrepreneurs",
+    true
+   ],
+   "bank_account": [
+    1,
+    "Bank page on opening an account as a non-resident.",
+    "https://www.lhv.ee/en/non-residents",
+    true
+   ],
+   "business_registration": [
+    1,
+    "Official e-Business Register: a private limited company can be started online with minimum capital of 1 euro cent. Founders may be natural or legal persons.",
+    "https://ariregister.rik.ee/eng/application/start",
+    true
+   ],
+   "tax_clarity": [
+    1,
+    "Tax and Customs Board instructions for determining residency.",
+    "https://emta.ee/en/private-client/foreigner-non-resident/tax-residency/determining-residency",
+    true
+   ],
+   "nomad_event": [
+    2,
+    "Nomad Summit Remote Work Edition, Tallinn, 3–5 Jul 2026, on the official e-Residency events calendar.",
+    "https://www.e-resident.gov.ee/events-calendar/nomad-summit-remote-work-edition/",
+    true
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #31, score 561.",
+    "https://www.ef.com/wwen/epi/regions/europe/estonia/",
+    false
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 59.4 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 6.34 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ],
+   "tourism_profile": [
+    1,
+    "About 1.95 million foreign tourists stayed in accommodation establishments in 2025 (Statistics Estonia). This counts stays, not all arrivals.",
+    "https://stat.ee/en/news/number-accommodated-tourists-increased-little-2025",
+    true
+   ],
+   "expat_founders": [
+    1,
+    "44,634 Estonian companies founded by e-residents (official e-Residency figures).",
+    "https://www.e-resident.gov.ee/start-company-online/",
+    true
+   ]
+  }
+ },
+ "GE": {
+  "name": "Georgia",
+  "region": "Caucasus",
+  "f": {
+   "nomad_visa": [
+    null,
+    "The Remotely from Georgia programme is reported to have ended (third-party source). Not yet confirmed officially.",
+    "",
+    false
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    1,
+    "Government residency guide describes innovative startup status (employee salaries exempt from income tax for 3 years) and small business status.",
+    "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+    true
+   ],
+   "bank_account": [
+    1,
+    "Bank page for non-resident customers.",
+    "https://bankofgeorgia.ge/en/retail/non-resident",
+    false
+   ],
+   "business_registration": [
+    1,
+    "Public Registry fees and terms for business registration.",
+    "https://napr.gov.ge/EN/page/fees-and-terms",
+    true
+   ],
+   "tax_clarity": [
+    null,
+    "Only third-party sources found so far.",
+    "",
+    false
+   ],
+   "nomad_event": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "community": [
+    1,
+    "Regular nomad meetups in Tbilisi.",
+    "https://nomads.com/meetups/tbilisi",
+    true
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #32, score 540.",
+    "https://www.ef.com/wwen/epi/regions/europe/georgia/",
+    false
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 34.9 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 9.01 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ],
+   "tourism_profile": [
+    1,
+    "5,521,866 international tourist trips in 2025 (Georgian National Tourism Administration).",
+    "https://api.gnta.ge/storage/files/doc/georgian-tourism-in-figures-2025.pdf",
+    true
+   ]
+  }
+ },
+ "MX": {
+  "name": "Mexico",
+  "region": "Latin America",
+  "f": {
+   "nomad_visa": [
+    null,
+    "No dedicated remote work visa found in official sources yet.",
+    "",
+    false
+   ],
+   "long_stay": [
+    1,
+    "Temporary residence visa, issued by Mexican consulates.",
+    "https://consulmex.sre.gob.mx/orlando/images/pdfs/2026/TEMPORARY_RESIDENCE_english.pdf",
+    true
+   ],
+   "startup_visa": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "bank_account": [
+    1,
+    "Bank offers accounts for non-resident foreigners.",
+    "https://www.scotiabank.com.mx/servicios-bancarios/bank-account-non-resident-foreigners.aspx",
+    true
+   ],
+   "business_registration": [
+    1,
+    "Government single window for creating a new business (VUMIPYMES).",
+    "https://ventanillamipymes.economia.gob.mx/nueva-empresa/",
+    true
+   ],
+   "tax_clarity": [
+    null,
+    "Only third-party sources found so far.",
+    "",
+    false
+   ],
+   "nomad_event": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "community": [
+    1,
+    "Mexico City remote workers and digital nomads meetup group.",
+    "https://www.meetup.com/mexico-city-remote-workers-digital-nomads/",
+    true
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #96, score 431.",
+    "https://www.ef.com/wwen/epi/regions/latin-america/mexico/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "47.8 million international tourist arrivals in 2025 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 44.4 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 21.31 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ]
+  }
+ },
+ "CO": {
+  "name": "Colombia",
+  "region": "Latin America",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Visa V for digital nomads: remote work for foreign companies, or starting a digital content or IT venture. Income of at least three monthly minimum wages over the last 3 months.",
+    "https://cancilleria.gov.co/node/26950",
+    true
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    1,
+    "Visa M for foreigners who have set up or bought into a company (Partner or Owner).",
+    "https://www.cancilleria.gov.co/node/26972",
+    true
+   ],
+   "bank_account": [
+    1,
+    "Bank guide to opening an account as a foreigner.",
+    "https://www.bancolombia.com/centro-de-ayuda/preguntas-frecuentes/requisitos-abir-cuenta-bancolombia-extranjeros",
+    true
+   ],
+   "business_registration": [
+    1,
+    "Single business window (VUI) steps to incorporate a company.",
+    "https://vui.gov.co/en/portfolio-proceedings/incorporation-company",
+    true
+   ],
+   "tax_clarity": [
+    1,
+    "Tax authority (DIAN) Concept 9079 of 2023.",
+    "https://normograma.dian.gov.co/dian/compilacion/docs/oficio_dian_9079_2023.htm",
+    true
+   ],
+   "nomad_event": [
+    2,
+    "Nomada Festival, Santa Marta, listed for 4–8 September 2027.",
+    "https://nomadafestival.com/colombia/",
+    true
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #68, score 481.",
+    "https://www.ef.com/wwen/epi/regions/latin-america/colombia/",
+    false
+   ],
+   "tourism_profile": [
+    1,
+    "6.2 million international tourist arrivals in 2025 (UN Tourism figures as compiled on Wikipedia).",
+    "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+    true
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 35.6 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 25.00 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ]
+  }
+ },
+ "CR": {
+  "name": "Costa Rica",
+  "region": "Latin America",
+  "f": {
+   "nomad_visa": [
+    2,
+    "Digital Nomads immigration category (Law 10008).",
+    "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Digital-Nomads.aspx",
+    true
+   ],
+   "long_stay": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "startup_visa": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "bank_account": [
+    1,
+    "State bank compliance note on non-resident customers.",
+    "https://somos.bancobcr.com/blogs/40fa6324-2c41-461d-9807-50ec8bc9998f/entry/Personas_con_categor%C3%ADa_No_residentes?lang=en_us",
+    true
+   ],
+   "business_registration": [
+    1,
+    "CrearEmpresa, the government business creation system.",
+    "https://crearempresa.go.cr/cfmx/plantillas/gobDigital/bienvenidos.cfm",
+    true
+   ],
+   "tax_clarity": [
+    1,
+    "Regulations implementing the Digital Nomads Law, published July 2022 (EY summary).",
+    "https://taxnews.ey.com/news/2022-1063-costa-ricas-government-publishes-regulations-to-implement-the-digital-nomads-law",
+    true
+   ],
+   "nomad_event": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ],
+   "community": [
+    null,
+    "Not yet sourced.",
+    "",
+    false
+   ]
+  },
+  "fixed": {
+   "english": [
+    1,
+    "EF English Proficiency Index: ranked #64, score 488.",
+    "https://www.ef.com/wwen/epi/regions/latin-america/costa-rica/",
+    false
+   ],
+   "cost_of_living": [
+    1,
+    "Cost of Living Index 56.8 (Numbeo, 2026 mid-year).",
+    "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+    true
+   ],
+   "climate": [
+    1,
+    "Average yearly temperature 24.83 °C (Wikipedia list, sourced from the World Bank Climate Change Knowledge Portal).",
+    "https://en.wikipedia.org/wiki/List_of_countries_by_average_yearly_temperature",
+    true
+   ],
+   "tourism_profile": [
+    1,
+    "2,943,991 international tourist arrivals in 2025 (Costa Rican Tourism Board figures, reported by La Nación).",
+    "https://www.nacion.com/economia/visitacion-turistica-en-costa-rica-cierra-2025-con/XWCETNHXI5GZRFGWE",
+    true
+   ]
+  }
+ }
+}

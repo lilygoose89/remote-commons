@@ -1,0 +1,2572 @@
+{
+ "AD": {
+  "long_stay": [
+   2,
+   "D.3 Residencia per a nomada digital. First renewal for 2 years; second renewal for 3 years; subsequent renewals for 10 years, except for nationals of states that have signed and ratified a convention with Andorra.",
+   "https://www.govern.ad/ca/tematiques/immigracio/residencia/residencia-per-a-nomada-digital",
+   true,
+   "2026-12-12",
+   "D.3 Residencia per a nomada digital"
+  ],
+  "tax_clarity": [
+   1,
+   "The article says a person is considered tax resident in Andorra if they stay there for more than 183 days during the calendar year, or if their main centre or base of activities or economic interests is located there. It does not give specific tax rules for foreign remote workers or digital nomad visa holders.",
+   "https://bopa.mca.ad/en/llei/5-2014/art-8",
+   true
+  ],
+  "bank_account": [
+   2,
+   "Creand says non-resident individuals can open a Private Banking account and lists a valid passport and ID document among the required documents. It also requires proof of address, origin of funds, professional or economic activity, and tax residency.",
+   "https://creand.ad/en/blog/how-to-open-private-banking-account-andorra/",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page describes an authorization for foreign direct investment, with an application for each foreign person interested in becoming a future partner, shareholder, or administrator. It lists paper or electronic procedures but does not say the company can be registered entirely online.",
+   "https://www.govern.ad/ca/tematiques/empresa-i-emprenedoria/creacio-i-modificacio-d-empreses/punt-empresa/creacio-d-una-empresa-a-andorra",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Foreigners, whether resident or not, may own up to 100 percent of any Andorra-based company. The page also notes that the government must approve the establishment of any private enterprise and that inbound foreign investment is subject to screening.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/andorra",
+   true
+  ]
+ },
+ "AE": {
+  "nomad_visa": [
+   2,
+   "Dubai virtual work residence permit: one year, renewable, self-sponsored. Applicants must show proof of remote work for an organisation outside the UAE and a monthly income of at least USD 3,500.",
+   "https://gdrfad.gov.ae/en/services/f52024e3-b812-11ed-5210-4cd98f768936",
+   true,
+   "2026-12-12",
+   "UAE (Dubai) Virtual Working Programme / remote work visa"
+  ],
+  "business_registration": [
+   2,
+   "Basher is a government platform that lets investors register their business and get approvals and business documents in simple steps. The page describes it as a digital platform but does not specifically state that foreigners can register.",
+   "https://u.ae/en/information-and-services/business/important-digital-services/bashr",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "The page says onshore companies are no longer required to have a UAE or GCC national as a majority shareholder, and some activities allow 100 percent foreign ownership. It also states that foreign ownership is capped at 49 percent in key industrial sectors and 40 percent for banks, and that completely foreign-owned businesses are limited to “free-hold” areas.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/united-arab-emirates",
+   true
+  ]
+ },
+ "AG": {
+  "tax_clarity": [
+   1,
+   "The Act says tax generally applies to an individual’s income accruing in or derived from Antigua and Barbuda or elsewhere. It exempts certain foreign-source income when the individual is in Antigua and Barbuda for a temporary purpose, has no intent to establish residence, and has not resided there for six months or more in the income year.",
+   "https://laws.gov.ag/wp-content/uploads/2018/08/a2005-1.pdf",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The bank lists requirements for non-nationals residing in Antigua and Barbuda, including proof of temporary residency, a job letter or evidence of a work permit, and a bank reference. It also lists documents for non-residents who are nationals, but does not state that non-national non-residents can open accounts.",
+   "https://ecabank.com/home/assets/files/ECAB%20New%20Accounts_email.pdf",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Local laws do not place any limits on foreign control of investment and ownership in Antigua and Barbuda. Foreign investors may hold up to 100 percent of an investment.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/antigua-and-barbuda",
+   true
+  ]
+ },
+ "AI": {
+  "tax_clarity": [
+   1,
+   "The bill describes a tax-residence programme requiring physical residence in Anguilla for at least 45 days in each calendar year and annual lump-sum tax payments for 5 years. It does not specify how foreign income is taxed.",
+   "https://www.gov.ai/document/finance/Bill%20for%20Anguilla%20Economic%20Residence%20Act%202019%20Final.pdf",
+   true
+  ],
+  "business_registration": [
+   2,
+   "CRES allows companies to be incorporated from anywhere in the world 24-hours a day, 365 days a year.",
+   "http://www.commercialregistry.ai/",
+   true
+  ]
+ },
+ "AL": {
+  "bank_account": [
+   2,
+   "For non-resident individuals, the page lists a valid passport (or an identity card for EU countries) and additional documents, including a work permit, authorization to stay, work contract, lease contract, and fiscal code. It says applicants can apply at any BKT branch.",
+   "https://www.bkt.com.al/en/daily-banking/current-account",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "The Law on Foreign Investments allows 100 percent foreign ownership of companies, except in domestic and international air passenger transport and television broadcasting. Foreign individuals and foreign incorporated companies may not purchase agricultural land, though land may be leased for up to 99 years.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/albania",
+   true
+  ]
+ },
+ "AR": {
+  "nomad_visa": [
+   2,
+   "Residencia transitoria como Nómada Digital. Initial stay: 180 days.",
+   "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+   true,
+   "2026-12-12",
+   "Residencia transitoria como Nómada Digital"
+  ],
+  "long_stay": [
+   1,
+   "Residencia transitoria como Nómada Digital. Extendable once for the same period (180 days).",
+   "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+   true,
+   "2026-12-12",
+   "Residencia transitoria como Nómada Digital"
+  ],
+  "tax_clarity": [
+   1,
+   "The page says foreign nationals are residents if they obtain permanent residence in Argentina or stay under temporary authorizations for 12 months. For personal deductions, it considers individuals who live in Argentina for more than 6 months during the fiscal year to be residents.",
+   "https://www.afip.gov.ar/gananciasYBienes/ganancias/conceptos-basicos/residencia.asp",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The communication says it is feasible to open deposit accounts for foreigners regularizing their immigration status and for non-residents. It states that non-residents may identify themselves with a document identifying them in their country of residence, legalized consularly or by apostille, subject to applicable requirements.",
+   "https://www.bcra.gob.ar/archivos/Pdfs/comytexord/B12635.pdf",
+   true
+  ]
+ },
+ "AW": {
+  "tax_clarity": [
+   1,
+   "The page defines a foreign income-tax taxpayer as someone who did not live in Aruba all year but had income sources in Aruba, or who lived in Aruba part of the year and had Aruba-source income while away. It lists examples of Aruba-source income and says such taxpayers must file if they receive a return or reasonably know they owe income tax.",
+   "https://www.impuesto.aw/aangifte-buitenlandse-belastingplichtigen",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The page describes opening a personal bank account in Aruba as a non-resident. Required documents include valid identification showing nationality (Passport or ID), address verification, confirmation of income, proof of a local tie, and a reference letter.",
+   "https://www.cmbnv.com/personal/products/personal-banking/open-a-non-resident-account-with-cmb",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page offers an application option for “Foreign legal entities, including B.V.,S.A., LLC, Ltd, Inc.” It does not state that registration can be completed online.",
+   "https://www.deaci.aw/license-applications/new/",
+   true
+  ]
+ },
+ "BB": {
+  "nomad_visa": [
+   2,
+   "Barbados Welcome Stamp. Initial stay: 12 months. Income threshold: 50,000 USD per year. Fees: USD 2,000 individual; USD 3,000 family bundle. Non-refundable; due within 28 days of approval.",
+   "https://www.visitbarbados.org/barbados-welcome-stamp",
+   true,
+   "2026-12-12",
+   "Barbados Welcome Stamp"
+  ],
+  "long_stay": [
+   1,
+   "Barbados Welcome Stamp. May reapply (the official page says the visa is valid for one year and you can easily reapply).",
+   "https://www.visitbarbados.org/barbados-welcome-stamp",
+   true,
+   "2026-12-12",
+   "Barbados Welcome Stamp"
+  ],
+  "tax_clarity": [
+   1,
+   "Individuals who spend in the aggregate more than 182 days in Barbados in an income year and persons with ordinarily resident status are deemed resident for tax purposes. Individuals resident but not domiciled are taxed on income derived in Barbados and on income from foreign sources where a benefit is received in Barbados.",
+   "https://bra.gov.bb/Individuals/",
+   true
+  ],
+  "bank_account": [
+   2,
+   "For non-residents, the page lists two valid forms of identification, including a passport, proof of address, a banker's reference letter or bank statement, and proof of source of income. It also lists separate requirements for expats, including evidence of eligibility to work and/or reside in Barbados.",
+   "https://support.sagicor.bank/hc/en-us/articles/9525170971917-Account-Opening-Requirements",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Local laws do not place any limits on foreign control, and nationals and non-nationals may establish and own private enterprises. There are no quotas or other restrictions on foreign ownership of local enterprises or participation in joint ventures, although some activities require a government license.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/barbados",
+   true
+  ]
+ },
+ "BG": {
+  "nomad_visa": [
+   2,
+   "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB). Initial stay: 1 year.",
+   "https://mvr.bg/sdvr/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8/%D0%BE%D1%82%D0%B4%D0%B5%D0%BB-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
+   true,
+   "2026-12-12",
+   "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB)"
+  ],
+  "long_stay": [
+   1,
+   "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB). Yes: may be extended once for one further year.",
+   "https://mvr.bg/sdvr/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8/%D0%BE%D1%82%D0%B4%D0%B5%D0%BB-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
+   true,
+   "2026-12-12",
+   "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB)"
+  ],
+  "bank_account": [
+   2,
+   "The bank lists requirements for EU, EEA, or Swiss citizens and non-EU, EEA, or Swiss citizens without a Bulgarian residence permit, including identity documents, proof of address when needed, and a document proving the need to open an account. It says additional documents may be requested at the bank’s discretion.",
+   "https://www.unicreditbulbank.bg/media/filer_public/d4/e1/d4e1c1b0-b580-40da-a6a0-d411deb9f210/ucb-spisuk-s-dokumenti-za-registratsiya-na-fl-bg-en-2024-0086.pdf",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page says a sole proprietor must be a natural person “having residence in the country.” It also lists documents required when a partner is a foreign legal entity, and says company registration can be filed entirely electronically with a QES.",
+   "https://www.mi.government.bg/en/business-handbook-for-sme/choice-of-legal-form-registration-documents-and-procedure/",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "There are generally no legal limits on foreign ownership or control of firms in Bulgaria, although certain restrictions apply to non-EU investors. The page also states there are no limits to foreign and domestic private entities establishing and owning businesses in Bulgaria.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/bulgaria",
+   true
+  ]
+ },
+ "BH": {
+  "tax_clarity": [
+   1,
+   "For individuals, the page requires physical presence in Bahrain for a total of at least 183 days in the year for which the tax residence certificate is requested. It also requires a valid residence permit covering the requested years for non-Bahraini individuals.",
+   "https://www.nbr.gov.bh/FTR/certificate_of_tax_residence",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Bahrain permits 100 percent foreign ownership of a business or branch office without a sponsor or local business partner. The page says business activities restricted to Bahraini ownership include press and publications, Islamic pilgrimage, clearance offices, and workforce agencies.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/bahrain",
+   true
+  ]
+ },
+ "BM": {
+  "long_stay": [
+   2,
+   "Current WFB certificate holders may apply for Permission to Reside on an Annual Basis if they meet the eligibility requirements. Permission may be granted for periods of up to five (5) years.",
+   "https://forms.gov.bm/work-from-bermuda/faq",
+   true
+  ],
+  "bank_account": [
+   1,
+   "Non-Bermudians must provide a valid passport, proof of an acceptable tie to Bermuda, and a completed FATCA and CRS individual self-certification form. Acceptable ties include employment, property ownership, studying, residency, or pension payment in Bermuda.",
+   "https://www.hsbc.bm/accounts/apply-online/",
+   true
+  ]
+ },
+ "BR": {
+  "nomad_visa": [
+   2,
+   "VITEM XIV (Digital Nomad). Initial stay: Up to 1 year. Income threshold: 1,500 USD per month.",
+   "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/trabalho-sem-contrato-de-trabalho-no-brasil/nomade-digital/nomade-digital",
+   true,
+   "2026-12-12",
+   "VITEM XIV (Digital Nomad)"
+  ],
+  "long_stay": [
+   2,
+   "VITEM XIV (Digital Nomad). May be renewed for an equal period (up to 1 year), subject to the documents in the resolution.",
+   "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/trabalho-sem-contrato-de-trabalho-no-brasil/nomade-digital/nomade-digital",
+   true,
+   "2026-12-12",
+   "VITEM XIV (Digital Nomad)"
+  ],
+  "tax_clarity": [
+   1,
+   "The page says a foreign individual entering Brazil with a temporary visa becomes a tax resident after 184 days in Brazil within a period of up to 12 months, or earlier if they obtain permanent residency or employment. It does not specifically address remote workers or how foreign income is taxed.",
+   "https://www.gov.br/receitafederal/pt-br/assuntos/meu-imposto-de-renda/preenchimento/dsdp/nao-residente",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page says a foreign investor or entrepreneur, as an individual or legal entity, may constitute a Brazilian company as a partner. It lists restrictions and impediments for foreigners and says to indicate a representative in Brazil.",
+   "https://janelaunica.mdic.gov.br/portal/servicos-gerais/abertura-empresa",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "The page says a 1995 constitutional amendment eliminated distinctions between foreign and domestic capital, but constitutional law restricts foreign investment in healthcare, mass media, telecommunications, aerospace, rural property, maritime, and insurance. It also says foreigners may own 100 percent of capital in Brazilian airline companies.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/brazil",
+   true
+  ]
+ },
+ "BS": {
+  "bank_account": [
+   1,
+   "The page lists a passport as one form of valid ID and gives additional requirements for non-resident clients: a reference letter or current account statement from a reputable bank, and a valid work permit if applicable. It also requires proof of residential address.",
+   "https://www.rbcroyalbank.com/caribbean/personal/banking-accounts.html?country=bahamas",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "Foreign and domestic private entities may establish and own businesses without broad restrictions on foreign ownership and control, but sector-specific limitations remain. Non-Bahamians are restricted to owning a maximum of 49 percent of banks and trust companies, and several sectors are reserved for Bahamian investors.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/the-bahamas",
+   true
+  ]
+ },
+ "BZ": {
+  "nomad_visa": [
+   2,
+   "Work Where You Vacation.",
+   "https://www.travelbelize.org/work-where-you-vacation/",
+   true,
+   "2026-12-12",
+   "Work Where You Vacation"
+  ],
+  "bank_account": [
+   2,
+   "The form includes a statement confirming non-resident status and requests each account holder’s nationality and a valid passport. It requires a notarized color copy of the passport’s picture and signature pages, a utility bill, and a financial or professional reference letter.",
+   "https://www.cayebank.bz/wp-content/uploads/2023/05/Personal-Account-Application-Form-.pdf",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Business registration is digital via OBRS, which offers registration services for companies. The page says business entities with a foreign participant must use a Licensed Registered Agent.",
+   "https://bccar.bz/services/obrs/",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Belize generally has no restrictions on foreign ownership and control of companies. There are no sector-specific restrictions, limitations, or requirements for foreign-owned entities for most industries, though some incentives are tailored for Belizean-owned companies.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/belize",
+   true
+  ]
+ },
+ "CO": {
+  "foreign_ownership": [
+   2,
+   "Yes. Coded from source text: foreign investment receives the same treatment as an investment made by Colombian nationals. Foreign investment is permitted in all sectors, excep[t]... (finance, fossil energy, mining subject to special regimes 'but is not restricted in the amount of foreign capital').",
+   "https://www.state.gov/wp-content/uploads/2025/09/638719_2025-Colombia-Investment-Climate-Statement.pdf",
+   true
+  ]
+ },
+ "CV": {
+  "nomad_visa": [
+   2,
+   "Nómadas Digitais visa.",
+   "https://e-portaldef.gov.cv/nomadas-digitais",
+   true,
+   "2026-12-12",
+   "Nómadas Digitais visa"
+  ],
+  "bank_account": [
+   2,
+   "The page says non-resident clients may be of Cape Verdean or other nationality and lists an updated passport and other documents required to open a non-resident account. Opening is effective upon presentation of the originals or certified copies of the required documents.",
+   "https://www.caixa.cv/non-residents?l=en",
+   true
+  ],
+  "business_registration": [
+   2,
+   "The page says any natural person, national or foreign, can create a company. It describes company creation through the Empresa Online platform.",
+   "https://peo.gov.cv/criacaoempresa",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "The Investment Law enshrines freedom of investment regardless of nationality and applies to foreign and domestic investors. Sector-specific laws require at least 51 percent Cabo Verdean participation in fisheries and at least 25 percent in interisland maritime transport.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/cabo-verde",
+   true
+  ]
+ },
+ "CW": {
+  "tax_clarity": [
+   1,
+   "The page says a natural person is a Curaçao tax resident if they have their permanent residence or residence there, assessed using circumstances such as where they spend most of their time and where they work. It does not specifically address foreign remote workers or the taxation of foreign income.",
+   "https://minfin.cw/en/fatca-crs-intro-en/what-rules-apply-for-determining-the-country-of-tax-residence-or-domicile/",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The page offers a personal account in Curaçao specifically for non-residents. It lists valid identification showing nationality (passport or ID), address verification, income confirmation, proof of a local tie, and a reference letter as required documents.",
+   "https://www.mcb-bank.com/personal/products/non-resident-account",
+   true
+  ]
+ },
+ "CY": {
+  "tax_clarity": [
+   1,
+   "The page says an individual is a Cyprus tax resident if they meet either the 183-day rule or the 60-day rule, which includes conditions about residence, work or business, and permanent residence. It does not give remote-worker-specific guidance on taxation of foreign income.",
+   "https://www.gov.cy/mof-tax/en/documents/tax-residency-domicility/",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The guide is for non-EU citizens and requires a passport plus an ARC, entry permit, or visa confirming the legal right to stay, study, or work in Cyprus. Applications are subject to the Bank’s review and may be declined.",
+   "https://www.bankofcyprus.com/contentassets/f0dd61ab3fa245258279bc02bce1e96b/non_eu_citizens_application_guide_final.pdf",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "The page describes restrictions on non-EU ownership in sectors including energy, broadcasting, construction, and private tertiary education. It also says prior approval is required for any person or entity to acquire more than 9.99 percent of a bank incorporated in the Republic of Cyprus.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/cyprus",
+   true
+  ]
+ },
+ "CZ": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Program (employee of a foreign employer). Initial stay: Visa for a stay of more than 90 days for other purposes; inclusion in the Program valid for a maximum of 1 year.",
+   "https://mpo.gov.cz/en/foreign-trade/economic-migration/digital-nomad-program--275799",
+   true,
+   "2026-12-12",
+   "Digital Nomad Program (employee of a foreign employer)"
+  ],
+  "tax_clarity": [
+   1,
+   "The Financial Administration's published answer covers tax residency for someone working online from abroad for a Czech organisation. It is general residency guidance, nothing written for Digital Nomad Program holders.",
+   "https://app.fs.gov.cz/dotazy-verejnosti/dotaz/danova-rezidence-a-prijmy-ze-zahranici-2779",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The page says EU citizens can open an account with a national ID card or passport, while non-EU citizens must also provide a passport and a temporary or permanent residence permit. Opening an account requires an in-person branch visit.",
+   "https://www.partnersbanka.cz/bankovni-ucet-pro-cizince",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Foreign legal entities may become founders or co-founders of a company, join an existing Czech company, or establish a Czech company. The page does not say that registration can be done online.",
+   "https://czechinvest.gov.cz/en/For-Investors/Doing-business-in-Czechia/Setting-up-a-business",
+   true
+  ],
+  "long_stay": [
+   2,
+   "Digital Nomad Program (employee of a foreign employer). Yes: apply to extend inclusion in the Program before the long-term visa expires, then apply for a long-term stay permit for the same purpose at the Ministry of the Interior.",
+   "https://mpo.gov.cz/en/foreign-trade/economic-migration/digital-nomad-program--275799",
+   true,
+   "2026-12-12",
+   "Digital Nomad Program (employee of a foreign employer)"
+  ]
+ },
+ "DM": {
+  "tax_clarity": [
+   1,
+   "The page says individuals considered resident must file returns, including those physically present in Dominica for more than 183 days continuously. It does not specifically address foreign remote workers or taxation of foreign income.",
+   "https://www.ird.gov.dm/tax-laws/personal-income-tax",
+   true
+  ],
+  "bank_account": [
+   1,
+   "For non-Dominican residents, the page lists a valid work permit and a written declaration explaining the reason for opening an account in Dominica. For non-Dominican non-residents, it requires face-to-face contact, a passport and other documents, and the same written declaration.",
+   "https://nbdominica.com/download/deposit-account-requirements/?refresh=614b3058e5fa31632317528&wpdmdl=2786",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Any person over eighteen years of age, of sound mind and not bankrupt may apply for incorporation. Forms can be completed using the e-filing system, but completed forms must be printed, signed, delivered to CIPO, and registration fees paid.",
+   "https://www.cipo.gov.dm/businesses-and-companies/companies/",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Local laws do not place any limits on foreign control in Dominica, and foreign investors are entitled to hold up to 100 percent of their investment. There are no laws mandating local ownership in specified sectors.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/dominica",
+   true
+  ]
+ },
+ "EC": {
+  "nomad_visa": [
+   2,
+   "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada). Initial stay: 2 years. Fees: USD 50 application + USD 270 grant (official); 50% exemption at age 65+; 100% exemption for disability of 30% or more with the official disability card.",
+   "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
+   true,
+   "2026-12-12",
+   "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada)"
+  ],
+  "tax_clarity": [
+   1,
+   "The page says a natural person is an Ecuadorian tax resident if they are in Ecuador for 183 calendar days or more in a tax year, or meet other listed conditions. It also says a person must pay Ecuador income tax on Ecuador-source income even when their tax residence is in another jurisdiction.",
+   "https://www.sri.gob.ec/o/sri-portlet-biblioteca-alfresco-internet/descargar/0bcb30b5-61d5-4a50-854c-ad29c6748f49/Residencia%20Fiscal%20de%20personas%20naturales%20(Ley).pdf",
+   true
+  ],
+  "bank_account": [
+   1,
+   "Quienes no tienen cédula ecuatoriana solo pueden abrir una cuenta presencialmente. Deben presentar pasaporte vigente con el sello de su última entrada a Ecuador, visa o documento que indique su estado migratorio y una planilla de servicios básicos emitida en los últimos 3 meses.",
+   "https://ayuda.bancoguayaquil.com/hc/es/articles/42282340532244--Puedo-abrir-una-cuenta-si-vivo-en-el-extranjero",
+   true
+  ],
+  "business_registration": [
+   2,
+   "The page says a company can be constituted online through the Electronic and Dematerialized Constitution System. It lists foreign natural persons as eligible and includes requirements for foreign legal entities.",
+   "https://www.gob.ec/scvs/tramites/constitucion-electronica-companias",
+   true
+  ],
+  "long_stay": [
+   1,
+   "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada). Yes: Article 60 of the Organic Law on Human Mobility (cited on the official page) describes temporary residence as a two-year stay, renewable once.",
+   "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
+   true,
+   "2026-12-12",
+   "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada)"
+  ],
+  "foreign_ownership": [
+   2,
+   "Foreign and domestic private entities are allowed to establish and own business enterprises, with limitations in strategic sectors. The page states there are no restrictions on foreign equity ownership for private companies operating in strategic sectors.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/ecuador",
+   true
+  ]
+ },
+ "EE": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Visa (long-stay D visa for teleworking). Initial stay: Up to 12 months (D visa: validity up to 12 months and up to 365 days stay within 12 consecutive months). Income threshold: 4,500 EUR per month. Fees: D visa state fee 120 EUR; C visa (short-stay) state fee 90 EUR (official PBGB state-fee table).",
+   "https://www.politsei.ee/en/instructions/visa-and-extending-period-of-stay/long-term-visa",
+   true,
+   "2026-12-12",
+   "Digital Nomad Visa (long-stay D visa for teleworking)"
+  ],
+  "foreign_ownership": [
+   2,
+   "Yes. Coded from source text: Other than FDI limitations mentioned in the Foreign Investment Reliability Assessment Act, Estonia does not limit foreign ownership.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/estonia",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Official e-Business Register: a private limited company can be started online with minimum capital of 1 euro cent; founders may be natural or legal persons. The page does not mention foreign founders specifically.",
+   "https://ariregister.rik.ee/eng/application/start",
+   true
+  ]
+ },
+ "ES": {
+  "nomad_visa": [
+   2,
+   "Spain international telework residence (Startup Act). Initial stay: Visa from abroad: 1 year (or shorter if the work period is shorter). Residence authorisation if already legally in Spain: 3 years. Fees: 73.26 EUR for initial applications (holder and family) on the UGE FAQ payment gateway; consular visa fee not confirmed on this page.",
+   "https://prie.comercio.gob.es/es-es/paginas/teletrabajadores-caracter-internacional.aspx",
+   true,
+   "2026-12-12",
+   "Spain international telework residence (Startup Act)"
+  ],
+  "long_stay": [
+   2,
+   "Spain international telework residence (Startup Act). After the 1-year visa, an initial residence authorisation may be requested (UGE FAQ: from 60 days before the visa expires, while it is still valid).",
+   "https://prie.comercio.gob.es/es-es/paginas/teletrabajadores-caracter-internacional.aspx",
+   true,
+   "2026-12-12",
+   "Spain international telework residence (Startup Act)"
+  ],
+  "foreign_ownership": [
+   2,
+   "Yes. Coded from source text: foreign firms receive the same legal treatment as Spanish companies... Spain adapted its foreign investment rules to a system of general liberalization, with an inbound investment screening mechanism focused narrowly on protecting national security.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/spain",
+   true
+  ]
+ },
+ "GD": {
+  "nomad_visa": [
+   2,
+   "The Act establishes a remote-work permit for non-nationals to work remotely in Grenada, valid for up to one year and renewable for up to one year. Applicants must show annual income of at least EC$100,000 generated outside Grenada.",
+   "https://grenadaparliament.gd/wp-content/uploads/2021/07/Act-No.-3-of-2021-Remote-Employment.pdf",
+   true
+  ],
+  "long_stay": [
+   2,
+   "A remote-work permit may be renewed for a period not exceeding one year. The Act provides for renewal on application, subject to the stated requirements.",
+   "https://grenadaparliament.gd/wp-content/uploads/2021/07/Act-No.-3-of-2021-Remote-Employment.pdf",
+   true
+  ],
+  "tax_clarity": [
+   2,
+   "The Act states that no income tax is payable on income generated outside Grenada by a non-national or their dependant in accordance with the Act. It requires remote-work permit applicants to provide proof of actual annual income of not less than EC$100,000.00 generated outside Grenada.",
+   "https://www.laws.gov.gd/index.php/acts/951-act-no-3-of-2021-remote-employment/viewdocument/951",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "There are no limits on foreign ownership or control, except for enterprises deemed prejudicial to national security, the environment, public health, or national culture, or which contravene Grenada’s laws. The page also says primary fishing requires 51 percent Grenadian ownership.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/grenada",
+   true
+  ]
+ },
+ "GE": {
+  "foreign_ownership": [
+   2,
+   "Yes. Coded from source text: Georgia does not have comprehensive mechanisms in place for screening foreign investment and Georgia does not have FDI thresholds.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/georgia",
+   true
+  ],
+  "startup_visa": [
+   1,
+   "Government guide describes innovative startup status (employee salaries exempt from income tax for 3 years) and small business status. It does not describe a startup visa.",
+   "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+   false
+  ]
+ },
+ "GR": {
+  "nomad_visa": [
+   2,
+   "Greece digital nomad / remote work visa.",
+   "https://workfromgreece.gr/",
+   true,
+   "2026-12-12",
+   "Greece digital nomad / remote work visa"
+  ],
+  "long_stay": [
+   2,
+   "The Digital Nomad Visa allows legal residence for up to a year, after which applicants can apply for a Digital Nomad Residence Permit. The permit is valid for up to two years and is renewable every 2 years for 2 more years.",
+   "https://workfromgreece.gr/",
+   true
+  ],
+  "tax_clarity": [
+   1,
+   "The page says an individual is a Greek tax resident if their permanent or principal residence, habitual abode, or center of vital interests is in Greece. It also says a person present in Greece for more than 183 days cumulatively during any twelve-month period is considered a Greek tax resident from the first day of presence.",
+   "https://aade.gr/en/greeks-abroad-non-residents/income-taxation/tax-residence-natural-persons-itc",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Foreign and domestic private entities have the legal right to establish and own business enterprises in Greece, enjoying equal treatment under Greek law. The page notes restrictions on land purchases in border regions and certain islands, approval processes for defense-related manufacturing, and proposed screening of investment in sensitive sectors.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/greece",
+   true
+  ]
+ },
+ "HR": {
+  "nomad_visa": [
+   2,
+   "Temporary stay of digital nomads. Initial stay: Up to 18 months.",
+   "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
+   true,
+   "2026-12-12",
+   "Temporary stay of digital nomads"
+  ],
+  "long_stay": [
+   1,
+   "Temporary stay of digital nomads. If granted for less than 18 months, may apply to extend (application no later than 60 days before expiry) for a maximum of 6 months. A new digital-nomad stay application may be submitted 6 months after expiry.",
+   "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
+   true,
+   "2026-12-12",
+   "Temporary stay of digital nomads"
+  ],
+  "tax_clarity": [
+   2,
+   "The Income Tax Act excludes receipts from employment or activity for an employer not registered in Croatia when earned by a person with digital nomad status; residents are otherwise taxed on income from Croatia and abroad.",
+   "https://porezna-uprava.gov.hr/Regulations/Regulation/income-tax-act/144",
+   true
+  ],
+  "bank_account": [
+   2,
+   "Zagrebacka banka's Centre for Non-Residents serves individuals living abroad without a Croatian residence permit over 183 days; non-residents can open accounts in euro and foreign currencies. The bank's own page.",
+   "https://www.zaba.hr/home/en/centre-for-non-residents",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page says foreign citizens can establish a company physically, through separate registration steps. It describes electronic establishment only for Croatian citizens or Croatian EU/EEA citizens.",
+   "https://www.gov.hr/en/establishment-of-a-company/1358",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Croatian law allows foreign and domestic entities to establish and own businesses and engage in all forms of remunerative activities. Restrictions apply only to notaries and primary health care services.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/croatia",
+   true
+  ]
+ },
+ "HU": {
+  "nomad_visa": [
+   2,
+   "White Card (Feher Kartya) - digital nomad residence. Initial stay: Up to 1 year. Income threshold: 3,000 EUR per month.",
+   "https://oif.gov.hu/feher-kartya-digitalis-nomad-tartozkodas",
+   true,
+   "2026-12-12",
+   "White Card (Feher Kartya) - digital nomad residence"
+  ],
+  "long_stay": [
+   1,
+   "White Card (Feher Kartya) - digital nomad residence. May be extended once, for the same purpose, for up to 1 year. Extension only in Hungary via Enter Hungary. Applicant must have been in Hungary at least 90 days in any 180-day period.",
+   "https://oif.gov.hu/feher-kartya-digitalis-nomad-tartozkodas",
+   true,
+   "2026-12-12",
+   "White Card (Feher Kartya) - digital nomad residence"
+  ],
+  "tax_clarity": [
+   1,
+   "The page explains that Hungarian tax residence is determined under Hungarian rules and relevant tax treaties. It states that a person exercising the right of free movement in Hungary for at least 183 days in a calendar year is Hungarian tax resident.",
+   "https://nav.gov.hu/pfile/file?path=%2Fugyfeliranytu%2Fnezzen-utana%2Finf_fuz%2F2026%2F04.-Maganszemelyek-kulfoldrol-szarmazo-jovedelme-2026.02.20",
+   true
+  ],
+  "business_registration": [
+   2,
+   "Business associations may be founded by non-resident natural persons and legal persons, subject to any applicable treaty rules or special permits. Company registration applications must be submitted electronically via a legal representative.",
+   "https://doha.mfa.gov.hu/hu/step-by-step-guide-for-getting-started-in-hungary",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Foreign ownership is generally permitted, with special permits or prior approval required in certain sensitive sectors. Foreign individuals or companies can establish businesses in Hungary without restrictions.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/hungary",
+   true
+  ]
+ },
+ "ID": {
+  "nomad_visa": [
+   2,
+   "E33G Visa (Second Home for Remote Workers). Initial stay: 1 year. Income threshold: 60,000 USD per year. Fees: IDR 7,000,000 total for a 1-year stay (Limited Stay Visa IDR 500,000; Category II verification IDR 2,000,000; Limited Stay Permit 1 year IDR 3,000,000; Multiple Entry Re-entry Permit 1 year IDR 1,500,000).",
+   "https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/",
+   true,
+   "2026-12-12",
+   "E33G Visa (Second Home for Remote Workers)"
+  ],
+  "foreign_ownership": [
+   1,
+   "All business sectors are open by default and hundreds are in theory 100 percent open to foreign investment, but technical and sectoral regulations can set different requirements (US State Department, 2025 Investment Climate Statement).",
+   "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+   true
+  ]
+ },
+ "IS": {
+  "tax_clarity": [
+   1,
+   "An individual staying in Iceland for less than six months in a twelve-month period has limited tax liability and pays tax on income from sources in Iceland. A stay of six months or longer makes the individual a resident with unlimited tax liability on worldwide income.",
+   "https://www.skatturinn.is/english/individuals/tax-liability/",
+   true
+  ],
+  "bank_account": [
+   1,
+   "An Icelandic ID number is required to open a bank account. Customers from outside the EEA/EFTA must also have a residence permit; applicants without electronic ID can apply at a branch and should bring a passport.",
+   "https://www.islandsbanki.is/en/milestone/banking-in-iceland",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Private limited companies can be registered electronically, but all parties must have Icelandic Electronic ID. The page says foreign companies’ branches are registered in the company register and lists required documents and a registration fee.",
+   "https://www.skatturinn.is/english/company-registration/register-a-company/",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "The page says foreign ownership of businesses is generally unrestricted, except for limits in the fishing, energy, and aviation sectors. It specifies ownership restrictions or caps for those sectors.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/iceland",
+   true
+  ]
+ },
+ "IT": {
+  "nomad_visa": [
+   2,
+   "Italy Digital Nomad and Remote Worker Visa. Initial stay: 91-365 days (as stated on one official embassy information sheet). Income threshold: 25,500 EUR per year.",
+   "https://ambseoul.esteri.it/wp-content/uploads/2026/09/Nomadi-digitali-e-Lavoratori-da-remoto.rev-EN.pdf",
+   true,
+   "2026-12-12",
+   "Italy Digital Nomad and Remote Worker Visa"
+  ],
+  "tax_clarity": [
+   1,
+   "A person is considered resident in Italy for income tax purposes if they meet at least one listed condition for most of the year: at least 183 days, or 184 in a leap year. The page does not give remote-worker-specific guidance on taxation of foreign income.",
+   "https://www.agenziaentrate.gov.it/portale/web/english/residence-for-tax-purposes",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The page says non-residents can open an account regardless of nationality. It lists a valid identity document, including a passport, and other documents generally required, such as an Italian tax code and proof of address.",
+   "https://www.bancobpm.it/magazine/privati/vita-quotidiana/conto-corrente-per-non-residenti/",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "The government generally encourages foreign investment in shares of Italian companies. It may block or impose conditions on foreign acquisitions in strategic sectors under its investment-screening authority.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/italy",
+   true
+  ]
+ },
+ "JP": {
+  "nomad_visa": [
+   2,
+   "Designated Activities (Digital Nomad). Initial stay: 6 months. Income threshold: 10,000,000 JPY per year.",
+   "https://www.moj.go.jp/isa/applications/status/designatedactivities53_00001.html",
+   true,
+   "2026-12-12",
+   "Designated Activities (Digital Nomad)"
+  ],
+  "long_stay": [
+   0,
+   "Designated Activities (Digital Nomad). No extension. May reapply after a 6-month wait.",
+   "https://www.moj.go.jp/isa/applications/status/designatedactivities53_00001.html",
+   true,
+   "2026-12-12",
+   "Designated Activities (Digital Nomad)"
+  ],
+  "tax_clarity": [
+   1,
+   "The page says an individual with a domicile or residence in Japan continuously for one year or more is a resident, and defines non-permanent residents by nationality and period of residence. It explains how foreign-source income is taxed for residents and non-residents, but does not specifically address remote workers.",
+   "https://www.nta.go.jp/english/taxes/individual/pdf/incometax_2025/01.pdf",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The page lists requirements for foreign customers, including a residence (zairyu) card, personal seal, and documents confirming My Number; non-residents are also subject to some banking-service restrictions. It says non-Japanese customers are treated as non-residents except when working in Japan (excluding part-time and temporary work) or having resided in Japan for 6 or more months.",
+   "https://www.bk.mufg.jp/global/productsandservices/p_banking/pb_account.html",
+   true
+  ],
+  "business_registration": [
+   1,
+   "An application to register a Foreign Company may be filed in writing or online, but applications are available only in Japanese. The Foreign Company must appoint a representative in Japan with an address in Japan, and that representative must file the application.",
+   "https://www.moj.go.jp/EN/MINJI/m_minji07_00002.html",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "Japan has gradually removed most formal restrictions on FDI, but restrictions remain in several core areas. Foreign ownership in NTT is capped at 33.3 percent, and foreign investment in broadcasters is limited to less than 20 percent or up to 33.3 percent for certain providers.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/japan",
+   true
+  ]
+ },
+ "KE": {
+  "nomad_visa": [
+   2,
+   "Permit Class N (Digital Nomads). Initial stay: 1 or 2 years. Fees: Processing fee (non-refundable) US$ 200; issuance fee US$ 1,000 per year.",
+   "https://fns.immigration.go.ke/infopack/permits/classN/",
+   true,
+   "2026-12-12",
+   "Permit Class N (Digital Nomads)"
+  ],
+  "long_stay": [
+   2,
+   "Permit Class N (Digital Nomads). Renewable (the official eFNS page describes the permit as issued for one or two years, renewable).",
+   "https://fns.immigration.go.ke/infopack/permits/classN/",
+   true,
+   "2026-12-12",
+   "Permit Class N (Digital Nomads)"
+  ],
+  "tax_clarity": [
+   1,
+   "The page says foreign income is generally taxable in Kenya only if it accrued in or was derived from Kenya, with exceptions for employment income earned outside Kenya by a Kenyan resident individual and certain business income. It does not give rules specifically for remote workers or digital nomad visa holders.",
+   "https://www.kra.go.ke/helping-tax-payers/faqs/taxation-of-foreign-income",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The requirements list foreign passports for resident non-citizens and non-resident non-citizens. Non-resident non-citizens must also provide specified documents, including a KRA PIN, a bank statement for 1 year, and proof of their relationship in Kenya.",
+   "https://www.primebank.co.ke/wp-content/uploads/2026/09/Account-Opening-Requirements-Individual.pdf",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "The government provides the right for foreign and domestic private entities to establish and own business enterprises and engage in all forms of economic activity. The page lists sector restrictions, including Kenyan ownership requirements for derivatives exchanges, private security firms, and insurance companies.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/kenya",
+   true
+  ]
+ },
+ "KG": {
+  "bank_account": [
+   1,
+   "For a non-resident, the page lists a foreign passport or other recognized identification document, with a certified translation. It also lists a document confirming the right to stay or reside in Kyrgyzstan, if necessary.",
+   "https://ksbc.kg/media/cash_services/useful/%D0%A1%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%B4%D0%BE%D0%BA_%D0%B4%D0%BB%D1%8F_%D0%A4%D0%9B_Eng.pdf",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page says LLC founders may be individuals or legal entities, including foreign ones, and foreign legal entities may create branches or representative offices. Registration is carried out in digital form in some cases.",
+   "https://invest.gov.kg/en/invest-compass/business/setup",
+   true
+  ]
+ },
+ "KR": {
+  "nomad_visa": [
+   2,
+   "F-1-D Workation Visa. Initial stay: 1 year.",
+   "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761493",
+   true,
+   "2026-12-12",
+   "F-1-D Workation Visa"
+  ],
+  "long_stay": [
+   2,
+   "F-1-D Workation Visa. May be extended 1 year at a time, up to 3 years in total (as stated on a 2026 official embassy page).",
+   "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761493",
+   true,
+   "2026-12-12",
+   "F-1-D Workation Visa"
+  ],
+  "tax_clarity": [
+   1,
+   "The manual says that, in principle, a resident is an individual who has had a domicile or place of residence in Korea for at least 183 days. It also says foreign residents’ foreign-source income may be taxable, with an exception for certain short-term residents.",
+   "https://www.nts.go.kr/upload/english/sub/2020%20Year-End%20Tax%20Settlement%20Manual%20for%20Foreigners_English.pdf",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The page says resident foreigners can open a bank account, but lists a resident foreigner registration certificate and passport as required documents. It defines a resident foreigner as someone who has been in Korea for more than 6 months.",
+   "https://english.seoul.go.kr/service/living/convenience/1-banking/",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page says foreigners follow basically the same incorporation procedures as Koreans, with two additional steps for foreign-invested companies. It describes filings with KOTRA, a foreign exchange bank, the court registry office, and a tax office; it does not say the company can be registered online.",
+   "https://www.investkorea.org/ik-en/cntnts/i-351/web.do",
+   true
+  ]
+ },
+ "KY": {
+  "bank_account": [
+   1,
+   "The page lists a passport as an acceptable form of ID and says non-resident clients need a reference letter or current account statement from a reputable bank; a valid work permit is required if applicable. It also requires proof of residential address.",
+   "https://www.rbcroyalbank.com/caribbean/personal/banking-accounts.html?country=cayman",
+   true
+  ]
+ },
+ "KZ": {
+  "nomad_visa": [
+   2,
+   "Neo Nomad Visa (B12-1). Initial stay: 1 year. Income threshold: 3,000 USD per month.",
+   "https://www.gov.kz/uploads/2025/2/19/d79373170d20305395432e0d15db1acc_original.116081.pdf",
+   true,
+   "2026-12-12",
+   "Neo Nomad Visa (B12-1)"
+  ],
+  "long_stay": [
+   1,
+   "Neo Nomad Visa (B12-1). Yes: can be extended for up to 1 additional year on an application to the Ministry of Internal Affairs.",
+   "https://www.gov.kz/uploads/2025/2/19/d79373170d20305395432e0d15db1acc_original.116081.pdf",
+   true,
+   "2026-12-12",
+   "Neo Nomad Visa (B12-1)"
+  ],
+  "tax_clarity": [
+   1,
+   "The page sets out conditions for an individual’s center of vital interests to be located in Kazakhstan and identifies categories recognized as residents regardless of residence period. It does not provide guidance specifically for foreign remote workers or how their foreign income is taxed.",
+   "https://www.gov.kz/org/kgd-akmola/documents/details/1084149?lang=en",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The page lists a foreign passport and documents confirming a ЖСН and the right to stay in Kazakhstan as required items for opening a bank account.",
+   "https://www.gov.kz/service-card/548/step/562",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Online registration steps exist, but foreign participation requires additional documents, and the one-hour online route applies to private entrepreneurship legal entities, not every company type.",
+   "https://www.gov.kz/services/3932?lang=en",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "By law, foreign and domestic private firms may establish and own business enterprises, and no sectors are completely closed to foreign investors. Restrictions include a 20 percent ceiling on foreign ownership of media outlets, a 49 percent limit on domestic and international air transportation services, and prohibitions on foreign ownership of pension funds and agricultural land.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/kazakhstan",
+   true
+  ]
+ },
+ "LC": {
+  "tax_clarity": [
+   1,
+   "The Act says residents are generally assessed on income from sources inside or outside Saint Lucia, while non-residents are assessed on income from sources in Saint Lucia. It also says a resident individual who is not ordinarily resident includes foreign-source income only to the extent it is received in Saint Lucia.",
+   "http://www.attorneygeneralchambers.com/laws-of-saint-lucia/income-tax-act/section-8",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The page lists requirements for “Individual (Non Nationals/Non Residents),” including a passport, a second form of government-issued identification, and items 2 and 3 required of nationals. It also requires a recent reference letter or account statement from a reputable financial institution.",
+   "https://bosldigital.bankofsaintlucia.com/instructions",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Local laws do not place any limits on the amount of foreign ownership or control in establishing a business, and there are no laws forcing local ownership in specified sectors. The page notes that trade licenses and other approvals may be required.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/saint-lucia",
+   true
+  ]
+ },
+ "LK": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Visa (DNV). Initial stay: 1 year. Income threshold: 2,000 USD per month. Fees: USD 500 per year for the main applicant; USD 500 per year for a spouse; USD 500 per year for each dependant.",
+   "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf",
+   true,
+   "2026-12-12",
+   "Digital Nomad Visa (DNV)"
+  ],
+  "long_stay": [
+   2,
+   "Digital Nomad Visa (DNV). Renewable annually. For an extension, the official PDF also requires proof of tax registration with the Inland Revenue Department, in addition to the first-issuance documents.",
+   "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf",
+   true,
+   "2026-12-12",
+   "Digital Nomad Visa (DNV)"
+  ],
+  "tax_clarity": [
+   1,
+   "Section 69 says an individual is resident in Sri Lanka if present there for 183 days or more in any twelve-month period that commences or ends during the year. Sections 71 and 74 address foreign-source income, but the page does not provide guidance specifically for remote workers.",
+   "https://www.ird.gov.lk/en/publications/Acts_Income%20Tax_2017/IRA_Cons_Act_-_2025_Changes.pdf",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The page says a non-national resident in or outside Sri Lanka is eligible for an Inward Investment Account. For individuals, it lists a valid passport, account opening application, KYC form, FATCA declaration, and other documents stipulated by the bank as required.",
+   "https://www.peoplesbank.lk/foreign-currancy/",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page describes manual and online registration of a private company. It says a company with shares issued to a foreign investor requires BOI approval or must not violate the specified limitations under section 3 of the cited gazette notification.",
+   "https://srilankatradeportal.gov.lk/index.php?id=40&r=searchProcedure%2Fview1",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "Sri Lanka permits 100 percent foreign ownership across most economic sectors, but prohibits or limits foreign ownership in several sectors. It imposes a 40 percent foreign ownership cap on specified activities.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/sri-lanka",
+   true
+  ]
+ },
+ "LV": {
+  "nomad_visa": [
+   2,
+   "Long-term visa for remote work. Initial stay: 1 year. Income threshold: 4,538 EUR per month.",
+   "https://www.pmlp.gov.lv/en/receiving-long-term-visa-remote-work",
+   true,
+   "2026-12-12",
+   "Long-term visa for remote work"
+  ],
+  "tax_clarity": [
+   1,
+   "The page says a person is considered a Latvian tax resident if their declared place of residence is in Latvia or they stay in Latvia for 183 days or longer in any 12-month period beginning or ending in the tax year. It also describes factors used to determine residency under tax treaties.",
+   "https://www.vid.gov.lv/lv/rezidences-statusa-noteiksana",
+   true
+  ],
+  "bank_account": [
+   1,
+   "Individuals from Latvia, the EU, EEA, Switzerland, or the United Kingdom can apply to open an account remotely; clients from other countries are invited to the bank’s Client Service Centre. For an individual, the listed documents include a passport or ID card and, if the client is not a resident of Latvia, proof of the country of tax residence; additional documents may be requested.",
+   "https://bluorbank.lv/en/frequently-asked-questions/opening-a-bank-account",
+   true
+  ],
+  "business_registration": [
+   2,
+   "The page describes an online service to register a new limited liability company. It also specifies a submission requirement for foreign nationals with legal ties to Latvia who have not been assigned a Latvian personal identity number.",
+   "https://apraksti.ur.gov.lv/en/register/registration-register-enterprises/summary",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Both domestic and foreign private entities have the right to establish and own business enterprises and engage in all forms of commercial activity, except those expressly prohibited by law. Government approval is required before significant ownership interests are transferred in the energy, telecommunications, and media sectors.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/latvia",
+   true
+  ]
+ },
+ "MD": {
+  "nomad_visa": [
+   2,
+   "The page describes granting and extending a right of residence for digital nomads working remotely under an employment or service contract with a legal entity registered outside Moldova. It requires proof of monthly income for the last 6 months and provides for extension of the residence right.",
+   "https://igm.gov.md/en/imigrare/sederea-provizorie/munca/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte",
+   true
+  ],
+  "long_stay": [
+   2,
+   "The page lists documents for extending the right of residence for digital nomads, including those working under an employment or service contract. It does not state a limit on extensions or that the right leads to permanent residence.",
+   "https://igm.gov.md/en/imigrare/sederea-provizorie/munca/cererea-privind-acordarea-prelungirea-dreptului-de-sedere-in-scop-de-nomad-digital-precum-si-lista-de-acte",
+   true
+  ],
+  "bank_account": [
+   2,
+   "For non-residents, the page lists a passport of the country of origin (in original) or a residence permit, and other documents, as the case may be. It says a current account can be opened at any of the bank’s subdivisions.",
+   "https://micb.md/en/services/contul-curent/",
+   true
+  ],
+  "business_registration": [
+   2,
+   "Foreign investors may establish companies without physical presence in Moldova. Documents required for state registration may be submitted electronically, signed with an electronic signature, via the Public Services Portal.",
+   "https://www.invest.gov.md/wp-content/uploads/2026/06/Investor-Guide-EN-2026.pdf",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "Both joint ventures and wholly foreign-owned companies may be set up in Moldova. Foreigners are prohibited from owning agricultural or forest land, and high-risk strategic investments require prior government approval.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/moldova",
+   true
+  ]
+ },
+ "ME": {
+  "nomad_visa": [
+   2,
+   "Temporary residence permit for digital nomads, valid up to two years. Applicants must provide an employment contract or other proof that they work electronically for a foreign company or their own company not registered in Montenegro.",
+   "https://digitalnomads.gov.me/article/legal-status-for-nomads",
+   true
+  ],
+  "long_stay": [
+   2,
+   "The permit can be extended for a maximum of two more years; a new one can be issued six months after the previous permit expires.",
+   "https://digitalnomads.gov.me/article/legal-status-for-nomads",
+   true
+  ],
+  "tax_clarity": [
+   1,
+   "A person is a Montenegrin tax resident with a home or centre of business and life interests in Montenegro, or a stay of more than 183 days in a tax year; residents are taxed on income earned in Montenegro and abroad. Nothing specific to digital nomad permit holders.",
+   "https://wapi.gov.me/download/d93f2f4f-b97b-44fc-9409-7bf26be031c1?version=1.0",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The bank says non-residents can open a transaction account. Foreign citizens must submit a passport or other identity document and a certified copy of a temporary residence permit, a temporary residence and work permit, or another document proving uninterrupted residence in Montenegro of less than one year.",
+   "https://ucbank.me/en/frequently-asked-questions/individuals/accounts",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page lists a copy of the passport for a foreign founder and describes registration of a foreign company’s part in Montenegro. It does not say that registration can be completed online.",
+   "https://mia.gov.me/en/invest-in-mne/regulations/register-business/",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Foreign entities can own 100 percent of a domestic company. The page says there are no limits on foreign control or on establishing companies in Montenegro.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/montenegro",
+   true
+  ]
+ },
+ "MS": {
+  "tax_clarity": [
+   1,
+   "The page says that if you were away from Montserrat for a total of at least 183 days in any 12-month period and do not have a permanent place of abode in Montserrat, you may be a non-resident for tax purposes. It says to contact Inland Revenue for a determination of your tax residency status.",
+   "https://mcrs.gov.ms/individual-tax-information/",
+   true
+  ]
+ },
+ "MT": {
+  "tax_clarity": [
+   2,
+   "This regulation says eligible holders of a nomad residence permit pay 10% tax on chargeable income from authorised remote work, subject to double-taxation relief. It also provides a 12-month period during which that income is not taxable, subject to the stated conditions.",
+   "https://legislation.mt/eli/sl/123.210/eng/pdf",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The page says a Maltese Residence Permit is required for non-EU citizens and lists documents confirming a link with Malta, such as a work contract, study acceptance letter, or rental agreement. It does not state that non-residents can open an account.",
+   "https://www.hsbc.com.mt/international/open-an-account/",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Private foreign investors are free to make equity arrangements as they wish, from joint ventures to full equity ownership, subject to national security vetting. Security risk screening applies to specified sectors, and some sectors, such as electricity generation, are still not open to private entities.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/malta",
+   true
+  ]
+ },
+ "MU": {
+  "long_stay": [
+   2,
+   "The Premium Visa allows a non-citizen to stay in Mauritius for one year, renewable.",
+   "https://passport.govmu.org/passport/?page_id=595",
+   true
+  ],
+  "tax_clarity": [
+   1,
+   "A resident individual includes a person present in Mauritius for 183 days or more in the income year, or 270 days or more in the 2 preceding income years. Foreign income is taxable in the hand of the resident.",
+   "https://www.mra.mu/index.php/individuals/foreign-income",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The checklist lists a valid residence permit, occupation permit or UID card for a Foreigner Resident. It also lists a valid passport and additional requirements for a Foreigner Non-Resident, including certified documents.",
+   "https://www.sbmgroup.mu/sites/default/files/2025-11/KYC%20-%20Document%20Checklist.pdf",
+   true
+  ],
+  "business_registration": [
+   2,
+   "Incorporation of companies can be effected either online or by submitting the required documents at the office of the Registrar of Companies. The page lists a copy of passport for non-citizens and says that if there are no local residents, an investor’s permit delivered by the EDB is required.",
+   "https://companies.govmu.org/cbrd/incorporation-of-a-domestic-company/",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "A company incorporated in Mauritius can be 100 percent foreign owned with no minimum capital. Foreign involvement is restricted in some activities, including broadcasting, sugar production, publishing, and certain tourism operations; broadcasting and sugar have stated foreign-ownership caps.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/mauritius",
+   true
+  ]
+ },
+ "MY": {
+  "nomad_visa": [
+   2,
+   "DE Rantau Nomad Pass (MDEC, Malaysia's digital economy agency): 12-month pass; applicants need a signed employment contract that states the remote work arrangement, and minimum annual income of USD 36,000 (tech) or USD 60,000 (non-tech). New applications were closed 1 to 30 Nov 2026 and MDEC says they resume 1 Dec 2026.",
+   "https://www.mdec.my/expats-announcements/enhanced-de-rantau-nomad-pass-framework-and-temporary-closure-of-new-application-submissions",
+   true,
+   "2026-12-12",
+   "DE Rantau Nomad Pass"
+  ],
+  "long_stay": [
+   2,
+   "From 1 Dec 2026 the Enhanced DE Rantau Nomad Pass Framework lets holders renew in blocks of up to 12 months, up to four years in total (MDEC announcement, 29 Oct 2026).",
+   "https://www.mdec.my/expats-announcements/enhanced-de-rantau-nomad-pass-framework-and-temporary-closure-of-new-application-submissions",
+   true,
+   "2026-12-12",
+   "DE Rantau Nomad Pass"
+  ],
+  "foreign_ownership": [
+   1,
+   "Partial. Coded from source text: there continue to exist requirements for local equity participation within specific sectors... this limitation most commonly manifests as a 70-30 equity split between foreign investors (maximum 70 percent) and bumiputera entities (minimum 30 percent).",
+   "https://www.state.gov/reports/2025-investment-climate-statements/malaysia",
+   true
+  ]
+ },
+ "NA": {
+  "nomad_visa": [
+   2,
+   "Namibia Digital Nomad Visa.",
+   "https://www.nipdb.com/digital-nomad-visa",
+   true,
+   "2026-12-12",
+   "Namibia Digital Nomad Visa"
+  ],
+  "long_stay": [
+   0,
+   "The page says the Namibia Digital Nomad Visa is non-renewable and applicants can only reapply 12 months after the date of expiry. It also says no change of condition is allowed on this visa.",
+   "https://www.nipdb.com/digital-nomad-visa",
+   true
+  ],
+  "tax_clarity": [
+   1,
+   "The Act imposes normal tax on taxable income received by or accrued to a person. It does not provide remote-worker guidance or a foreign-worker tax residency test in the supplied text.",
+   "https://www.namra.org.na/documents/cms/uploaded/income-tax-act-24-of-1981-debf9c72ad.pdf",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The page says there are no restrictions on foreigners’ ability to open bank accounts. It says non-residents must open a “non-resident” account to facilitate loan repayments.",
+   "https://www.state.gov/reports/2026-investment-climate-statements/namibia",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page describes registration of a foreign company incorporated outside Namibia that has established a place of business in Namibia. It lists forms and documents to submit but does not say registration can be completed online.",
+   "https://www.bipa.na/business-registration/companies/external/",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "The page says there are no general mandatory limits on foreign ownership and that, with limited exceptions, all sectors are open to foreign investment. It notes that some sectors require joint ownership with a local firm.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/namibia",
+   true
+  ]
+ },
+ "NP": {
+  "tax_clarity": [
+   1,
+   "The Act defines a resident individual to include someone whose usual place of residence is in Nepal or who is in Nepal for 183 days or more within a continuous 365-day period. It says a resident person's income is taxable regardless of its source.",
+   "https://www.moljpa.gov.np/public/uploads/%E0%A4%86%E0%A4%AF%E0%A4%95%E0%A4%B0%20%E0%A4%90%E0%A4%A8%2C%20%E0%A5%A8%E0%A5%A6%E0%A5%AB%E0%A5%AE-2.pdf",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Foreigners may invest only in private limited and public limited companies registered with the Company Register Office; proprietorship and partnership firms are excluded. The page says online filing of required documents has been introduced for company registration.",
+   "https://www.investnepal.gov.np/portal/index.php?p1=content&p2=9",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "Outside of restricted sectors, foreign investment up to 100 percent ownership is permitted in most sectors. The page lists several excluded sectors, including small and cottage enterprises, real estate, retail business, and mass media.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/nepal",
+   true
+  ]
+ },
+ "NZ": {
+  "tax_clarity": [
+   1,
+   "The page explains that tax residency is different from immigration status and that a person becomes a New Zealand tax resident after more than 183 days in any 12-month period or by having a permanent place of abode. It does not give remote-worker-specific guidance on how foreign income is taxed.",
+   "https://www.ird.govt.nz/international/individuals/tax-residency-status-for-individuals",
+   true
+  ],
+  "bank_account": [
+   1,
+   "People living overseas may apply if they plan to move to New Zealand within the next 180 days, and non-New Zealand citizens must hold an eligible visa. Applicants need certified copies of their passport and proof of address.",
+   "https://www.westpac.co.nz/accounts-cards/open-a-new-zealand-bank-account-from-overseas/",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "Foreign investment is generally encouraged without discrimination, but restrictions apply to certain types of land, significant business assets, and fishing quotas. The page also notes separate limitations on foreign ownership of strategic businesses, such as Air New Zealand and Chorus Limited.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/new-zealand",
+   true
+  ]
+ },
+ "PA": {
+  "tax_clarity": [
+   1,
+   "The page says individuals are considered tax residents in Panama if they stay in the country for more than 183 consecutive or alternate days in the same fiscal year or the immediately preceding year. It identifies foreign independent workers and salaried workers among those who may need an NT tax number.",
+   "https://dgi.mef.gob.pa/Ruc/Ruc-NTNatural",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "Foreign and domestic entities have the right to establish, own, and dispose of business interests in virtually all forms of remunerative activity, with exceptions for retail trade, media, and some professions. Panama limits foreign ownership in retail, maritime, and media sectors, requiring most firm owners in these areas to be Panamanian.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/panama",
+   true
+  ]
+ },
+ "PH": {
+  "foreign_ownership": [
+   1,
+   "Partial. Coded from source text: The Philippines' Foreign Investment Negative List (FINL) outlines sectors in which foreign investment is restricted.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/philippines",
+   true
+  ],
+  "nomad_visa": [
+   1,
+   "Executive Order No. 86 (24 Apr 2025) authorises the Department of Foreign Affairs to issue a Digital Nomad Visa. Applicants must show proof of remote work and income from outside the Philippines; maximum stay one year, renewable. The live eVisaPH visa list I read today does not show it, so I could not confirm applications are open.",
+   "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/98965",
+   true
+  ],
+  "startup_visa": [
+   1,
+   "Republic Act 11337 (Innovative Startup Act), section 13, directs the Department of Foreign Affairs to create startup owner, employee and investor visas. I did not confirm that they are being issued.",
+   "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/88693",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Securities and Exchange Commission online registration portal. The page would not load today.",
+   "https://esparc.sec.gov.ph/application/select-one-sec",
+   false
+  ]
+ },
+ "PT": {
+  "nomad_visa": [
+   2,
+   "Portugal D8 (remote professional activity).",
+   "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+   true,
+   "2026-12-12",
+   "Portugal D8 (remote professional activity)"
+  ],
+  "foreign_ownership": [
+   2,
+   "Yes. Coded from source text: There are no legal restrictions in Portugal on foreign investment, with the exception of certain sensitive sectors.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/portugal",
+   true
+  ]
+ },
+ "RO": {
+  "tax_clarity": [
+   1,
+   "The guide says an individual present in Romania for periods totaling more than 183 days during any period of 12 consecutive months may be considered resident. It states that a Romanian tax resident is subject to income tax on income from any source, both in Romania and outside Romania.",
+   "https://static.anaf.ro/static/10/Anaf/AsistentaContribuabili_r/Ghid_rezidenta_2023_EN.pdf",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The page says non-resident citizens can open a current account by visiting any bank branch. EU/EEA/Swiss citizens may use a passport or national identity card; non-EU citizens need a passport, along with a personal tax identification number and proof of domicile.",
+   "https://intreb.bancatransilvania.ro/persoanele-fizice-nerezidente-isi-pot-deschida-cont/",
+   true
+  ]
+ },
+ "SC": {
+  "bank_account": [
+   2,
+   "Absa Seychelles lists a valid passport as mandatory for non-residents and foreigners, plus a valid GOP or residency permit if applicable. The bank's own page.",
+   "https://www.absa.sc/customer-information-required/",
+   true
+  ],
+  "business_registration": [
+   1,
+   "The page says that upon government approval of a business concept, a business or company can be registered at the Registration Division. It does not say registration can be completed online, and notes a requirement for foreigners applying for a building change of use.",
+   "https://investinseychelles.com/investors-guide/start-your-business",
+   true
+  ]
+ },
+ "SI": {
+  "nomad_visa": [
+   2,
+   "Temporary residence permit for digital nomads. Initial stay: Up to 1 year.",
+   "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+   true,
+   "2026-12-12",
+   "Temporary residence permit for digital nomads"
+  ],
+  "long_stay": [
+   0,
+   "The digital nomad permit is for up to one year and cannot be extended. Holders may apply during its validity for another type of temporary residence permit, and may reapply for the nomad permit six months after expiry.",
+   "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+   true,
+   "2026-12-12",
+   "Temporary residence permit for digital nomads"
+  ],
+  "tax_clarity": [
+   1,
+   "The page says residents of Slovenia are taxed on income earned in Slovenia and abroad, while non-residents are taxed on income originating in Slovenia. It also says a person working abroad may be considered a Slovenian resident if they have a registered permanent residence in Slovenia where their family lives.",
+   "https://www.fu.gov.si/en/life_events_individuals/i_work_and_receive_income_from_abroad/",
+   true
+  ],
+  "business_registration": [
+   2,
+   "The page says anyone may register a company and that non-residents must obtain a Slovenian tax number before setting one up. Applicants with a digital certificate may establish a business via the Slovenian Business Point portal.",
+   "https://spot.gov.si/en/info/company-registration/how-to-register-a-company-in-slovenia",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "Both foreign and domestic private entities have the right to establish and own business enterprises, and Slovenia has relatively few formal limits on foreign ownership or control. The page describes investment screening for certain sectors and sector-specific restrictions, including a 20 percent cap on private ownership of individual gaming companies.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/slovenia",
+   true
+  ]
+ },
+ "TH": {
+  "long_stay": [
+   2,
+   "LTR visa, Work-from-Thailand Professional: first stay of five years, extendable for five more if qualifications are met. Requires average income of USD 80,000 a year over two years (USD 40,000 with a master's degree) and an employment contract with an established overseas company.",
+   "https://ltr.boi.go.th/",
+   true,
+   "2026-12-12",
+   "LTR Visa — Work-from-Thailand Professional"
+  ],
+  "nomad_visa": [
+   2,
+   "Destination Thailand Visa (DTV), workcation category: valid 5 years, multiple entry, up to 180 days per entry. Applicants must show an employment contract or certificate, or a professional portfolio showing remote worker or freelancer status, plus at least 500,000 baht in funds.",
+   "https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/Required_Documents_for_DTV.pdf",
+   true,
+   "2026-12-12",
+   "Destination Thailand Visa (DTV) — workcation / remote-work category"
+  ],
+  "startup_visa": [
+   2,
+   "SMART S visa: a renewable 2-year visa for founders of a certified technology startup in Thailand who hold at least 25 percent of its capital or a director role. Needs 600,000 baht on deposit for 3 months and health insurance (Board of Investment).",
+   "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+   true
+  ],
+  "bank_account": [
+   1,
+   "Each Thai bank sets its own rules. Many ask foreigners for a work permit; some accept a passport plus a supporting document such as an embassy letter or a foreign bank SWIFT request. The government page was last updated 17 Jan 2023.",
+   "https://thailand.go.th/issue-focus-detail/006_049",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Board of Investment One Start One Stop guide to registering a limited company; the memorandum of association needs at least three founders or promoters. The page says it was last updated 17 May 2015.",
+   "https://osos.boi.go.th/EN/how-to/135/Registering-a-Business/",
+   true
+  ],
+  "tax_clarity": [
+   1,
+   "Revenue Department guidance: Thai-sourced income is taxable; foreign-sourced income earned from 1 Jan 2024 is taxable if the person stays in Thailand 180 days or more in the year and remits it to Thailand. Nothing written for nomad visa holders.",
+   "https://rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "The Foreign Business Act of 1999 bars foreigners (including Thai companies with half or more foreign capital) from a wide range of businesses without a licence or exemption. US investors under the Treaty of Amity and Economic Relations are largely exempt (US State Department, 2025 Investment Climate Statement).",
+   "https://www.state.gov/reports/2025-investment-climate-statements/thailand",
+   true
+  ]
+ },
+ "TR": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Visa. Income threshold: 3,000 USD per month.",
+   "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
+   true,
+   "2026-12-12",
+   "Digital Nomad Visa"
+  ],
+  "tax_clarity": [
+   2,
+   "The communiqué exempts foreign-source income of qualifying individuals treated as resident in Türkiye from income tax for 20 years, subject to specified prior-residence and tax-liability conditions. It says only individuals may benefit and provides application and exemption-certificate requirements.",
+   "https://www.resmigazete.gov.tr/eskiler/2026/07/20260704-14.htm",
+   true
+  ],
+  "bank_account": [
+   1,
+   "The page says applicants need a valid passport or, if applicable, a valid residence permit, a Foreigner’s Identification Number or Tax Identification Number, and proof of a valid residence address in Turkey. It does not state that non-residents can open an account.",
+   "https://www.isbank.com.tr/en/become-our-customer",
+   true
+  ],
+  "foreign_ownership": [
+   2,
+   "There are no general limits on foreign ownership or control. Investors can establish a business in Türkiye irrespective of nationality or place of residence.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/turkey",
+   true
+  ]
+ },
+ "TW": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Visitor Visa. Initial stay: 6 months (multiple-entry visitor visa).",
+   "https://www.boca.gov.tw/cp-158-7718-c0382-2.html",
+   true,
+   "2026-12-12",
+   "Digital Nomad Visitor Visa"
+  ],
+  "tax_clarity": [
+   1,
+   "The page says an individual without registered residence in the R.O.C. who stays for 183 days or longer is an R.O.C. resident for income-tax purposes. Individuals not meeting the listed resident categories are non-residents.",
+   "https://www.ntbt.gov.tw/english/singlehtml/71b35f4132414a35a91daf5aeebbb801?cntId=f1926a3127914fbcbd8a414bb146f9cc",
+   true
+  ],
+  "bank_account": [
+   2,
+   "A foreign natural person without a residence certificate can open a deposit account by presenting a passport with a valid entry visa (or stamp sealed) or an overseas compatriot identity certificate, and a “Record of ID No. in the Republic of China”.",
+   "https://www.banking.gov.tw/en/home.jsp?id=201&parentpath=0%2C179",
+   true
+  ]
+ },
+ "UY": {
+  "foreign_ownership": [
+   2,
+   "Uruguay’s legal system treats foreign and national investments equally, and the government does not require nationals to own shares or foreign equity to be reduced over time. The page notes a few limited sectors involving national security and limited legal government monopolies where foreign investment is not permitted.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/uruguay",
+   true
+  ]
+ },
+ "VN": {
+  "foreign_ownership": [
+   1,
+   "Partial. Coded from source text: Vietnam has some statutory restrictions on foreign investment, including FOLs or requirements for joint partnerships... Regulations introduced in March 2021 identified 25 business lines in which foreigners are prohibited to invest and 59 other business lines with restrictions in place.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/vietnam",
+   true
+  ],
+  "nomad_visa": [
+   0,
+   "I found no remote-work visa category in the consolidated Law on Entry, Exit, Transit and Residence of Foreigners in Vietnam (Official Gazette, April 2026). A draft resolution submitted to the National Assembly on 8 Nov 2026 proposes controlled pilot schemes for foreign remote workers; it is not law (reported by Vietnam Investment Review).",
+   "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/10/469192-1775620625_v1_1775783105_signed.pdf",
+   true
+  ],
+  "tax_clarity": [
+   1,
+   "Law on Personal Income Tax No. 109/2025/QH15 is published in the Official Gazette. I did not confirm the 1 July 2026 start date or the residency test on that page.",
+   "https://congbao.chinhphu.vn/van-ban/luat-so-109-2025-qh15-468671.htm",
+   false
+  ],
+  "business_registration": [
+   1,
+   "Government business registration portal. The page would not load today.",
+   "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
+   false
+  ]
+ },
+ "ZA": {
+  "nomad_visa": [
+   2,
+   "Remote Work Visitor's Visa (section 11(1)(b)(iv)). Initial stay: Exceeding 3 months up to 3 years. Income threshold: 650,796 ZAR per year.",
+   "https://www.dha.gov.za/images/notices/8october24/Remote_Work_Visa_-_requirements_-_9_Oct_2024.pdf",
+   true,
+   "2026-12-12",
+   "Remote Work Visitor's Visa (section 11(1)(b)(iv))"
+  ],
+  "tax_clarity": [
+   1,
+   "The page explains that South African tax residence is determined by ordinary residence or physical presence, and refers to the physical-presence test. It also says residents must meet the 183 and 60 full days requirements for the foreign employment income exemption.",
+   "https://www.sars.gov.za/individuals/tax-during-all-life-stages-and-events/foreign-employment-income-exemption/",
+   true
+  ],
+  "bank_account": [
+   2,
+   "The page offers non-resident banking to people living outside South Africa, Lesotho, Namibia and Eswatini. It says applicants need certified copies of a valid passport, proof of address not older than 3 months, 3 Months’ statements from their offshore bank account, and proof of income.",
+   "https://www.standardbank.co.za/southafrica/personal/products-and-services/bank-with-us/foreign-nationals/non-residents",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "Foreign investors may establish domestic entities and register foreign-owned entities. The page identifies limits including a 49 percent cap for foreign ownership of private security companies and a 20 percent limit on foreign interests in commercial broadcasting licensees.",
+   "https://www.state.gov/reports/2025-investment-climate-statements/south-africa",
+   true
+  ]
+ },
+ "MX": {
+  "nomad_visa": [
+   0,
+   "No remote-work visa on the official Mexican pages I read. The Temporary Resident visa (stays over 180 days and under 4 years, for people not planning to be employed in Mexico) accepts an employer letter confirming the company agrees the applicant will work remotely from Mexico, with at least USD 4,500 a month after tax for six months. Remote work proof is optional: an average bank balance of USD 74,500 also qualifies. Mexican consulate page.",
+   "https://consulmex.sre.gob.mx/orlando/images/pdfs/2026/TEMPORARY_RESIDENCE_english.pdf",
+   true
+  ],
+  "long_stay": [
+   1,
+   "Temporary Resident visa: stays of more than 180 days and under 4 years, for people not planning to be employed in Mexico (Mexican consulate page). The pages I read do not describe renewal or a route to permanent residence.",
+   "https://consulmex.sre.gob.mx/nuevayork/images/2026_4_VisaResidenteTemporal.pdf",
+   true
+  ],
+  "bank_account": [
+   1,
+   "Scotiabank Mexico opens accounts for non-resident foreigners at bilingual branches with a current passport and a migratory document. The bank's own page.",
+   "https://www.scotiabank.com.mx/servicios-bancarios/bank-account-non-resident-foreigners.aspx",
+   true
+  ],
+  "business_registration": [
+   1,
+   "Government SME portal (VUMIPYMES): a company is created through a notary, then entered in the commercial registry and the tax register (RFC). Foreigners create a Foreign Account with a passport or migratory document.",
+   "https://ventanillamipymes.economia.gob.mx/nueva-empresa/",
+   true
+  ],
+  "foreign_ownership": [
+   1,
+   "Partial. Certain professional and technical services, development banks and land transportation of passengers and cargo are reserved entirely for Mexican nationals, and some sectors are reserved for the State (US State Department, 2025 Investment Climate Statement).",
+   "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
+   true
+  ]
+ },
+ "changes": [
+  {
+   "country": "AE",
+   "factor": "nomad_visa",
+   "old": {
+    "score": 2,
+    "note": "UAE (Dubai) Virtual Working Programme / remote work visa.",
+    "source_url": "https://www.visitdubai.com/en/invest-in-dubai/live-and-work/visas-and-entry/work-remotely-from-dubai",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "Dubai virtual work residence permit: one year, renewable, self-sponsored. Applicants must show proof of remote work for an organisation outside the UAE and a monthly income of at least USD 3,500.",
+    "source_url": "https://gdrfad.gov.ae/en/services/f52024e3-b812-11ed-5210-4cd98f768936",
+    "verified": true
+   },
+   "reason": "Cited tourism page would not load; confirmed on the Dubai immigration authority (GDRFA) service page, which also confirms the proof-of-remote-work requirement."
+  },
+  {
+   "country": "CZ",
+   "factor": "tax_clarity",
+   "old": {
+    "score": 2,
+    "note": "The Financial Administration responds to a query about work performed exclusively online from Australia for a Czech organization. It says that, if the worker is a Czech tax nonresident, this work does not create Czech-source income and is taxed in Australia as part of worldwide income.",
+    "source_url": "https://app.fs.gov.cz/dotazy-verejnosti/dotaz/danova-rezidence-a-prijmy-ze-zahranici-2779",
+    "verified": false
+   },
+   "new": {
+    "score": 1,
+    "note": "The Financial Administration's published answer covers tax residency for someone working online from abroad for a Czech organisation. It is general residency guidance, nothing written for Digital Nomad Program holders.",
+    "source_url": "https://app.fs.gov.cz/dotazy-verejnosti/dotaz/danova-rezidence-a-prijmy-ze-zahranici-2779",
+    "verified": true
+   },
+   "reason": "Page is a general tax-residency answer, not guidance for nomad visa holders, so Partial, not Strong."
+  },
+  {
+   "country": "HR",
+   "factor": "tax_clarity",
+   "old": {
+    "score": 1,
+    "note": "The Act defines a resident as a natural person with permanent or habitual residence in Croatia and taxes a resident’s income acquired in Croatia or abroad. It also lists receipts from employment or activity for an employer not registered in Croatia based on digital-nomad status as exempt from income tax.",
+    "source_url": "https://porezna-uprava.gov.hr/Regulations/Regulation/income-tax-act/144",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "The Income Tax Act excludes receipts from employment or activity for an employer not registered in Croatia when earned by a person with digital nomad status; residents are otherwise taxed on income from Croatia and abroad.",
+    "source_url": "https://porezna-uprava.gov.hr/Regulations/Regulation/income-tax-act/144",
+    "verified": true
+   },
+   "reason": "Page has a nomad-specific tax rule, so Strong, not Partial."
+  },
+  {
+   "country": "HR",
+   "factor": "bank_account",
+   "old": {
+    "score": 1,
+    "note": "The bank says non-residents can open accounts in EUR or foreign currency. Opening a non-resident account requires an OIB issued by the Croatian Tax Administration; the page does not specify passport or other documents.",
+    "source_url": "https://www.zaba.hr/home/en/centre-for-non-residents",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "Zagrebacka banka's Centre for Non-Residents serves individuals living abroad without a Croatian residence permit over 183 days; non-residents can open accounts in euro and foreign currencies. The bank's own page.",
+    "source_url": "https://www.zaba.hr/home/en/centre-for-non-residents",
+    "verified": true
+   },
+   "reason": "Page says non-residents can open accounts, so Strong, not Partial."
+  },
+  {
+   "country": "ID",
+   "factor": "foreign_ownership",
+   "old": {
+    "score": 2,
+    "note": "Yes. Coded from source text: the new investment list set a default principle that all business sectors are open for investment unless otherwise stipulated... Although hundreds of sectors that were previously closed or subject to foreign ownership caps are now, in theory, 100 percent open to foreign investment, in practice, technical and sectoral regulations may stipulate different or conflicting requirements",
+    "source_url": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+    "verified": false
+   },
+   "new": {
+    "score": 1,
+    "note": "All business sectors are open by default and hundreds are in theory 100 percent open to foreign investment, but technical and sectoral regulations can set different requirements (US State Department, 2025 Investment Climate Statement).",
+    "source_url": "https://www.state.gov/reports/2025-investment-climate-statements/indonesia",
+    "verified": true
+   },
+   "reason": "Sector rules still apply, so Partial, not Strong."
+  },
+  {
+   "country": "KZ",
+   "factor": "business_registration",
+   "old": {
+    "score": 2,
+    "note": "The page provides an online registration process using a Digital Signature and says registration is available for legal entities with foreign participation. It also states that online registration of private entrepreneurship legal entities (excluding JSCs) takes 1 hour.",
+    "source_url": "https://www.gov.kz/services/3932?lang=en",
+    "verified": false
+   },
+   "new": {
+    "score": 1,
+    "note": "Online registration steps exist, but foreign participation requires additional documents, and the one-hour online route applies to private entrepreneurship legal entities, not every company type.",
+    "source_url": "https://www.gov.kz/services/3932?lang=en",
+    "verified": true
+   },
+   "reason": "Foreign founders need extra documents, so Partial, not Strong."
+  },
+  {
+   "country": "ME",
+   "factor": "nomad_visa",
+   "old": {
+    "score": 2,
+    "note": "The page says foreigners working electronically for a foreign company or their own company not registered in Montenegro may apply for a temporary residence permit for a digital nomad. The permit is valid for up to two years and can be extended for up to two more years.",
+    "source_url": "https://digitalnomads.gov.me/article/legal-status-for-nomads",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "Temporary residence permit for digital nomads, valid up to two years. Applicants must provide an employment contract or other proof that they work electronically for a foreign company or their own company not registered in Montenegro.",
+    "source_url": "https://digitalnomads.gov.me/article/legal-status-for-nomads",
+    "verified": true
+   },
+   "reason": "Cited page would not load directly; confirmed on the same official Montenegro digital nomads site."
+  },
+  {
+   "country": "ME",
+   "factor": "long_stay",
+   "old": {
+    "score": 2,
+    "note": "A digital nomad's residence permit is valid for up to two years and can be extended for a maximum of two more years. A new one can be issued six months after the temporary residence permit expires.",
+    "source_url": "https://digitalnomads.gov.me/article/legal-status-for-nomads",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "The permit can be extended for a maximum of two more years; a new one can be issued six months after the previous permit expires.",
+    "source_url": "https://digitalnomads.gov.me/article/legal-status-for-nomads",
+    "verified": true
+   },
+   "reason": "Confirmed on the official Montenegro digital nomads site."
+  },
+  {
+   "country": "ME",
+   "factor": "tax_clarity",
+   "old": {
+    "score": 2,
+    "note": "Article 32d grants an income-tax exemption to a person earning personal or self-employment income from an employer not registered in Montenegro, based on having digital nomad status. Article 3 defines a tax resident as a person with a residence or center of business and life interests in Montenegro, or who stays there for more than 183 days in the tax year.",
+    "source_url": "https://wapi.gov.me/download/d93f2f4f-b97b-44fc-9409-7bf26be031c1?version=1.0",
+    "verified": false
+   },
+   "new": {
+    "score": 1,
+    "note": "A person is a Montenegrin tax resident with a home or centre of business and life interests in Montenegro, or a stay of more than 183 days in a tax year; residents are taxed on income earned in Montenegro and abroad. Nothing specific to digital nomad permit holders.",
+    "source_url": "https://wapi.gov.me/download/d93f2f4f-b97b-44fc-9409-7bf26be031c1?version=1.0",
+    "verified": true
+   },
+   "reason": "General residency test, not written for remote workers, so Partial, not Strong."
+  },
+  {
+   "country": "MY",
+   "factor": "nomad_visa",
+   "old": {
+    "score": 2,
+    "note": "DE Rantau Nomad Pass. Initial stay: 3 to 12 months (Professional Visit Pass). Fees: Processing fee RM1,080.00 per applicant (incl. 8% SST) and RM540.00 per dependent (incl. 8% SST), non-refundable. Separate Immigration Pass fee RM90 per three months or RM360 per year, payable at endorsement.",
+    "source_url": "https://www.mdec.my/md-programmes/digital-nomad-pass",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "DE Rantau Nomad Pass (MDEC, Malaysia's digital economy agency): 12-month pass; applicants need a signed employment contract that states the remote work arrangement, and minimum annual income of USD 36,000 (tech) or USD 60,000 (non-tech). New applications were closed 1 to 30 Nov 2026 and MDEC says they resume 1 Dec 2026.",
+    "source_url": "https://www.mdec.my/expats-announcements/enhanced-de-rantau-nomad-pass-framework-and-temporary-closure-of-new-application-submissions",
+    "verified": true
+   },
+   "reason": "Cited page had no text today; MDEC's announcement and FAQ give the terms. Directory score kept."
+  },
+  {
+   "country": "MY",
+   "factor": "long_stay",
+   "old": {
+    "score": 2,
+    "note": "DE Rantau Nomad Pass. Up to three 12-month renewals, for a maximum total stay of 48 months, subject to continued eligibility and approval.",
+    "source_url": "https://www.mdec.my/md-programmes/digital-nomad-pass",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "From 1 Dec 2026 the Enhanced DE Rantau Nomad Pass Framework lets holders renew in blocks of up to 12 months, up to four years in total (MDEC announcement, 29 Oct 2026).",
+    "source_url": "https://www.mdec.my/expats-announcements/enhanced-de-rantau-nomad-pass-framework-and-temporary-closure-of-new-application-submissions",
+    "verified": true
+   },
+   "reason": "Cited page had no text today; MDEC announcement confirms renewals up to four years."
+  },
+  {
+   "country": "SC",
+   "factor": "bank_account",
+   "old": {
+    "score": 1,
+    "note": "A valid passport is mandatory for non-residents/foreigners. The page also lists a valid GOP or residency permit for foreigners, if applicable, among other documents for individuals.",
+    "source_url": "https://www.absa.sc/customer-information-required/",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "Absa Seychelles lists a valid passport as mandatory for non-residents and foreigners, plus a valid GOP or residency permit if applicable. The bank's own page.",
+    "source_url": "https://www.absa.sc/customer-information-required/",
+    "verified": true
+   },
+   "reason": "Passport is the mandatory document, so Strong, not Partial."
+  },
+  {
+   "country": "SI",
+   "factor": "long_stay",
+   "old": {
+    "score": 0,
+    "note": "Temporary residence permit for digital nomads. Cannot be extended. May reapply 6 months after expiry. During validity, may apply for another type of temporary residence permit for a different purpose of stay.",
+    "source_url": "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+    "verified": false
+   },
+   "new": {
+    "score": 0,
+    "note": "The digital nomad permit is for up to one year and cannot be extended. Holders may apply during its validity for another type of temporary residence permit, and may reapply for the nomad permit six months after expiry.",
+    "source_url": "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+    "verified": true
+   },
+   "reason": "Note clarified from the official page; level unchanged at Absent."
+  },
+  {
+   "country": "TH",
+   "factor": "nomad_visa",
+   "old": {
+    "score": 2,
+    "note": "Destination Thailand Visa (DTV) — workcation / remote-work category. Initial stay: 180 days per entry. Fees: 10,000 THB (official MFA infographic, July 2024).",
+    "source_url": "https://www.thaievisa.go.th/visa/dtv-visa",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "Destination Thailand Visa (DTV), workcation category: valid 5 years, multiple entry, up to 180 days per entry. Applicants must show an employment contract or certificate, or a professional portfolio showing remote worker or freelancer status, plus at least 500,000 baht in funds.",
+    "source_url": "https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/Required_Documents_for_DTV.pdf",
+    "verified": true
+   },
+   "reason": "Cited thaievisa.go.th page showed a maintenance notice today. Confirmed on Ministry of Foreign Affairs documents. Removed the 10,000 baht fee: not on the pages I read, and embassy fees differ (GBP 300 in London, 52,000 yen in Japan). Score unchanged."
+  },
+  {
+   "country": "TH",
+   "factor": "long_stay",
+   "old": {
+    "score": 2,
+    "note": "LTR Visa — Work-from-Thailand Professional. Yes: first stay of five years, extendable for five more years if qualifications are met (10-year renewable visa).",
+    "source_url": "https://ltr.boi.go.th/",
+    "verified": false
+   },
+   "new": {
+    "score": 2,
+    "note": "LTR visa, Work-from-Thailand Professional: first stay of five years, extendable for five more if qualifications are met. Requires average income of USD 80,000 a year over two years (USD 40,000 with a master's degree) and an employment contract with an established overseas company.",
+    "source_url": "https://ltr.boi.go.th/",
+    "verified": true
+   },
+   "reason": "Read on the Board of Investment LTR page today; note now states the proof-of-remote-work and income terms. Score unchanged."
+  },
+  {
+   "country": "TH",
+   "factor": "startup_visa",
+   "old": {
+    "score": 2,
+    "note": "SMART S visa for technology-based startup entrepreneurs, run by the Board of Investment.",
+    "source_url": "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+    "verified": true
+   },
+   "new": {
+    "score": 2,
+    "note": "SMART S visa: a renewable 2-year visa for founders of a certified technology startup in Thailand who hold at least 25 percent of its capital or a director role. Needs 600,000 baht on deposit for 3 months and health insurance (Board of Investment).",
+    "source_url": "https://smart-visa.boi.go.th/smart/pages/smart_s.html",
+    "verified": true
+   },
+   "reason": "Read today; note now states the terms. Score unchanged."
+  },
+  {
+   "country": "TH",
+   "factor": "bank_account",
+   "old": {
+    "score": 1,
+    "note": "Government guide to the documents foreigners need to open a bank account.",
+    "source_url": "https://thailand.go.th/issue-focus-detail/006_049",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Each Thai bank sets its own rules. Many ask foreigners for a work permit; some accept a passport plus a supporting document such as an embassy letter or a foreign bank SWIFT request. The government page was last updated 17 Jan 2023.",
+    "source_url": "https://thailand.go.th/issue-focus-detail/006_049",
+    "verified": true
+   },
+   "reason": "Read today; note states what the page says and its date. Score unchanged."
+  },
+  {
+   "country": "TH",
+   "factor": "business_registration",
+   "old": {
+    "score": 1,
+    "note": "Board of Investment One Start One Stop guide to registering a business.",
+    "source_url": "https://osos.boi.go.th/EN/how-to/135/Registering-a-Business/",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Board of Investment One Start One Stop guide to registering a limited company; the memorandum of association needs at least three founders or promoters. The page says it was last updated 17 May 2015.",
+    "source_url": "https://osos.boi.go.th/EN/how-to/135/Registering-a-Business/",
+    "verified": true
+   },
+   "reason": "Read today; flagged that the page is dated 2015. Score unchanged."
+  },
+  {
+   "country": "TH",
+   "factor": "tax_clarity",
+   "old": {
+    "score": 1,
+    "note": "Revenue Department guidance on how foreigners pay tax.",
+    "source_url": "https://rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Revenue Department guidance: Thai-sourced income is taxable; foreign-sourced income earned from 1 Jan 2024 is taxable if the person stays in Thailand 180 days or more in the year and remits it to Thailand. Nothing written for nomad visa holders.",
+    "source_url": "https://rd.go.th/fileadmin/user_upload/lorkhor/newspr/2024/FOREIGNERS_PAY_TAX2024.pdf",
+    "verified": true
+   },
+   "reason": "Read today; note now states the rule. Score unchanged."
+  },
+  {
+   "country": "TH",
+   "factor": "foreign_ownership",
+   "old": {
+    "score": 1,
+    "note": "Partial. Thai laws restrict foreign ownership in certain sectors (banking, insurance, telecommunications), and the Foreign Business Act reserves three lists of activities, including accounting, legal, architectural and engineering services, advertising, hotels and guided tours. Restricted businesses must have under 50 percent foreign share capital unless exempt.",
+    "source_url": "https://www.state.gov/reports/2025-investment-climate-statements/thailand",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "The Foreign Business Act of 1999 bars foreigners (including Thai companies with half or more foreign capital) from a wide range of businesses without a licence or exemption. US investors under the Treaty of Amity and Economic Relations are largely exempt (US State Department, 2025 Investment Climate Statement).",
+    "source_url": "https://www.state.gov/reports/2025-investment-climate-statements/thailand",
+    "verified": true
+   },
+   "reason": "Read today; note rewritten to what the page states. Score unchanged."
+  },
+  {
+   "country": "MX",
+   "factor": "nomad_visa",
+   "old": null,
+   "new": {
+    "score": 0,
+    "note": "No remote-work visa on the official Mexican pages I read. The Temporary Resident visa (stays over 180 days and under 4 years, for people not planning to be employed in Mexico) accepts an employer letter confirming the company agrees the applicant will work remotely from Mexico, with at least USD 4,500 a month after tax for six months. Remote work proof is optional: an average bank balance of USD 74,500 also qualifies. Mexican consulate page.",
+    "source_url": "https://consulmex.sre.gob.mx/orlando/images/pdfs/2026/TEMPORARY_RESIDENCE_english.pdf",
+    "verified": true
+   },
+   "reason": "New entry. Under Lily's rule (proof of remote work required) the Temporary Resident visa does not count as a remote work visa, so Absent. If Lily counts the employer-letter route, this would be Partial (1)."
+  },
+  {
+   "country": "MX",
+   "factor": "long_stay",
+   "old": {
+    "score": 1,
+    "note": "(existing note not shown)",
+    "source_url": "https://consulmex.sre.gob.mx/orlando/images/pdfs/2026/TEMPORARY_RESIDENCE_english.pdf",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Temporary Resident visa: stays of more than 180 days and under 4 years, for people not planning to be employed in Mexico (Mexican consulate page). The pages I read do not describe renewal or a route to permanent residence.",
+    "source_url": "https://consulmex.sre.gob.mx/nuevayork/images/2026_4_VisaResidenteTemporal.pdf",
+    "verified": true
+   },
+   "reason": "Cited Orlando consulate PDF has no duration; the New York consulate page gives the 180-day to 4-year range. Score unchanged."
+  },
+  {
+   "country": "MX",
+   "factor": "bank_account",
+   "old": {
+    "score": 1,
+    "note": "(existing)",
+    "source_url": "https://www.scotiabank.com.mx/servicios-bancarios/bank-account-non-resident-foreigners.aspx",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Scotiabank Mexico opens accounts for non-resident foreigners at bilingual branches with a current passport and a migratory document. The bank's own page.",
+    "source_url": "https://www.scotiabank.com.mx/servicios-bancarios/bank-account-non-resident-foreigners.aspx",
+    "verified": true
+   },
+   "reason": "Read today; note states what the page says. Score unchanged."
+  },
+  {
+   "country": "MX",
+   "factor": "business_registration",
+   "old": {
+    "score": 1,
+    "note": "(existing)",
+    "source_url": "https://ventanillamipymes.economia.gob.mx/nueva-empresa/",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Government SME portal (VUMIPYMES): a company is created through a notary, then entered in the commercial registry and the tax register (RFC). Foreigners create a Foreign Account with a passport or migratory document.",
+    "source_url": "https://ventanillamipymes.economia.gob.mx/nueva-empresa/",
+    "verified": true
+   },
+   "reason": "Read today; note states what the page says. Score unchanged."
+  },
+  {
+   "country": "MX",
+   "factor": "foreign_ownership",
+   "old": {
+    "score": 1,
+    "note": "Partial. Certain professional and technical services, development banks and land transportation of passengers and cargo are reserved entirely for Mexican nationals.",
+    "source_url": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Partial. Certain professional and technical services, development banks and land transportation of passengers and cargo are reserved entirely for Mexican nationals, and some sectors are reserved for the State (US State Department, 2025 Investment Climate Statement).",
+    "source_url": "https://www.state.gov/reports/2025-investment-climate-statements/mexico",
+    "verified": true
+   },
+   "reason": "Read today; confirmed Partial."
+  },
+  {
+   "country": "VN",
+   "factor": "nomad_visa",
+   "old": null,
+   "new": {
+    "score": 0,
+    "note": "I found no remote-work visa category in the consolidated Law on Entry, Exit, Transit and Residence of Foreigners in Vietnam (Official Gazette, April 2026). A draft resolution submitted to the National Assembly on 8 Nov 2026 proposes controlled pilot schemes for foreign remote workers; it is not law (reported by Vietnam Investment Review).",
+    "source_url": "https://congbaocdn.chinhphu.vn/180507251028987904/2026/4/10/469192-1775620625_v1_1775783105_signed.pdf",
+    "verified": true
+   },
+   "reason": "New entry. No qualifying route in force, so Absent."
+  },
+  {
+   "country": "VN",
+   "factor": "tax_clarity",
+   "old": {
+    "score": 1,
+    "note": "Law on Personal Income Tax No. 109/2025/QH15, in force from 1 July 2026 (official Government gazette).",
+    "source_url": "https://congbao.chinhphu.vn/van-ban/luat-so-109-2025-qh15-468671.htm",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Law on Personal Income Tax No. 109/2025/QH15 is published in the Official Gazette. I did not confirm the 1 July 2026 start date or the residency test on that page.",
+    "source_url": "https://congbao.chinhphu.vn/van-ban/luat-so-109-2025-qh15-468671.htm",
+    "verified": false
+   },
+   "reason": "Page loaded but gave only the law's title today, so I could not read the substance. Verified set back to false."
+  },
+  {
+   "country": "VN",
+   "factor": "business_registration",
+   "old": {
+    "score": 1,
+    "note": "(existing)",
+    "source_url": "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Government business registration portal. The page would not load today.",
+    "source_url": "https://dangkykinhdoanh.gov.vn/en/Pages/default.aspx",
+    "verified": false
+   },
+   "reason": "Page returned an error today; could not re-read. Verified set back to false."
+  },
+  {
+   "country": "PH",
+   "factor": "nomad_visa",
+   "old": {
+    "score": 1,
+    "note": "(existing)",
+    "source_url": "https://www.lawphil.net/executive/execord/eo2025/eo_86_2025.html",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Executive Order No. 86 (24 Apr 2025) authorises the Department of Foreign Affairs to issue a Digital Nomad Visa. Applicants must show proof of remote work and income from outside the Philippines; maximum stay one year, renewable. The live eVisaPH visa list I read today does not show it, so I could not confirm applications are open.",
+    "source_url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/98965",
+    "verified": true
+   },
+   "reason": "Read the order on the Supreme Court e-library. It requires proof of remote work. Partial kept: authorised, but no live application page found."
+  },
+  {
+   "country": "PH",
+   "factor": "startup_visa",
+   "old": {
+    "score": 1,
+    "note": "(existing)",
+    "source_url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/88693",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Republic Act 11337 (Innovative Startup Act), section 13, directs the Department of Foreign Affairs to create startup owner, employee and investor visas. I did not confirm that they are being issued.",
+    "source_url": "https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/88693",
+    "verified": true
+   },
+   "reason": "Read today; the cited page is the law, which does create the visas. Partial kept."
+  },
+  {
+   "country": "PH",
+   "factor": "business_registration",
+   "old": {
+    "score": 1,
+    "note": "(existing)",
+    "source_url": "https://esparc.sec.gov.ph/application/select-one-sec",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Securities and Exchange Commission online registration portal. The page would not load today.",
+    "source_url": "https://esparc.sec.gov.ph/application/select-one-sec",
+    "verified": false
+   },
+   "reason": "Page returned an error today; could not re-read. Verified set back to false."
+  },
+  {
+   "country": "GE",
+   "factor": "startup_visa",
+   "old": {
+    "score": 1,
+    "note": "Government residency guide describes innovative startup status (employee salaries exempt from income tax for 3 years) and small business status.",
+    "source_url": "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Government guide describes innovative startup status (employee salaries exempt from income tax for 3 years) and small business status. It does not describe a startup visa.",
+    "source_url": "https://parentapi.doit.gov.ge/uploads/0d821fd3e6004e0087fbbef5555ff12b.pdf",
+    "verified": false
+   },
+   "reason": "Read the guide today: it covers tax status, not a visa, so the lever is not supported. Verified set back to false; consider removing."
+  },
+  {
+   "country": "EE",
+   "factor": "business_registration",
+   "old": {
+    "score": 1,
+    "note": "Official e-Business Register: a private limited company can be started online with minimum capital of 1 euro cent. Founders may be natural or legal persons.",
+    "source_url": "https://ariregister.rik.ee/eng/application/start",
+    "verified": true
+   },
+   "new": {
+    "score": 1,
+    "note": "Official e-Business Register: a private limited company can be started online with minimum capital of 1 euro cent; founders may be natural or legal persons. The page does not mention foreign founders specifically.",
+    "source_url": "https://ariregister.rik.ee/eng/application/start",
+    "verified": true
+   },
+   "reason": "Read today; note clarified. Score unchanged."
+  }
+ ],
+ "conflicts": [
+  {
+   "country": "BM",
+   "factor": "nomad_visa",
+   "directory": "Active, score 2",
+   "official_page": "https://forms.gov.bm/work-from-bermuda/faq",
+   "says": "Work From Bermuda officially concluded on 28 Feb 2025 and no more applications are accepted.",
+   "action": "Kept the directory value, unverified. Recommend Lily checks whether Bermuda has a successor programme."
+  },
+  {
+   "country": "RO",
+   "factor": "nomad_visa",
+   "directory": "Active, score 2, cites https://www.mae.ro/en/node/2054",
+   "official_page": "https://www.mae.ro/en/node/2054",
+   "says": "The page covers the long-stay employment visa and does not mention remote work or digital nomads.",
+   "action": "Kept the directory value, unverified."
+  },
+  {
+   "country": "MY",
+   "factor": "nomad_visa",
+   "directory": "Active, score 2",
+   "official_page": "https://www.mdec.my/expats-announcements/enhanced-de-rantau-nomad-pass-framework-and-temporary-closure-of-new-application-submissions",
+   "says": "New applications were closed 1 to 30 Nov 2026 and resume 1 Dec 2026 under an enhanced framework.",
+   "action": "Score kept at 2 (open again from 1 Dec per MDEC); note updated."
+  }
+ ],
+ "meta": {
+  "generated": "2026-12-12",
+  "checked": "2026-12-12",
+  "note": "Entries are [score, note, source_url, verified]; directory-origin visa entries keep their 6-field shape. Only entries I could read today with verified=true, or that I corrected, are included. Items not listed here are left as they were (still Unverified).",
+  "verified_unchanged_count": 195,
+  "verified_unchanged": [
+   "AD.long_stay",
+   "AD.tax_clarity",
+   "AD.bank_account",
+   "AD.business_registration",
+   "AD.foreign_ownership",
+   "AE.business_registration",
+   "AE.foreign_ownership",
+   "AG.tax_clarity",
+   "AG.bank_account",
+   "AG.foreign_ownership",
+   "AI.tax_clarity",
+   "AI.business_registration",
+   "AL.bank_account",
+   "AL.foreign_ownership",
+   "AR.nomad_visa",
+   "AR.long_stay",
+   "AR.tax_clarity",
+   "AR.bank_account",
+   "AW.tax_clarity",
+   "AW.bank_account",
+   "AW.business_registration",
+   "BB.nomad_visa",
+   "BB.long_stay",
+   "BB.tax_clarity",
+   "BB.bank_account",
+   "BB.foreign_ownership",
+   "BG.nomad_visa",
+   "BG.long_stay",
+   "BG.bank_account",
+   "BG.business_registration",
+   "BG.foreign_ownership",
+   "BH.tax_clarity",
+   "BH.foreign_ownership",
+   "BM.long_stay",
+   "BM.bank_account",
+   "BR.nomad_visa",
+   "BR.long_stay",
+   "BR.tax_clarity",
+   "BR.business_registration",
+   "BR.foreign_ownership",
+   "BS.bank_account",
+   "BS.foreign_ownership",
+   "BZ.nomad_visa",
+   "BZ.bank_account",
+   "BZ.business_registration",
+   "BZ.foreign_ownership",
+   "CO.foreign_ownership",
+   "CV.nomad_visa",
+   "CV.bank_account",
+   "CV.business_registration",
+   "CV.foreign_ownership",
+   "CW.tax_clarity",
+   "CW.bank_account",
+   "CY.tax_clarity",
+   "CY.bank_account",
+   "CY.foreign_ownership",
+   "CZ.nomad_visa",
+   "CZ.bank_account",
+   "CZ.business_registration",
+   "CZ.long_stay",
+   "DM.tax_clarity",
+   "DM.bank_account",
+   "DM.business_registration",
+   "DM.foreign_ownership",
+   "EC.nomad_visa",
+   "EC.tax_clarity",
+   "EC.bank_account",
+   "EC.business_registration",
+   "EC.long_stay",
+   "EC.foreign_ownership",
+   "EE.nomad_visa",
+   "EE.foreign_ownership",
+   "ES.nomad_visa",
+   "ES.long_stay",
+   "ES.foreign_ownership",
+   "GD.nomad_visa",
+   "GD.long_stay",
+   "GD.tax_clarity",
+   "GD.foreign_ownership",
+   "GE.foreign_ownership",
+   "GR.nomad_visa",
+   "GR.long_stay",
+   "GR.tax_clarity",
+   "GR.foreign_ownership",
+   "HR.nomad_visa",
+   "HR.long_stay",
+   "HR.business_registration",
+   "HR.foreign_ownership",
+   "HU.nomad_visa",
+   "HU.long_stay",
+   "HU.tax_clarity",
+   "HU.business_registration",
+   "HU.foreign_ownership",
+   "ID.nomad_visa",
+   "IS.tax_clarity",
+   "IS.bank_account",
+   "IS.business_registration",
+   "IS.foreign_ownership",
+   "IT.nomad_visa",
+   "IT.tax_clarity",
+   "IT.bank_account",
+   "IT.foreign_ownership",
+   "JP.nomad_visa",
+   "JP.long_stay",
+   "JP.tax_clarity",
+   "JP.bank_account",
+   "JP.business_registration",
+   "JP.foreign_ownership",
+   "KE.nomad_visa",
+   "KE.long_stay",
+   "KE.tax_clarity",
+   "KE.bank_account",
+   "KE.foreign_ownership",
+   "KG.bank_account",
+   "KG.business_registration",
+   "KR.nomad_visa",
+   "KR.long_stay",
+   "KR.tax_clarity",
+   "KR.bank_account",
+   "KR.business_registration",
+   "KY.bank_account",
+   "KZ.nomad_visa",
+   "KZ.long_stay",
+   "KZ.tax_clarity",
+   "KZ.bank_account",
+   "KZ.foreign_ownership",
+   "LC.tax_clarity",
+   "LC.bank_account",
+   "LC.foreign_ownership",
+   "LK.nomad_visa",
+   "LK.long_stay",
+   "LK.tax_clarity",
+   "LK.bank_account",
+   "LK.business_registration",
+   "LK.foreign_ownership",
+   "LV.nomad_visa",
+   "LV.tax_clarity",
+   "LV.bank_account",
+   "LV.business_registration",
+   "LV.foreign_ownership",
+   "MD.nomad_visa",
+   "MD.long_stay",
+   "MD.bank_account",
+   "MD.business_registration",
+   "MD.foreign_ownership",
+   "ME.bank_account",
+   "ME.business_registration",
+   "ME.foreign_ownership",
+   "MS.tax_clarity",
+   "MT.tax_clarity",
+   "MT.bank_account",
+   "MT.foreign_ownership",
+   "MU.long_stay",
+   "MU.tax_clarity",
+   "MU.bank_account",
+   "MU.business_registration",
+   "MU.foreign_ownership",
+   "MY.foreign_ownership",
+   "NA.nomad_visa",
+   "NA.long_stay",
+   "NA.tax_clarity",
+   "NA.bank_account",
+   "NA.business_registration",
+   "NA.foreign_ownership",
+   "NP.tax_clarity",
+   "NP.business_registration",
+   "NP.foreign_ownership",
+   "NZ.tax_clarity",
+   "NZ.bank_account",
+   "NZ.foreign_ownership",
+   "PA.tax_clarity",
+   "PA.foreign_ownership",
+   "PH.foreign_ownership",
+   "PT.nomad_visa",
+   "PT.foreign_ownership",
+   "RO.tax_clarity",
+   "RO.bank_account",
+   "SC.business_registration",
+   "SI.nomad_visa",
+   "SI.tax_clarity",
+   "SI.business_registration",
+   "SI.foreign_ownership",
+   "TR.nomad_visa",
+   "TR.tax_clarity",
+   "TR.bank_account",
+   "TR.foreign_ownership",
+   "TW.nomad_visa",
+   "TW.tax_clarity",
+   "TW.bank_account",
+   "UY.foreign_ownership",
+   "VN.foreign_ownership",
+   "ZA.nomad_visa",
+   "ZA.tax_clarity",
+   "ZA.bank_account",
+   "ZA.foreign_ownership"
+  ],
+  "still_unverified": [
+   {
+    "k": "AD.nomad_visa",
+    "reason": "Proof-of-remote-work requirement not seen on the cited page."
+   },
+   {
+    "k": "AE.tax_clarity",
+    "reason": "The cited Federal Tax Authority page did not show the residency rules in the text I could read."
+   },
+   {
+    "k": "AG.nomad_visa",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "AG.business_registration",
+    "reason": "Page does not say whether foreigners can register a company."
+   },
+   {
+    "k": "AI.nomad_visa",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "AL.nomad_visa",
+    "reason": "Page lists a Digital Mover permit reason but does not state a remote-work requirement."
+   },
+   {
+    "k": "AL.tax_clarity",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "AL.business_registration",
+    "reason": "Page does not say whether a company can be registered online or by foreigners."
+   },
+   {
+    "k": "BG.tax_clarity",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "BH.bank_account",
+    "reason": "Source is a Thomson Reuters page, not an official or bank page."
+   },
+   {
+    "k": "BM.nomad_visa",
+    "reason": "Official Bermuda page says Work From Bermuda ended on 28 Feb 2025 and takes no new applications; directory says Active."
+   },
+   {
+    "k": "BS.nomad_visa",
+    "reason": "Proof-of-remote-work requirement not seen on the cited page."
+   },
+   {
+    "k": "BZ.tax_clarity",
+    "reason": "Source is an OECD tax profile, not an official Belize page."
+   },
+   {
+    "k": "CO.nomad_visa",
+    "reason": "Cited page is a general visa form that does not mention remote work."
+   },
+   {
+    "k": "CR.nomad_visa",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "CV.tax_clarity",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "CW.nomad_visa",
+    "reason": "Cited page announces @HOME in Curacao but does not describe the permit terms."
+   },
+   {
+    "k": "CW.business_registration",
+    "reason": "Page requires a business establishment permit but does not state the foreigner rules."
+   },
+   {
+    "k": "DM.nomad_visa",
+    "reason": "Proof-of-remote-work requirement not seen on the cited page."
+   },
+   {
+    "k": "GD.bank_account",
+    "reason": "Page not confirmed."
+   },
+   {
+    "k": "GE.nomad_visa",
+    "reason": "Cited law page describes general visa and residence rules, not a remote-work permit."
+   },
+   {
+    "k": "GE.bank_account",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "IS.nomad_visa",
+    "reason": "Cited page is about other permits; I could not confirm on it that the remote-worker visa is closed."
+   },
+   {
+    "k": "KG.nomad_visa",
+    "reason": "Page describes the programme but does not state the proof-of-remote-work rule or duration."
+   },
+   {
+    "k": "KG.tax_clarity",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "KG.long_stay",
+    "reason": "Page does not say whether the status can be renewed."
+   },
+   {
+    "k": "KY.nomad_visa",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "LC.business_registration",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "MS.nomad_visa",
+    "reason": "Proof-of-remote-work requirement not seen on the cited page."
+   },
+   {
+    "k": "MT.nomad_visa",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "MU.nomad_visa",
+    "reason": "Proof-of-remote-work requirement not seen on the cited page."
+   },
+   {
+    "k": "NP.bank_account",
+    "reason": "Source is a bank blog and does not confirm foreign nationals' eligibility."
+   },
+   {
+    "k": "NZ.nomad_visa",
+    "reason": "Proof-of-remote-work requirement not seen on the cited page."
+   },
+   {
+    "k": "PA.nomad_visa",
+    "reason": "Cited page is the migration home page and does not describe a remote-worker visa."
+   },
+   {
+    "k": "PA.bank_account",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "PA.business_registration",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "RO.nomad_visa",
+    "reason": "The cited Romanian MAE page (long-stay visas) does not mention a remote-work or nomad visa."
+   },
+   {
+    "k": "RO.business_registration",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "SC.tax_clarity",
+    "reason": "Source is an OECD tax profile, not an official Seychelles page."
+   },
+   {
+    "k": "SC.nomad_visa",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "TR.business_registration",
+    "reason": "Page does not say whether foreigners can register a company."
+   },
+   {
+    "k": "TW.business_registration",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "TW.long_stay",
+    "reason": "Cited page describes the application but not extension or residence."
+   },
+   {
+    "k": "UY.nomad_visa",
+    "reason": "Cited page is a provisional ID for stays under 180 days and does not mention remote work."
+   },
+   {
+    "k": "UY.tax_clarity",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "UY.bank_account",
+    "reason": "Cited page would not load today."
+   },
+   {
+    "k": "UY.long_stay",
+    "reason": "Cited page is a provisional ID for stays under 180 days; it does not confirm the nomad renewal terms."
+   },
+   {
+    "k": "ZA.business_registration",
+    "reason": "Cited page would not load today."
+   }
+  ],
+  "not_in_scope": [
+   "double_tax_treaties (Nomadino, not in levers.json)",
+   "TH.nomad_event, TH.community, MY.nomad_event, EE.nomad_event (community and events, separate job)",
+   "GE.bank_account (hackathon keepUnverified; Bank of Georgia page did not load)"
+  ],
+  "spend_note": "Exa spend logged in exa_ledger.jsonl"
+ }
+}

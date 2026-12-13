@@ -1,0 +1,243 @@
+{
+ "deduction": 5,
+ "checked": "2026-12-12",
+ "note": "Days a standard tourist ETA or eVisa lets a visitor stay, from the official page where I could read one. Countries not listed (China, Syria, South Sudan, Togo, Somalia, Chile, Sao Tome and Principe) kept the old 25 because no stay length was found.",
+ "countries": {
+  "AU": {
+   "type": "eta",
+   "days": 90,
+   "per": {},
+   "src": "https://japan.embassy.gov.au/tkyo/ETA601.html",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Australian Government embassy page on the Electronic Travel Authority (subclass 601): stays of up to 3 months per visit for tourism, visiting family or friends, or business visits."
+  },
+  "CA": {
+   "type": "eta",
+   "days": 180,
+   "per": {},
+   "src": "https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1016",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "IRCC: most visitors can stay in Canada for up to 6 months; visa-exempt air travellers need an eTA first. The border officer may allow less."
+  },
+  "CI": {
+   "type": "eta",
+   "days": 90,
+   "per": {},
+   "src": "https://www.ivorianconsulategm.org/visitingivorycoast",
+   "ok": false,
+   "checked": "2026-12-12",
+   "note": "Consulate page: electronic visa (biometric visa on arrival) for stays of up to 90 days. Not read on the national portal, so Unverified."
+  },
+  "GB": {
+   "type": "eta",
+   "days": 180,
+   "per": {},
+   "src": "https://www.gov.uk/eta",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "GOV.UK: an electronic travel authorisation lets you travel to the UK for up to 6 months for tourism or visiting family."
+  },
+  "KE": {
+   "type": "eta",
+   "days": 90,
+   "per": {},
+   "src": "https://mfa.go.ke/travel-to-kenya",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Kenya Ministry of Foreign and Diaspora Affairs: the eTA is valid for a stay of up to 90 days."
+  },
+  "NZ": {
+   "type": "eta",
+   "days": 90,
+   "per": {
+    "GB": 180
+   },
+   "src": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Immigration New Zealand: the NZeTA allows stays of 3 months per visit, or 6 months for UK citizens."
+  },
+  "PK": {
+   "type": "eta",
+   "days": 30,
+   "per": {},
+   "src": "https://salampakistan.gov.pk/faq",
+   "ok": false,
+   "checked": "2026-12-12",
+   "note": "Government of Pakistan FAQ: tourist visa on arrival valid for a stay of up to 30 days, issued after an ETA. Unverified because the ETA page itself gives no stay length."
+  },
+  "PG": {
+   "type": "eta",
+   "days": 60,
+   "per": {},
+   "src": "https://icsa.gov.pg/explore-visa/visit/visitor",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "PNG Immigration and Citizenship Service Authority: visitor eVisa, longest stay 60 days, can be extended."
+  },
+  "US": {
+   "type": "eta",
+   "days": 90,
+   "per": {},
+   "src": "https://www.cbp.gov/travel/international-visitors/esta",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "US Customs and Border Protection: an approved ESTA allows multiple visits of up to 90 days each."
+  },
+  "AZ": {
+   "type": "e-visa",
+   "days": 30,
+   "per": {},
+   "src": "https://evisa.gov.az/conditions",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Official e-visa portal: valid for 90 days with 30 days permission to stay."
+  },
+  "BJ": {
+   "type": "e-visa",
+   "days": 30,
+   "per": {},
+   "src": "https://evisa.bj/faqs",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Official e-Visa platform: the standard single-entry e-Visa is for 30 days (a 90-day multiple-entry option also exists; I use the standard 30)."
+  },
+  "BT": {
+   "type": "e-visa",
+   "days": 90,
+   "per": {},
+   "src": "https://www.visit.doi.gov.bt/help/faq",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Bhutan Department of Immigration: foreigners can stay as a tourist for a maximum of 90 days."
+  },
+  "CM": {
+   "type": "e-visa",
+   "days": 90,
+   "per": {},
+   "src": "https://cites.org/sites/default/files/eng/prog/Rosewood_2024/E-Notif-2024-059_Visa_process.pdf",
+   "ok": false,
+   "checked": "2026-12-12",
+   "note": "CITES notification quoting Cameroon rules: the e-Visa holder may stay up to 90 days. Not read on a Cameroon government page, so Unverified."
+  },
+  "CD": {
+   "type": "e-visa",
+   "days": 7,
+   "per": {},
+   "src": "https://evisa.gouv.cd/",
+   "ok": false,
+   "checked": "2026-12-12",
+   "note": "DR Congo e-visa portal, as described by secondary guides: the tourist eVisa (visa volant) is for 7 days, single entry. Unverified."
+  },
+  "CU": {
+   "type": "e-visa",
+   "days": 90,
+   "per": {},
+   "src": "https://www.cubatravel.cu/en/useful-information/regulations-and-formalities",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Cuba Travel (official tourism site): the maximum stay in Cuba as a tourist is 90 days, extendable for 90 more."
+  },
+  "GQ": {
+   "type": "e-visa",
+   "days": 90,
+   "per": {},
+   "src": "https://www.gov.uk/foreign-travel-advice/equatorial-guinea/entry-requirements",
+   "ok": false,
+   "checked": "2026-12-12",
+   "note": "UK FCDO entry requirements: short-term visas are valid for 90 days. Not read on an Equatorial Guinea government page, so Unverified."
+  },
+  "GA": {
+   "type": "e-visa",
+   "days": 90,
+   "per": {},
+   "src": "https://evisa.dgdi.ga/",
+   "ok": false,
+   "checked": "2026-12-12",
+   "note": "Gabon e-visa portal (DGDI), as quoted by a secondary guide: single entry, 1 to 3 months. I use the 3-month maximum. Unverified."
+  },
+  "GN": {
+   "type": "e-visa",
+   "days": 90,
+   "per": {},
+   "src": "https://www.paf.gov.gn/visa/",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Guinea border police: visa validity not exceeding ninety days."
+  },
+  "IN": {
+   "type": "e-visa",
+   "days": 30,
+   "per": {},
+   "src": "https://indianvisaonline.gov.in/evisa/",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Indian Government e-Visa page: the e-Tourist visa for 30 days (one-year and five-year e-Tourist visas also exist; I use the standard 30)."
+  },
+  "LY": {
+   "type": "e-visa",
+   "days": 30,
+   "per": {},
+   "src": "https://evisa.gov.ly/visa-types",
+   "ok": false,
+   "checked": "2026-12-12",
+   "note": "Libya e-visa portal; the 30-day maximum stay is stated by secondary guides. Unverified."
+  },
+  "MM": {
+   "type": "e-visa",
+   "days": 28,
+   "per": {},
+   "src": "https://tourism.gov.mm/en/e-visa",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Myanmar Ministry of Hotels and Tourism: the length of stay is 28 days from the date of arrival."
+  },
+  "NG": {
+   "type": "e-visa",
+   "days": 90,
+   "per": {},
+   "src": "https://immigration.gov.ng/nigerian-visa/",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Nigeria Immigration Service: Short Visit Visas (e-Visa) allow a stay of up to three months (90 days)."
+  },
+  "RU": {
+   "type": "e-visa",
+   "days": 30,
+   "per": {},
+   "src": "https://philippines.mid.ru/en/embassy/press-centre/news/russian_electronic_visa/",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Russian Ministry of Foreign Affairs: since 23 Aug 2025 the electronic visa is valid 120 days and the permitted period of stay is 30 days."
+  },
+  "UG": {
+   "type": "e-visa",
+   "days": 90,
+   "per": {},
+   "src": "https://immigration.go.ug/services/tourist-visa",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Uganda immigration: single-entry tourist visa granted for up to 3 months."
+  },
+  "UZ": {
+   "type": "e-visa",
+   "days": 30,
+   "per": {},
+   "src": "https://uzbekembassy.com.my/eng/news_press/27_years_of_independence_of_the_republic_of_uzbekistan/",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Embassy of Uzbekistan: electronic visa holders may stay up to 30 days from entry within the 90-day validity."
+  },
+  "VN": {
+   "type": "e-visa",
+   "days": 90,
+   "per": {},
+   "src": "https://en.baochinhphu.vn/how-to-apply-for-e-visa-to-enter-viet-nam-111241111165825147.htm",
+   "ok": true,
+   "checked": "2026-12-12",
+   "note": "Vietnamese Government news site: an e-visa is valid for a maximum of 90 days, single or multiple entry."
+  }
+ }
+}

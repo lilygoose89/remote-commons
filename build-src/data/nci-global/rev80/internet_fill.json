@@ -1,0 +1,45 @@
+{
+ "checked": "2026-12-12",
+ "countries": {
+  "CL": {
+   "mbps": 334.99,
+   "src": "https://en.wikipedia.org/wiki/List_of_countries_by_Internet_connection_speeds",
+   "ok": true,
+   "checked": "2026-12-12",
+   "source_name": "Wikipedia list of countries by internet connection speeds (Ookla Speedtest Global Index, March 2026 edition)",
+   "note": "Median fixed broadband download 334.99 Mbps (Ookla Speedtest Global Index, March 2026 edition, read on Wikipedia’s list of countries by internet connection speeds). Second source: the October 2026 Speedtest page I use for other countries has no fixed broadband figure for this country. The March edition runs lower than October for the same countries (October figures are about 1.7 times higher at the median across 136 countries), so this figure is conservative and not directly comparable."
+  },
+  "RU": {
+   "mbps": 91.29,
+   "src": "https://en.wikipedia.org/wiki/List_of_countries_by_Internet_connection_speeds",
+   "ok": true,
+   "checked": "2026-12-12",
+   "source_name": "Wikipedia list of countries by internet connection speeds (Ookla Speedtest Global Index, March 2026 edition)",
+   "note": "Median fixed broadband download 91.29 Mbps (Ookla Speedtest Global Index, March 2026 edition, read on Wikipedia’s list of countries by internet connection speeds). Second source: the October 2026 Speedtest page I use for other countries has no fixed broadband figure for this country. The March edition runs lower than October for the same countries (October figures are about 1.7 times higher at the median across 136 countries), so this figure is conservative and not directly comparable."
+  },
+  "CU": {
+   "mbps": 3.83,
+   "src": "https://en.wikipedia.org/wiki/List_of_countries_by_Internet_connection_speeds",
+   "ok": true,
+   "checked": "2026-12-12",
+   "source_name": "Wikipedia list of countries by internet connection speeds (Ookla Speedtest Global Index, March 2026 edition)",
+   "note": "Median fixed broadband download 3.83 Mbps (Ookla Speedtest Global Index, March 2026 edition, read on Wikipedia’s list of countries by internet connection speeds). Second source: the October 2026 Speedtest page I use for other countries has no fixed broadband figure for this country. The March edition runs lower than October for the same countries (October figures are about 1.7 times higher at the median across 136 countries), so this figure is conservative and not directly comparable."
+  },
+  "BY": {
+   "mbps": 90.61,
+   "src": "https://en.wikipedia.org/wiki/List_of_countries_by_Internet_connection_speeds",
+   "ok": true,
+   "checked": "2026-12-12",
+   "source_name": "Wikipedia list of countries by internet connection speeds (Ookla Speedtest Global Index, March 2026 edition)",
+   "note": "Median fixed broadband download 90.61 Mbps (Ookla Speedtest Global Index, March 2026 edition, read on Wikipedia’s list of countries by internet connection speeds). Second source: the October 2026 Speedtest page I use for other countries has no fixed broadband figure for this country. The March edition runs lower than October for the same countries (October figures are about 1.7 times higher at the median across 136 countries), so this figure is conservative and not directly comparable."
+  },
+  "PR": {
+   "mbps": 60.0,
+   "src": "https://liveworldstats.com/country/pr/broadband_speed",
+   "ok": false,
+   "checked": "2026-12-12",
+   "source_name": "LiveWorldStats (Ookla, 2024)",
+   "note": "Median fixed broadband download 60.0 Mbps (LiveWorldStats, citing Ookla data for 2024). Second source: Speedtest Global Index does not list Puerto Rico. This is an older year than the October 2026 figures for other countries, and an aggregator rather than Ookla itself, so Unverified."
+  }
+ }
+}

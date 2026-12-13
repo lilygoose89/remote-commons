@@ -1,0 +1,184 @@
+{
+ "checked": "2026-12-12",
+ "objectives": {
+  "tax": {
+   "name": "Capture Tax Revenue",
+   "short": "Tax",
+   "blurb": "Turn longer stays into registered, tax-paying residents and businesses."
+  },
+  "tourism": {
+   "name": "Boost Tourism Through Longer Stays",
+   "short": "Tourism",
+   "blurb": "Remote workers stay weeks or months, not days. Make that easy and they spend locally all year."
+  },
+  "startups": {
+   "name": "Attract Builders and Founders",
+   "short": "Startups",
+   "blurb": "Let remote workers discover the country first, then give the builders among them a clear path to start a company."
+  }
+ },
+ "factors": {
+  "nomad_visa": {
+   "name": "Remote Work Visa",
+   "type": "changeable",
+   "w": {
+    "tax": 3,
+    "tourism": 3,
+    "startups": 1
+   }
+  },
+  "long_stay": {
+   "name": "Long Stay or Residence Path",
+   "type": "changeable",
+   "w": {
+    "tax": 2,
+    "tourism": 3,
+    "startups": 2
+   }
+  },
+  "startup_visa": {
+   "name": "Startup or Founder Visa",
+   "type": "changeable",
+   "w": {
+    "tax": 1,
+    "tourism": 0,
+    "startups": 3
+   }
+  },
+  "bank_account": {
+   "name": "Bank Account Access",
+   "type": "changeable",
+   "w": {
+    "tax": 2,
+    "tourism": 1,
+    "startups": 2
+   }
+  },
+  "business_registration": {
+   "name": "Business Registration",
+   "type": "changeable",
+   "w": {
+    "tax": 1,
+    "tourism": 0,
+    "startups": 3
+   }
+  },
+  "tax_clarity": {
+   "name": "Clear Tax Rules",
+   "type": "changeable",
+   "w": {
+    "tax": 3,
+    "tourism": 1,
+    "startups": 2
+   }
+  },
+  "nomad_event": {
+   "name": "Annual Nomad Event",
+   "type": "changeable",
+   "w": {
+    "tax": 0,
+    "tourism": 3,
+    "startups": 1
+   }
+  },
+  "community": {
+   "name": "Nomad Community",
+   "type": "changeable",
+   "w": {
+    "tax": 1,
+    "tourism": 2,
+    "startups": 2
+   }
+  },
+  "english": {
+   "name": "English Proficiency",
+   "type": "slow"
+  },
+  "climate": {
+   "name": "Climate",
+   "type": "fixed"
+  },
+  "flights": {
+   "name": "International Flight Access",
+   "type": "fixed"
+  },
+  "tourism_profile": {
+   "name": "Tourism Profile",
+   "type": "fixed"
+  },
+  "cost_of_living": {
+   "name": "Cost of Living",
+   "type": "slow"
+  },
+  "expat_founders": {
+   "name": "Foreign-Founded Businesses",
+   "type": "signal"
+  }
+ },
+ "levers": {
+  "nomad_visa": {
+   "why": "The front door. Without a legal way to work remotely, people stay on short tourist visas, spend less and leave sooner.",
+   "options": [
+    "Create a dedicated remote work visa",
+    "Adapt a long-stay visa so remote work is explicitly allowed",
+    "Publish clear income and document rules on one official page"
+   ]
+  },
+  "long_stay": {
+   "why": "Every renewal is another season of rent, food and services, and a step towards residence and tax registration.",
+   "options": [
+    "Allow renewals without leaving the country",
+    "Offer a path from remote work visa to residence",
+    "Let visa holders bring their families"
+   ]
+  },
+  "startup_visa": {
+   "why": "Builders often arrive as remote workers. A founder visa gives them a reason to stay and build locally.",
+   "options": [
+    "Offer a startup or entrepreneur residence permit",
+    "Let remote work visa holders switch into it in-country",
+    "Link it to accelerators and investment agencies"
+   ]
+  },
+  "bank_account": {
+   "why": "Without a local account, spending and income stay offshore and invisible to the local economy.",
+   "options": [
+    "Publish official guidance on the documents foreigners need",
+    "Accept a passport and remote work visa as enough ID",
+    "Encourage banks to offer non-resident accounts"
+   ]
+  },
+  "business_registration": {
+   "why": "Fast, online company registration turns an idea into a local, tax-paying business.",
+   "options": [
+    "Offer one online registration portal",
+    "Publish English-language guidance",
+    "Allow registration from abroad"
+   ]
+  },
+  "tax_clarity": {
+   "why": "People comply with rules they understand. Unclear rules push remote workers to leave before a tax trigger, or never to arrive.",
+   "options": [
+    "Publish plain-language rules for remote workers' foreign income",
+    "State clear day-count thresholds",
+    "Offer a simple regime for remote work visa holders"
+   ]
+  },
+  "nomad_event": {
+   "why": "A yearly festival puts a place on the map for remote workers and fills the low season.",
+   "options": [
+    "Back an annual nomad festival or summit",
+    "List nomad events on official calendars",
+    "Pair events with coworking and coliving weeks"
+   ]
+  },
+  "community": {
+   "why": "Remote workers stay where they find people. Communities also connect newcomers with local businesses.",
+   "options": [
+    "Support a nomad association",
+    "Host meetups that bring locals and remote workers together",
+    "Map coworking and community spaces"
+   ]
+  }
+ }
+}

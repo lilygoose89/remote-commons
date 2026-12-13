@@ -1,0 +1,2835 @@
+{
+ "_meta": {
+  "signal": "Coliving spaces per country",
+  "status": "built, not yet reviewed by Lily",
+  "checked": "2026-12-12",
+  "refresh": "about once a year",
+  "count_definition": "count = number of Coliving.com space pages (sitemap en/listings, 2,089 pages, all fetched 2026-12-12) whose breadcrumb names the country. Islands listed as their own breadcrumb level are folded into their country: Bali to ID; Tenerife, La Gomera, Mallorca, Ibiza to ES; Madeira to PT; Sicily, Sardinia to IT; Svalbard to NO. Reunion is counted in France.",
+  "why_not_country_page_count": "Coliving.com country pages show a resultCount of listings currently offered in search, which is lower than the number of space pages (e.g. US 393 vs 576, France 274 vs 487, Singapore 14 vs 66). Both are stored per country.",
+  "cross_checks": [
+   "Coliving.com company directory per country (operator counts, not spaces)",
+   "Outsite location list (52 locations from its sitemap)"
+  ],
+  "nomads_com": "https://nomads.com/coliving redirects to a Bolivia search page; no Nomads.com coliving list was found.",
+  "zero_rule": "0 only where the Coliving.com country page was read and showed 0, no space page lists the country, the Coliving.com company directory lists no operators there, and Outsite lists none.",
+  "operators_only": "count is null where only the Coliving.com company directory lists operators and no space count was found; these are not zeros.",
+  "not_included": "Country pages not in the Coliving.com sitemap were fetched directly by country slug for every Index country. Every Index country (194) was checked.",
+  "caveats": [
+   "Coliving.com leans toward the US, France, Spain and Europe; coliving popular with nomads in Asia and Latin America is under-represented relative to its real presence.",
+   "Includes student and young-professional coliving (e.g. large US and French city counts), not only nomad coliving.",
+   "Puerto Rico is counted separately from the US; Hong Kong and Macau separately from China.",
+   "Counts are spaces listed on Coliving.com, not a census of all coliving spaces."
+  ],
+  "countries": 195,
+  "countries_with_count": 177,
+  "countries_zero": 103,
+  "countries_operators_only": 18
+ },
+ "US": {
+  "count": 576,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 576,
+  "coliving_com_country_page_count": 393,
+  "coliving_com_operators": 59,
+  "outsite_locations": 8,
+  "src": [
+   "https://coliving.com/united-states",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/united-states",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "576 Coliving.com space pages list this country in their breadcrumb. Its country page shows 393 coliving spaces (available listings only, so often lower). Outsite cross-check: 8 location(s). Coliving.com company directory: 59 operator(s) (operators, not spaces)."
+ },
+ "FR": {
+  "count": 488,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 488,
+  "coliving_com_country_page_count": 274,
+  "coliving_com_operators": 61,
+  "outsite_locations": 3,
+  "src": [
+   "https://coliving.com/france",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/france",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "488 Coliving.com space pages list this country in their breadcrumb. Its country page shows 274 coliving spaces (available listings only, so often lower). Includes 1 in Reunion (counted in France). Outsite cross-check: 3 location(s). Coliving.com company directory: 61 operator(s) (operators, not spaces)."
+ },
+ "ES": {
+  "count": 229,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 229,
+  "coliving_com_country_page_count": 194,
+  "coliving_com_operators": 111,
+  "outsite_locations": 2,
+  "src": [
+   "https://coliving.com/spain",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/spain",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "229 Coliving.com space pages list this country in their breadcrumb. Its country page shows 194 coliving spaces (available listings only, so often lower). Includes 12 in Tenerife, 1 in La Gomera, 1 in Mallorca, 1 in Ibiza. Outsite cross-check: 2 location(s). Coliving.com company directory: 111 operator(s) (operators, not spaces)."
+ },
+ "CA": {
+  "count": 75,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 75,
+  "coliving_com_country_page_count": 74,
+  "coliving_com_operators": 10,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/canada",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/canada"
+  ],
+  "checked": "2026-12-12",
+  "note": "75 Coliving.com space pages list this country in their breadcrumb. Its country page shows 74 coliving spaces (available listings only, so often lower). Coliving.com company directory: 10 operator(s) (operators, not spaces)."
+ },
+ "PT": {
+  "count": 70,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 70,
+  "coliving_com_country_page_count": 53,
+  "coliving_com_operators": 39,
+  "outsite_locations": 12,
+  "src": [
+   "https://coliving.com/portugal",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/portugal",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "70 Coliving.com space pages list this country in their breadcrumb. Its country page shows 53 coliving spaces (available listings only, so often lower). Includes 5 in Madeira. Outsite cross-check: 12 location(s). Coliving.com company directory: 39 operator(s) (operators, not spaces)."
+ },
+ "SG": {
+  "count": 66,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 66,
+  "coliving_com_country_page_count": 14,
+  "coliving_com_operators": 28,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/singapore",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/singapore",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "66 Coliving.com space pages list this country in their breadcrumb. Its country page shows 14 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 28 operator(s) (operators, not spaces)."
+ },
+ "MX": {
+  "count": 64,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 64,
+  "coliving_com_country_page_count": 59,
+  "coliving_com_operators": 30,
+  "outsite_locations": 5,
+  "src": [
+   "https://coliving.com/mexico",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/mexico",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "64 Coliving.com space pages list this country in their breadcrumb. Its country page shows 59 coliving spaces (available listings only, so often lower). Outsite cross-check: 5 location(s). Coliving.com company directory: 30 operator(s) (operators, not spaces)."
+ },
+ "BE": {
+  "count": 60,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 60,
+  "coliving_com_country_page_count": 42,
+  "coliving_com_operators": 26,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/belgium",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/belgium"
+  ],
+  "checked": "2026-12-12",
+  "note": "60 Coliving.com space pages list this country in their breadcrumb. Its country page shows 42 coliving spaces (available listings only, so often lower). Coliving.com company directory: 26 operator(s) (operators, not spaces)."
+ },
+ "CO": {
+  "count": 47,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 47,
+  "coliving_com_country_page_count": 44,
+  "coliving_com_operators": 25,
+  "outsite_locations": 4,
+  "src": [
+   "https://coliving.com/colombia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/colombia",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "47 Coliving.com space pages list this country in their breadcrumb. Its country page shows 44 coliving spaces (available listings only, so often lower). Outsite cross-check: 4 location(s). Coliving.com company directory: 25 operator(s) (operators, not spaces)."
+ },
+ "IT": {
+  "count": 46,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 46,
+  "coliving_com_country_page_count": 40,
+  "coliving_com_operators": 27,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/italy",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/italy"
+  ],
+  "checked": "2026-12-12",
+  "note": "46 Coliving.com space pages list this country in their breadcrumb. Its country page shows 40 coliving spaces (available listings only, so often lower). Includes 2 in Sicily, 1 in Sardinia. Coliving.com company directory: 27 operator(s) (operators, not spaces)."
+ },
+ "DE": {
+  "count": 45,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 45,
+  "coliving_com_country_page_count": 20,
+  "coliving_com_operators": 25,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/germany",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/germany"
+  ],
+  "checked": "2026-12-12",
+  "note": "45 Coliving.com space pages list this country in their breadcrumb. Its country page shows 20 coliving spaces (available listings only, so often lower). Coliving.com company directory: 25 operator(s) (operators, not spaces)."
+ },
+ "HK": {
+  "count": 28,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 28,
+  "coliving_com_country_page_count": 12,
+  "coliving_com_operators": 10,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/hong-kong",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/hong-kong"
+  ],
+  "checked": "2026-12-12",
+  "note": "28 Coliving.com space pages list this country in their breadcrumb. Its country page shows 12 coliving spaces (available listings only, so often lower). Coliving.com company directory: 10 operator(s) (operators, not spaces)."
+ },
+ "JP": {
+  "count": 25,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 25,
+  "coliving_com_country_page_count": 23,
+  "coliving_com_operators": 27,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/japan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/japan"
+  ],
+  "checked": "2026-12-12",
+  "note": "25 Coliving.com space pages list this country in their breadcrumb. Its country page shows 23 coliving spaces (available listings only, so often lower). Coliving.com company directory: 27 operator(s) (operators, not spaces)."
+ },
+ "BR": {
+  "count": 17,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 17,
+  "coliving_com_country_page_count": 17,
+  "coliving_com_operators": 26,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/brazil",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/brazil"
+  ],
+  "checked": "2026-12-12",
+  "note": "17 Coliving.com space pages list this country in their breadcrumb. Its country page shows 17 coliving spaces (available listings only, so often lower). Coliving.com company directory: 26 operator(s) (operators, not spaces)."
+ },
+ "GB": {
+  "count": 17,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 17,
+  "coliving_com_country_page_count": 17,
+  "coliving_com_operators": 82,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/united-kingdom",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/united-kingdom",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "17 Coliving.com space pages list this country in their breadcrumb. Its country page shows 17 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 82 operator(s) (operators, not spaces)."
+ },
+ "ID": {
+  "count": 16,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 16,
+  "coliving_com_country_page_count": 15,
+  "coliving_com_operators": 39,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/indonesia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/indonesia",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "16 Coliving.com space pages list this country in their breadcrumb. Its country page shows 15 coliving spaces (available listings only, so often lower). Includes 12 in Bali (counted in Indonesia). Outsite cross-check: 1 location(s). Coliving.com company directory: 39 operator(s) (operators, not spaces)."
+ },
+ "NO": {
+  "count": 15,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 15,
+  "coliving_com_country_page_count": 4,
+  "coliving_com_operators": 4,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/norway",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/norway"
+  ],
+  "checked": "2026-12-12",
+  "note": "15 Coliving.com space pages list this country in their breadcrumb. Its country page shows 4 coliving spaces (available listings only, so often lower). Includes 1 in Svalbard. Coliving.com company directory: 4 operator(s) (operators, not spaces)."
+ },
+ "CH": {
+  "count": 12,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 12,
+  "coliving_com_country_page_count": 11,
+  "coliving_com_operators": 15,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/switzerland",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/switzerland"
+  ],
+  "checked": "2026-12-12",
+  "note": "12 Coliving.com space pages list this country in their breadcrumb. Its country page shows 11 coliving spaces (available listings only, so often lower). Coliving.com company directory: 15 operator(s) (operators, not spaces)."
+ },
+ "KR": {
+  "count": 11,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 11,
+  "coliving_com_country_page_count": 2,
+  "coliving_com_operators": 13,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/south-korea",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/south-korea"
+  ],
+  "checked": "2026-12-12",
+  "note": "11 Coliving.com space pages list this country in their breadcrumb. Its country page shows 2 coliving spaces (available listings only, so often lower). Coliving.com company directory: 13 operator(s) (operators, not spaces)."
+ },
+ "VN": {
+  "count": 11,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 11,
+  "coliving_com_country_page_count": 10,
+  "coliving_com_operators": 15,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/vietnam",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/vietnam",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "11 Coliving.com space pages list this country in their breadcrumb. Its country page shows 10 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 15 operator(s) (operators, not spaces)."
+ },
+ "ZA": {
+  "count": 11,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 11,
+  "coliving_com_country_page_count": 5,
+  "coliving_com_operators": 11,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/south-africa",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/south-africa",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "11 Coliving.com space pages list this country in their breadcrumb. Its country page shows 5 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 11 operator(s) (operators, not spaces)."
+ },
+ "EC": {
+  "count": 9,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 9,
+  "coliving_com_country_page_count": 9,
+  "coliving_com_operators": 6,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/ecuador",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/ecuador"
+  ],
+  "checked": "2026-12-12",
+  "note": "9 Coliving.com space pages list this country in their breadcrumb. Its country page shows 9 coliving spaces (available listings only, so often lower). Coliving.com company directory: 6 operator(s) (operators, not spaces)."
+ },
+ "TW": {
+  "count": 9,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 9,
+  "coliving_com_country_page_count": 9,
+  "coliving_com_operators": 4,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/taiwan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/taiwan"
+  ],
+  "checked": "2026-12-12",
+  "note": "9 Coliving.com space pages list this country in their breadcrumb. Its country page shows 9 coliving spaces (available listings only, so often lower). Coliving.com company directory: 4 operator(s) (operators, not spaces)."
+ },
+ "MY": {
+  "count": 7,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 7,
+  "coliving_com_country_page_count": 5,
+  "coliving_com_operators": 30,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/malaysia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/malaysia"
+  ],
+  "checked": "2026-12-12",
+  "note": "7 Coliving.com space pages list this country in their breadcrumb. Its country page shows 5 coliving spaces (available listings only, so often lower). Coliving.com company directory: 30 operator(s) (operators, not spaces)."
+ },
+ "TH": {
+  "count": 7,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 7,
+  "coliving_com_country_page_count": 5,
+  "coliving_com_operators": 17,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/thailand",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/thailand",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "7 Coliving.com space pages list this country in their breadcrumb. Its country page shows 5 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 17 operator(s) (operators, not spaces)."
+ },
+ "AR": {
+  "count": 6,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 6,
+  "coliving_com_country_page_count": 4,
+  "coliving_com_operators": 5,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/argentina",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/argentina"
+  ],
+  "checked": "2026-12-12",
+  "note": "6 Coliving.com space pages list this country in their breadcrumb. Its country page shows 4 coliving spaces (available listings only, so often lower). Coliving.com company directory: 5 operator(s) (operators, not spaces)."
+ },
+ "BG": {
+  "count": 6,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 6,
+  "coliving_com_country_page_count": 6,
+  "coliving_com_operators": 8,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/bulgaria",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/bulgaria",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "6 Coliving.com space pages list this country in their breadcrumb. Its country page shows 6 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 8 operator(s) (operators, not spaces)."
+ },
+ "DK": {
+  "count": 6,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 6,
+  "coliving_com_country_page_count": 3,
+  "coliving_com_operators": 5,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/denmark",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/denmark",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "6 Coliving.com space pages list this country in their breadcrumb. Its country page shows 3 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 5 operator(s) (operators, not spaces)."
+ },
+ "GR": {
+  "count": 6,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 6,
+  "coliving_com_country_page_count": 5,
+  "coliving_com_operators": 6,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/greece",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/greece"
+  ],
+  "checked": "2026-12-12",
+  "note": "6 Coliving.com space pages list this country in their breadcrumb. Its country page shows 5 coliving spaces (available listings only, so often lower). Coliving.com company directory: 6 operator(s) (operators, not spaces)."
+ },
+ "MA": {
+  "count": 6,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 6,
+  "coliving_com_country_page_count": 6,
+  "coliving_com_operators": 10,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/morocco",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/morocco",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "6 Coliving.com space pages list this country in their breadcrumb. Its country page shows 6 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 10 operator(s) (operators, not spaces)."
+ },
+ "PH": {
+  "count": 6,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 6,
+  "coliving_com_country_page_count": 6,
+  "coliving_com_operators": 13,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/philippines",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/philippines"
+  ],
+  "checked": "2026-12-12",
+  "note": "6 Coliving.com space pages list this country in their breadcrumb. Its country page shows 6 coliving spaces (available listings only, so often lower). Coliving.com company directory: 13 operator(s) (operators, not spaces)."
+ },
+ "CR": {
+  "count": 5,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 5,
+  "coliving_com_country_page_count": 5,
+  "coliving_com_operators": 4,
+  "outsite_locations": 3,
+  "src": [
+   "https://coliving.com/costa-rica",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/costa-rica",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "5 Coliving.com space pages list this country in their breadcrumb. Its country page shows 5 coliving spaces (available listings only, so often lower). Outsite cross-check: 3 location(s). Coliving.com company directory: 4 operator(s) (operators, not spaces)."
+ },
+ "LK": {
+  "count": 5,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 5,
+  "coliving_com_country_page_count": 4,
+  "coliving_com_operators": 8,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/sri-lanka",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/sri-lanka",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "5 Coliving.com space pages list this country in their breadcrumb. Its country page shows 4 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 8 operator(s) (operators, not spaces)."
+ },
+ "CZ": {
+  "count": 4,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 4,
+  "coliving_com_country_page_count": 2,
+  "coliving_com_operators": 10,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/czech-republic",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/czech-republic"
+  ],
+  "checked": "2026-12-12",
+  "note": "4 Coliving.com space pages list this country in their breadcrumb. Its country page shows 2 coliving spaces (available listings only, so often lower). Coliving.com company directory: 10 operator(s) (operators, not spaces)."
+ },
+ "EG": {
+  "count": 4,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 4,
+  "coliving_com_country_page_count": 3,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/egypt",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/egypt"
+  ],
+  "checked": "2026-12-12",
+  "note": "4 Coliving.com space pages list this country in their breadcrumb. Its country page shows 3 coliving spaces (available listings only, so often lower). Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "FI": {
+  "count": 4,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 4,
+  "coliving_com_country_page_count": 3,
+  "coliving_com_operators": 3,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/finland",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/finland"
+  ],
+  "checked": "2026-12-12",
+  "note": "4 Coliving.com space pages list this country in their breadcrumb. Its country page shows 3 coliving spaces (available listings only, so often lower). Coliving.com company directory: 3 operator(s) (operators, not spaces)."
+ },
+ "IN": {
+  "count": 4,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 4,
+  "coliving_com_country_page_count": 4,
+  "coliving_com_operators": 64,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/india",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/india"
+  ],
+  "checked": "2026-12-12",
+  "note": "4 Coliving.com space pages list this country in their breadcrumb. Its country page shows 4 coliving spaces (available listings only, so often lower). Coliving.com company directory: 64 operator(s) (operators, not spaces)."
+ },
+ "ME": {
+  "count": 4,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 4,
+  "coliving_com_country_page_count": 3,
+  "coliving_com_operators": 2,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/montenegro",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/montenegro"
+  ],
+  "checked": "2026-12-12",
+  "note": "4 Coliving.com space pages list this country in their breadcrumb. Its country page shows 3 coliving spaces (available listings only, so often lower). Coliving.com company directory: 2 operator(s) (operators, not spaces)."
+ },
+ "PA": {
+  "count": 4,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 4,
+  "coliving_com_country_page_count": 4,
+  "coliving_com_operators": 4,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/panama",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/panama"
+  ],
+  "checked": "2026-12-12",
+  "note": "4 Coliving.com space pages list this country in their breadcrumb. Its country page shows 4 coliving spaces (available listings only, so often lower). Coliving.com company directory: 4 operator(s) (operators, not spaces)."
+ },
+ "AE": {
+  "count": 3,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 3,
+  "coliving_com_country_page_count": 3,
+  "coliving_com_operators": 9,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/united-arab-emirates",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/united-arab-emirates",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "3 Coliving.com space pages list this country in their breadcrumb. Its country page shows 3 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 9 operator(s) (operators, not spaces)."
+ },
+ "AT": {
+  "count": 3,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 3,
+  "coliving_com_country_page_count": 2,
+  "coliving_com_operators": 8,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/austria",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/austria",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "3 Coliving.com space pages list this country in their breadcrumb. Its country page shows 2 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s). Coliving.com company directory: 8 operator(s) (operators, not spaces)."
+ },
+ "GE": {
+  "count": 3,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 3,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 4,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/georgia"
+  ],
+  "checked": "2026-12-12",
+  "note": "3 Coliving.com space pages list this country in their breadcrumb. Coliving.com company directory: 4 operator(s) (operators, not spaces)."
+ },
+ "HR": {
+  "count": 3,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 3,
+  "coliving_com_country_page_count": 3,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/croatia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "3 Coliving.com space pages list this country in their breadcrumb. Its country page shows 3 coliving spaces (available listings only, so often lower)."
+ },
+ "LU": {
+  "count": 3,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 3,
+  "coliving_com_country_page_count": 1,
+  "coliving_com_operators": 3,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/luxembourg",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/luxembourg"
+  ],
+  "checked": "2026-12-12",
+  "note": "3 Coliving.com space pages list this country in their breadcrumb. Its country page shows 1 coliving spaces (available listings only, so often lower). Coliving.com company directory: 3 operator(s) (operators, not spaces)."
+ },
+ "PE": {
+  "count": 3,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 3,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/peru"
+  ],
+  "checked": "2026-12-12",
+  "note": "3 Coliving.com space pages list this country in their breadcrumb. Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "RS": {
+  "count": 3,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 3,
+  "coliving_com_country_page_count": 3,
+  "coliving_com_operators": 2,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/serbia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/serbia"
+  ],
+  "checked": "2026-12-12",
+  "note": "3 Coliving.com space pages list this country in their breadcrumb. Its country page shows 3 coliving spaces (available listings only, so often lower). Coliving.com company directory: 2 operator(s) (operators, not spaces)."
+ },
+ "SE": {
+  "count": 3,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 3,
+  "coliving_com_country_page_count": 3,
+  "coliving_com_operators": 7,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sweden",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/sweden"
+  ],
+  "checked": "2026-12-12",
+  "note": "3 Coliving.com space pages list this country in their breadcrumb. Its country page shows 3 coliving spaces (available listings only, so often lower). Coliving.com company directory: 7 operator(s) (operators, not spaces)."
+ },
+ "AU": {
+  "count": 2,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 2,
+  "coliving_com_country_page_count": 2,
+  "coliving_com_operators": 14,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/australia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/australia"
+  ],
+  "checked": "2026-12-12",
+  "note": "2 Coliving.com space pages list this country in their breadcrumb. Its country page shows 2 coliving spaces (available listings only, so often lower). Coliving.com company directory: 14 operator(s) (operators, not spaces)."
+ },
+ "CL": {
+  "count": 2,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 2,
+  "coliving_com_country_page_count": 2,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/chile",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/chile"
+  ],
+  "checked": "2026-12-12",
+  "note": "2 Coliving.com space pages list this country in their breadcrumb. Its country page shows 2 coliving spaces (available listings only, so often lower). Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "GT": {
+  "count": 2,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 2,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "2 Coliving.com space pages list this country in their breadcrumb."
+ },
+ "HU": {
+  "count": 2,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 2,
+  "coliving_com_country_page_count": 1,
+  "coliving_com_operators": 3,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/hungary",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/hungary"
+  ],
+  "checked": "2026-12-12",
+  "note": "2 Coliving.com space pages list this country in their breadcrumb. Its country page shows 1 coliving spaces (available listings only, so often lower). Coliving.com company directory: 3 operator(s) (operators, not spaces)."
+ },
+ "MT": {
+  "count": 2,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 2,
+  "coliving_com_country_page_count": 2,
+  "coliving_com_operators": 2,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/malta",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/malta"
+  ],
+  "checked": "2026-12-12",
+  "note": "2 Coliving.com space pages list this country in their breadcrumb. Its country page shows 2 coliving spaces (available listings only, so often lower). Coliving.com company directory: 2 operator(s) (operators, not spaces)."
+ },
+ "PL": {
+  "count": 2,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 2,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 3,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/poland",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/poland"
+  ],
+  "checked": "2026-12-12",
+  "note": "2 Coliving.com space pages list this country in their breadcrumb. Its country page shows 0 coliving spaces (available listings only, so often lower). Coliving.com company directory: 3 operator(s) (operators, not spaces)."
+ },
+ "TN": {
+  "count": 2,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 2,
+  "coliving_com_country_page_count": 2,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/tunisia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/tunisia"
+  ],
+  "checked": "2026-12-12",
+  "note": "2 Coliving.com space pages list this country in their breadcrumb. Its country page shows 2 coliving spaces (available listings only, so often lower). Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "TR": {
+  "count": 2,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 2,
+  "coliving_com_country_page_count": 2,
+  "coliving_com_operators": 2,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/turkey",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/turkey"
+  ],
+  "checked": "2026-12-12",
+  "note": "2 Coliving.com space pages list this country in their breadcrumb. Its country page shows 2 coliving spaces (available listings only, so often lower). Coliving.com company directory: 2 operator(s) (operators, not spaces)."
+ },
+ "AL": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/albania"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "BO": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 1,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/bolivia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/bolivia"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 1 coliving spaces (available listings only, so often lower). Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "CW": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": null,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Outsite cross-check: 1 location(s)."
+ },
+ "CY": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 1,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/cyprus",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 1 coliving spaces (available listings only, so often lower)."
+ },
+ "DO": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/dominican-republic",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 0 coliving spaces (available listings only, so often lower)."
+ },
+ "HN": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/honduras"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "JM": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 1,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/jamaica",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 1 coliving spaces (available listings only, so often lower)."
+ },
+ "KE": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/kenya"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "KG": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 1,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/kyrgyzstan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/kyrgyzstan"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 1 coliving spaces (available listings only, so often lower). Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "KH": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 2,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/cambodia"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Coliving.com company directory: 2 operator(s) (operators, not spaces)."
+ },
+ "LT": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 4,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/lithuania",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/lithuania"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 0 coliving spaces (available listings only, so often lower). Coliving.com company directory: 4 operator(s) (operators, not spaces)."
+ },
+ "LV": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 3,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/latvia"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Coliving.com company directory: 3 operator(s) (operators, not spaces)."
+ },
+ "MG": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb."
+ },
+ "NL": {
+  "count": 1,
+  "basis": "outsite_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 11,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/netherlands",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/netherlands",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 and no Coliving.com space page lists this country, but Outsite lists 1 coliving location(s) there. Coliving.com company directory: 11 operator(s) (operators, not spaces)."
+ },
+ "NZ": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 1,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/new-zealand",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/new-zealand"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 1 coliving spaces (available listings only, so often lower). Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "OM": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb."
+ },
+ "PR": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": 1,
+  "src": [
+   "https://coliving.com/puerto-rico",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://www.outsite.co/locations"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 0 coliving spaces (available listings only, so often lower). Outsite cross-check: 1 location(s)."
+ },
+ "RO": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/romania",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 0 coliving spaces (available listings only, so often lower)."
+ },
+ "UY": {
+  "count": 1,
+  "basis": "coliving_com_listed_spaces",
+  "coliving_com_listed_spaces": 1,
+  "coliving_com_country_page_count": 1,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/uruguay",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/uruguay"
+  ],
+  "checked": "2026-12-12",
+  "note": "1 Coliving.com space pages list this country in their breadcrumb. Its country page shows 1 coliving spaces (available listings only, so often lower). Coliving.com company directory: 1 operator(s) (operators, not spaces)."
+ },
+ "AD": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/andorra",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "AF": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/afghanistan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "AG": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/antigua-and-barbuda",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "AI": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/anguilla",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "AM": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/armenia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/armenia"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 1 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "AO": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/angola",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "AW": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/aruba",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "AZ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/azerbaijan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BA": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/bosnia-and-herzegovina",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BB": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/barbados",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BD": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/companies/bangladesh"
+  ],
+  "checked": "2026-12-12",
+  "note": "No Coliving.com country page or space listing found. Coliving.com company directory lists 1 coliving operator(s) in this country, so spaces exist but were not counted."
+ },
+ "BF": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/burkina-faso",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BH": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/bahrain",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BI": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/burundi",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BJ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/benin",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BM": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/bermuda",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BN": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/companies/brunei"
+  ],
+  "checked": "2026-12-12",
+  "note": "No Coliving.com country page or space listing found. Coliving.com company directory lists 1 coliving operator(s) in this country, so spaces exist but were not counted."
+ },
+ "BS": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/bahamas",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BT": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/bhutan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BW": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/botswana",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BY": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/belarus",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "BZ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/belize",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "CD": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/democratic-republic-of-the-congo",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "CF": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/central-african-republic",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "CG": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/republic-of-the-congo",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "CI": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/ivory-coast",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "CM": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/cameroon",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "CN": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 6,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/china",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/china"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 6 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "CU": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/cuba",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "CV": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/cape-verde",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "DJ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/djibouti",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "DM": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/dominica",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "DZ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/algeria",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "EE": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 3,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/estonia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/estonia"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 3 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "ER": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/eritrea",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "ET": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/ethiopia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "FJ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/fiji",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GA": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/gabon",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GD": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/grenada",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GG": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/guernsey",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GH": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/ghana",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GI": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/gibraltar",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GM": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/gambia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GN": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/guinea",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GQ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/equatorial-guinea",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GW": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/guinea-bissau",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "GY": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/guyana",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "HT": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/haiti",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "IE": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 2,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/ireland",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/ireland"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 2 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "IL": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 2,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/companies/israel"
+  ],
+  "checked": "2026-12-12",
+  "note": "No Coliving.com country page or space listing found. Coliving.com company directory lists 2 coliving operator(s) in this country, so spaces exist but were not counted."
+ },
+ "IM": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/isle-of-man",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "IQ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/iraq",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "IR": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/iran",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "IS": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/iceland",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "JE": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/jersey",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "JO": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/companies/jordan"
+  ],
+  "checked": "2026-12-12",
+  "note": "No Coliving.com country page or space listing found. Coliving.com company directory lists 1 coliving operator(s) in this country, so spaces exist but were not counted."
+ },
+ "KN": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/saint-kitts-and-nevis",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "KP": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/north-korea",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "KW": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/kuwait",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "KY": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/cayman-islands",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "KZ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/kazakhstan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "LA": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/laos",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "LB": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/lebanon",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "LC": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/saint-lucia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "LR": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/liberia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "LS": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/lesotho",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "LY": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/libya",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MC": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/monaco",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MD": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/moldova",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MK": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/macedonia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "ML": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/mali",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MM": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/myanmar",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MN": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/mongolia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MO": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/macau",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/macau"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 1 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "MR": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/mauritania",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MS": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/montserrat",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MU": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/mauritius",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MV": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/maldives",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/maldives"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 1 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "MW": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/malawi",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "MZ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/mozambique",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "NA": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/companies/namibia"
+  ],
+  "checked": "2026-12-12",
+  "note": "No Coliving.com country page or space listing found. Coliving.com company directory lists 1 coliving operator(s) in this country, so spaces exist but were not counted."
+ },
+ "NE": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/niger",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "NG": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/nigeria",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/nigeria"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 1 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "NI": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 2,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/nicaragua",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/nicaragua"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 2 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "NP": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/nepal",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "PG": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/papua-new-guinea",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "PK": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/pakistan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "PS": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/palestine",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "PY": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/companies/paraguay"
+  ],
+  "checked": "2026-12-12",
+  "note": "No Coliving.com country page or space listing found. Coliving.com company directory lists 1 coliving operator(s) in this country, so spaces exist but were not counted."
+ },
+ "QA": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/qatar",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "RU": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 3,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/russia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/russia"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 3 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "RW": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/rwanda",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SA": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/saudi-arabia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SB": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/solomon-islands",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SC": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/seychelles",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SD": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sudan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SI": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/companies/slovenia"
+  ],
+  "checked": "2026-12-12",
+  "note": "No Coliving.com country page or space listing found. Coliving.com company directory lists 1 coliving operator(s) in this country, so spaces exist but were not counted."
+ },
+ "SK": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/slovakia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SL": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/sierra-leone",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SN": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/senegal",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SO": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/somalia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SR": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/suriname",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SS": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/south-sudan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SV": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": null,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/companies/el-salvador"
+  ],
+  "checked": "2026-12-12",
+  "note": "No Coliving.com country page or space listing found. Coliving.com company directory lists 1 coliving operator(s) in this country, so spaces exist but were not counted."
+ },
+ "SY": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/syria",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "SZ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/swaziland",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "TD": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/chad",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "TG": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/togo",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "TJ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/tajikistan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "TL": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/east-timor",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "TM": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/turkmenistan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "TT": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/trinidad-and-tobago",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "TZ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/tanzania",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "UA": {
+  "count": null,
+  "basis": "operators_only",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": 1,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/ukraine",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)",
+   "https://coliving.com/companies/ukraine"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces and no Coliving.com space page lists this country, but its company directory lists 1 coliving operator(s) there, so spaces exist but were not counted."
+ },
+ "UG": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/uganda",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "UZ": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/uzbekistan",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "VE": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/venezuela",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "XK": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/kosovo",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "YE": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/yemen",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "ZM": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/zambia",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ },
+ "ZW": {
+  "count": 0,
+  "basis": "checked_none_found",
+  "coliving_com_listed_spaces": 0,
+  "coliving_com_country_page_count": 0,
+  "coliving_com_operators": null,
+  "outsite_locations": null,
+  "src": [
+   "https://coliving.com/zimbabwe",
+   "https://coliving.com/sitemap.xml (en/listings: every /spaces/ page, country from its breadcrumb)"
+  ],
+  "checked": "2026-12-12",
+  "note": "Coliving.com country page shows 0 coliving spaces, no Coliving.com space page lists this country, and its company directory lists no operators."
+ }
+}

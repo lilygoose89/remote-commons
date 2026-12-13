@@ -1,0 +1,678 @@
+{
+ "KG": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad status («Цифровой кочевник»). Initial stay: 60 days. Income threshold: 5,000 USD per year.",
+   "https://dnomad.e-gov.kg/index.php?lng=en",
+   false,
+   "2026-12-03",
+   "Digital Nomad status («Цифровой кочевник»)"
+  ],
+  "long_stay": [
+   2,
+   "Digital Nomad status («Цифровой кочевник»). Yes: extended for 1 year, with annual renewal up to 10 years.",
+   "https://dnomad.e-gov.kg/index.php?lng=en",
+   false,
+   "2026-12-03",
+   "Digital Nomad status («Цифровой кочевник»)"
+  ]
+ },
+ "BG": {
+  "nomad_visa": [
+   2,
+   "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB). Initial stay: 1 year.",
+   "https://mvr.bg/sdvr/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8/%D0%BE%D1%82%D0%B4%D0%B5%D0%BB-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
+   false,
+   "2026-12-03",
+   "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB)"
+  ],
+  "long_stay": [
+   1,
+   "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB). Yes: may be extended once for one further year.",
+   "https://mvr.bg/sdvr/%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B8-%D1%83%D1%81%D0%BB%D1%83%D0%B3%D0%B8/%D0%BF%D0%BE%D0%BB%D0%B5%D0%B7%D0%BD%D0%BE/%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B8/%D0%BE%D1%82%D0%B4%D0%B5%D0%BB-%D0%BC%D0%B8%D0%B3%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
+   false,
+   "2026-12-03",
+   "Digital nomad prolonged residence (Art. 24, para. 1, item 23 ZChRB)"
+  ]
+ },
+ "TR": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Visa. Income threshold: 3,000 USD per month.",
+   "https://goturkiye.com/digitalnomads/application-requirements-for-digital-nomad-visa-and-short-term-residence",
+   false,
+   "2026-12-03",
+   "Digital Nomad Visa"
+  ]
+ },
+ "KZ": {
+  "nomad_visa": [
+   2,
+   "Neo Nomad Visa (B12-1). Initial stay: 1 year. Income threshold: 3,000 USD per month.",
+   "https://www.gov.kz/uploads/2025/2/19/d79373170d20305395432e0d15db1acc_original.116081.pdf",
+   false,
+   "2026-12-03",
+   "Neo Nomad Visa (B12-1)"
+  ],
+  "long_stay": [
+   1,
+   "Neo Nomad Visa (B12-1). Yes: can be extended for up to 1 additional year on an application to the Ministry of Internal Affairs.",
+   "https://www.gov.kz/uploads/2025/2/19/d79373170d20305395432e0d15db1acc_original.116081.pdf",
+   false,
+   "2026-12-03",
+   "Neo Nomad Visa (B12-1)"
+  ]
+ },
+ "EC": {
+  "nomad_visa": [
+   2,
+   "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada). Initial stay: 2 years. Fees: USD 50 application + USD 270 grant (official); 50% exemption at age 65+; 100% exemption for disability of 30% or more with the official disability card.",
+   "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
+   false,
+   "2026-12-03",
+   "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada)"
+  ],
+  "long_stay": [
+   1,
+   "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada). Yes: Article 60 of the Organic Law on Human Mobility (cited on the official page) describes temporary residence as a two-year stay, renewable once.",
+   "https://www.gob.ec/mremh/tramites/concesion-visa-residencia-temporal-rentista-trabajo-remoto-visa-nomada",
+   false,
+   "2026-12-03",
+   "Visa de residencia temporal rentista para trabajo remoto (Visa Nómada)"
+  ]
+ },
+ "UY": {
+  "nomad_visa": [
+   2,
+   "Hoja de identidad provisoria de nómada digital (Provisional Identity Sheet for Digital Nomads). Initial stay: 180 days. Fees: 55.71 U.I. (official gub.uy; payment cannot be made from abroad).",
+   "https://www.gub.uy/tramites/hoja-identidad-provisoria",
+   false,
+   "2026-12-03",
+   "Hoja de identidad provisoria de nómada digital (Provisional Identity Sheet for Digital Nomads)"
+  ],
+  "long_stay": [
+   1,
+   "Hoja de identidad provisoria de nómada digital (Provisional Identity Sheet for Digital Nomads). Yes: renewable for another 180 days (official Ministry of Interior, Decree 238/022).",
+   "https://www.gub.uy/tramites/hoja-identidad-provisoria",
+   false,
+   "2026-12-03",
+   "Hoja de identidad provisoria de nómada digital (Provisional Identity Sheet for Digital Nomads)"
+  ]
+ },
+ "CZ": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Program (employee of a foreign employer). Initial stay: Visa for a stay of more than 90 days for other purposes; inclusion in the Program valid for a maximum of 1 year.",
+   "https://mpo.gov.cz/en/foreign-trade/economic-migration/digital-nomad-program--275799",
+   false,
+   "2026-12-03",
+   "Digital Nomad Program (employee of a foreign employer)"
+  ],
+  "long_stay": [
+   2,
+   "Digital Nomad Program (employee of a foreign employer). Yes: apply to extend inclusion in the Program before the long-term visa expires, then apply for a long-term stay permit for the same purpose at the Ministry of the Interior.",
+   "https://mpo.gov.cz/en/foreign-trade/economic-migration/digital-nomad-program--275799",
+   false,
+   "2026-12-03",
+   "Digital Nomad Program (employee of a foreign employer)"
+  ]
+ },
+ "TW": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Visitor Visa. Initial stay: 6 months (multiple-entry visitor visa).",
+   "https://www.boca.gov.tw/cp-158-7718-c0382-2.html",
+   false,
+   "2026-12-03",
+   "Digital Nomad Visitor Visa"
+  ],
+  "long_stay": [
+   2,
+   "Digital Nomad Visitor Visa. Yes: after entry, apply to the National Immigration Agency (NIA) before the visa expires, without leaving Taiwan, for an extension of up to six months at a time; maximum total period of each stay is two years (NDC Article 14).",
+   "https://www.boca.gov.tw/cp-158-7718-c0382-2.html",
+   false,
+   "2026-12-03",
+   "Digital Nomad Visitor Visa"
+  ]
+ },
+ "KE": {
+  "nomad_visa": [
+   2,
+   "Permit Class N (Digital Nomads). Initial stay: 1 or 2 years. Fees: Processing fee (non-refundable) US$ 200; issuance fee US$ 1,000 per year.",
+   "https://fns.immigration.go.ke/infopack/permits/classN/",
+   false,
+   "2026-12-03",
+   "Permit Class N (Digital Nomads)"
+  ],
+  "long_stay": [
+   2,
+   "Permit Class N (Digital Nomads). Renewable (the official eFNS page describes the permit as issued for one or two years, renewable).",
+   "https://fns.immigration.go.ke/infopack/permits/classN/",
+   false,
+   "2026-12-03",
+   "Permit Class N (Digital Nomads)"
+  ]
+ },
+ "TH": {
+  "nomad_visa": [
+   2,
+   "Destination Thailand Visa (DTV) — workcation / remote-work category. Initial stay: 180 days per entry. Fees: 10,000 THB (official MFA infographic, July 2024).",
+   "https://www.thaievisa.go.th/visa/dtv-visa",
+   false,
+   "2026-12-03",
+   "Destination Thailand Visa (DTV) — workcation / remote-work category"
+  ],
+  "long_stay": [
+   2,
+   "LTR Visa — Work-from-Thailand Professional. Yes: first stay of five years, extendable for five more years if qualifications are met (10-year renewable visa).",
+   "https://ltr.boi.go.th/",
+   false,
+   "2026-12-03",
+   "LTR Visa — Work-from-Thailand Professional"
+  ]
+ },
+ "AD": {
+  "nomad_visa": [
+   2,
+   "D.3 Residencia per a nomada digital. Initial stay: 2 years.",
+   "https://www.govern.ad/ca/tematiques/immigracio/residencia/residencia-per-a-nomada-digital",
+   false,
+   "2026-12-03",
+   "D.3 Residencia per a nomada digital"
+  ],
+  "long_stay": [
+   2,
+   "D.3 Residencia per a nomada digital. First renewal for 2 years; second renewal for 3 years; subsequent renewals for 10 years, except for nationals of states that have signed and ratified a convention with Andorra.",
+   "https://www.govern.ad/ca/tematiques/immigracio/residencia/residencia-per-a-nomada-digital",
+   false,
+   "2026-12-03",
+   "D.3 Residencia per a nomada digital"
+  ]
+ },
+ "GE": {
+  "nomad_visa": [
+   2,
+   "C5 ordinary visa (work only for a non-resident whose activity is outside Georgia). Initial stay: Multiple-entry visa validity up to 5 years; stay up to 1 year (as described in the official law text reviewed).",
+   "https://matsne.gov.ge/en/document/download/2278806/22/en/pdf",
+   false,
+   "2026-12-03",
+   "C5 ordinary visa (work only for a non-resident whose activity is outside Georgia)"
+  ]
+ },
+ "AE": {
+  "nomad_visa": [
+   2,
+   "UAE (Dubai) Virtual Working Programme / remote work visa.",
+   "https://www.visitdubai.com/en/invest-in-dubai/live-and-work/visas-and-entry/work-remotely-from-dubai",
+   false,
+   "2026-12-03",
+   "UAE (Dubai) Virtual Working Programme / remote work visa"
+  ]
+ },
+ "KY": {
+  "nomad_visa": [
+   0,
+   "Global Citizen Concierge Programme: closed.",
+   "https://www.visitcaymanislands.com/en-us/global-citizen-concierge",
+   false,
+   "2026-12-03",
+   "Global Citizen Concierge Programme"
+  ]
+ },
+ "SI": {
+  "nomad_visa": [
+   2,
+   "Temporary residence permit for digital nomads. Initial stay: Up to 1 year.",
+   "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+   false,
+   "2026-12-03",
+   "Temporary residence permit for digital nomads"
+  ],
+  "long_stay": [
+   0,
+   "Temporary residence permit for digital nomads. Cannot be extended. May reapply 6 months after expiry. During validity, may apply for another type of temporary residence permit for a different purpose of stay.",
+   "https://www.gov.si/en/news/2025-11-21-temporary-residence-permit-for-digital-nomads/",
+   false,
+   "2026-12-03",
+   "Temporary residence permit for digital nomads"
+  ]
+ },
+ "KR": {
+  "nomad_visa": [
+   2,
+   "F-1-D Workation Visa. Initial stay: 1 year.",
+   "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761493",
+   false,
+   "2026-12-03",
+   "F-1-D Workation Visa"
+  ],
+  "long_stay": [
+   2,
+   "F-1-D Workation Visa. May be extended 1 year at a time, up to 3 years in total (as stated on a 2026 official embassy page).",
+   "https://overseas.mofa.go.kr/sg-en/brd/m_2444/view.do?seq=761493",
+   false,
+   "2026-12-03",
+   "F-1-D Workation Visa"
+  ]
+ },
+ "CY": {
+  "nomad_visa": [
+   2,
+   "Cyprus Digital Nomad Visa Scheme. Initial stay: 1 year. Income threshold: 3,500 EUR per month. Fees: Issuance or renewal of a temporary residence permit: 70 EUR. Registration in the Aliens Registry (initial registration only): 70 EUR.",
+   "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
+   true,
+   "2026-12-03",
+   "Cyprus Digital Nomad Visa Scheme"
+  ],
+  "long_stay": [
+   2,
+   "Cyprus Digital Nomad Visa Scheme. May be renewed; on renewal the permit may be issued with a validity of maximum two years.",
+   "https://www.gov.cy/mip-md/en/documents/digital-nomads-and-family-members/",
+   true,
+   "2026-12-03",
+   "Cyprus Digital Nomad Visa Scheme"
+  ]
+ },
+ "JP": {
+  "nomad_visa": [
+   2,
+   "Designated Activities (Digital Nomad). Initial stay: 6 months. Income threshold: 10,000,000 JPY per year.",
+   "https://www.moj.go.jp/isa/applications/status/designatedactivities53_00001.html",
+   false,
+   "2026-12-03",
+   "Designated Activities (Digital Nomad)"
+  ],
+  "long_stay": [
+   0,
+   "Designated Activities (Digital Nomad). No extension. May reapply after a 6-month wait.",
+   "https://www.moj.go.jp/isa/applications/status/designatedactivities53_00001.html",
+   false,
+   "2026-12-03",
+   "Designated Activities (Digital Nomad)"
+  ]
+ },
+ "PT": {
+  "nomad_visa": [
+   2,
+   "Portugal D8 (remote professional activity).",
+   "https://aima.gov.pt/pt/trabalhar/autorizacao-de-residencia-para-o-exercicio-de-atividade-profissional-prestada-de-forma-remota-com-visto-de-residencia-para-o-exe",
+   false,
+   "2026-12-03",
+   "Portugal D8 (remote professional activity)"
+  ]
+ },
+ "RO": {
+  "nomad_visa": [
+   2,
+   "Romania digital nomad visa.",
+   "https://www.mae.ro/en/node/2054",
+   false,
+   "2026-12-03",
+   "Romania digital nomad visa"
+  ]
+ },
+ "ES": {
+  "nomad_visa": [
+   2,
+   "Spain international telework residence (Startup Act). Initial stay: Visa from abroad: 1 year (or shorter if the work period is shorter). Residence authorisation if already legally in Spain: 3 years. Fees: 73.26 EUR for initial applications (holder and family) on the UGE FAQ payment gateway; consular visa fee not confirmed on this page.",
+   "https://prie.comercio.gob.es/es-es/paginas/teletrabajadores-caracter-internacional.aspx",
+   false,
+   "2026-12-03",
+   "Spain international telework residence (Startup Act)"
+  ],
+  "long_stay": [
+   2,
+   "Spain international telework residence (Startup Act). After the 1-year visa, an initial residence authorisation may be requested (UGE FAQ: from 60 days before the visa expires, while it is still valid).",
+   "https://prie.comercio.gob.es/es-es/paginas/teletrabajadores-caracter-internacional.aspx",
+   false,
+   "2026-12-03",
+   "Spain international telework residence (Startup Act)"
+  ]
+ },
+ "MS": {
+  "nomad_visa": [
+   2,
+   "Montserrat Remote Worker Programme.",
+   "https://montserratremoteworker.com/",
+   false,
+   "2026-12-03",
+   "Montserrat Remote Worker Programme"
+  ]
+ },
+ "SC": {
+  "nomad_visa": [
+   2,
+   "Seychelles workcation / remote work programme.",
+   "https://workcation.seychelles.travel/",
+   false,
+   "2026-12-03",
+   "Seychelles workcation / remote work programme"
+  ]
+ },
+ "MT": {
+  "nomad_visa": [
+   2,
+   "Malta Nomad Residence Permit.",
+   "https://residencymalta.gov.mt/overview/",
+   false,
+   "2026-12-03",
+   "Malta Nomad Residence Permit"
+  ]
+ },
+ "PA": {
+  "nomad_visa": [
+   2,
+   "Short Stay Visa for Remote Workers.",
+   "https://www.migracion.gob.pa/",
+   false,
+   "2026-12-03",
+   "Short Stay Visa for Remote Workers"
+  ]
+ },
+ "NA": {
+  "nomad_visa": [
+   2,
+   "Namibia Digital Nomad Visa.",
+   "https://www.nipdb.com/digital-nomad-visa",
+   false,
+   "2026-12-03",
+   "Namibia Digital Nomad Visa"
+  ]
+ },
+ "MY": {
+  "nomad_visa": [
+   2,
+   "DE Rantau Nomad Pass. Initial stay: 3 to 12 months (Professional Visit Pass). Fees: Processing fee RM1,080.00 per applicant (incl. 8% SST) and RM540.00 per dependent (incl. 8% SST), non-refundable. Separate Immigration Pass fee RM90 per three months or RM360 per year, payable at endorsement.",
+   "https://www.mdec.my/md-programmes/digital-nomad-pass",
+   false,
+   "2026-12-03",
+   "DE Rantau Nomad Pass"
+  ],
+  "long_stay": [
+   2,
+   "DE Rantau Nomad Pass. Up to three 12-month renewals, for a maximum total stay of 48 months, subject to continued eligibility and approval.",
+   "https://www.mdec.my/md-programmes/digital-nomad-pass",
+   false,
+   "2026-12-03",
+   "DE Rantau Nomad Pass"
+  ]
+ },
+ "CO": {
+  "nomad_visa": [
+   2,
+   "Colombia V Visitor visa - digital nomad.",
+   "https://tramitesmre.cancilleria.gov.co/tramites/enlinea/solicitarVisa.xhtml",
+   false,
+   "2026-12-03",
+   "Colombia V Visitor visa - digital nomad"
+  ]
+ },
+ "HR": {
+  "nomad_visa": [
+   2,
+   "Temporary stay of digital nomads. Initial stay: Up to 18 months.",
+   "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
+   false,
+   "2026-12-03",
+   "Temporary stay of digital nomads"
+  ],
+  "long_stay": [
+   1,
+   "Temporary stay of digital nomads. If granted for less than 18 months, may apply to extend (application no later than 60 days before expiry) for a maximum of 6 months. A new digital-nomad stay application may be submitted 6 months after expiry.",
+   "https://mup.gov.hr/aliens-281621/stay-and-work/temporary-stay-of-digital-nomads/286833",
+   false,
+   "2026-12-03",
+   "Temporary stay of digital nomads"
+  ]
+ },
+ "CW": {
+  "nomad_visa": [
+   2,
+   "At Home in Curacao.",
+   "https://athomeincuracao.com/",
+   false,
+   "2026-12-03",
+   "At Home in Curacao"
+  ]
+ },
+ "EE": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Visa (long-stay D visa for teleworking). Initial stay: Up to 12 months (D visa: validity up to 12 months and up to 365 days stay within 12 consecutive months). Income threshold: 4,500 EUR per month. Fees: D visa state fee 120 EUR; C visa (short-stay) state fee 90 EUR (official PBGB state-fee table).",
+   "https://www.politsei.ee/en/instructions/visa-and-extending-period-of-stay/long-term-visa",
+   false,
+   "2026-12-03",
+   "Digital Nomad Visa (long-stay D visa for teleworking)"
+  ]
+ },
+ "DM": {
+  "nomad_visa": [
+   2,
+   "Work in Dominica.",
+   "https://windominica.gov.dm/",
+   false,
+   "2026-12-03",
+   "Work in Dominica"
+  ]
+ },
+ "HU": {
+  "nomad_visa": [
+   2,
+   "White Card (Feher Kartya) - digital nomad residence. Initial stay: Up to 1 year. Income threshold: 3,000 EUR per month.",
+   "https://oif.gov.hu/feher-kartya-digitalis-nomad-tartozkodas",
+   false,
+   "2026-12-03",
+   "White Card (Feher Kartya) - digital nomad residence"
+  ],
+  "long_stay": [
+   1,
+   "White Card (Feher Kartya) - digital nomad residence. May be extended once, for the same purpose, for up to 1 year. Extension only in Hungary via Enter Hungary. Applicant must have been in Hungary at least 90 days in any 180-day period.",
+   "https://oif.gov.hu/feher-kartya-digitalis-nomad-tartozkodas",
+   false,
+   "2026-12-03",
+   "White Card (Feher Kartya) - digital nomad residence"
+  ]
+ },
+ "IS": {
+  "nomad_visa": [
+   0,
+   "Long-term visa for remote workers: closed.",
+   "https://island.is/en/short-term-residence-permit",
+   false,
+   "2026-12-03",
+   "Long-term visa for remote workers"
+  ]
+ },
+ "CV": {
+  "nomad_visa": [
+   2,
+   "Nómadas Digitais visa.",
+   "https://e-portaldef.gov.cv/nomadas-digitais",
+   false,
+   "2026-12-03",
+   "Nómadas Digitais visa"
+  ]
+ },
+ "CR": {
+  "nomad_visa": [
+   2,
+   "Estancia for Remote Workers and Service Providers (Law 10008). Income threshold: 3,000 USD per month. Fees: USD 100 government payment (official Dirección General de Migración y Extranjería requirements).",
+   "https://migracion.go.cr/Paginas/Categor%C3%ADa%20Migratorias%20%28Extranjer%C3%ADa%29/Digital-Nomads.aspx",
+   false,
+   "2026-12-03",
+   "Estancia for Remote Workers and Service Providers (Law 10008)"
+  ]
+ },
+ "GR": {
+  "nomad_visa": [
+   2,
+   "Greece digital nomad / remote work visa.",
+   "https://workfromgreece.gr/",
+   false,
+   "2026-12-03",
+   "Greece digital nomad / remote work visa"
+  ]
+ },
+ "BB": {
+  "nomad_visa": [
+   2,
+   "Barbados Welcome Stamp. Initial stay: 12 months. Income threshold: 50,000 USD per year. Fees: USD 2,000 individual; USD 3,000 family bundle. Non-refundable; due within 28 days of approval.",
+   "https://www.visitbarbados.org/barbados-welcome-stamp",
+   false,
+   "2026-12-03",
+   "Barbados Welcome Stamp"
+  ],
+  "long_stay": [
+   1,
+   "Barbados Welcome Stamp. May reapply (the official page says the visa is valid for one year and you can easily reapply).",
+   "https://www.visitbarbados.org/barbados-welcome-stamp",
+   false,
+   "2026-12-03",
+   "Barbados Welcome Stamp"
+  ]
+ },
+ "ZA": {
+  "nomad_visa": [
+   2,
+   "Remote Work Visitor's Visa (section 11(1)(b)(iv)). Initial stay: Exceeding 3 months up to 3 years. Income threshold: 650,796 ZAR per year.",
+   "https://www.dha.gov.za/images/notices/8october24/Remote_Work_Visa_-_requirements_-_9_Oct_2024.pdf",
+   false,
+   "2026-12-03",
+   "Remote Work Visitor's Visa (section 11(1)(b)(iv))"
+  ]
+ },
+ "AR": {
+  "nomad_visa": [
+   2,
+   "Residencia transitoria como Nómada Digital. Initial stay: 180 days.",
+   "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+   false,
+   "2026-12-03",
+   "Residencia transitoria como Nómada Digital"
+  ],
+  "long_stay": [
+   1,
+   "Residencia transitoria como Nómada Digital. Extendable once for the same period (180 days).",
+   "https://www.argentina.gob.ar/servicio/obtener-una-residencia-transitoria-como-nomada-digital",
+   false,
+   "2026-12-03",
+   "Residencia transitoria como Nómada Digital"
+  ]
+ },
+ "BR": {
+  "nomad_visa": [
+   2,
+   "VITEM XIV (Digital Nomad). Initial stay: Up to 1 year. Income threshold: 1,500 USD per month.",
+   "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/trabalho-sem-contrato-de-trabalho-no-brasil/nomade-digital/nomade-digital",
+   false,
+   "2026-12-03",
+   "VITEM XIV (Digital Nomad)"
+  ],
+  "long_stay": [
+   2,
+   "VITEM XIV (Digital Nomad). May be renewed for an equal period (up to 1 year), subject to the documents in the resolution.",
+   "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/navegacao-guiada-1/possui-autorizacao-de-residencia/o-que-deseja/qual-a-finalidade-desejada-1/trabalho-sem-contrato-de-trabalho-no-brasil/nomade-digital/nomade-digital",
+   false,
+   "2026-12-03",
+   "VITEM XIV (Digital Nomad)"
+  ]
+ },
+ "ID": {
+  "nomad_visa": [
+   2,
+   "E33G Visa (Second Home for Remote Workers). Initial stay: 1 year. Income threshold: 60,000 USD per year. Fees: IDR 7,000,000 total for a 1-year stay (Limited Stay Visa IDR 500,000; Category II verification IDR 2,000,000; Limited Stay Permit 1 year IDR 3,000,000; Multiple Entry Re-entry Permit 1 year IDR 1,500,000).",
+   "https://ngurahrai.imigrasi.go.id/edukasi-visa-e33g-rumah-kedua-bagi-pekerja-jarak-jauh/",
+   false,
+   "2026-12-03",
+   "E33G Visa (Second Home for Remote Workers)"
+  ]
+ },
+ "IT": {
+  "nomad_visa": [
+   2,
+   "Italy Digital Nomad and Remote Worker Visa. Initial stay: 91-365 days (as stated on one official embassy information sheet). Income threshold: 25,500 EUR per year.",
+   "https://ambseoul.esteri.it/wp-content/uploads/2026/09/Nomadi-digitali-e-Lavoratori-da-remoto.rev-EN.pdf",
+   false,
+   "2026-12-03",
+   "Italy Digital Nomad and Remote Worker Visa"
+  ]
+ },
+ "LV": {
+  "nomad_visa": [
+   2,
+   "Long-term visa for remote work. Initial stay: 1 year. Income threshold: 4,538 EUR per month.",
+   "https://www.pmlp.gov.lv/en/receiving-long-term-visa-remote-work",
+   false,
+   "2026-12-03",
+   "Long-term visa for remote work"
+  ]
+ },
+ "AG": {
+  "nomad_visa": [
+   2,
+   "Antigua and Barbuda Nomad Digital Residence.",
+   "https://nomad.gov.ag/ui/",
+   false,
+   "2026-12-03",
+   "Antigua and Barbuda Nomad Digital Residence"
+  ]
+ },
+ "BS": {
+  "nomad_visa": [
+   2,
+   "Bahamas BEATS. Initial stay: Up to 1 year (as stated on the official BEATS site).",
+   "https://www.bahamasbeats.com/",
+   false,
+   "2026-12-03",
+   "Bahamas BEATS"
+  ]
+ },
+ "AI": {
+  "nomad_visa": [
+   2,
+   "Work from Anguilla.",
+   "https://portal.ivisitanguilla.com/work-from-anguilla/",
+   false,
+   "2026-12-03",
+   "Work from Anguilla"
+  ]
+ },
+ "BM": {
+  "nomad_visa": [
+   2,
+   "Work from Bermuda Certificate.",
+   "https://forms.gov.bm/work-from-bermuda/faq",
+   false,
+   "2026-12-03",
+   "Work from Bermuda Certificate"
+  ]
+ },
+ "BZ": {
+  "nomad_visa": [
+   2,
+   "Work Where You Vacation.",
+   "https://www.travelbelize.org/work-where-you-vacation/",
+   false,
+   "2026-12-03",
+   "Work Where You Vacation"
+  ]
+ },
+ "LK": {
+  "nomad_visa": [
+   2,
+   "Digital Nomad Visa (DNV). Initial stay: 1 year. Income threshold: 2,000 USD per month. Fees: USD 500 per year for the main applicant; USD 500 per year for a spouse; USD 500 per year for each dependant.",
+   "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf",
+   false,
+   "2026-12-03",
+   "Digital Nomad Visa (DNV)"
+  ],
+  "long_stay": [
+   2,
+   "Digital Nomad Visa (DNV). Renewable annually. For an extension, the official PDF also requires proof of tax registration with the Inland Revenue Department, in addition to the first-issuance documents.",
+   "https://www.immigration.gov.lk/content/files/visa/digital_nomad/Digital%20Nomad%20Visa%20Category.pdf",
+   false,
+   "2026-12-03",
+   "Digital Nomad Visa (DNV)"
+  ]
+ }
+}

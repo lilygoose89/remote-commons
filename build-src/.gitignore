@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.orig
+out/
+.secrets/
+*.key

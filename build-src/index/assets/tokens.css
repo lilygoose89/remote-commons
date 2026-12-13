@@ -1,0 +1,83 @@
+@layer tokens, base, components, page;
+/* Remote Commons design tokens. DRAFT, not sealed. Only file with raw colour values. */
+:root{
+  /* colour: ink, parchment, teal, coral, plus --white for sketch panels. Nothing else. */
+  --ink:#00272b;          /* CNXlocal ink: headings, links, rules, UI */
+  --text:#193c3f;         /* body: 90% ink into parchment, 11.0:1 */
+  --meta:#456162;         /* dates, labels, metadata: 72% ink, 6.15:1 (AA) */
+  --rule:#d5d8d4;         /* hairlines: 14% ink into parchment (non-text) */
+  --rule-strong:#aeb7b5;  /* dashed slots, input edges: 30% ink (non-text) */
+  --hover-tint:rgba(0,39,43,.06);   /* hover and focus wash over a cell or row: 6% ink */
+  --hover-tint-strong:rgba(0,39,43,.08);  /* the same on a sortable header: 8% ink */
+  --parchment:#f8f5f0;    /* cool warm paper, never #fff, no yellow cast */
+  --white:#ffffff;         /* sketch / wireframe panel only */
+  --raised:#fcfaf8;       /* raised surfaces: 50% parchment + white */
+  --card:#d5d6d1;         /* library cards: 16% teal into parchment, 4.58:1 meta (AA) */
+  --teal:#1e3231;         /* whitepaper field: dark band, publication frame */
+  --on-teal:#f8f5f0;      /* text on teal, 12.4:1 */
+  --on-teal-muted:#c2c4c0;/* secondary text on teal, 7.7:1 */
+  --coral:#fe5f54;        /* solid fills only: primary btn, small marks, expert frames. Never body text, never lines */
+  --on-ink:var(--parchment); /* text on the ink hero and dark header; parchment on ink is ~15:1 */
+  --on-ink-muted:var(--on-teal-muted); /* secondary text on ink (muted already 7.7:1 on teal) */
+  --header-h:4rem;         /* sticky header height (.top .inner min-height) */
+  --coral-text:#c52b20;   /* reserved: small coral text if ever needed, 5.2:1 */
+  --scrim:rgb(0 39 43 / .2);
+  /* cover-only (whitepaper JPG on the teal band): light edge + lift. Not for UI. */
+  --cov-lift:0 0 0 2px var(--parchment),0 .35rem .7rem rgb(0 39 43 / .35),0 1rem 2rem rgb(0 39 43 / .45);
+  /* expert portraits: 4:5 cutout on coral, parchment edge. No UI shadow. */
+  --expert-frame:0 0 0 2px var(--parchment);
+  /* type roles (CNXlocal pattern): one heading face, one body face. No serif body. */
+  --font-heading:"Newsreader",Georgia,"Times New Roman",serif;
+  --font-body:"Instrument Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --font-heading-weight:500;
+  --font-heading-track:-0.01em; /* alias of --track-h2 */
+  --track-display:-0.02em;
+  --track-h2:-0.01em;
+  --track-body:0;
+  /* scale: display, h2, body, small, citation. Body is 18px at a 16px root.
+     Headings, small and citation are 18/16 of the previous 16px-body scale. */
+  --t-display:2.8125rem;   /* 45px; hero cap is 72px */
+  --t-h2:1.6875rem;        /* 27px */
+  --t-body:1.125rem;       /* 18px */
+  --t-small:0.984375rem;   /* 15.75px, was 14px */
+  --t-citation:1.0546875rem; /* 16.875px, was 15px; stays unique vs body and small */
+  /* Breakpoints (CNXlocal / Tailwind v4 stock, plus true-mobile 480 from the article-grid ladder). Used in @media, documented here. */
+  --bp-mobile:480px;
+  --bp-sm:640px;
+  --bp-md:768px;
+  --bp-lg:1024px;
+  --bp-xl:1280px;
+  --bp-2xl:1536px;
+  /* One content container (CNXlocal default .section-inner --container-1100) and one gutter (.section padding-inline). */
+  --container:68.75rem;   /* 1100px */
+  --measure:53.4375rem;   /* 855px: same 47.5ch measure at 18px body as 760px was at 16px */
+  --home-measure:65ch;    /* Home line length: no text line longer than this, including opener and invite */
+  --gutter:1rem;          /* .section padding-inline below md */
+  /* One spacing scale: Tailwind default ladder (CNXlocal). */
+  --space-1:.25rem;
+  --space-2:.5rem;
+  --space-3:.75rem;
+  --space-4:1rem;
+  --space-5:1.25rem;
+  --space-6:1.5rem;
+  --space-8:2rem;
+  --space-10:2.5rem;
+  --space-12:3rem;
+  --space-16:4rem;
+  --section-space:2.5rem; /* .section padding-block below md */
+  --grid-gap:var(--space-6);
+  --radius:2px;
+  --hair:1px;
+  /* compat aliases used in component CSS (map onto the same scale) */
+  --s1:var(--space-1);--s2:var(--space-2);--s3:var(--space-3);--s4:var(--space-4);
+  --s5:var(--space-6);--s6:var(--space-8);--s7:var(--space-12);--s8:var(--space-16);
+}
+@media(min-width:768px){
+  :root{
+    --gutter:2rem;           /* CNXlocal .section padding-inline at md */
+    --section-space:4rem;    /* CNXlocal .section padding-block at md */
+  }
+}
+@media(max-width:767.98px){
+  :root{--t-display:2.25rem;--t-h2:1.51875rem}
+}

@@ -1,0 +1,742 @@
+{
+ "metrics": {
+  "internet": {
+   "name": "Internet Speed",
+   "type": "fixed",
+   "cat": "lifestyle",
+   "dir": 1,
+   "unit": "Mbps",
+   "w": 2,
+   "values": {
+    "TH": [
+     373.3,
+     "Median fixed broadband download 373.3 Mbps, world rank 15 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/thailand",
+     true
+    ],
+    "VN": [
+     353.05,
+     "Median fixed broadband download 353.05 Mbps, world rank 20 (Speedtest Global Index, Sep 2026).",
+     "https://www.speedtest.net/global-index/vietnam",
+     true
+    ],
+    "ID": [
+     89.46,
+     "Median fixed broadband download 89.46 Mbps, world rank 108 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/indonesia",
+     true
+    ],
+    "MY": [
+     253.6,
+     "Median fixed broadband download 253.6 Mbps, world rank 48 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/malaysia",
+     true
+    ],
+    "PH": [
+     193.47,
+     "Median fixed broadband download 193.47 Mbps, world rank 72 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/philippines",
+     true
+    ],
+    "PT": [
+     372.18,
+     "Median fixed broadband download 372.18 Mbps, world rank 16 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/portugal",
+     true
+    ],
+    "ES": [
+     371.18,
+     "Median fixed broadband download 371.18 Mbps, world rank 17 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/spain",
+     true
+    ],
+    "EE": [
+     170.8,
+     "Median fixed broadband download 170.8 Mbps, world rank 79 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/estonia",
+     true
+    ],
+    "GE": [
+     55.65,
+     "Median fixed broadband download 55.65 Mbps, world rank 132 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/georgia",
+     true
+    ],
+    "MX": [
+     192.53,
+     "Median fixed broadband download 192.53 Mbps, world rank 73 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/mexico",
+     true
+    ],
+    "CO": [
+     315.35,
+     "Median fixed broadband download 315.35 Mbps, world rank 28 (Speedtest Global Index, Oct 2026).",
+     "https://www.speedtest.net/global-index/colombia",
+     true
+    ],
+    "CR": [
+     225.84,
+     "Median fixed broadband download 225.84 Mbps, world rank 54 (Speedtest Global Index, Sep 2026).",
+     "https://www.speedtest.net/global-index/costa-rica",
+     true
+    ]
+   }
+  },
+  "safety": {
+   "name": "Safety and Peace",
+   "type": "fixed",
+   "cat": "lifestyle",
+   "dir": -1,
+   "unit": "GPI score",
+   "w": 2,
+   "values": {
+    "TH": [
+     2.089,
+     "Global Peace Index 2026: rank 101, score 2.089 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "VN": [
+     1.738,
+     "Global Peace Index 2026: rank 41, score 1.738 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "ID": [
+     1.918,
+     "Global Peace Index 2026: rank 69, score 1.918 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "MY": [
+     1.513,
+     "Global Peace Index 2026: rank 12, score 1.513 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "PH": [
+     2.092,
+     "Global Peace Index 2026: rank 102, score 2.092 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "PT": [
+     1.427,
+     "Global Peace Index 2026: rank 7, score 1.427 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "ES": [
+     1.654,
+     "Global Peace Index 2026: rank 27, score 1.654 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "EE": [
+     1.623,
+     "Global Peace Index 2026: rank 25, score 1.623 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "GE": [
+     2.066,
+     "Global Peace Index 2026: rank 94, score 2.066 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "MX": [
+     2.65,
+     "Global Peace Index 2026: rank 139, score 2.65 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "CO": [
+     2.735,
+     "Global Peace Index 2026: rank 141, score 2.735 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ],
+    "CR": [
+     1.86,
+     "Global Peace Index 2026: rank 62, score 1.86 (lower is more peaceful).",
+     "https://en.wikipedia.org/wiki/Global_Peace_Index",
+     true
+    ]
+   }
+  },
+  "healthcare": {
+   "name": "Health Care",
+   "type": "fixed",
+   "cat": "lifestyle",
+   "dir": 1,
+   "unit": "index",
+   "w": 2,
+   "values": {
+    "TH": [
+     77.6,
+     "Health Care Index 77.6 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "VN": [
+     62.8,
+     "Health Care Index 62.8 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "ID": [
+     61.8,
+     "Health Care Index 61.8 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "MY": [
+     70.7,
+     "Health Care Index 70.7 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "PH": [
+     67,
+     "Health Care Index 67 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "PT": [
+     72,
+     "Health Care Index 72 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "ES": [
+     76.7,
+     "Health Care Index 76.7 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "EE": [
+     75.4,
+     "Health Care Index 75.4 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "GE": [
+     56.5,
+     "Health Care Index 56.5 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "MX": [
+     72.3,
+     "Health Care Index 72.3 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "CO": [
+     68.9,
+     "Health Care Index 68.9 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ],
+    "CR": [
+     64.8,
+     "Health Care Index 64.8 (Numbeo).",
+     "https://www.numbeo.com/health-care/rankings_by_country.jsp",
+     true
+    ]
+   }
+  },
+  "air": {
+   "name": "Air Quality",
+   "type": "fixed",
+   "cat": "lifestyle",
+   "dir": -1,
+   "unit": "µg/m³ PM2.5",
+   "w": 1,
+   "values": {
+    "TH": [
+     17.8,
+     "Average PM2.5 17.8 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "VN": [
+     29.7,
+     "Average PM2.5 29.7 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "ID": [
+     30,
+     "Average PM2.5 30 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "MY": [
+     16,
+     "Average PM2.5 16 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "PH": [
+     19,
+     "Average PM2.5 19 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "PT": [
+     7.9,
+     "Average PM2.5 7.9 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "ES": [
+     9.1,
+     "Average PM2.5 9.1 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "EE": [
+     4.9,
+     "Average PM2.5 4.9 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "GE": [
+     16.9,
+     "Average PM2.5 16.9 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "MX": [
+     17.6,
+     "Average PM2.5 17.6 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "CO": [
+     11.1,
+     "Average PM2.5 11.1 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ],
+    "CR": [
+     6.1,
+     "Average PM2.5 6.1 µg/m³ in 2025 (IQAir World Air Quality Report).",
+     "https://www.iqair.com/world-most-polluted-countries",
+     true
+    ]
+   }
+  },
+  "english": {
+   "name": "English Proficiency",
+   "type": "fixed",
+   "cat": "lifestyle",
+   "dir": 1,
+   "unit": "EF EPI score",
+   "w": 2,
+   "values": {
+    "TH": [
+     406,
+     "EF English Proficiency Index: ranked #107, score 406.",
+     "https://www.ef.com/wwen/epi/regions/asia/thailand/",
+     false
+    ],
+    "VN": [
+     489,
+     "EF English Proficiency Index: ranked #62, score 489.",
+     "https://www.ef.com/wwen/epi/regions/asia/vietnam/",
+     false
+    ],
+    "ID": [
+     469,
+     "EF English Proficiency Index: ranked #73, score 469.",
+     "https://www.ef.com/wwen/epi/regions/asia/indonesia/",
+     false
+    ],
+    "MY": [
+     574,
+     "EF English Proficiency Index: ranked #23, score 574.",
+     "https://www.ef.com/wwen/epi/regions/asia/malaysia/",
+     true
+    ],
+    "PH": [
+     565,
+     "EF English Proficiency Index: ranked #25, score 565.",
+     "https://www.ef.com/wwen/epi/regions/asia/philippines/",
+     false
+    ],
+    "PT": [
+     605,
+     "EF English Proficiency Index: ranked #7, score 605.",
+     "https://www.ef.com/wwen/epi/regions/europe/portugal/",
+     true
+    ],
+    "ES": [
+     539,
+     "EF English Proficiency Index: ranked #33, score 539.",
+     "https://www.ef.com/wwen/epi/regions/europe/spain/",
+     false
+    ],
+    "EE": [
+     561,
+     "EF English Proficiency Index: ranked #31, score 561.",
+     "https://www.ef.com/wwen/epi/regions/europe/estonia/",
+     false
+    ],
+    "GE": [
+     540,
+     "EF English Proficiency Index: ranked #32, score 540.",
+     "https://www.ef.com/wwen/epi/regions/europe/georgia/",
+     false
+    ],
+    "MX": [
+     431,
+     "EF English Proficiency Index: ranked #96, score 431.",
+     "https://www.ef.com/wwen/epi/regions/latin-america/mexico/",
+     false
+    ],
+    "CO": [
+     481,
+     "EF English Proficiency Index: ranked #68, score 481.",
+     "https://www.ef.com/wwen/epi/regions/latin-america/colombia/",
+     false
+    ],
+    "CR": [
+     488,
+     "EF English Proficiency Index: ranked #64, score 488.",
+     "https://www.ef.com/wwen/epi/regions/latin-america/costa-rica/",
+     false
+    ]
+   }
+  },
+  "cost": {
+   "name": "Cost of Living",
+   "type": "fixed",
+   "cat": "lifestyle",
+   "dir": -1,
+   "unit": "index",
+   "w": 2,
+   "values": {
+    "TH": [
+     36.8,
+     "Cost of Living Index 36.8 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "VN": [
+     26.9,
+     "Cost of Living Index 26.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "ID": [
+     24.7,
+     "Cost of Living Index 24.7 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "MY": [
+     34,
+     "Cost of Living Index 34 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "PH": [
+     29.1,
+     "Cost of Living Index 29.1 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "PT": [
+     48.7,
+     "Cost of Living Index 48.7 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "ES": [
+     51.4,
+     "Cost of Living Index 51.4 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "EE": [
+     59.4,
+     "Cost of Living Index 59.4 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "GE": [
+     34.9,
+     "Cost of Living Index 34.9 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "MX": [
+     44.4,
+     "Cost of Living Index 44.4 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "CO": [
+     35.6,
+     "Cost of Living Index 35.6 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ],
+    "CR": [
+     56.8,
+     "Cost of Living Index 56.8 (Numbeo, 2026 mid-year). Lower means stronger geoarbitrage.",
+     "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+     true
+    ]
+   }
+  },
+  "tourism": {
+   "name": "Tourism Profile",
+   "type": "fixed",
+   "cat": "lifestyle",
+   "dir": 1,
+   "unit": "million arrivals",
+   "w": 1,
+   "values": {
+    "TH": [
+     35.5,
+     "35.5 million international arrivals in 2024.",
+     "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+     true
+    ],
+    "VN": [
+     17.5,
+     "17.5 million international arrivals in 2024.",
+     "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+     true
+    ],
+    "ID": [
+     15.39,
+     "15.39 million international arrivals in 2025.",
+     "https://api.kemenpar.go.id/storage/app/uploads/public/698/180/df0/698180df04ab8549764797.pdf",
+     true
+    ],
+    "MY": [
+     25,
+     "25 million international arrivals in 2024.",
+     "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+     true
+    ],
+    "PH": [
+     6.4,
+     "6.4 million international arrivals in 2025.",
+     "https://pia.gov.ph/news/dot-ph-tourism-tells-story-of-resilience-amid-headwinds/",
+     true
+    ],
+    "PT": [
+     29,
+     "29 million international arrivals in 2024.",
+     "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+     true
+    ],
+    "ES": [
+     96.8,
+     "96.8 million international arrivals in 2025.",
+     "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+     true
+    ],
+    "GE": [
+     5.52,
+     "5.52 million international arrivals in 2025.",
+     "https://api.gnta.ge/storage/files/doc/georgian-tourism-in-figures-2025.pdf",
+     true
+    ],
+    "MX": [
+     47.8,
+     "47.8 million international arrivals in 2025.",
+     "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+     true
+    ],
+    "CO": [
+     6.2,
+     "6.2 million international arrivals in 2025.",
+     "https://en.wikipedia.org/wiki/World_Tourism_rankings",
+     true
+    ],
+    "CR": [
+     2.94,
+     "2.94 million international arrivals in 2025.",
+     "https://www.nacion.com/economia/visitacion-turistica-en-costa-rica-cierra-2025-con/XWCETNHXI5GZRFGWE",
+     true
+    ]
+   }
+  },
+  "startup_eco": {
+   "name": "Startup Ecosystem",
+   "type": "fixed",
+   "cat": "business",
+   "dir": -1,
+   "unit": "world rank",
+   "w": 2,
+   "values": {
+    "TH": [
+     49,
+     "Ranked #49 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/thailand",
+     true
+    ],
+    "VN": [
+     50,
+     "Ranked #50 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/vietnam",
+     true
+    ],
+    "ID": [
+     45,
+     "Ranked #45 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/indonesia",
+     true
+    ],
+    "MY": [
+     41,
+     "Ranked #41 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/malaysia",
+     true
+    ],
+    "PH": [
+     63,
+     "Ranked #63 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/philippines",
+     true
+    ],
+    "PT": [
+     31,
+     "Ranked #31 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/portugal",
+     true
+    ],
+    "ES": [
+     13,
+     "Ranked #13 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/spain",
+     true
+    ],
+    "EE": [
+     12,
+     "Ranked #12 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/estonia",
+     true
+    ],
+    "GE": [
+     66,
+     "Ranked #66 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/georgia",
+     true
+    ],
+    "MX": [
+     47,
+     "Ranked #47 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/mexico",
+     true
+    ],
+    "CO": [
+     35,
+     "Ranked #35 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/colombia",
+     true
+    ],
+    "CR": [
+     76,
+     "Ranked #76 worldwide in the StartupBlink Global Startup Ecosystem Index 2026.",
+     "https://www.startupblink.com/startup-ecosystem/costa-rica",
+     true
+    ]
+   }
+  },
+  "lgbtq": {
+   "name": "LGBTQ+ Legal Climate",
+   "type": "changeable",
+   "cat": "lifestyle",
+   "dir": 1,
+   "unit": "legal index",
+   "w": 1,
+   "values": {
+    "TH": [
+     63,
+     "Equaldex Legal Index 63 of 100 (Equality Index 66).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "VN": [
+     51,
+     "Equaldex Legal Index 51 of 100 (Equality Index 52).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "ID": [
+     16,
+     "Equaldex Legal Index 16 of 100 (Equality Index 14).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "MY": [
+     7,
+     "Equaldex Legal Index 7 of 100 (Equality Index 17).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "PH": [
+     49,
+     "Equaldex Legal Index 49 of 100 (Equality Index 54).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "PT": [
+     94,
+     "Equaldex Legal Index 94 of 100 (Equality Index 77).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "ES": [
+     100,
+     "Equaldex Legal Index 100 of 100 (Equality Index 83).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "EE": [
+     72,
+     "Equaldex Legal Index 72 of 100 (Equality Index 58).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "GE": [
+     46,
+     "Equaldex Legal Index 46 of 100 (Equality Index 30).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "MX": [
+     86,
+     "Equaldex Legal Index 86 of 100 (Equality Index 70).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "CO": [
+     92,
+     "Equaldex Legal Index 92 of 100 (Equality Index 70).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ],
+    "CR": [
+     85,
+     "Equaldex Legal Index 85 of 100 (Equality Index 69).",
+     "https://www.equaldex.com/equality-index",
+     true
+    ]
+   }
+  }
+ },
+ "dates": {
+  "ES.nomad_visa": "Law 28/2022 dated 21 December 2022",
+  "ES.long_stay": "Law 28/2022 dated 21 December 2022",
+  "ES.startup_visa": "Law 28/2022 dated 21 December 2022",
+  "PH.nomad_visa": "Executive Order No. 86 dated 24 April 2025"
+ }
+}

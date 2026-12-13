@@ -1,0 +1,5379 @@
+{
+"names": {
+"AF": "Afghanistan",
+"AX": "Åland Islands",
+"AL": "Albania",
+"DZ": "Algeria",
+"AS": "American Samoa",
+"AD": "Andorra",
+"AO": "Angola",
+"AI": "Anguilla",
+"AQ": "Antarctica",
+"AG": "Antigua and Barbuda",
+"AR": "Argentina",
+"AM": "Armenia",
+"AW": "Aruba",
+"AU": "Australia",
+"AT": "Austria",
+"AZ": "Azerbaijan",
+"BS": "Bahamas",
+"BH": "Bahrain",
+"BD": "Bangladesh",
+"BB": "Barbados",
+"BY": "Belarus",
+"BE": "Belgium",
+"BZ": "Belize",
+"BJ": "Benin",
+"BM": "Bermuda",
+"BT": "Bhutan",
+"BO": "Bolivia, Plurinational State of",
+"BQ": "Bonaire, Sint Eustatius and Saba",
+"BA": "Bosnia and Herzegovina",
+"BW": "Botswana",
+"BV": "Bouvet Island",
+"BR": "Brazil",
+"IO": "British Indian Ocean Territory",
+"BN": "Brunei Darussalam",
+"BG": "Bulgaria",
+"BF": "Burkina Faso",
+"BI": "Burundi",
+"CV": "Cabo Verde",
+"KH": "Cambodia",
+"CM": "Cameroon",
+"CA": "Canada",
+"KY": "Cayman Islands",
+"CF": "Central African Republic",
+"TD": "Chad",
+"CL": "Chile",
+"CN": "China",
+"CX": "Christmas Island",
+"CC": "Cocos (Keeling) Islands",
+"CO": "Colombia",
+"KM": "Comoros",
+"CG": "Congo",
+"CD": "Congo, Democratic Republic of the",
+"CK": "Cook Islands",
+"CR": "Costa Rica",
+"CI": "Côte d'Ivoire",
+"HR": "Croatia",
+"CU": "Cuba",
+"CW": "Curaçao",
+"CY": "Cyprus",
+"CZ": "Czechia",
+"DK": "Denmark",
+"DJ": "Djibouti",
+"DM": "Dominica",
+"DO": "Dominican Republic",
+"EC": "Ecuador",
+"EG": "Egypt",
+"SV": "El Salvador",
+"GQ": "Equatorial Guinea",
+"ER": "Eritrea",
+"EE": "Estonia",
+"SZ": "Eswatini",
+"ET": "Ethiopia",
+"FK": "Falkland Islands (Malvinas)",
+"FO": "Faroe Islands",
+"FJ": "Fiji",
+"FI": "Finland",
+"FR": "France",
+"GF": "French Guiana",
+"PF": "French Polynesia",
+"TF": "French Southern Territories",
+"GA": "Gabon",
+"GM": "Gambia",
+"GE": "Georgia",
+"DE": "Germany",
+"GH": "Ghana",
+"GI": "Gibraltar",
+"GR": "Greece",
+"GL": "Greenland",
+"GD": "Grenada",
+"GP": "Guadeloupe",
+"GU": "Guam",
+"GT": "Guatemala",
+"GG": "Guernsey",
+"GN": "Guinea",
+"GW": "Guinea-Bissau",
+"GY": "Guyana",
+"HT": "Haiti",
+"HM": "Heard Island and McDonald Islands",
+"VA": "Holy See",
+"HN": "Honduras",
+"HK": "Hong Kong",
+"HU": "Hungary",
+"IS": "Iceland",
+"IN": "India",
+"ID": "Indonesia",
+"IR": "Iran, Islamic Republic of",
+"IQ": "Iraq",
+"IE": "Ireland",
+"IM": "Isle of Man",
+"IL": "Israel",
+"IT": "Italy",
+"JM": "Jamaica",
+"JP": "Japan",
+"JE": "Jersey",
+"JO": "Jordan",
+"KZ": "Kazakhstan",
+"KE": "Kenya",
+"KI": "Kiribati",
+"KP": "Korea, Democratic People's Republic of",
+"KR": "Korea, Republic of",
+"KW": "Kuwait",
+"KG": "Kyrgyzstan",
+"LA": "Lao People's Democratic Republic",
+"LV": "Latvia",
+"LB": "Lebanon",
+"LS": "Lesotho",
+"LR": "Liberia",
+"LY": "Libya",
+"LI": "Liechtenstein",
+"LT": "Lithuania",
+"LU": "Luxembourg",
+"MO": "Macao",
+"MG": "Madagascar",
+"MW": "Malawi",
+"MY": "Malaysia",
+"MV": "Maldives",
+"ML": "Mali",
+"MT": "Malta",
+"MH": "Marshall Islands",
+"MQ": "Martinique",
+"MR": "Mauritania",
+"MU": "Mauritius",
+"YT": "Mayotte",
+"MX": "Mexico",
+"FM": "Micronesia, Federated States of",
+"MD": "Moldova, Republic of",
+"MC": "Monaco",
+"MN": "Mongolia",
+"ME": "Montenegro",
+"MS": "Montserrat",
+"MA": "Morocco",
+"MZ": "Mozambique",
+"MM": "Myanmar",
+"NA": "Namibia",
+"NR": "Nauru",
+"NP": "Nepal",
+"NL": "Netherlands, Kingdom of the",
+"NC": "New Caledonia",
+"NZ": "New Zealand",
+"NI": "Nicaragua",
+"NE": "Niger",
+"NG": "Nigeria",
+"NU": "Niue",
+"NF": "Norfolk Island",
+"MK": "North Macedonia",
+"MP": "Northern Mariana Islands",
+"NO": "Norway",
+"OM": "Oman",
+"PK": "Pakistan",
+"PW": "Palau",
+"PS": "Palestine, State of",
+"PA": "Panama",
+"PG": "Papua New Guinea",
+"PY": "Paraguay",
+"PE": "Peru",
+"PH": "Philippines",
+"PN": "Pitcairn",
+"PL": "Poland",
+"PT": "Portugal",
+"PR": "Puerto Rico",
+"QA": "Qatar",
+"RE": "Réunion",
+"RO": "Romania",
+"RU": "Russian Federation",
+"RW": "Rwanda",
+"BL": "Saint Barthélemy",
+"SH": "Saint Helena, Ascension and Tristan da Cunha",
+"KN": "Saint Kitts and Nevis",
+"LC": "Saint Lucia",
+"MF": "Saint Martin (French part)",
+"PM": "Saint Pierre and Miquelon",
+"VC": "Saint Vincent and the Grenadines",
+"WS": "Samoa",
+"SM": "San Marino",
+"ST": "Sao Tome and Principe",
+"SA": "Saudi Arabia",
+"SN": "Senegal",
+"RS": "Serbia",
+"SC": "Seychelles",
+"SL": "Sierra Leone",
+"SG": "Singapore",
+"SX": "Sint Maarten (Dutch part)",
+"SK": "Slovakia",
+"SI": "Slovenia",
+"SB": "Solomon Islands",
+"SO": "Somalia",
+"ZA": "South Africa",
+"GS": "South Georgia and the South Sandwich Islands",
+"SS": "South Sudan",
+"ES": "Spain",
+"LK": "Sri Lanka",
+"SD": "Sudan",
+"SR": "Suriname",
+"SJ": "Svalbard and Jan Mayen",
+"SE": "Sweden",
+"CH": "Switzerland",
+"SY": "Syrian Arab Republic",
+"TW": "Taiwan, Province of China",
+"TJ": "Tajikistan",
+"TZ": "Tanzania, United Republic of",
+"TH": "Thailand",
+"TL": "Timor-Leste",
+"TG": "Togo",
+"TK": "Tokelau",
+"TO": "Tonga",
+"TT": "Trinidad and Tobago",
+"TN": "Tunisia",
+"TR": "Türkiye",
+"TM": "Turkmenistan",
+"TC": "Turks and Caicos Islands",
+"TV": "Tuvalu",
+"UG": "Uganda",
+"UA": "Ukraine",
+"AE": "United Arab Emirates",
+"GB": "United Kingdom of Great Britain and Northern Ireland",
+"US": "United States of America",
+"UM": "United States Minor Outlying Islands",
+"UY": "Uruguay",
+"UZ": "Uzbekistan",
+"VU": "Vanuatu",
+"VE": "Venezuela, Bolivarian Republic of",
+"VN": "Viet Nam",
+"VG": "Virgin Islands (British)",
+"VI": "Virgin Islands (U.S.)",
+"WF": "Wallis and Futuna",
+"EH": "Western Sahara",
+"YE": "Yemen",
+"ZM": "Zambia",
+"ZW": "Zimbabwe",
+"XK": "Kosovo"
+},
+"regions": {
+"AF": [
+"Asia",
+"Southern Asia",
+""
+],
+"AX": [
+"Europe",
+"Northern Europe",
+""
+],
+"AL": [
+"Europe",
+"Southern Europe",
+""
+],
+"DZ": [
+"Africa",
+"Northern Africa",
+""
+],
+"AS": [
+"Oceania",
+"Polynesia",
+""
+],
+"AD": [
+"Europe",
+"Southern Europe",
+""
+],
+"AO": [
+"Africa",
+"Sub-Saharan Africa",
+"Middle Africa"
+],
+"AI": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"AQ": [
+"",
+"",
+""
+],
+"AG": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"AR": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"AM": [
+"Asia",
+"Western Asia",
+""
+],
+"AW": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"AU": [
+"Oceania",
+"Australia and New Zealand",
+""
+],
+"AT": [
+"Europe",
+"Western Europe",
+""
+],
+"AZ": [
+"Asia",
+"Western Asia",
+""
+],
+"BS": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"BH": [
+"Asia",
+"Western Asia",
+""
+],
+"BD": [
+"Asia",
+"Southern Asia",
+""
+],
+"BB": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"BY": [
+"Europe",
+"Eastern Europe",
+""
+],
+"BE": [
+"Europe",
+"Western Europe",
+""
+],
+"BZ": [
+"Americas",
+"Latin America and the Caribbean",
+"Central America"
+],
+"BJ": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"BM": [
+"Americas",
+"Northern America",
+""
+],
+"BT": [
+"Asia",
+"Southern Asia",
+""
+],
+"BO": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"BQ": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"BA": [
+"Europe",
+"Southern Europe",
+""
+],
+"BW": [
+"Africa",
+"Sub-Saharan Africa",
+"Southern Africa"
+],
+"BV": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"BR": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"IO": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"BN": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"BG": [
+"Europe",
+"Eastern Europe",
+""
+],
+"BF": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"BI": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"CV": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"KH": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"CM": [
+"Africa",
+"Sub-Saharan Africa",
+"Middle Africa"
+],
+"CA": [
+"Americas",
+"Northern America",
+""
+],
+"KY": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"CF": [
+"Africa",
+"Sub-Saharan Africa",
+"Middle Africa"
+],
+"TD": [
+"Africa",
+"Sub-Saharan Africa",
+"Middle Africa"
+],
+"CL": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"CN": [
+"Asia",
+"Eastern Asia",
+""
+],
+"CX": [
+"Oceania",
+"Australia and New Zealand",
+""
+],
+"CC": [
+"Oceania",
+"Australia and New Zealand",
+""
+],
+"CO": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"KM": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"CG": [
+"Africa",
+"Sub-Saharan Africa",
+"Middle Africa"
+],
+"CD": [
+"Africa",
+"Sub-Saharan Africa",
+"Middle Africa"
+],
+"CK": [
+"Oceania",
+"Polynesia",
+""
+],
+"CR": [
+"Americas",
+"Latin America and the Caribbean",
+"Central America"
+],
+"CI": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"HR": [
+"Europe",
+"Southern Europe",
+""
+],
+"CU": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"CW": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"CY": [
+"Asia",
+"Western Asia",
+""
+],
+"CZ": [
+"Europe",
+"Eastern Europe",
+""
+],
+"DK": [
+"Europe",
+"Northern Europe",
+""
+],
+"DJ": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"DM": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"DO": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"EC": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"EG": [
+"Africa",
+"Northern Africa",
+""
+],
+"SV": [
+"Americas",
+"Latin America and the Caribbean",
+"Central America"
+],
+"GQ": [
+"Africa",
+"Sub-Saharan Africa",
+"Middle Africa"
+],
+"ER": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"EE": [
+"Europe",
+"Northern Europe",
+""
+],
+"SZ": [
+"Africa",
+"Sub-Saharan Africa",
+"Southern Africa"
+],
+"ET": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"FK": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"FO": [
+"Europe",
+"Northern Europe",
+""
+],
+"FJ": [
+"Oceania",
+"Melanesia",
+""
+],
+"FI": [
+"Europe",
+"Northern Europe",
+""
+],
+"FR": [
+"Europe",
+"Western Europe",
+""
+],
+"GF": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"PF": [
+"Oceania",
+"Polynesia",
+""
+],
+"TF": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"GA": [
+"Africa",
+"Sub-Saharan Africa",
+"Middle Africa"
+],
+"GM": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"GE": [
+"Asia",
+"Western Asia",
+""
+],
+"DE": [
+"Europe",
+"Western Europe",
+""
+],
+"GH": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"GI": [
+"Europe",
+"Southern Europe",
+""
+],
+"GR": [
+"Europe",
+"Southern Europe",
+""
+],
+"GL": [
+"Americas",
+"Northern America",
+""
+],
+"GD": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"GP": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"GU": [
+"Oceania",
+"Micronesia",
+""
+],
+"GT": [
+"Americas",
+"Latin America and the Caribbean",
+"Central America"
+],
+"GG": [
+"Europe",
+"Northern Europe",
+""
+],
+"GN": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"GW": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"GY": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"HT": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"HM": [
+"Oceania",
+"Australia and New Zealand",
+""
+],
+"VA": [
+"Europe",
+"Southern Europe",
+""
+],
+"HN": [
+"Americas",
+"Latin America and the Caribbean",
+"Central America"
+],
+"HK": [
+"Asia",
+"Eastern Asia",
+""
+],
+"HU": [
+"Europe",
+"Eastern Europe",
+""
+],
+"IS": [
+"Europe",
+"Northern Europe",
+""
+],
+"IN": [
+"Asia",
+"Southern Asia",
+""
+],
+"ID": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"IR": [
+"Asia",
+"Southern Asia",
+""
+],
+"IQ": [
+"Asia",
+"Western Asia",
+""
+],
+"IE": [
+"Europe",
+"Northern Europe",
+""
+],
+"IM": [
+"Europe",
+"Northern Europe",
+""
+],
+"IL": [
+"Asia",
+"Western Asia",
+""
+],
+"IT": [
+"Europe",
+"Southern Europe",
+""
+],
+"JM": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"JP": [
+"Asia",
+"Eastern Asia",
+""
+],
+"JE": [
+"Europe",
+"Northern Europe",
+""
+],
+"JO": [
+"Asia",
+"Western Asia",
+""
+],
+"KZ": [
+"Asia",
+"Central Asia",
+""
+],
+"KE": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"KI": [
+"Oceania",
+"Micronesia",
+""
+],
+"KP": [
+"Asia",
+"Eastern Asia",
+""
+],
+"KR": [
+"Asia",
+"Eastern Asia",
+""
+],
+"KW": [
+"Asia",
+"Western Asia",
+""
+],
+"KG": [
+"Asia",
+"Central Asia",
+""
+],
+"LA": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"LV": [
+"Europe",
+"Northern Europe",
+""
+],
+"LB": [
+"Asia",
+"Western Asia",
+""
+],
+"LS": [
+"Africa",
+"Sub-Saharan Africa",
+"Southern Africa"
+],
+"LR": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"LY": [
+"Africa",
+"Northern Africa",
+""
+],
+"LI": [
+"Europe",
+"Western Europe",
+""
+],
+"LT": [
+"Europe",
+"Northern Europe",
+""
+],
+"LU": [
+"Europe",
+"Western Europe",
+""
+],
+"MO": [
+"Asia",
+"Eastern Asia",
+""
+],
+"MG": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"MW": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"MY": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"MV": [
+"Asia",
+"Southern Asia",
+""
+],
+"ML": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"MT": [
+"Europe",
+"Southern Europe",
+""
+],
+"MH": [
+"Oceania",
+"Micronesia",
+""
+],
+"MQ": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"MR": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"MU": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"YT": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"MX": [
+"Americas",
+"Latin America and the Caribbean",
+"Central America"
+],
+"FM": [
+"Oceania",
+"Micronesia",
+""
+],
+"MD": [
+"Europe",
+"Eastern Europe",
+""
+],
+"MC": [
+"Europe",
+"Western Europe",
+""
+],
+"MN": [
+"Asia",
+"Eastern Asia",
+""
+],
+"ME": [
+"Europe",
+"Southern Europe",
+""
+],
+"MS": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"MA": [
+"Africa",
+"Northern Africa",
+""
+],
+"MZ": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"MM": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"NA": [
+"Africa",
+"Sub-Saharan Africa",
+"Southern Africa"
+],
+"NR": [
+"Oceania",
+"Micronesia",
+""
+],
+"NP": [
+"Asia",
+"Southern Asia",
+""
+],
+"NL": [
+"Europe",
+"Western Europe",
+""
+],
+"NC": [
+"Oceania",
+"Melanesia",
+""
+],
+"NZ": [
+"Oceania",
+"Australia and New Zealand",
+""
+],
+"NI": [
+"Americas",
+"Latin America and the Caribbean",
+"Central America"
+],
+"NE": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"NG": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"NU": [
+"Oceania",
+"Polynesia",
+""
+],
+"NF": [
+"Oceania",
+"Australia and New Zealand",
+""
+],
+"MK": [
+"Europe",
+"Southern Europe",
+""
+],
+"MP": [
+"Oceania",
+"Micronesia",
+""
+],
+"NO": [
+"Europe",
+"Northern Europe",
+""
+],
+"OM": [
+"Asia",
+"Western Asia",
+""
+],
+"PK": [
+"Asia",
+"Southern Asia",
+""
+],
+"PW": [
+"Oceania",
+"Micronesia",
+""
+],
+"PS": [
+"Asia",
+"Western Asia",
+""
+],
+"PA": [
+"Americas",
+"Latin America and the Caribbean",
+"Central America"
+],
+"PG": [
+"Oceania",
+"Melanesia",
+""
+],
+"PY": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"PE": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"PH": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"PN": [
+"Oceania",
+"Polynesia",
+""
+],
+"PL": [
+"Europe",
+"Eastern Europe",
+""
+],
+"PT": [
+"Europe",
+"Southern Europe",
+""
+],
+"PR": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"QA": [
+"Asia",
+"Western Asia",
+""
+],
+"RE": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"RO": [
+"Europe",
+"Eastern Europe",
+""
+],
+"RU": [
+"Europe",
+"Eastern Europe",
+""
+],
+"RW": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"BL": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"SH": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"KN": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"LC": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"MF": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"PM": [
+"Americas",
+"Northern America",
+""
+],
+"VC": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"WS": [
+"Oceania",
+"Polynesia",
+""
+],
+"SM": [
+"Europe",
+"Southern Europe",
+""
+],
+"ST": [
+"Africa",
+"Sub-Saharan Africa",
+"Middle Africa"
+],
+"SA": [
+"Asia",
+"Western Asia",
+""
+],
+"SN": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"RS": [
+"Europe",
+"Southern Europe",
+""
+],
+"SC": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"SL": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"SG": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"SX": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"SK": [
+"Europe",
+"Eastern Europe",
+""
+],
+"SI": [
+"Europe",
+"Southern Europe",
+""
+],
+"SB": [
+"Oceania",
+"Melanesia",
+""
+],
+"SO": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"ZA": [
+"Africa",
+"Sub-Saharan Africa",
+"Southern Africa"
+],
+"GS": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"SS": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"ES": [
+"Europe",
+"Southern Europe",
+""
+],
+"LK": [
+"Asia",
+"Southern Asia",
+""
+],
+"SD": [
+"Africa",
+"Northern Africa",
+""
+],
+"SR": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"SJ": [
+"Europe",
+"Northern Europe",
+""
+],
+"SE": [
+"Europe",
+"Northern Europe",
+""
+],
+"CH": [
+"Europe",
+"Western Europe",
+""
+],
+"SY": [
+"Asia",
+"Western Asia",
+""
+],
+"TW": [
+"",
+"",
+""
+],
+"TJ": [
+"Asia",
+"Central Asia",
+""
+],
+"TZ": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"TH": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"TL": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"TG": [
+"Africa",
+"Sub-Saharan Africa",
+"Western Africa"
+],
+"TK": [
+"Oceania",
+"Polynesia",
+""
+],
+"TO": [
+"Oceania",
+"Polynesia",
+""
+],
+"TT": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"TN": [
+"Africa",
+"Northern Africa",
+""
+],
+"TR": [
+"Asia",
+"Western Asia",
+""
+],
+"TM": [
+"Asia",
+"Central Asia",
+""
+],
+"TC": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"TV": [
+"Oceania",
+"Polynesia",
+""
+],
+"UG": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"UA": [
+"Europe",
+"Eastern Europe",
+""
+],
+"AE": [
+"Asia",
+"Western Asia",
+""
+],
+"GB": [
+"Europe",
+"Northern Europe",
+""
+],
+"US": [
+"Americas",
+"Northern America",
+""
+],
+"UM": [
+"Oceania",
+"Micronesia",
+""
+],
+"UY": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"UZ": [
+"Asia",
+"Central Asia",
+""
+],
+"VU": [
+"Oceania",
+"Melanesia",
+""
+],
+"VE": [
+"Americas",
+"Latin America and the Caribbean",
+"South America"
+],
+"VN": [
+"Asia",
+"South-eastern Asia",
+""
+],
+"VG": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"VI": [
+"Americas",
+"Latin America and the Caribbean",
+"Caribbean"
+],
+"WF": [
+"Oceania",
+"Polynesia",
+""
+],
+"EH": [
+"Africa",
+"Northern Africa",
+""
+],
+"YE": [
+"Asia",
+"Western Asia",
+""
+],
+"ZM": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"ZW": [
+"Africa",
+"Sub-Saharan Africa",
+"Eastern Africa"
+],
+"XK": [
+"Europe",
+"Southern Europe",
+""
+]
+},
+"core": {
+"SG": {
+"internet": {
+"v": 697.72,
+"rank": 1,
+"name": "Singapore"
+},
+"cost": {
+"v": 90.8,
+"name": "Singapore"
+},
+"healthcare": {
+"v": 71.9,
+"name": "Singapore"
+},
+"safety": {
+"v": 1.357,
+"rank": 6,
+"name": "Singapore"
+},
+"double_tax_treaties": {
+"v": 93,
+"name": "Singapore",
+"slug": "singapore"
+}
+},
+"FR": {
+"internet": {
+"v": 552.17,
+"rank": 2,
+"name": "France"
+},
+"cost": {
+"v": 66.9,
+"name": "France"
+},
+"healthcare": {
+"v": 76.9,
+"name": "France"
+},
+"safety": {
+"v": 1.967,
+"rank": 74,
+"name": "France"
+},
+"double_tax_treaties": {
+"v": 125,
+"name": "France",
+"slug": "france"
+}
+},
+"CH": {
+"internet": {
+"v": 499.55,
+"rank": 3,
+"name": "Switzerland"
+},
+"cost": {
+"v": 109.8,
+"name": "Switzerland"
+},
+"healthcare": {
+"v": 68.8,
+"name": "Switzerland"
+},
+"safety": {
+"v": 1.294,
+"rank": 5,
+"name": "Switzerland"
+},
+"double_tax_treaties": {
+"v": 110,
+"name": "Switzerland",
+"slug": "switzerland"
+}
+},
+"HK": {
+"internet": {
+"v": 478.46,
+"rank": 4,
+"name": "Hong Kong (SAR)"
+},
+"cost": {
+"v": 76.4,
+"name": "Hong Kong (China)"
+},
+"healthcare": {
+"v": 66.5,
+"name": "Hong Kong (China)"
+},
+"double_tax_treaties": {
+"v": 45,
+"name": "Hong Kong",
+"slug": "hong-kong"
+}
+},
+"IS": {
+"internet": {
+"v": 443.27,
+"rank": 5,
+"name": "Iceland"
+},
+"cost": {
+"v": 97.6,
+"name": "Iceland"
+},
+"healthcare": {
+"v": 68.7,
+"name": "Iceland"
+},
+"safety": {
+"v": 1.095,
+"rank": 1,
+"name": "Iceland"
+},
+"double_tax_treaties": {
+"v": 38,
+"name": "Iceland",
+"slug": "iceland"
+}
+},
+"MO": {
+"internet": {
+"v": 433.04,
+"rank": 6,
+"name": "Macau (SAR)"
+},
+"cost": {
+"v": 64.0,
+"name": "Macao (China)"
+},
+"double_tax_treaties": {
+"v": 8,
+"name": "Macau",
+"slug": "macau"
+}
+},
+"AE": {
+"internet": {
+"v": 421.98,
+"rank": 7,
+"name": "United Arab Emirates"
+},
+"cost": {
+"v": 55.6,
+"name": "United Arab Emirates"
+},
+"healthcare": {
+"v": 70.8,
+"name": "United Arab Emirates"
+},
+"safety": {
+"v": 1.812,
+"rank": 53,
+"name": "United Arab Emirates"
+},
+"double_tax_treaties": {
+"v": 138,
+"name": "United Arab Emirates",
+"slug": "united-arab-emirates"
+}
+},
+"JP": {
+"internet": {
+"v": 421.63,
+"rank": 8,
+"name": "Japan"
+},
+"cost": {
+"v": 47.6,
+"name": "Japan"
+},
+"healthcare": {
+"v": 79.9,
+"name": "Japan"
+},
+"safety": {
+"v": 1.44,
+"rank": 12,
+"name": "Japan"
+},
+"double_tax_treaties": {
+"v": 77,
+"name": "Japan",
+"slug": "japan"
+}
+},
+"US": {
+"internet": {
+"v": 411.25,
+"rank": 9,
+"name": "United States"
+},
+"cost": {
+"v": 69.7,
+"name": "United States"
+},
+"healthcare": {
+"v": 66.9,
+"name": "United States"
+},
+"safety": {
+"v": 2.443,
+"rank": 128,
+"name": "United States of America"
+},
+"double_tax_treaties": {
+"v": 68,
+"name": "United States",
+"slug": "united-states"
+}
+},
+"IL": {
+"internet": {
+"v": 392.74,
+"rank": 10,
+"name": "Israel"
+},
+"cost": {
+"v": 89.6,
+"name": "Israel"
+},
+"healthcare": {
+"v": 73.5,
+"name": "Israel"
+},
+"safety": {
+"v": 3.108,
+"rank": 155,
+"name": "Israel"
+},
+"double_tax_treaties": {
+"v": 56,
+"name": "Israel",
+"slug": "israel"
+}
+},
+"HU": {
+"internet": {
+"v": 383.95,
+"rank": 11,
+"name": "Hungary"
+},
+"cost": {
+"v": 49.8,
+"name": "Hungary"
+},
+"healthcare": {
+"v": 54.2,
+"name": "Hungary"
+},
+"safety": {
+"v": 1.5,
+"rank": 17,
+"name": "Hungary"
+},
+"double_tax_treaties": {
+"v": 80,
+"name": "Hungary",
+"slug": "hungary"
+}
+},
+"CA": {
+"internet": {
+"v": 381.74,
+"rank": 12,
+"name": "Canada"
+},
+"cost": {
+"v": 61.3,
+"name": "Canada"
+},
+"healthcare": {
+"v": 68.6,
+"name": "Canada"
+},
+"safety": {
+"v": 1.491,
+"rank": 14,
+"name": "Canada"
+},
+"double_tax_treaties": {
+"v": 93,
+"name": "Canada",
+"slug": "canada"
+}
+},
+"DK": {
+"internet": {
+"v": 376.67,
+"rank": 13,
+"name": "Denmark"
+},
+"cost": {
+"v": 78.6,
+"name": "Denmark"
+},
+"healthcare": {
+"v": 74.4,
+"name": "Denmark"
+},
+"safety": {
+"v": 1.393,
+"rank": 8,
+"name": "Denmark"
+},
+"double_tax_treaties": {
+"v": 80,
+"name": "Denmark",
+"slug": "denmark"
+}
+},
+"SI": {
+"internet": {
+"v": 375.06,
+"rank": 14,
+"name": "Slovenia"
+},
+"cost": {
+"v": 53.2,
+"name": "Slovenia"
+},
+"healthcare": {
+"v": 66.2,
+"name": "Slovenia"
+},
+"safety": {
+"v": 1.409,
+"rank": 9,
+"name": "Slovenia"
+},
+"double_tax_treaties": {
+"v": 59,
+"name": "Slovenia",
+"slug": "slovenia"
+}
+},
+"TH": {
+"internet": {
+"v": 373.3,
+"rank": 15,
+"name": "Thailand"
+},
+"cost": {
+"v": 36.8,
+"name": "Thailand"
+},
+"healthcare": {
+"v": 77.6,
+"name": "Thailand"
+},
+"safety": {
+"v": 2.017,
+"rank": 86,
+"name": "Thailand"
+},
+"double_tax_treaties": {
+"v": 61,
+"name": "Thailand",
+"slug": "thailand"
+}
+},
+"PT": {
+"internet": {
+"v": 372.18,
+"rank": 16,
+"name": "Portugal"
+},
+"cost": {
+"v": 48.7,
+"name": "Portugal"
+},
+"healthcare": {
+"v": 72.0,
+"name": "Portugal"
+},
+"safety": {
+"v": 1.371,
+"rank": 7,
+"name": "Portugal"
+},
+"double_tax_treaties": {
+"v": 79,
+"name": "Portugal",
+"slug": "portugal"
+}
+},
+"ES": {
+"internet": {
+"v": 371.18,
+"rank": 17,
+"name": "Spain"
+},
+"cost": {
+"v": 51.4,
+"name": "Spain"
+},
+"healthcare": {
+"v": 76.7,
+"name": "Spain"
+},
+"safety": {
+"v": 1.578,
+"rank": 25,
+"name": "Spain"
+},
+"double_tax_treaties": {
+"v": 93,
+"name": "Spain",
+"slug": "spain"
+}
+},
+"RO": {
+"internet": {
+"v": 364.23,
+"rank": 18,
+"name": "Romania"
+},
+"cost": {
+"v": 39.5,
+"name": "Romania"
+},
+"healthcare": {
+"v": 56.4,
+"name": "Romania"
+},
+"safety": {
+"v": 1.721,
+"rank": 38,
+"name": "Romania"
+},
+"double_tax_treaties": {
+"v": 93,
+"name": "Romania",
+"slug": "romania"
+}
+},
+"VN": {
+"internet": {
+"v": 363.26,
+"rank": 19,
+"name": "Vietnam"
+},
+"cost": {
+"v": 26.9,
+"name": "Vietnam"
+},
+"healthcare": {
+"v": 62.8,
+"name": "Vietnam"
+},
+"safety": {
+"v": 1.721,
+"rank": 39,
+"name": "Vietnam"
+},
+"double_tax_treaties": {
+"v": 80,
+"name": "Vietnam",
+"slug": "vietnam"
+}
+},
+"PE": {
+"internet": {
+"v": 355.87,
+"rank": 20,
+"name": "Peru"
+},
+"cost": {
+"v": 32.5,
+"name": "Peru"
+},
+"healthcare": {
+"v": 57.1,
+"name": "Peru"
+},
+"safety": {
+"v": 2.073,
+"rank": 96,
+"name": "Peru"
+},
+"double_tax_treaties": {
+"v": 10,
+"name": "Peru",
+"slug": "peru"
+}
+},
+"NL": {
+"internet": {
+"v": 351.99,
+"rank": 21,
+"name": "Netherlands"
+},
+"cost": {
+"v": 73.0,
+"name": "Netherlands"
+},
+"healthcare": {
+"v": 77.6,
+"name": "Netherlands"
+},
+"safety": {
+"v": 1.491,
+"rank": 15,
+"name": "Netherlands"
+},
+"double_tax_treaties": {
+"v": 96,
+"name": "Netherlands",
+"slug": "netherlands"
+}
+},
+"AD": {
+"internet": {
+"v": 350.14,
+"rank": 22,
+"name": "Andorra"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Andorra",
+"slug": "andorra"
+}
+},
+"LU": {
+"internet": {
+"v": 341.88,
+"rank": 23,
+"name": "Luxembourg"
+},
+"cost": {
+"v": 78.6,
+"name": "Luxembourg"
+},
+"healthcare": {
+"v": 70.7,
+"name": "Luxembourg"
+},
+"double_tax_treaties": {
+"v": 82,
+"name": "Luxembourg",
+"slug": "luxembourg"
+}
+},
+"QA": {
+"internet": {
+"v": 340.92,
+"rank": 24,
+"name": "Qatar"
+},
+"cost": {
+"v": 50.2,
+"name": "Qatar"
+},
+"healthcare": {
+"v": 73.8,
+"name": "Qatar"
+},
+"safety": {
+"v": 1.593,
+"rank": 27,
+"name": "Qatar"
+},
+"double_tax_treaties": {
+"v": 72,
+"name": "Qatar",
+"slug": "qatar"
+}
+},
+"PL": {
+"internet": {
+"v": 324.69,
+"rank": 25,
+"name": "Poland"
+},
+"cost": {
+"v": 46.2,
+"name": "Poland"
+},
+"healthcare": {
+"v": 58.0,
+"name": "Poland"
+},
+"safety": {
+"v": 1.713,
+"rank": 36,
+"name": "Poland"
+},
+"double_tax_treaties": {
+"v": 88,
+"name": "Poland",
+"slug": "poland"
+}
+},
+"KW": {
+"internet": {
+"v": 322.11,
+"rank": 26,
+"name": "Kuwait"
+},
+"cost": {
+"v": 43.1,
+"name": "Kuwait"
+},
+"healthcare": {
+"v": 58.6,
+"name": "Kuwait"
+},
+"safety": {
+"v": 1.642,
+"rank": 31,
+"name": "Kuwait"
+},
+"double_tax_treaties": {
+"v": 49,
+"name": "Kuwait",
+"slug": "kuwait"
+}
+},
+"KR": {
+"internet": {
+"v": 319.82,
+"rank": 27,
+"name": "South Korea"
+},
+"cost": {
+"v": 56.7,
+"name": "South Korea"
+},
+"healthcare": {
+"v": 83.0,
+"name": "South Korea"
+},
+"safety": {
+"v": 1.736,
+"rank": 41,
+"name": "South Korea"
+},
+"double_tax_treaties": {
+"v": 95,
+"name": "Korea Republic",
+"slug": "korea-republic"
+}
+},
+"CO": {
+"internet": {
+"v": 315.35,
+"rank": 28,
+"name": "Colombia"
+},
+"cost": {
+"v": 35.6,
+"name": "Colombia"
+},
+"healthcare": {
+"v": 68.9,
+"name": "Colombia"
+},
+"safety": {
+"v": 2.695,
+"rank": 140,
+"name": "Colombia"
+},
+"double_tax_treaties": {
+"v": 15,
+"name": "Colombia",
+"slug": "colombia"
+}
+},
+"LT": {
+"internet": {
+"v": 314.78,
+"rank": 29,
+"name": "Lithuania"
+},
+"cost": {
+"v": 50.2,
+"name": "Lithuania"
+},
+"healthcare": {
+"v": 75.3,
+"name": "Lithuania"
+},
+"safety": {
+"v": 1.558,
+"rank": 22,
+"name": "Lithuania"
+},
+"double_tax_treaties": {
+"v": 54,
+"name": "Lithuania",
+"slug": "lithuania"
+}
+},
+"CN": {
+"internet": {
+"v": 311.68,
+"rank": 30,
+"name": "China"
+},
+"cost": {
+"v": 30.7,
+"name": "China"
+},
+"healthcare": {
+"v": 69.6,
+"name": "China"
+},
+"safety": {
+"v": 2.093,
+"rank": 98,
+"name": "China"
+},
+"double_tax_treaties": {
+"v": 107,
+"name": "China",
+"slug": "china"
+}
+},
+"BR": {
+"internet": {
+"v": 311.52,
+"rank": 31,
+"name": "Brazil"
+},
+"cost": {
+"v": 33.1,
+"name": "Brazil"
+},
+"healthcare": {
+"v": 59.2,
+"name": "Brazil"
+},
+"safety": {
+"v": 2.472,
+"rank": 130,
+"name": "Brazil"
+},
+"double_tax_treaties": {
+"v": 36,
+"name": "Brazil",
+"slug": "brazil"
+}
+},
+"GB": {
+"internet": {
+"v": 308.94,
+"rank": 32,
+"name": "United Kingdom"
+},
+"cost": {
+"v": 68.2,
+"name": "United Kingdom"
+},
+"healthcare": {
+"v": 72.4,
+"name": "United Kingdom"
+},
+"safety": {
+"v": 1.634,
+"rank": 30,
+"name": "United Kingdom"
+},
+"double_tax_treaties": {
+"v": 130,
+"name": "United Kingdom",
+"slug": "united-kingdom"
+}
+},
+"EC": {
+"internet": {
+"v": 306.97,
+"rank": 33,
+"name": "Ecuador"
+},
+"cost": {
+"v": 31.0,
+"name": "Ecuador"
+},
+"healthcare": {
+"v": 78.2,
+"name": "Ecuador"
+},
+"safety": {
+"v": 2.459,
+"rank": 129,
+"name": "Ecuador"
+},
+"double_tax_treaties": {
+"v": 12,
+"name": "Ecuador",
+"slug": "ecuador"
+}
+},
+"NZ": {
+"internet": {
+"v": 305.78,
+"rank": 34,
+"name": "New Zealand"
+},
+"cost": {
+"v": 60.2,
+"name": "New Zealand"
+},
+"healthcare": {
+"v": 68.1,
+"name": "New Zealand"
+},
+"safety": {
+"v": 1.282,
+"rank": 3,
+"name": "New Zealand"
+},
+"double_tax_treaties": {
+"v": 40,
+"name": "New Zealand",
+"slug": "new-zealand"
+}
+},
+"TW": {
+"internet": {
+"v": 305.39,
+"rank": 35,
+"name": "Taiwan"
+},
+"cost": {
+"v": 49.1,
+"name": "Taiwan"
+},
+"healthcare": {
+"v": 87.1,
+"name": "Taiwan"
+},
+"safety": {
+"v": 1.73,
+"rank": 40,
+"name": "Taiwan"
+},
+"double_tax_treaties": {
+"v": 35,
+"name": "Chinese Taipei",
+"slug": "chinese-taipei"
+}
+},
+"IE": {
+"internet": {
+"v": 303.2,
+"rank": 36,
+"name": "Ireland"
+},
+"cost": {
+"v": 70.8,
+"name": "Ireland"
+},
+"healthcare": {
+"v": 51.3,
+"name": "Ireland"
+},
+"safety": {
+"v": 1.26,
+"rank": 2,
+"name": "Ireland"
+},
+"double_tax_treaties": {
+"v": 74,
+"name": "Ireland",
+"slug": "ireland"
+}
+},
+"MT": {
+"internet": {
+"v": 302.08,
+"rank": 37,
+"name": "Malta"
+},
+"cost": {
+"v": 56.9,
+"name": "Malta"
+},
+"healthcare": {
+"v": 53.3,
+"name": "Malta"
+},
+"double_tax_treaties": {
+"v": 73,
+"name": "Malta",
+"slug": "malta"
+}
+},
+"IT": {
+"internet": {
+"v": 294.78,
+"rank": 38,
+"name": "Italy"
+},
+"cost": {
+"v": 61.3,
+"name": "Italy"
+},
+"healthcare": {
+"v": 64.8,
+"name": "Italy"
+},
+"safety": {
+"v": 1.662,
+"rank": 33,
+"name": "Italy"
+},
+"double_tax_treaties": {
+"v": 100,
+"name": "Italy",
+"slug": "italy"
+}
+},
+"SE": {
+"internet": {
+"v": 292.89,
+"rank": 39,
+"name": "Sweden"
+},
+"cost": {
+"v": 65.5,
+"name": "Sweden"
+},
+"healthcare": {
+"v": 68.1,
+"name": "Sweden"
+},
+"safety": {
+"v": 1.709,
+"rank": 35,
+"name": "Sweden"
+},
+"double_tax_treaties": {
+"v": 83,
+"name": "Sweden",
+"slug": "sweden"
+}
+},
+"PA": {
+"internet": {
+"v": 286.79,
+"rank": 40,
+"name": "Panama"
+},
+"cost": {
+"v": 46.5,
+"name": "Panama"
+},
+"healthcare": {
+"v": 61.8,
+"name": "Panama"
+},
+"safety": {
+"v": 2.006,
+"rank": 84,
+"name": "Panama"
+},
+"double_tax_treaties": {
+"v": 18,
+"name": "Panama",
+"slug": "panama"
+}
+},
+"FI": {
+"internet": {
+"v": 278.51,
+"rank": 41,
+"name": "Finland"
+},
+"cost": {
+"v": 68.5,
+"name": "Finland"
+},
+"healthcare": {
+"v": 77.5,
+"name": "Finland"
+},
+"safety": {
+"v": 1.42,
+"rank": 10,
+"name": "Finland"
+},
+"double_tax_treaties": {
+"v": 77,
+"name": "Finland",
+"slug": "finland"
+}
+},
+"LV": {
+"internet": {
+"v": 274.25,
+"rank": 42,
+"name": "Latvia"
+},
+"cost": {
+"v": 51.3,
+"name": "Latvia"
+},
+"healthcare": {
+"v": 63.7,
+"name": "Latvia"
+},
+"safety": {
+"v": 1.558,
+"rank": 23,
+"name": "Latvia"
+},
+"double_tax_treaties": {
+"v": 60,
+"name": "Latvia",
+"slug": "latvia"
+}
+},
+"MD": {
+"internet": {
+"v": 273.71,
+"rank": 43,
+"name": "Moldova"
+},
+"cost": {
+"v": 35.7,
+"name": "Moldova"
+},
+"healthcare": {
+"v": 52.1,
+"name": "Moldova"
+},
+"safety": {
+"v": 1.918,
+"rank": 66,
+"name": "Moldova"
+},
+"double_tax_treaties": {
+"v": 49,
+"name": "Moldova",
+"slug": "moldova"
+}
+},
+"BE": {
+"internet": {
+"v": 268.32,
+"rank": 44,
+"name": "Belgium"
+},
+"cost": {
+"v": 68.3,
+"name": "Belgium"
+},
+"healthcare": {
+"v": 75.7,
+"name": "Belgium"
+},
+"safety": {
+"v": 1.492,
+"rank": 16,
+"name": "Belgium"
+},
+"double_tax_treaties": {
+"v": 95,
+"name": "Belgium",
+"slug": "belgium"
+}
+},
+"JO": {
+"internet": {
+"v": 267.38,
+"rank": 45,
+"name": "Jordan"
+},
+"cost": {
+"v": 39.9,
+"name": "Jordan"
+},
+"healthcare": {
+"v": 65.6,
+"name": "Jordan"
+},
+"safety": {
+"v": 1.957,
+"rank": 72,
+"name": "Jordan"
+},
+"double_tax_treaties": {
+"v": 40,
+"name": "Jordan",
+"slug": "jordan"
+}
+},
+"AU": {
+"internet": {
+"v": 264.8,
+"rank": 46,
+"name": "Australia"
+},
+"cost": {
+"v": 71.4,
+"name": "Australia"
+},
+"healthcare": {
+"v": 71.8,
+"name": "Australia"
+},
+"safety": {
+"v": 1.505,
+"rank": 18,
+"name": "Australia"
+},
+"double_tax_treaties": {
+"v": 45,
+"name": "Australia",
+"slug": "australia"
+}
+},
+"CY": {
+"internet": {
+"v": 255.6,
+"rank": 47,
+"name": "Cyprus"
+},
+"cost": {
+"v": 57.4,
+"name": "Cyprus"
+},
+"healthcare": {
+"v": 56.6,
+"name": "Cyprus"
+},
+"safety": {
+"v": 1.933,
+"rank": 68,
+"name": "Cyprus"
+},
+"double_tax_treaties": {
+"v": 68,
+"name": "Cyprus",
+"slug": "cyprus"
+}
+},
+"MY": {
+"internet": {
+"v": 253.6,
+"rank": 48,
+"name": "Malaysia"
+},
+"cost": {
+"v": 34.0,
+"name": "Malaysia"
+},
+"healthcare": {
+"v": 70.7,
+"name": "Malaysia"
+},
+"safety": {
+"v": 1.469,
+"rank": 13,
+"name": "Malaysia"
+},
+"double_tax_treaties": {
+"v": 74,
+"name": "Malaysia",
+"slug": "malaysia"
+}
+},
+"SK": {
+"internet": {
+"v": 252.35,
+"rank": 49,
+"name": "Slovakia"
+},
+"cost": {
+"v": 48.5,
+"name": "Slovakia"
+},
+"healthcare": {
+"v": 58.2,
+"name": "Slovakia"
+},
+"safety": {
+"v": 1.609,
+"rank": 28,
+"name": "Slovakia"
+},
+"double_tax_treaties": {
+"v": 67,
+"name": "Slovakia",
+"slug": "slovakia"
+}
+},
+"NO": {
+"internet": {
+"v": 250.09,
+"rank": 50,
+"name": "Norway"
+},
+"cost": {
+"v": 85.5,
+"name": "Norway"
+},
+"healthcare": {
+"v": 75.1,
+"name": "Norway"
+},
+"safety": {
+"v": 1.644,
+"rank": 32,
+"name": "Norway"
+},
+"double_tax_treaties": {
+"v": 80,
+"name": "Norway",
+"slug": "norway"
+}
+},
+"UY": {
+"internet": {
+"v": 249.87,
+"rank": 51,
+"name": "Uruguay"
+},
+"cost": {
+"v": 54.0,
+"name": "Uruguay"
+},
+"healthcare": {
+"v": 69.0,
+"name": "Uruguay"
+},
+"safety": {
+"v": 1.784,
+"rank": 48,
+"name": "Uruguay"
+},
+"double_tax_treaties": {
+"v": 20,
+"name": "Uruguay",
+"slug": "uruguay"
+}
+},
+"UZ": {
+"internet": {
+"v": 246,
+"rank": 52,
+"name": "Uzbekistan"
+},
+"cost": {
+"v": 28.6,
+"name": "Uzbekistan"
+},
+"healthcare": {
+"v": 64.4,
+"name": "Uzbekistan"
+},
+"safety": {
+"v": 1.926,
+"rank": 67,
+"name": "Uzbekistan"
+},
+"double_tax_treaties": {
+"v": 55,
+"name": "Uzbekistan",
+"slug": "uzbekistan"
+}
+},
+"SR": {
+"internet": {
+"v": 242.06,
+"rank": 53,
+"name": "Suriname"
+},
+"cost": {
+"v": 43.4,
+"name": "Suriname"
+},
+"double_tax_treaties": {
+"v": 6,
+"name": "Suriname",
+"slug": "suriname"
+}
+},
+"TR": {
+"internet": {
+"v": 231.25,
+"rank": 54,
+"name": "Türkiye"
+},
+"cost": {
+"v": 40.2,
+"name": "Turkey"
+},
+"healthcare": {
+"v": 71.3,
+"name": "Turkey"
+},
+"safety": {
+"v": 2.852,
+"rank": 146,
+"name": "Turkiye"
+},
+"double_tax_treaties": {
+"v": 88,
+"name": "Turkey",
+"slug": "turkey"
+}
+},
+"AR": {
+"internet": {
+"v": 229.35,
+"rank": 55,
+"name": "Argentina"
+},
+"cost": {
+"v": 44.9,
+"name": "Argentina"
+},
+"healthcare": {
+"v": 67.8,
+"name": "Argentina"
+},
+"safety": {
+"v": 1.768,
+"rank": 46,
+"name": "Argentina"
+},
+"double_tax_treaties": {
+"v": 21,
+"name": "Argentina",
+"slug": "argentina"
+}
+},
+"CR": {
+"internet": {
+"v": 227.46,
+"rank": 56,
+"name": "Costa Rica"
+},
+"cost": {
+"v": 56.8,
+"name": "Costa Rica"
+},
+"healthcare": {
+"v": 64.8,
+"name": "Costa Rica"
+},
+"safety": {
+"v": 1.843,
+"rank": 54,
+"name": "Costa Rica"
+},
+"double_tax_treaties": {
+"v": 8,
+"name": "Costa Rica",
+"slug": "costa-rica"
+}
+},
+"HR": {
+"internet": {
+"v": 227.23,
+"rank": 57,
+"name": "Croatia"
+},
+"cost": {
+"v": 51.3,
+"name": "Croatia"
+},
+"healthcare": {
+"v": 65.0,
+"name": "Croatia"
+},
+"safety": {
+"v": 1.519,
+"rank": 19,
+"name": "Croatia"
+},
+"double_tax_treaties": {
+"v": 65,
+"name": "Croatia",
+"slug": "croatia"
+}
+},
+"PY": {
+"internet": {
+"v": 223.66,
+"rank": 58,
+"name": "Paraguay"
+},
+"cost": {
+"v": 32.0,
+"name": "Paraguay"
+},
+"safety": {
+"v": 1.981,
+"rank": 75,
+"name": "Paraguay"
+},
+"double_tax_treaties": {
+"v": 4,
+"name": "Paraguay",
+"slug": "paraguay"
+}
+},
+"ME": {
+"internet": {
+"v": 217.66,
+"rank": 59,
+"name": "Montenegro"
+},
+"cost": {
+"v": 42.8,
+"name": "Montenegro"
+},
+"healthcare": {
+"v": 48.7,
+"name": "Montenegro"
+},
+"safety": {
+"v": 1.685,
+"rank": 34,
+"name": "Montenegro"
+},
+"double_tax_treaties": {
+"v": 38,
+"name": "Montenegro",
+"slug": "montenegro"
+}
+},
+"CZ": {
+"internet": {
+"v": 217.62,
+"rank": 60,
+"name": "Czechia"
+},
+"cost": {
+"v": 52.0,
+"name": "Czech Republic"
+},
+"healthcare": {
+"v": 75.6,
+"name": "Czech Republic"
+},
+"safety": {
+"v": 1.435,
+"rank": 11,
+"name": "Czechia"
+},
+"double_tax_treaties": {
+"v": 87,
+"name": "Czech Republic",
+"slug": "czech-republic"
+}
+},
+"GY": {
+"internet": {
+"v": 217.13,
+"rank": 61,
+"name": "Guyana"
+},
+"cost": {
+"v": 53.0,
+"name": "Guyana"
+},
+"safety": {
+"v": 2.149,
+"rank": 106,
+"name": "Guyana"
+},
+"double_tax_treaties": {
+"v": 4,
+"name": "Guyana",
+"slug": "guyana"
+}
+},
+"VE": {
+"internet": {
+"v": 213.61,
+"rank": 62,
+"name": "Venezuela"
+},
+"cost": {
+"v": 38.9,
+"name": "Venezuela"
+},
+"healthcare": {
+"v": 39.4,
+"name": "Venezuela"
+},
+"safety": {
+"v": 2.692,
+"rank": 139,
+"name": "Venezuela"
+},
+"double_tax_treaties": {
+"v": 31,
+"name": "Venezuela",
+"slug": "venezuela"
+}
+},
+"UA": {
+"internet": {
+"v": 208.39,
+"rank": 63,
+"name": "Ukraine"
+},
+"cost": {
+"v": 29.0,
+"name": "Ukraine"
+},
+"healthcare": {
+"v": 56.0,
+"name": "Ukraine"
+},
+"safety": {
+"v": 3.434,
+"rank": 162,
+"name": "Ukraine"
+},
+"double_tax_treaties": {
+"v": 73,
+"name": "Ukraine",
+"slug": "ukraine"
+}
+},
+"BG": {
+"internet": {
+"v": 207.81,
+"rank": 64,
+"name": "Bulgaria"
+},
+"cost": {
+"v": 42.0,
+"name": "Bulgaria"
+},
+"healthcare": {
+"v": 58.2,
+"name": "Bulgaria"
+},
+"safety": {
+"v": 1.61,
+"rank": 29,
+"name": "Bulgaria"
+},
+"double_tax_treaties": {
+"v": 68,
+"name": "Bulgaria",
+"slug": "bulgaria"
+}
+},
+"OM": {
+"internet": {
+"v": 207.65,
+"rank": 65,
+"name": "Oman"
+},
+"cost": {
+"v": 45.5,
+"name": "Oman"
+},
+"healthcare": {
+"v": 62.7,
+"name": "Oman"
+},
+"safety": {
+"v": 1.738,
+"rank": 42,
+"name": "Oman"
+},
+"double_tax_treaties": {
+"v": 35,
+"name": "Oman",
+"slug": "oman"
+}
+},
+"DE": {
+"internet": {
+"v": 206.96,
+"rank": 66,
+"name": "Germany"
+},
+"cost": {
+"v": 68.0,
+"name": "Germany"
+},
+"healthcare": {
+"v": 71.3,
+"name": "Germany"
+},
+"safety": {
+"v": 1.533,
+"rank": 20,
+"name": "Germany"
+},
+"double_tax_treaties": {
+"v": 97,
+"name": "Germany",
+"slug": "germany"
+}
+},
+"BH": {
+"internet": {
+"v": 206.94,
+"rank": 67,
+"name": "Bahrain"
+},
+"cost": {
+"v": 46.8,
+"name": "Bahrain"
+},
+"safety": {
+"v": 2.099,
+"rank": 100,
+"name": "Bahrain"
+},
+"double_tax_treaties": {
+"v": 49,
+"name": "Bahrain",
+"slug": "bahrain"
+}
+},
+"TT": {
+"internet": {
+"v": 205.95,
+"rank": 68,
+"name": "Trinidad and Tobago"
+},
+"cost": {
+"v": 54.4,
+"name": "Trinidad And Tobago"
+},
+"healthcare": {
+"v": 53.6,
+"name": "Trinidad And Tobago"
+},
+"safety": {
+"v": 2.02,
+"rank": 89,
+"name": "Trinidad and Tobago"
+},
+"double_tax_treaties": {
+"v": 12,
+"name": "Trinidad and Tobago",
+"slug": "trinidad-and-tobago"
+}
+},
+"SA": {
+"internet": {
+"v": 201.31,
+"rank": 69,
+"name": "Saudi Arabia"
+},
+"cost": {
+"v": 45.4,
+"name": "Saudi Arabia"
+},
+"healthcare": {
+"v": 62.2,
+"name": "Saudi Arabia"
+},
+"safety": {
+"v": 2.035,
+"rank": 90,
+"name": "Saudi Arabia"
+},
+"double_tax_treaties": {
+"v": 55,
+"name": "Saudi Arabia",
+"slug": "saudi-arabia"
+}
+},
+"BB": {
+"internet": {
+"v": 200.93,
+"rank": 70,
+"name": "Barbados"
+},
+"double_tax_treaties": {
+"v": 22,
+"name": "Barbados",
+"slug": "barbados"
+}
+},
+"RS": {
+"internet": {
+"v": 194.73,
+"rank": 71,
+"name": "Serbia"
+},
+"cost": {
+"v": 42.5,
+"name": "Serbia"
+},
+"healthcare": {
+"v": 52.1,
+"name": "Serbia"
+},
+"safety": {
+"v": 1.914,
+"rank": 64,
+"name": "Serbia"
+},
+"double_tax_treaties": {
+"v": 62,
+"name": "Serbia",
+"slug": "serbia"
+}
+},
+"PH": {
+"internet": {
+"v": 193.47,
+"rank": 72,
+"name": "Philippines"
+},
+"cost": {
+"v": 29.1,
+"name": "Philippines"
+},
+"healthcare": {
+"v": 67.0,
+"name": "Philippines"
+},
+"safety": {
+"v": 2.148,
+"rank": 105,
+"name": "Philippines"
+},
+"double_tax_treaties": {
+"v": 41,
+"name": "Philippines",
+"slug": "philippines"
+}
+},
+"MX": {
+"internet": {
+"v": 192.53,
+"rank": 73,
+"name": "Mexico"
+},
+"cost": {
+"v": 44.4,
+"name": "Mexico"
+},
+"healthcare": {
+"v": 72.3,
+"name": "Mexico"
+},
+"safety": {
+"v": 2.636,
+"rank": 135,
+"name": "Mexico"
+},
+"double_tax_treaties": {
+"v": 68,
+"name": "Mexico",
+"slug": "mexico"
+}
+},
+"AZ": {
+"internet": {
+"v": 192.16,
+"rank": 74,
+"name": "Azerbaijan"
+},
+"cost": {
+"v": 31.1,
+"name": "Azerbaijan"
+},
+"healthcare": {
+"v": 49.0,
+"name": "Azerbaijan"
+},
+"safety": {
+"v": 2.067,
+"rank": 95,
+"name": "Azerbaijan"
+},
+"double_tax_treaties": {
+"v": 56,
+"name": "Azerbaijan",
+"slug": "azerbaijan"
+}
+},
+"AT": {
+"internet": {
+"v": 189.2,
+"rank": 75,
+"name": "Austria"
+},
+"cost": {
+"v": 70.8,
+"name": "Austria"
+},
+"healthcare": {
+"v": 77.5,
+"name": "Austria"
+},
+"safety": {
+"v": 1.294,
+"rank": 4,
+"name": "Austria"
+},
+"double_tax_treaties": {
+"v": 90,
+"name": "Austria",
+"slug": "austria"
+}
+},
+"GR": {
+"internet": {
+"v": 189,
+"rank": 76,
+"name": "Greece"
+},
+"cost": {
+"v": 53.3,
+"name": "Greece"
+},
+"healthcare": {
+"v": 58.6,
+"name": "Greece"
+},
+"safety": {
+"v": 1.764,
+"rank": 45,
+"name": "Greece"
+},
+"double_tax_treaties": {
+"v": 57,
+"name": "Greece",
+"slug": "greece"
+}
+},
+"AL": {
+"internet": {
+"v": 175.39,
+"rank": 77,
+"name": "Albania"
+},
+"cost": {
+"v": 44.7,
+"name": "Albania"
+},
+"healthcare": {
+"v": 47.9,
+"name": "Albania"
+},
+"safety": {
+"v": 1.812,
+"rank": 52,
+"name": "Albania"
+},
+"double_tax_treaties": {
+"v": 45,
+"name": "Albania",
+"slug": "albania"
+}
+},
+"DZ": {
+"internet": {
+"v": 172,
+"rank": 78,
+"name": "Algeria"
+},
+"cost": {
+"v": 26.9,
+"name": "Algeria"
+},
+"healthcare": {
+"v": 54.7,
+"name": "Algeria"
+},
+"safety": {
+"v": 2.042,
+"rank": 92,
+"name": "Algeria"
+},
+"double_tax_treaties": {
+"v": 30,
+"name": "Algeria",
+"slug": "algeria"
+}
+},
+"EE": {
+"internet": {
+"v": 170.8,
+"rank": 79,
+"name": "Estonia"
+},
+"cost": {
+"v": 59.4,
+"name": "Estonia"
+},
+"healthcare": {
+"v": 75.4,
+"name": "Estonia"
+},
+"safety": {
+"v": 1.559,
+"rank": 24,
+"name": "Estonia"
+},
+"double_tax_treaties": {
+"v": 60,
+"name": "Estonia",
+"slug": "estonia"
+}
+},
+"SV": {
+"internet": {
+"v": 167.74,
+"rank": 80,
+"name": "El Salvador"
+},
+"cost": {
+"v": 41.6,
+"name": "El Salvador"
+},
+"safety": {
+"v": 2.136,
+"rank": 104,
+"name": "El Salvador"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "El Salvador",
+"slug": "el-salvador"
+}
+},
+"KG": {
+"internet": {
+"v": 163.35,
+"rank": 81,
+"name": "Kyrgyzstan"
+},
+"cost": {
+"v": 27.6,
+"name": "Kyrgyzstan"
+},
+"safety": {
+"v": 1.988,
+"rank": 78,
+"name": "Kyrgyz Republic"
+},
+"double_tax_treaties": {
+"v": 28,
+"name": "Kyrgyzstan",
+"slug": "kyrgyzstan"
+}
+},
+"KZ": {
+"internet": {
+"v": 160.35,
+"rank": 82,
+"name": "Kazakhstan"
+},
+"cost": {
+"v": 32.7,
+"name": "Kazakhstan"
+},
+"healthcare": {
+"v": 60.7,
+"name": "Kazakhstan"
+},
+"safety": {
+"v": 1.875,
+"rank": 56,
+"name": "Kazakhstan"
+},
+"double_tax_treaties": {
+"v": 55,
+"name": "Kazakhstan",
+"slug": "kazakhstan"
+}
+},
+"PS": {
+"internet": {
+"v": 158.83,
+"rank": 83,
+"name": "Palestine"
+},
+"safety": {
+"v": 2.811,
+"rank": 145,
+"name": "Palestine"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Palestine",
+"slug": "palestine"
+}
+},
+"HN": {
+"internet": {
+"v": 154.1,
+"rank": 84,
+"name": "Honduras"
+},
+"cost": {
+"v": 36.8,
+"name": "Honduras"
+},
+"safety": {
+"v": 2.347,
+"rank": 124,
+"name": "Honduras"
+},
+"double_tax_treaties": {
+"v": 3,
+"name": "Honduras",
+"slug": "honduras"
+}
+},
+"BS": {
+"internet": {
+"v": 153.58,
+"rank": 85,
+"name": "The Bahamas"
+},
+"cost": {
+"v": 101.3,
+"name": "Bahamas"
+},
+"double_tax_treaties": {
+"v": 2,
+"name": "Bahamas",
+"slug": "bahamas"
+}
+},
+"JM": {
+"internet": {
+"v": 152.12,
+"rank": 86,
+"name": "Jamaica"
+},
+"cost": {
+"v": 58.1,
+"name": "Jamaica"
+},
+"safety": {
+"v": 2.047,
+"rank": 93,
+"name": "Jamaica"
+},
+"double_tax_treaties": {
+"v": 10,
+"name": "Jamaica",
+"slug": "jamaica"
+}
+},
+"AM": {
+"internet": {
+"v": 150.77,
+"rank": 87,
+"name": "Armenia"
+},
+"cost": {
+"v": 40.9,
+"name": "Armenia"
+},
+"healthcare": {
+"v": 60.0,
+"name": "Armenia"
+},
+"safety": {
+"v": 1.893,
+"rank": 58,
+"name": "Armenia"
+},
+"double_tax_treaties": {
+"v": 47,
+"name": "Armenia",
+"slug": "armenia"
+}
+},
+"MN": {
+"internet": {
+"v": 150.22,
+"rank": 88,
+"name": "Mongolia"
+},
+"cost": {
+"v": 34.5,
+"name": "Mongolia"
+},
+"safety": {
+"v": 1.719,
+"rank": 37,
+"name": "Mongolia"
+},
+"double_tax_treaties": {
+"v": 29,
+"name": "Mongolia",
+"slug": "mongolia"
+}
+},
+"GT": {
+"internet": {
+"v": 149.74,
+"rank": 89,
+"name": "Guatemala"
+},
+"cost": {
+"v": 45.4,
+"name": "Guatemala"
+},
+"healthcare": {
+"v": 67.2,
+"name": "Guatemala"
+},
+"safety": {
+"v": 2.174,
+"rank": 108,
+"name": "Guatemala"
+},
+"double_tax_treaties": {
+"v": 3,
+"name": "Guatemala",
+"slug": "guatemala"
+}
+},
+"XK": {
+"internet": {
+"v": 140.99,
+"rank": 90,
+"name": "Kosovo"
+},
+"cost": {
+"v": 31.2,
+"name": "Kosovo (Disputed Territory)"
+},
+"safety": {
+"v": 1.908,
+"rank": 63,
+"name": "Kosovo"
+},
+"double_tax_treaties": {
+"v": 20,
+"name": "Kosovo",
+"slug": "kosovo"
+}
+},
+"KN": {
+"internet": {
+"v": 140.56,
+"rank": 91,
+"name": "Saint Kitts and Nevis"
+},
+"double_tax_treaties": {
+"v": 2,
+"name": "Saint Kitts and Nevis",
+"slug": "saint-kitts-and-nevis"
+}
+},
+"BO": {
+"internet": {
+"v": 128.81,
+"rank": 92,
+"name": "Bolivia"
+},
+"cost": {
+"v": 28.7,
+"name": "Bolivia"
+},
+"safety": {
+"v": 2.005,
+"rank": 83,
+"name": "Bolivia"
+},
+"double_tax_treaties": {
+"v": 7,
+"name": "Bolivia",
+"slug": "bolivia"
+}
+},
+"MK": {
+"internet": {
+"v": 128.74,
+"rank": 93,
+"name": "North Macedonia"
+},
+"cost": {
+"v": 34.6,
+"name": "North Macedonia"
+},
+"healthcare": {
+"v": 55.7,
+"name": "North Macedonia"
+},
+"safety": {
+"v": 1.799,
+"rank": 51,
+"name": "North Macedonia"
+},
+"double_tax_treaties": {
+"v": 48,
+"name": "North Macedonia",
+"slug": "north-macedonia"
+}
+},
+"NI": {
+"internet": {
+"v": 126.32,
+"rank": 94,
+"name": "Nicaragua"
+},
+"cost": {
+"v": 36.2,
+"name": "Nicaragua"
+},
+"safety": {
+"v": 2.207,
+"rank": 111,
+"name": "Nicaragua"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Nicaragua",
+"slug": "nicaragua"
+}
+},
+"BN": {
+"internet": {
+"v": 121.99,
+"rank": 95,
+"name": "Brunei"
+},
+"cost": {
+"v": 49.0,
+"name": "Brunei"
+},
+"double_tax_treaties": {
+"v": 20,
+"name": "Brunei",
+"slug": "brunei"
+}
+},
+"NP": {
+"internet": {
+"v": 120.08,
+"rank": 96,
+"name": "Nepal"
+},
+"cost": {
+"v": 21.9,
+"name": "Nepal"
+},
+"healthcare": {
+"v": 58.1,
+"name": "Nepal"
+},
+"safety": {
+"v": 1.987,
+"rank": 77,
+"name": "Nepal"
+},
+"double_tax_treaties": {
+"v": 8,
+"name": "Nepal",
+"slug": "nepal"
+}
+},
+"EG": {
+"internet": {
+"v": 114.14,
+"rank": 97,
+"name": "Egypt"
+},
+"cost": {
+"v": 21.5,
+"name": "Egypt"
+},
+"healthcare": {
+"v": 47.9,
+"name": "Egypt"
+},
+"safety": {
+"v": 2.157,
+"rank": 107,
+"name": "Egypt"
+},
+"double_tax_treaties": {
+"v": 57,
+"name": "Egypt",
+"slug": "egypt"
+}
+},
+"BD": {
+"internet": {
+"v": 111.55,
+"rank": 98,
+"name": "Bangladesh"
+},
+"cost": {
+"v": 22.7,
+"name": "Bangladesh"
+},
+"healthcare": {
+"v": 42.1,
+"name": "Bangladesh"
+},
+"safety": {
+"v": 2.318,
+"rank": 123,
+"name": "Bangladesh"
+},
+"double_tax_treaties": {
+"v": 34,
+"name": "Bangladesh",
+"slug": "bangladesh"
+}
+},
+"DO": {
+"internet": {
+"v": 109.57,
+"rank": 99,
+"name": "Dominican Republic"
+},
+"cost": {
+"v": 39.4,
+"name": "Dominican Republic"
+},
+"healthcare": {
+"v": 58.3,
+"name": "Dominican Republic"
+},
+"safety": {
+"v": 1.996,
+"rank": 79,
+"name": "Dominican Republic"
+},
+"double_tax_treaties": {
+"v": 8,
+"name": "Dominican Republic",
+"slug": "dominican-republic"
+}
+},
+"CI": {
+"internet": {
+"v": 100.32,
+"rank": 100,
+"name": "Côte d'Ivoire"
+},
+"cost": {
+"v": 44.6,
+"name": "Ivory Coast"
+},
+"safety": {
+"v": 2.066,
+"rank": 94,
+"name": "Cote d' Ivoire"
+},
+"double_tax_treaties": {
+"v": 13,
+"name": "Ivory Coast",
+"slug": "ivory-coast"
+}
+},
+"IN": {
+"internet": {
+"v": 98.5,
+"rank": 101,
+"name": "India"
+},
+"cost": {
+"v": 18.1,
+"name": "India"
+},
+"healthcare": {
+"v": 65.6,
+"name": "India"
+},
+"safety": {
+"v": 2.229,
+"rank": 115,
+"name": "India"
+},
+"double_tax_treaties": {
+"v": 93,
+"name": "India",
+"slug": "india"
+}
+},
+"MU": {
+"internet": {
+"v": 97.7,
+"rank": 102,
+"name": "Mauritius"
+},
+"cost": {
+"v": 38.6,
+"name": "Mauritius"
+},
+"safety": {
+"v": 1.586,
+"rank": 26,
+"name": "Mauritius"
+},
+"double_tax_treaties": {
+"v": 46,
+"name": "Mauritius",
+"slug": "mauritius"
+}
+},
+"ZA": {
+"internet": {
+"v": 97.65,
+"rank": 103,
+"name": "South Africa"
+},
+"cost": {
+"v": 38.9,
+"name": "South Africa"
+},
+"healthcare": {
+"v": 63.9,
+"name": "South Africa"
+},
+"safety": {
+"v": 2.347,
+"rank": 125,
+"name": "South Africa"
+},
+"double_tax_treaties": {
+"v": 79,
+"name": "South Africa",
+"slug": "south-africa"
+}
+},
+"SN": {
+"internet": {
+"v": 93.98,
+"rank": 104,
+"name": "Senegal"
+},
+"cost": {
+"v": 50.4,
+"name": "Senegal"
+},
+"safety": {
+"v": 1.936,
+"rank": 69,
+"name": "Senegal"
+},
+"double_tax_treaties": {
+"v": 14,
+"name": "Senegal",
+"slug": "senegal"
+}
+},
+"PG": {
+"internet": {
+"v": 93.17,
+"rank": 105,
+"name": "Papua New Guinea"
+},
+"cost": {
+"v": 47.9,
+"name": "Papua New Guinea"
+},
+"safety": {
+"v": 2.23,
+"rank": 116,
+"name": "Papua New Guinea"
+},
+"double_tax_treaties": {
+"v": 8,
+"name": "Papua New Guinea",
+"slug": "papua-new-guinea"
+}
+},
+"LA": {
+"internet": {
+"v": 91.69,
+"rank": 106,
+"name": "Laos"
+},
+"safety": {
+"v": 1.783,
+"rank": 47,
+"name": "Laos"
+},
+"double_tax_treaties": {
+"v": 7,
+"name": "Laos",
+"slug": "laos"
+}
+},
+"GH": {
+"internet": {
+"v": 91.55,
+"rank": 107,
+"name": "Ghana"
+},
+"cost": {
+"v": 38.1,
+"name": "Ghana"
+},
+"healthcare": {
+"v": 57.9,
+"name": "Ghana"
+},
+"safety": {
+"v": 1.898,
+"rank": 61,
+"name": "Ghana"
+},
+"double_tax_treaties": {
+"v": 15,
+"name": "Ghana",
+"slug": "ghana"
+}
+},
+"ID": {
+"internet": {
+"v": 89.46,
+"rank": 108,
+"name": "Indonesia"
+},
+"cost": {
+"v": 24.7,
+"name": "Indonesia"
+},
+"healthcare": {
+"v": 61.8,
+"name": "Indonesia"
+},
+"safety": {
+"v": 1.786,
+"rank": 49,
+"name": "Indonesia"
+},
+"double_tax_treaties": {
+"v": 69,
+"name": "Indonesia",
+"slug": "indonesia"
+}
+},
+"TJ": {
+"internet": {
+"v": 87.85,
+"rank": 109,
+"name": "Tajikistan"
+},
+"cost": {
+"v": 28.0,
+"name": "Tajikistan"
+},
+"safety": {
+"v": 1.996,
+"rank": 80,
+"name": "Tajikistan"
+},
+"double_tax_treaties": {
+"v": 25,
+"name": "Tajikistan",
+"slug": "tajikistan"
+}
+},
+"BA": {
+"internet": {
+"v": 85.63,
+"rank": 110,
+"name": "Bosnia and Herzegovina"
+},
+"cost": {
+"v": 38.3,
+"name": "Bosnia And Herzegovina"
+},
+"healthcare": {
+"v": 54.9,
+"name": "Bosnia And Herzegovina"
+},
+"safety": {
+"v": 1.895,
+"rank": 59,
+"name": "Bosnia and Herzegovina"
+},
+"double_tax_treaties": {
+"v": 42,
+"name": "Bosnia and Herzegovina",
+"slug": "bosnia-and-herzegovina"
+}
+},
+"BZ": {
+"internet": {
+"v": 85.21,
+"rank": 111,
+"name": "Belize"
+},
+"cost": {
+"v": 49.9,
+"name": "Belize"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Belize",
+"slug": "belize"
+}
+},
+"BW": {
+"internet": {
+"v": 84.54,
+"rank": 112,
+"name": "Botswana"
+},
+"cost": {
+"v": 31.7,
+"name": "Botswana"
+},
+"safety": {
+"v": 1.743,
+"rank": 43,
+"name": "Botswana"
+},
+"double_tax_treaties": {
+"v": 14,
+"name": "Botswana",
+"slug": "botswana"
+}
+},
+"KH": {
+"internet": {
+"v": 83.99,
+"rank": 113,
+"name": "Cambodia"
+},
+"cost": {
+"v": 35.1,
+"name": "Cambodia"
+},
+"healthcare": {
+"v": 51.6,
+"name": "Cambodia"
+},
+"safety": {
+"v": 2.019,
+"rank": 87,
+"name": "Cambodia"
+},
+"double_tax_treaties": {
+"v": 12,
+"name": "Cambodia",
+"slug": "cambodia"
+}
+},
+"LK": {
+"internet": {
+"v": 83.2,
+"rank": 114,
+"name": "Sri Lanka"
+},
+"cost": {
+"v": 31.3,
+"name": "Sri Lanka"
+},
+"healthcare": {
+"v": 70.8,
+"name": "Sri Lanka"
+},
+"safety": {
+"v": 2.075,
+"rank": 97,
+"name": "Sri Lanka"
+},
+"double_tax_treaties": {
+"v": 43,
+"name": "Sri Lanka",
+"slug": "sri-lanka"
+}
+},
+"MA": {
+"internet": {
+"v": 80.14,
+"rank": 115,
+"name": "Morocco"
+},
+"cost": {
+"v": 31.2,
+"name": "Morocco"
+},
+"healthcare": {
+"v": 46.8,
+"name": "Morocco"
+},
+"safety": {
+"v": 2.012,
+"rank": 85,
+"name": "Morocco"
+},
+"double_tax_treaties": {
+"v": 60,
+"name": "Morocco",
+"slug": "morocco"
+}
+},
+"MZ": {
+"internet": {
+"v": 76.04,
+"rank": 116,
+"name": "Mozambique"
+},
+"cost": {
+"v": 37.7,
+"name": "Mozambique"
+},
+"safety": {
+"v": 2.273,
+"rank": 121,
+"name": "Mozambique"
+},
+"double_tax_treaties": {
+"v": 10,
+"name": "Mozambique",
+"slug": "mozambique"
+}
+},
+"SO": {
+"internet": {
+"v": 73.87,
+"rank": 117,
+"name": "Somalia"
+},
+"safety": {
+"v": 2.983,
+"rank": 151,
+"name": "Somalia"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Somalia",
+"slug": "somalia"
+}
+},
+"CV": {
+"internet": {
+"v": 72.92,
+"rank": 118,
+"name": "Cabo Verde"
+},
+"cost": {
+"v": 45.6,
+"name": "Cape Verde"
+},
+"double_tax_treaties": {
+"v": 6,
+"name": "Cape Verde",
+"slug": "cape-verde"
+}
+},
+"GA": {
+"internet": {
+"v": 72.89,
+"rank": 119,
+"name": "Gabon"
+},
+"safety": {
+"v": 2.238,
+"rank": 117,
+"name": "Gabon"
+},
+"double_tax_treaties": {
+"v": 8,
+"name": "Gabon",
+"slug": "gabon"
+}
+},
+"MR": {
+"internet": {
+"v": 72.27,
+"rank": 120,
+"name": "Mauritania"
+},
+"safety": {
+"v": 2.204,
+"rank": 110,
+"name": "Mauritania"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Mauritania",
+"slug": "mauritania"
+}
+},
+"IQ": {
+"internet": {
+"v": 70.88,
+"rank": 121,
+"name": "Iraq"
+},
+"cost": {
+"v": 28.6,
+"name": "Iraq"
+},
+"healthcare": {
+"v": 47.2,
+"name": "Iraq"
+},
+"safety": {
+"v": 2.862,
+"rank": 147,
+"name": "Iraq"
+},
+"double_tax_treaties": {
+"v": 15,
+"name": "Iraq",
+"slug": "iraq"
+}
+},
+"HT": {
+"internet": {
+"v": 70.85,
+"rank": 122,
+"name": "Haiti"
+},
+"safety": {
+"v": 2.731,
+"rank": 141,
+"name": "Haiti"
+},
+"double_tax_treaties": {
+"v": 2,
+"name": "Haiti",
+"slug": "haiti"
+}
+},
+"AG": {
+"internet": {
+"v": 67.94,
+"rank": 123,
+"name": "Antigua and Barbuda"
+},
+"double_tax_treaties": {
+"v": 2,
+"name": "Antigua and Barbuda",
+"slug": "antigua-and-barbuda"
+}
+},
+"BF": {
+"internet": {
+"v": 66.89,
+"rank": 124,
+"name": "Burkina Faso"
+},
+"safety": {
+"v": 3.016,
+"rank": 152,
+"name": "Burkina Faso"
+},
+"double_tax_treaties": {
+"v": 10,
+"name": "Burkina Faso",
+"slug": "burkina-faso"
+}
+},
+"CD": {
+"internet": {
+"v": 65.27,
+"rank": 125,
+"name": "Democratic Republic of the Congo"
+},
+"cost": {
+"v": 50.8,
+"name": "Democratic Republic of the Congo"
+},
+"safety": {
+"v": 3.292,
+"rank": 160,
+"name": "Democratic Republic of the Congo"
+},
+"double_tax_treaties": {
+"v": 3,
+"name": "Congo DR",
+"slug": "congo-dr"
+}
+},
+"ZM": {
+"internet": {
+"v": 64.42,
+"rank": 126,
+"name": "Zambia"
+},
+"cost": {
+"v": 39.7,
+"name": "Zambia"
+},
+"safety": {
+"v": 1.914,
+"rank": 65,
+"name": "Zambia"
+},
+"double_tax_treaties": {
+"v": 10,
+"name": "Zambia",
+"slug": "zambia"
+}
+},
+"TZ": {
+"internet": {
+"v": 62.65,
+"rank": 127,
+"name": "Tanzania"
+},
+"cost": {
+"v": 25.8,
+"name": "Tanzania"
+},
+"safety": {
+"v": 1.965,
+"rank": 73,
+"name": "Tanzania"
+},
+"double_tax_treaties": {
+"v": 14,
+"name": "Tanzania",
+"slug": "tanzania"
+}
+},
+"UG": {
+"internet": {
+"v": 61.67,
+"rank": 128,
+"name": "Uganda"
+},
+"cost": {
+"v": 27.2,
+"name": "Uganda"
+},
+"safety": {
+"v": 2.217,
+"rank": 113,
+"name": "Uganda"
+},
+"double_tax_treaties": {
+"v": 9,
+"name": "Uganda",
+"slug": "uganda"
+}
+},
+"RW": {
+"internet": {
+"v": 57.15,
+"rank": 129,
+"name": "Rwanda"
+},
+"cost": {
+"v": 26.5,
+"name": "Rwanda"
+},
+"safety": {
+"v": 2.036,
+"rank": 91,
+"name": "Rwanda"
+},
+"double_tax_treaties": {
+"v": 9,
+"name": "Rwanda",
+"slug": "rwanda"
+}
+},
+"BJ": {
+"internet": {
+"v": 56.48,
+"rank": 130,
+"name": "Benin"
+},
+"safety": {
+"v": 2.211,
+"rank": 112,
+"name": "Benin"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Benin",
+"slug": "benin"
+}
+},
+"MG": {
+"internet": {
+"v": 56.22,
+"rank": 131,
+"name": "Madagascar"
+},
+"cost": {
+"v": 24.2,
+"name": "Madagascar"
+},
+"safety": {
+"v": 1.895,
+"rank": 60,
+"name": "Madagascar"
+},
+"double_tax_treaties": {
+"v": 8,
+"name": "Madagascar",
+"slug": "madagascar"
+}
+},
+"GE": {
+"internet": {
+"v": 55.65,
+"rank": 132,
+"name": "Georgia"
+},
+"cost": {
+"v": 34.9,
+"name": "Georgia"
+},
+"healthcare": {
+"v": 56.5,
+"name": "Georgia"
+},
+"safety": {
+"v": 2.185,
+"rank": 109,
+"name": "Georgia"
+},
+"double_tax_treaties": {
+"v": 57,
+"name": "Georgia",
+"slug": "georgia"
+}
+},
+"CG": {
+"internet": {
+"v": 53.99,
+"rank": 133,
+"name": "Republic of the Congo"
+},
+"safety": {
+"v": 2.132,
+"rank": 103,
+"name": "Republic of the Congo"
+},
+"double_tax_treaties": {
+"v": 7,
+"name": "Congo",
+"slug": "congo"
+}
+},
+"NG": {
+"internet": {
+"v": 53.67,
+"rank": 134,
+"name": "Nigeria"
+},
+"cost": {
+"v": 20.2,
+"name": "Nigeria"
+},
+"healthcare": {
+"v": 48.0,
+"name": "Nigeria"
+},
+"safety": {
+"v": 2.869,
+"rank": 148,
+"name": "Nigeria"
+},
+"double_tax_treaties": {
+"v": 14,
+"name": "Nigeria",
+"slug": "nigeria"
+}
+},
+"ZW": {
+"internet": {
+"v": 53.38,
+"rank": 135,
+"name": "Zimbabwe"
+},
+"cost": {
+"v": 35.2,
+"name": "Zimbabwe"
+},
+"safety": {
+"v": 2.223,
+"rank": 114,
+"name": "Zimbabwe"
+},
+"double_tax_treaties": {
+"v": 7,
+"name": "Zimbabwe",
+"slug": "zimbabwe"
+}
+},
+"ML": {
+"internet": {
+"v": 52.2,
+"rank": 136,
+"name": "Mali"
+},
+"safety": {
+"v": 3.061,
+"rank": 154,
+"name": "Mali"
+},
+"double_tax_treaties": {
+"v": 7,
+"name": "Mali",
+"slug": "mali"
+}
+},
+"TG": {
+"internet": {
+"v": 49.41,
+"rank": 137,
+"name": "Togo"
+},
+"safety": {
+"v": 2.381,
+"rank": 126,
+"name": "Togo"
+},
+"double_tax_treaties": {
+"v": 6,
+"name": "Togo",
+"slug": "togo"
+}
+},
+"KE": {
+"internet": {
+"v": 49.16,
+"rank": 138,
+"name": "Kenya"
+},
+"cost": {
+"v": 28.9,
+"name": "Kenya"
+},
+"healthcare": {
+"v": 62.2,
+"name": "Kenya"
+},
+"safety": {
+"v": 2.392,
+"rank": 127,
+"name": "Kenya"
+},
+"double_tax_treaties": {
+"v": 14,
+"name": "Kenya",
+"slug": "kenya"
+}
+},
+"MM": {
+"internet": {
+"v": 46.3,
+"rank": 139,
+"name": "Myanmar (Burma)"
+},
+"cost": {
+"v": 37.8,
+"name": "Myanmar"
+},
+"safety": {
+"v": 3.045,
+"rank": 153,
+"name": "Myanmar"
+},
+"double_tax_treaties": {
+"v": 15,
+"name": "Myanmar",
+"slug": "myanmar"
+}
+},
+"AO": {
+"internet": {
+"v": 46.28,
+"rank": 140,
+"name": "Angola"
+},
+"cost": {
+"v": 35.6,
+"name": "Angola"
+},
+"safety": {
+"v": 1.987,
+"rank": 76,
+"name": "Angola"
+},
+"double_tax_treaties": {
+"v": 4,
+"name": "Angola",
+"slug": "angola"
+}
+},
+"LB": {
+"internet": {
+"v": 42.5,
+"rank": 141,
+"name": "Lebanon"
+},
+"cost": {
+"v": 49.8,
+"name": "Lebanon"
+},
+"healthcare": {
+"v": 63.7,
+"name": "Lebanon"
+},
+"safety": {
+"v": 2.674,
+"rank": 136,
+"name": "Lebanon"
+},
+"double_tax_treaties": {
+"v": 30,
+"name": "Lebanon",
+"slug": "lebanon"
+}
+},
+"ET": {
+"internet": {
+"v": 42.02,
+"rank": 142,
+"name": "Ethiopia"
+},
+"cost": {
+"v": 40.4,
+"name": "Ethiopia"
+},
+"safety": {
+"v": 2.688,
+"rank": 138,
+"name": "Ethiopia"
+},
+"double_tax_treaties": {
+"v": 15,
+"name": "Ethiopia",
+"slug": "ethiopia"
+}
+},
+"GN": {
+"internet": {
+"v": 41.85,
+"rank": 143,
+"name": "Guinea"
+},
+"safety": {
+"v": 2.253,
+"rank": 118,
+"name": "Guinea"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Guinea",
+"slug": "guinea"
+}
+},
+"CM": {
+"internet": {
+"v": 35.65,
+"rank": 144,
+"name": "Cameroon"
+},
+"cost": {
+"v": 39.2,
+"name": "Cameroon"
+},
+"safety": {
+"v": 2.683,
+"rank": 137,
+"name": "Cameroon"
+},
+"double_tax_treaties": {
+"v": 12,
+"name": "Cameroon",
+"slug": "cameroon"
+}
+},
+"YE": {
+"internet": {
+"v": 34.56,
+"rank": 145,
+"name": "Yemen"
+},
+"cost": {
+"v": 57.1,
+"name": "Yemen"
+},
+"safety": {
+"v": 3.262,
+"rank": 159,
+"name": "Yemen"
+},
+"double_tax_treaties": {
+"v": 10,
+"name": "Yemen",
+"slug": "yemen"
+}
+},
+"PK": {
+"internet": {
+"v": 34.19,
+"rank": 146,
+"name": "Pakistan"
+},
+"cost": {
+"v": 20.3,
+"name": "Pakistan"
+},
+"healthcare": {
+"v": 59.4,
+"name": "Pakistan"
+},
+"safety": {
+"v": 2.797,
+"rank": 144,
+"name": "Pakistan"
+},
+"double_tax_treaties": {
+"v": 67,
+"name": "Pakistan",
+"slug": "pakistan"
+}
+},
+"NA": {
+"internet": {
+"v": 33.2,
+"rank": 147,
+"name": "Namibia"
+},
+"cost": {
+"v": 38.0,
+"name": "Namibia"
+},
+"safety": {
+"v": 1.789,
+"rank": 50,
+"name": "Namibia"
+},
+"double_tax_treaties": {
+"v": 9,
+"name": "Namibia",
+"slug": "namibia"
+}
+},
+"TN": {
+"internet": {
+"v": 31.8,
+"rank": 148,
+"name": "Tunisia"
+},
+"cost": {
+"v": 29.0,
+"name": "Tunisia"
+},
+"healthcare": {
+"v": 56.6,
+"name": "Tunisia"
+},
+"safety": {
+"v": 1.998,
+"rank": 81,
+"name": "Tunisia"
+},
+"double_tax_treaties": {
+"v": 55,
+"name": "Tunisia",
+"slug": "tunisia"
+}
+},
+"LY": {
+"internet": {
+"v": 27.15,
+"rank": 149,
+"name": "Libya"
+},
+"cost": {
+"v": 19.4,
+"name": "Libya"
+},
+"safety": {
+"v": 2.478,
+"rank": 131,
+"name": "Libya"
+},
+"double_tax_treaties": {
+"v": 12,
+"name": "Libya",
+"slug": "libya"
+}
+},
+"AF": {
+"internet": {
+"v": 20.16,
+"rank": 150,
+"name": "Afghanistan"
+},
+"cost": {
+"v": 21.6,
+"name": "Afghanistan"
+},
+"safety": {
+"v": 3.229,
+"rank": 158,
+"name": "Afghanistan"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Afghanistan",
+"slug": "afghanistan"
+}
+},
+"BM": {
+"cost": {
+"v": 135.8,
+"name": "Bermuda"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Bermuda",
+"slug": "bermuda"
+}
+},
+"KY": {
+"cost": {
+"v": 119.9,
+"name": "Cayman Islands"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Cayman Islands",
+"slug": "cayman-islands"
+}
+},
+"SB": {
+"cost": {
+"v": 104.1,
+"name": "Solomon Islands"
+},
+"double_tax_treaties": {
+"v": 1,
+"name": "Solomon Islands",
+"slug": "solomon-islands"
+}
+},
+"TM": {
+"cost": {
+"v": 101.6,
+"name": "Turkmenistan"
+},
+"safety": {
+"v": 2.019,
+"rank": 88,
+"name": "Turkmenistan"
+},
+"double_tax_treaties": {
+"v": 18,
+"name": "Turkmenistan",
+"slug": "turkmenistan"
+}
+},
+"JE": {
+"cost": {
+"v": 91.1,
+"name": "Jersey"
+}
+},
+"IM": {
+"cost": {
+"v": 77.9,
+"name": "Isle Of Man"
+}
+},
+"GG": {
+"cost": {
+"v": 72.8,
+"name": "Guernsey"
+}
+},
+"GI": {
+"cost": {
+"v": 70.9,
+"name": "Gibraltar"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Gibraltar",
+"slug": "gibraltar"
+}
+},
+"SC": {
+"cost": {
+"v": 67.7,
+"name": "Seychelles"
+},
+"double_tax_treaties": {
+"v": 29,
+"name": "Seychelles",
+"slug": "seychelles"
+}
+},
+"PR": {
+"cost": {
+"v": 65.0,
+"name": "Puerto Rico"
+},
+"healthcare": {
+"v": 58.7,
+"name": "Puerto Rico"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Puerto Rico",
+"slug": "puerto-rico"
+}
+},
+"MV": {
+"cost": {
+"v": 48.6,
+"name": "Maldives"
+},
+"double_tax_treaties": {
+"v": 3,
+"name": "Maldives",
+"slug": "maldives"
+}
+},
+"CU": {
+"cost": {
+"v": 42.1,
+"name": "Cuba"
+},
+"safety": {
+"v": 2.123,
+"rank": 102,
+"name": "Cuba"
+},
+"double_tax_treaties": {
+"v": 20,
+"name": "Cuba",
+"slug": "cuba"
+}
+},
+"RU": {
+"cost": {
+"v": 39.3,
+"name": "Russia"
+},
+"healthcare": {
+"v": 61.7,
+"name": "Russia"
+},
+"safety": {
+"v": 3.441,
+"rank": 163,
+"name": "Russia"
+},
+"double_tax_treaties": {
+"v": 84,
+"name": "Russia",
+"slug": "russia"
+}
+},
+"CL": {
+"cost": {
+"v": 38.7,
+"name": "Chile"
+},
+"healthcare": {
+"v": 63.7,
+"name": "Chile"
+},
+"safety": {
+"v": 1.899,
+"rank": 62,
+"name": "Chile"
+},
+"double_tax_treaties": {
+"v": 36,
+"name": "Chile",
+"slug": "chile"
+}
+},
+"FJ": {
+"cost": {
+"v": 35.8,
+"name": "Fiji"
+},
+"double_tax_treaties": {
+"v": 7,
+"name": "Fiji",
+"slug": "fiji"
+}
+},
+"BY": {
+"cost": {
+"v": 32.3,
+"name": "Belarus"
+},
+"healthcare": {
+"v": 49.8,
+"name": "Belarus"
+},
+"safety": {
+"v": 2.267,
+"rank": 119,
+"name": "Belarus"
+},
+"double_tax_treaties": {
+"v": 72,
+"name": "Belarus",
+"slug": "belarus"
+}
+},
+"SY": {
+"cost": {
+"v": 26.8,
+"name": "Syria"
+},
+"healthcare": {
+"v": 35.7,
+"name": "Syria"
+},
+"safety": {
+"v": 3.184,
+"rank": 157,
+"name": "Syria"
+},
+"double_tax_treaties": {
+"v": 14,
+"name": "Syria",
+"slug": "syria"
+}
+},
+"IR": {
+"cost": {
+"v": 22.1,
+"name": "Iran"
+},
+"healthcare": {
+"v": 52.8,
+"name": "Iran"
+},
+"safety": {
+"v": 2.75,
+"rank": 142,
+"name": "Iran"
+},
+"double_tax_treaties": {
+"v": 40,
+"name": "Iran",
+"slug": "iran"
+}
+},
+"BT": {
+"safety": {
+"v": 1.536,
+"rank": 21,
+"name": "Bhutan"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Bhutan",
+"slug": "bhutan"
+}
+},
+"BI": {
+"safety": {
+"v": 2.574,
+"rank": 133,
+"name": "Burundi"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Burundi",
+"slug": "burundi"
+}
+},
+"CF": {
+"safety": {
+"v": 2.912,
+"rank": 150,
+"name": "Central African Republic"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Central African Republic",
+"slug": "central-african-republic"
+}
+},
+"TD": {
+"safety": {
+"v": 2.593,
+"rank": 134,
+"name": "Chad"
+},
+"double_tax_treaties": {
+"v": 4,
+"name": "Chad",
+"slug": "chad"
+}
+},
+"DJ": {
+"safety": {
+"v": 2.276,
+"rank": 122,
+"name": "Djibouti"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Djibouti",
+"slug": "djibouti"
+}
+},
+"GQ": {
+"safety": {
+"v": 2.004,
+"rank": 82,
+"name": "Equatorial Guinea"
+},
+"double_tax_treaties": {
+"v": 2,
+"name": "Equatorial Guinea",
+"slug": "equatorial-guinea"
+}
+},
+"ER": {
+"safety": {
+"v": 2.542,
+"rank": 132,
+"name": "Eritrea"
+},
+"double_tax_treaties": {
+"v": 1,
+"name": "Eritrea",
+"slug": "eritrea"
+}
+},
+"SZ": {
+"safety": {
+"v": 2.094,
+"rank": 99,
+"name": "Eswatini"
+},
+"double_tax_treaties": {
+"v": 6,
+"name": "Swaziland",
+"slug": "swaziland"
+}
+},
+"GW": {
+"safety": {
+"v": 2.112,
+"rank": 101,
+"name": "Guinea-Bissau"
+},
+"double_tax_treaties": {
+"v": 2,
+"name": "Guinea-Bissau",
+"slug": "guinea-bissau"
+}
+},
+"LS": {
+"safety": {
+"v": 2.267,
+"rank": 120,
+"name": "Lesotho"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Lesotho",
+"slug": "lesotho"
+}
+},
+"LR": {
+"safety": {
+"v": 1.939,
+"rank": 70,
+"name": "Liberia"
+},
+"double_tax_treaties": {
+"v": 4,
+"name": "Liberia",
+"slug": "liberia"
+}
+},
+"MW": {
+"safety": {
+"v": 1.955,
+"rank": 71,
+"name": "Malawi"
+},
+"double_tax_treaties": {
+"v": 6,
+"name": "Malawi",
+"slug": "malawi"
+}
+},
+"NE": {
+"safety": {
+"v": 2.759,
+"rank": 143,
+"name": "Niger"
+},
+"double_tax_treaties": {
+"v": 6,
+"name": "Niger",
+"slug": "niger"
+}
+},
+"KP": {
+"safety": {
+"v": 2.911,
+"rank": 149,
+"name": "North Korea"
+},
+"double_tax_treaties": {
+"v": 10,
+"name": "Korea DPR",
+"slug": "korea-dpr"
+}
+},
+"SL": {
+"safety": {
+"v": 1.887,
+"rank": 57,
+"name": "Sierra Leone"
+},
+"double_tax_treaties": {
+"v": 5,
+"name": "Sierra Leone",
+"slug": "sierra-leone"
+}
+},
+"SS": {
+"safety": {
+"v": 3.117,
+"rank": 156,
+"name": "South Sudan"
+},
+"double_tax_treaties": {
+"v": 1,
+"name": "South Sudan",
+"slug": "south-sudan"
+}
+},
+"SD": {
+"safety": {
+"v": 3.323,
+"rank": 161,
+"name": "Sudan"
+},
+"double_tax_treaties": {
+"v": 14,
+"name": "Sudan",
+"slug": "sudan"
+}
+},
+"GM": {
+"safety": {
+"v": 1.855,
+"rank": 55,
+"name": "The Gambia"
+},
+"double_tax_treaties": {
+"v": 3,
+"name": "Gambia",
+"slug": "gambia"
+}
+},
+"TL": {
+"safety": {
+"v": 1.758,
+"rank": 44,
+"name": "Timor-Leste"
+},
+"double_tax_treaties": {
+"v": 0,
+"name": "Timor-Leste",
+"slug": "timor-leste"
+}
+}
+}
+}
