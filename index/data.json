@@ -9817,14 +9817,14 @@
      "lastChecked": "2026-12-13"
     },
     "visitor_access": {
-     "value": 68.1,
-     "display": "Open to 71% of Passports, Median Stay 60 Days",
-     "normalised": 0.681,
+     "value": 60.6,
+     "display": "Open to 71% of Passports, Median Stay 30 Days",
+     "normalised": 0.606,
      "scored": true,
-     "note": "I score Visitor Access in two equal halves. Openness: 141 of 198 passports (71%) can enter visa-free, on arrival or with an e-visa or ETA, scoring 71 of 100. Default Stay: the median stay is 60 days across the 97 passports with a stated number of days, scoring 65 of 100 (30 days = 50, 90 days = 80, 180 days or more = 100). Together 68 of 100. Method on the Methodology page.",
+     "note": "I score Visitor Access in two equal halves. Openness: 141 of 198 passports (71%) can enter visa-free, on arrival or with an e-visa or ETA, scoring 71 of 100. Default Stay: the median stay is 30 days across the 78 passports with a stated number of days, scoring 50 of 100 (30 days = 50, 90 days = 80, 180 days or more = 100). Together 61 of 100. Method on the Methodology page.",
      "source": "https://github.com/ilyankou/passport-index-dataset",
      "verified": true,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-13"
     },
     "english": {
      "value": 51,
