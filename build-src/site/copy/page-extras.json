@@ -27,6 +27,11 @@
    "replace": "</script><script src=\"../../assets/brief.js\" defer></script>\n</body>"
   },
   {
+   "page": "index/thailand/index.html",
+   "find": "</main>",
+   "replace": "<section class=\"nci-sec bf-cta\" id=\"brief-cta\" aria-labelledby=\"bf-cta-h\"><div class=\"bf-cta-in\"><div class=\"bf-cta-t\"><h2 id=\"bf-cta-h\">Advocating for Nomads in Thailand?</h2><p>Turn this data into a one-page brief for your government or association.</p></div><button type=\"button\" class=\"bf-cta-btn\" data-bf-code=\"TH\" aria-haspopup=\"dialog\">Build Your Brief</button></div></section></main>"
+  },
+  {
    "page": "index/taiwan/index.html",
    "find": " official National Development Council page on 13 Dec 2026. Not yet verified against a second source. 35 of 179 countrie",
    "replace": " official National Development Council page on 13 Dec 2026. Shown, not scored: whether a remote work visa exists and how long it allows in total, including renewals. Yes, 100. Not yet verified against a second source. 35 of 179 countrie"
@@ -45,11 +50,6 @@
    "page": "index/singapore/index.html",
    "find": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. 31 of 89 countries with data share this result.\" data-tw=\"Wo",
    "replace": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0. 31 of 89 countries with data share this result.\" data-tw=\"Wo"
-  },
-  {
-   "page": "index/thailand/index.html",
-   "find": "</main>",
-   "replace": "<section class=\"nci-sec bf-cta\" id=\"brief-cta\" aria-labelledby=\"bf-cta-h\"><div class=\"bf-cta-in\"><div class=\"bf-cta-t\"><h2 id=\"bf-cta-h\">Advocating for Nomads in Thailand?</h2><p>Turn this data into a one-page brief for your government or association.</p></div><button type=\"button\" class=\"bf-cta-btn\" data-bf-code=\"TH\" aria-haspopup=\"dialog\">Build Your Brief</button></div></section></main>"
   }
  ]
 }
