@@ -33,7 +33,7 @@ function round1(x){return Math.round(x*10)/10}
 function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),part=el.classList.contains('part'),cl=el.getAttribute('data-cl');el.classList.toggle('off',(el.classList.contains('ph')||g==='walk')?VIEW!=='visit':(!(W[g]>0)||(part&&!OPEN[cl])))});
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-w'),function(el){el.textContent=round1(W[el.getAttribute('data-g')]||0)});
   Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){th.removeAttribute('title')});
- Array.prototype.forEach.call(tbl.querySelectorAll('.ng-tg'),function(b){var cl=b.getAttribute('data-cl'),o=!!OPEN[cl];b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'\u2039':'\u203a';var nm=cl==='entre'?'Entrepreneurship':'Community';b.setAttribute('aria-label',(o?'Hide ':'Show ')+nm+' Inputs');b.title=(o?'Hide ':'Show ')+nm+' Inputs'});fitMin()}
+ band()}
 function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  G.forEach(function(g){var w=W[g.k];if(!w)return;var n=g.f.filter(function(k){return c.v[k]!=null}).length;if(n&&n>=(MP[g.k]||1))ng[g.k]=n});
  Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.textContent.trim(),t=c.n+' \u00b7 '+h.full+': '+val+'.';
@@ -61,7 +61,7 @@ function reorder(){var hs={};Array.prototype.forEach.call(tbl.querySelectorAll('
   units.sort(function(a,b){return (b.w-a.w)||(a.i-b.i)});
   units.forEach(function(u){u.ks.forEach(function(k){out.push(k)})})});
  keys.filter(function(k){return out.indexOf(k)<0}).forEach(function(k){out.push(k)});
- var hr=tbl.querySelector('thead tr');out.forEach(function(k){hr.appendChild(hs[k])});var sp=hr.querySelector('.g-sp');if(sp)hr.appendChild(sp);
+ var hr=tbl.querySelector('thead tr:not(.ng-band)');out.forEach(function(k){hr.appendChild(hs[k])});var sp=hr.querySelector('.g-sp');if(sp)hr.appendChild(sp);
  Array.prototype.forEach.call(list.children,function(tr){var cs={};Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(t){cs[t.getAttribute('data-k')]=t});out.forEach(function(k){if(cs[k])tr.appendChild(cs[k])});var s2=tr.querySelector('.g-sp');if(s2)tr.appendChild(s2)})}
 
 function gtot(t,src){src=src||W;return GM[t].ks.reduce(function(a,k){return a+(src[k]||0)},0)}
@@ -133,7 +133,7 @@ if(allb)allb.addEventListener('click',function(){ALL=!ALL;view();if(!ALL)tbl.scr
 function hash(){var o=Object.keys(OPEN).filter(function(k){return OPEN[k]}).join(',');var h='v='+VIEW+(SORT?'&s='+SORT:'')+(REV?'&d=r':'')+(o?'&o='+o:'');if(CUSTOM||!GATE)h+='&w='+G.map(function(g){return g.k+':'+(Math.round(W[g.k]*100)/100)}).join(',')+(GATE?'':',gate:0');if(!subsDefault()){var ks=[];SK.forEach(function(t){SB[t].p.forEach(function(p){ks.push(p.k+':'+(Math.round(SW[p.k]*100)/100))})});h+=(CUSTOM||!GATE?'':('&w=')) +','+ks.join(',')};history.replaceState(null,'','#'+h)}
 Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-v'));render();hash()})});
 Array.prototype.forEach.call(tbl.querySelectorAll('thead th.ng-s'),function(th){th.addEventListener('click',function(ev){if(ev.target.closest&&ev.target.closest('.ng-tg'))return;var k=th.getAttribute('data-k')||'';if(SORT===k){REV=!REV}else{SORT=k;REV=false}render();hash()})});
-Array.prototype.forEach.call(tbl.querySelectorAll('.ng-tg'),function(b){b.addEventListener('click',function(ev){ev.stopPropagation();var cl=b.getAttribute('data-cl');OPEN[cl]=!OPEN[cl];columns();hash()})});
+tbl.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.ng-tg');if(!b)return;ev.stopPropagation();var cl=b.getAttribute('data-cl');OPEN[cl]=!OPEN[cl];columns();hash()});
 list.addEventListener('click',function(ev){var tr=ev.target.closest&&ev.target.closest('tr.gr');if(!tr||(ev.target.closest&&ev.target.closest('a')))return;if(window.getSelection&&String(window.getSelection()))return;var h=tr.getAttribute('data-href');if(h)location.href=h});
 var ssel=document.getElementById('nci-sort');if(ssel)ssel.addEventListener('change',function(){SORT=ssel.value;render();hash()});
 Array.prototype.forEach.call(document.querySelectorAll('.nci-sub input'),function(inp){inp.addEventListener('input',function(){var box=inp.closest('.nci-sub'),k=box.getAttribute('data-p');
@@ -167,7 +167,7 @@ function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
  else line=h.def+' Weight '+round1(w)+' of '+round1(WT())+' in this view.';
  if(k==='nomad_event'&&h.def)line=h.def+' '+line;
  return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(line)+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
-function tipHtml(el){if(el.classList.contains('fm'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-note'))+'</b>';return el.tagName==='TH'?headTip(el):cellTip(el)}
+function tipHtml(el){if(el.classList.contains('ng-tg'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-tip'))+'</b>';if(el.classList.contains('fm'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-note'))+'</b>';return el.tagName==='TH'?headTip(el):cellTip(el)}
 function cellTip(td){var t=td._tip||'';var i=t.indexOf('. ');var first=i<0?t:t.slice(0,i),pts=i<0?'':t.slice(i+2);
  return '<b class="ng-tip-h">'+esc(first)+'</b>'+(pts?'<span>'+esc(pts)+'</span>':'')+'<span class="ng-tip-s">'+srcLine(td)+'</span>'}
 function showTip(el,html){if(!DESK.matches)return;clearTimeout(tipTimer);TIP.innerHTML=html;TIP.hidden=false;tipFor=el;el.setAttribute('aria-describedby','ng-tip');
@@ -177,7 +177,7 @@ function showTip(el,html){if(!DESK.matches)return;clearTimeout(tipTimer);TIP.inn
  if(el.closest&&el.closest('.nci-rail')){x=r.left-6-b.width;y=r.top;if(x<8)x=r.right+6;if(y+b.height>innerHeight-8)y=innerHeight-8-b.height;if(y<8)y=8}
  TIP.style.left=Math.round(x+scrollX)+'px';TIP.style.top=Math.round(y+scrollY)+'px'}
 function hideTip(now){clearTimeout(tipTimer);var f=function(){if(tipFor)tipFor.removeAttribute('aria-describedby');tipFor=null;TIP.hidden=true};if(now)f();else tipTimer=setTimeout(f,180)}
-function tipTarget(t){if(!t||!t.closest)return null;if(t.closest('.ng-tg'))return null;var fm=t.closest('.fm');if(fm)return fm;var th=t.closest('thead th.f');if(th)return th;var td=t.closest('td.f');return td}
+function tipTarget(t){if(!t||!t.closest)return null;var tg=t.closest('.ng-tg');if(tg)return tg;var fm=t.closest('.fm');if(fm)return fm;var th=t.closest('thead th.f');if(th)return th;var td=t.closest('td.f');return td}
 tbl.addEventListener('mouseover',function(ev){var el=tipTarget(ev.target);if(el&&el!==tipFor)showTip(el,tipHtml(el))});
 tbl.addEventListener('mouseout',function(ev){var el=tipTarget(ev.target);if(el&&!(ev.relatedTarget&&(el.contains(ev.relatedTarget)||TIP.contains(ev.relatedTarget))))hideTip()});
 TIP.addEventListener('mouseenter',function(){clearTimeout(tipTimer)});
@@ -204,19 +204,37 @@ var rst=document.getElementById('nci-reset');
 if(rst)rst.addEventListener('click',function(){setView(VIEW);GATE=true;render();hash()});
 
 
-/* rev108: one width rule. Each column is as wide as its widest header or value across all rows and every view, measured once fonts load and locked with a fixed layout, so sorting, Show All, search and expanding never move a column. Mix takes the rest. Desktop only. */
-function fitMin(){if(!tbl.classList.contains('is-fit'))return;var s=0;Array.prototype.forEach.call(tbl.querySelectorAll('thead th'),function(th){if(th.classList.contains('off'))return;s+=parseFloat(th.style.getPropertyValue('--w'))||0});
- var rem=parseFloat(getComputedStyle(document.documentElement).fontSize)||16,mm=parseFloat(getComputedStyle(tbl).getPropertyValue('--mix-min'))||6;tbl.style.minWidth=Math.ceil(s+mm*rem)+'px'}
-function fit(){var ths=Array.prototype.slice.call(tbl.querySelectorAll('thead th'));
- tbl.classList.remove('is-fit');tbl.style.minWidth='';ths.forEach(function(th){th.style.removeProperty('--w')});
- if(!DESK.matches)return;
- tbl.classList.add('is-measure');
- var ws=ths.map(function(th){return th.classList.contains('g-bar')||th.classList.contains('g-sp')?0:Math.ceil(th.getBoundingClientRect().width)+1});
- tbl.classList.remove('is-measure');
- ths.forEach(function(th,i){if(ws[i])th.style.setProperty('--w',ws[i]+'px')});
- tbl.classList.add('is-fit');fitMin()}
-fit();
-if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);
-if(DESK.addEventListener)DESK.addEventListener('change',fit);else if(DESK.addListener)DESK.addListener(fit);
+/* rev112: one width rule, no measured pixels. The table lays itself out (auto layout); each column is as wide as its widest header or value, Mix takes the rest.
+   So sorting, Show All, search and expanding never move a column, every header carries a hidden copy of that column's distinct values from all rows (sizers),
+   including rows that are not shown. Widths are therefore content-relative (em/ch from the type itself) and scale with it. */
+function sizers(){var rowsAll=Array.prototype.slice.call(list.children);
+ Array.prototype.forEach.call(tbl.querySelectorAll('thead th'),function(th){
+  if(th.classList.contains('g-bar')||th.classList.contains('g-sp'))return;
+  var cn=th.classList.contains('g-cn'),sc=th.classList.contains('g-sc'),k=th.getAttribute('data-k');
+  var sel=cn?'th.g-cn':sc?'td.g-sc':'td.f[data-k="'+k+'"]',seen={},out=[];
+  function add(key,html,cls){if(seen[key])return;seen[key]=1;out.push('<span class="gz '+cls+'">'+html+'</span>')}
+  rowsAll.forEach(function(tr){var c=tr.querySelector(sel);if(!c)return;
+   if(cn){var a=c.querySelector('.g-n'),fm=c.querySelector('.fm');if(!a)return;var ls=a.innerHTML.split(/<br\s*\/?>/i),last=ls.length-1;
+    ls.forEach(function(l,i){var b=(i===last&&fm)?'&nbsp;'+fm.outerHTML.replace(/ hidden(="")?/,'').replace(/ tabindex="0"/,''):'';add(l+(b?'P':''),'<span class="g-n">'+l+'</span>'+b,'gz-cn')});return}
+   var wrap=!cn&&!sc&&getComputedStyle(c).whiteSpace==='normal';
+   if(wrap){var tag=c.querySelector('i')?'i':'b';c.textContent.trim().split(/\s+/).forEach(function(w){add(tag+w,'<'+tag+'>'+esc(w)+'</'+tag+'>','')});return}
+   add(c.innerHTML.replace(/\d/g,'0'),c.innerHTML,sc?'gz-sc':'')});
+  var z=document.createElement('span');z.className='ng-sz';z.setAttribute('aria-hidden','true');z.innerHTML=out.join('');th.appendChild(z)})}
+/* The group band: a slim row above the header, one cell per expandable group, spanning the group's visible columns. */
+var BAND=null;
+function band(){var thead=tbl.tHead;if(!BAND){BAND=document.createElement('tr');BAND.className='ng-band';thead.insertBefore(BAND,thead.firstChild);tbl.classList.add('has-band')}
+ var hr=thead.querySelector('tr:not(.ng-band)');
+ var hs=Array.prototype.filter.call(hr.children,function(x){return x.tagName==='TH'&&!x.classList.contains('off')&&!x.classList.contains('g-sp')});
+ var out=[],gap=0,i=0,any=false;
+ function flush(){if(gap){out.push('<th class="ng-b0" colspan="'+gap+'" aria-hidden="true"></th>');gap=0}}
+ while(i<hs.length){var x=hs[i],cl=x.getAttribute('data-cl');
+  if(cl&&!x.classList.contains('part')){var n=1;while(i+n<hs.length&&hs[i+n].classList.contains('part')&&hs[i+n].getAttribute('data-cl')===cl)n++;flush();
+   var o=!!OPEN[cl],nm=cl==='entre'?'Entrepreneurship':'Community',tc=Array.prototype.filter.call(x.classList,function(q){return /^t-/.test(q)})[0]||'',tip=(o?'Hide ':'Show ')+nm+' Inputs';if(o)any=true;
+   out.push('<th class="ng-b '+tc+'" colspan="'+n+'" scope="colgroup"><button type="button" class="ng-tg" data-cl="'+cl+'" aria-expanded="'+(o?'true':'false')+'" aria-label="'+tip+'" data-tip="'+tip+'"><span aria-hidden="true">'+(o?'\u2212':'+')+'</span></button></th>');i+=n}
+  else{gap++;i++}}
+ flush();var ae=document.activeElement,fc=ae&&ae.classList&&ae.classList.contains('ng-tg')?ae.getAttribute('data-cl'):null;
+ BAND.innerHTML=out.join('');if(fc){var nb=BAND.querySelector('.ng-tg[data-cl="'+fc+'"]');if(nb)nb.focus()}
+ tbl.classList.toggle('has-open',any);var app=tbl.closest('.nci-app');if(app)app.classList.toggle('has-open',any)}
+sizers();columns();
 
 })();
