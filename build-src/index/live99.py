@@ -107,7 +107,7 @@ def index_body(order,res,names,slugs,C,raw):
       '<p class="small nci-count" id="nci-count" aria-live="polite">Top 20 of %d countries and territories.</p>'%N+grid_legend()+'<p class="small nci-desknote">The full table is best viewed on desktop.</p>'+
       '<div class="ng-wrap"><table class="nci-tbl" id="nci-tbl"><caption class="vh">Nomad Countries Index, one row per country</caption>'+grid_head()+'<tbody id="nci-list">'+rows+'</tbody></table></div>'
       '<p class="nci-more"><button type="button" class="btn2" id="nci-all">Show All %d</button></p>'%N+
-      '<p class="small"><strong>Research, not legal, tax or immigration advice.</strong></p></div>'
+      saveview_invite()+'<p class="small"><strong>Research, not legal, tax or immigration advice.</strong></p></div>'
       '</section>'+methodology_html(order))
 
 # Key order in window.NCI as on the live page since rev104/rev107: English and Walk were appended after the

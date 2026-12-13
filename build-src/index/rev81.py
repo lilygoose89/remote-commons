@@ -33,7 +33,7 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
 # Cache-busting versions for the Index page's own assets; bump the number when that file changes.
-INDEX_ASSET_V={'index.css':'131','nci.js':'131'}
+INDEX_ASSET_V={'index.css':'132','nci.js':'132'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={
@@ -603,7 +603,7 @@ def build(page, e_unused, OUT):
         ps,pcov=score(raw[c],VIEWS['stay'],POLICY); res[c].update(policy=ps,pcov=pcov)
     order=sorted(codes,key=lambda c:res[c]['rank'])
     os.makedirs(os.path.join(OUT,'assets'),exist_ok=True)
-    for f in ['index.css','nci.js','country.js','country.css','tokens.css']: shutil.copy2(os.path.join(HERE,'assets',f),os.path.join(OUT,'assets',f))
+    for f in ['index.css','nci.js','saveview.js','myview.js','country.js','country.css','tokens.css']: shutil.copy2(os.path.join(HERE,'assets',f),os.path.join(OUT,'assets',f))
     data=dict(name='Nomad Countries Index',publisher='Remote Commons',built=BUILT,
       disclaimer='Research, not legal, tax or immigration advice. Check official sources before acting.',
       weights=dict(method='Points out of 100 per view. Missing facts drop out and the rest renormalise. Weights marked decided are Lily Szabo\u2019s; the rest are proposed starting weights. All three views are drafts.',
@@ -627,11 +627,12 @@ def build(page, e_unused, OUT):
     page('index/','Nomad Countries Index · Remote Commons',
       'Compare countries for a visit, a year-long stay, settling or starting up, on sourced facts about visas, tax, cost, internet and community.',
       index_body(order,res,names,slugs,C,raw),'index/',
-      extra='<script>window.NCI='+json.dumps(_nci_order(js),ensure_ascii=False,separators=(',',':'))+'</script><script src="../assets/nci.js?v='+INDEX_ASSET_V['nci.js']+'" defer></script>',head=head)
+      extra='<script>window.NCI='+json.dumps(_nci_order(js),ensure_ascii=False,separators=(',',':'))+'</script><script src="../assets/nci.js?v='+INDEX_ASSET_V['nci.js']+'" defer></script><script src="../assets/saveview.js?v='+INDEX_ASSET_V['nci.js']+'" defer></script>',head=head)
     # rev99r: the methodology sits below the Index table; the old page only redirects there
     page('index/methodology/','Methodology · Nomad Countries Index · Remote Commons',
       'How the Nomad Countries Index scores each country: the facts, the weights in each view, Visitor Access, and the sources with check dates.',
       '<section class="nci-how"><p class="measure"><a href="../#methodology">Methodology</a></p></section>','index/',canonical='https://remotecommons.org/index/#methodology',refresh='../#methodology')
+    saveview_page(page,js,OUT)  # personal results page, /index/my-view/ (not listed in the sitemap)
     pages=['/index/','/index/methodology/']
     for c in codes:
         page('index/%s/'%slugs[c],'%s · Nomad Countries Index · Remote Commons'%names[c],
@@ -687,5 +688,6 @@ exec(open(os.path.join(HERE,'ct_add.py')).read())  # rev85c country-page top
 
 exec(open(os.path.join(HERE,'cb_add.py'),encoding='utf-8').read())  # rev85d country-page data breakdown
 exec(open(os.path.join(HERE,'rev104_111.py'),encoding='utf-8').read())  # rev104 English, rev107 Walk, rev109 Thailand, rev110 Flights coverage, rev111 Visit weights and Walk bonus
+exec(open(os.path.join(HERE,'saveview.py'),encoding='utf-8').read())  # save-your-view invite and results page
 exec(open(os.path.join(HERE,'live99.py'),encoding='utf-8').read())  # Index page presentation, rev99q to rev111
 exec(open(os.path.join(HERE,'country99.py'),encoding='utf-8').read())  # country pages, rev99q to rev111

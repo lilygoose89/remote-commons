@@ -43,7 +43,7 @@ if os.environ.get('NCI_LEGACY')!='1':
             ps,pcov=score(raw[c],VIEWS['stay'],POLICY); res[c].update(policy=ps,pcov=pcov)
         order=sorted(codes,key=lambda c:res[c]['rank'])
         os.makedirs(os.path.join(OUT,'assets'),exist_ok=True)
-        for f in ['index.css','nci.js','country.js','country.css','tokens.css']: shutil.copy2(os.path.join(HERE,'assets',f),os.path.join(OUT,'assets',f))
+        for f in ['index.css','nci.js','saveview.js','myview.js','country.js','country.css','tokens.css']: shutil.copy2(os.path.join(HERE,'assets',f),os.path.join(OUT,'assets',f))
         B=_V['bonus']; I=_V['internet']
         data=dict(name='Nomad Countries Index',publisher='Remote Commons',built=BUILT,
           disclaimer='Research, not legal, tax or immigration advice. Check official sources before acting.',
@@ -73,7 +73,8 @@ if os.environ.get('NCI_LEGACY')!='1':
         page('index/','Nomad Countries Index \u00b7 Remote Commons',
           'Compare countries for a visit, a year-long stay, settling or starting up, on sourced facts about visas, tax, cost, internet and community.',
           index_body(order,res,names,slugs,C,raw),'index/',
-          extra='<script>window.NCI='+json.dumps(_nci_order(js),ensure_ascii=False,separators=(',',':'))+'</script><script src="../assets/nci.js?v='+INDEX_ASSET_V['nci.js']+'" defer></script>',head=head)
+          extra='<script>window.NCI='+json.dumps(_nci_order(js),ensure_ascii=False,separators=(',',':'))+'</script><script src="../assets/nci.js?v='+INDEX_ASSET_V['nci.js']+'" defer></script><script src="../assets/saveview.js?v='+INDEX_ASSET_V['nci.js']+'" defer></script>',head=head)
+        saveview_page(page,js,OUT)  # personal results page, /index/my-view/ (not in the sitemap)
         page('index/methodology/','Methodology \u00b7 Nomad Countries Index \u00b7 Remote Commons',
           'How the Nomad Countries Index scores each country: the facts, the weights in each view, Visitor Access, and the sources with check dates.',
           '<section class="nci-how"><p class="measure"><a href="../#methodology">Methodology</a></p></section>','index/',canonical='https://remotecommons.org/index/#methodology',refresh='../#methodology')
