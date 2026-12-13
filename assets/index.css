@@ -385,17 +385,17 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
   --base:calc(var(--fit-country) + var(--fit-score) + var(--mix-min) + 3*var(--fit-1) + 3*var(--fit-2) + var(--fit-3) + var(--fit-5) + var(--fit-6) + 24*var(--gut));
   --add-c:calc(2*var(--fit-2) + var(--fit-colive,3.625rem) + var(--fit-4) + var(--fit-assoc,4.875rem) + 10*var(--gut) + var(--mix-exp) - var(--mix-min));
   --add-e:calc(3*var(--fit-3) + var(--fit-1) + var(--fit-2) + 10*var(--gut) + var(--mix-exp) - var(--mix-min));
-  --min:var(--base);--mix-exp:10rem;
+  --min:calc(var(--base) + var(--ph));--mix-exp:10rem;
   table-layout:fixed;width:max(100%,var(--min))}
- .nci-tbl:has(th.part.t-c:not(.off)){--min:calc(var(--base) + var(--add-c))}
- .nci-tbl:has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-e))}
-  .nci-tbl:has(th.part.t-c:not(.off)):has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--add-e) - var(--mix-exp) + var(--mix-min))}
+ .nci-tbl:has(th.part.t-c:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--ph))}
+ .nci-tbl:has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-e) + var(--ph))}
+  .nci-tbl:has(th.part.t-c:not(.off)):has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--add-e) - var(--mix-exp) + var(--mix-min) + var(--ph))}
  /* rev99r: Stay and Settle show Nomad/Path, Tax and Bank instead of Visa, so their minimum width adds those columns (minus the hidden Visa column). */
  .nci-tbl:has(th[data-k=visa_wp]:not(.off)){--pv:calc(var(--fit-nomad) + var(--fit-tax) + var(--fit-1) + 6*var(--gut) - var(--fit-3) - 2*var(--gut))}
  .nci-tbl:has(th[data-k=settle_step]:not(.off)){--pv:calc(var(--fit-path) + var(--fit-tax) + var(--fit-1) + 6*var(--gut) - var(--fit-3) - 2*var(--gut))}
- .nci-tbl:has(th.part.t-c:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--pv, 0rem))}
- .nci-tbl:has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-e) + var(--pv, 0rem))}
- .nci-tbl:has(th.part.t-c:not(.off)):has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--add-e) + var(--pv, 0rem) - var(--mix-exp) + var(--mix-min))}
+ .nci-tbl:has(th.part.t-c:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--pv, 0rem) + var(--ph))}
+ .nci-tbl:has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-e) + var(--pv, 0rem) + var(--ph))}
+ .nci-tbl:has(th.part.t-c:not(.off)):has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--add-e) + var(--pv, 0rem) - var(--mix-exp) + var(--mix-min) + var(--ph))}
  .nci-tbl th,.nci-tbl td{padding-inline:var(--gut);overflow:hidden}
  .nci-tbl thead th.f,.nci-tbl thead th.g-sc{padding-inline:0}
  .nci-tbl thead th.g-cn{width:calc(var(--fit-country) + 2*var(--gut))}
@@ -414,6 +414,11 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-tbl thead th[data-k=settle_step]{--fit:var(--fit-path)}
  .nci-tbl thead th[data-k=visa_wp]{--fit:var(--fit-nomad)}
  .nci-tbl thead th[data-k=bank_account]{--fit:var(--fit-1)}
+ /* placeholder columns: English and Walk (Visit only), not scored yet */
+ .nci-tbl thead th[data-k=english]{--fit:var(--fit-2)}
+ .nci-tbl thead th[data-k=walk]{--fit:var(--fit-1)}
+ .nci-tbl{--ph:0rem}
+ .nci-tbl:has(thead th[data-k=english]:not(.off)){--ph:calc(var(--fit-2) + var(--fit-1) + 4*var(--gut))}
  .ng-hk{padding:.5rem var(--gut)}
  .ng-tg{flex:0 0 1rem}
  .nci-tbl thead th.ng-s .ng-hk::after{content:"";display:inline-block;width:.375rem;height:.25rem;margin-left:.25rem;vertical-align:.1em;background:rgba(0,39,43,.3);clip-path:polygon(0 0,100% 0,50% 100%)}
