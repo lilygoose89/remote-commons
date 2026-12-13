@@ -23,7 +23,7 @@ Promise.all([call('query','views:get'),call('query','views:compare')]).then(func
  var last='';
  V.g.forEach(function(g){if(g.t!==last){last=g.t;h+='<tr class="grp"><td colspan="6">'+esc(g.t)+'</td></tr>'}
   var w=d.weights[g.k]||0,df=d.defaults[g.k]||0,o=oth?(oth[g.k]||0):null;
-  h+='<tr><th scope="row">'+esc(g.n)+'</th><td class="n"><span class="sv-bar" style="--v:'+(mx?100*w/mx:0)+'"></span><span class="sv-v">'+num(w)+'</span></td><td class="n">'+num(df)+'</td><td class="n sv-d">'+dl(w-df)+'</td><td class="n">'+(o==null?'\u2014':num(o))+'</td><td class="n sv-d">'+(o==null?'\u2014':dl(w-o))+'</td></tr>'});
+  h+='<tr><th scope="row">'+esc(g.n)+'</th><td class="n"><span class="sv-w"><span class="sv-v">'+num(w)+'</span><span class="sv-bar" style="--v:'+(mx?100*w/mx:0)+'"></span></span></td><td class="n">'+num(df)+'</td><td class="n sv-d">'+dl(w-df)+'</td><td class="n">'+(o==null?'\u2014':num(o))+'</td><td class="n sv-d">'+(o==null?'\u2014':dl(w-o))+'</td></tr>'});
  h+='</tbody></table></div>';
  var pos={};d.defaultTop.forEach(function(r,i){pos[r.n]=i});
  function name(n){var s=V.slugs[n];return s?'<a href="../'+esc(s)+'/">'+esc(n)+'</a>':esc(n)}

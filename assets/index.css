@@ -330,8 +330,8 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .sv-tbl tbody th[scope=row]{font-weight:400;color:var(--ink)}
 .sv-tbl .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .sv-tbl .grp td{padding-top:var(--space-4);border-bottom:var(--hair) solid var(--ink);font-weight:600;color:var(--ink)}
-.sv-tbl td:nth-child(2){display:flex;align-items:center;justify-content:flex-end;gap:var(--space-2)}
-.sv-bar{display:block;height:.5rem;width:calc(var(--v) * 1%);max-width:6rem;min-width:0;background:var(--ink);flex:none}
+.sv-w{display:flex;align-items:center;gap:var(--space-3)}
+.sv-bar{display:block;height:.5rem;width:calc(var(--v) * .06rem);background:var(--ink);flex:none}
 .sv-v{min-width:3ch;text-align:right}
 .sv-d{font-weight:600}
 .sv-lists{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space-8)}
@@ -361,3 +361,8 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .nci-how .nci-wtab thead th,.nci-how .nci-wtab tfoot th,.nci-how .nci-wtab tfoot td{font-weight:600}
 .nci-how .nci-wtab thead th{border-bottom:1px solid var(--ink)}
 .nci-how .nci-wtab tfoot th,.nci-how .nci-wtab tfoot td{border-top:1px solid var(--ink);border-bottom:0}
+
+.sv-tbl{border-collapse:collapse;border-spacing:0;margin:0}
+.sv-tbl td,.sv-tbl td:first-child,.sv-tbl td:last-child{background:transparent;border:0;border-bottom:var(--hair) solid var(--rule);border-radius:0}
+.sv-tbl .grp td,.sv-tbl .grp td:first-child,.sv-tbl .grp td:last-child{border-bottom:var(--hair) solid var(--ink)}
+.sv-tbl .n:nth-child(2){width:11rem}
