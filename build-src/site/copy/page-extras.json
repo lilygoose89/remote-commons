@@ -38,18 +38,13 @@
   },
   {
    "page": "index/singapore/index.html",
-   "find": "m’s Singapore page lists 1,645 members who have been there. Rank 32 of 175 countries with data, where 1st is the best fo",
-   "replace": "m’s Singapore page lists 1,645 members who have been there. A member who visited several cities counts once per city. Rank 32 of 175 countries with data, where 1st is the best fo"
+   "find": "counting services, ports, airports, and property ownership. ",
+   "replace": "counting services, ports, airports, and property ownership. The page also says the local free-to-air broadcasting, cable and newspaper sectors are effectively closed to foreign firms, and that the Broadcasting Act restricts foreign equity ownership of companies broadcasting in Singapore to 49 percent or less. "
   },
   {
    "page": "index/singapore/index.html",
-   "find": "counting services, ports, airports, and property ownership. 23 of 51 countries with data share this result.\" data-tw=\"On",
-   "replace": "counting services, ports, airports, and property ownership. The page also says the local free-to-air broadcasting, cable and newspaper sectors are effectively closed to foreign firms, and that the Broadcasting Act restricts foreign equity ownership of companies broadcasting in Singapore to 49 percent or less. 23 of 51 countries with data share this result.\" data-tw=\"On"
-  },
-  {
-   "page": "index/singapore/index.html",
-   "find": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. 31 of 89 countries with data share this result.\" data-tw=\"Wo",
-   "replace": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0. 31 of 89 countries with data share this result.\" data-tw=\"Wo"
+   "find": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. ",
+   "replace": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0. "
   }
  ]
 }

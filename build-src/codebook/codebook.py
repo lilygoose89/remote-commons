@@ -69,6 +69,8 @@ def build_raw(cb):
     for k,rows in cb['values'].items():
         col=cb['columns'][k]; tr=col['transform']; fn=tr['fn']
         have=[r for r in rows if r['show']!='']
+        for r in rows:   # a blank row that carries a note: the note is shown in the cell hover, the cell stays a dash
+            if r['show']=='' and r.get('note'): cb.setdefault('missing_notes',{})[(k,r['code'])]=r['note']
         for r in have:
             x=dict(show=r['show'],note=r['note'],src=r['source_url'],ok=r['verified']=='true',checked=(None if r['last_checked']=='unchecked' else r['last_checked']))
             if r['ctx']: x['ctx']=r['ctx']

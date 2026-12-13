@@ -73,8 +73,10 @@ def _COLS_meaning(col,x):
     return (m['meaning']+('. '+m['gloss'].rstrip('.') if m.get('gloss') else '')).rstrip('.') if m else ''
 class _SafeD(dict):
     def __missing__(self,k): return ''
-def _celltip(col,name,x,v):
+def _celltip(col,name,x,v,code=None):
     if v is None:
+        note=(CBK.get('missing_notes') or {}).get((col['key'],code))
+        if note: return '%s \u00b7 %s: \u2014. %s'%(name,col['full'],note)
         return '%s \u00b7 %s: \u2014, %s.'%(name,col['full'],col['text'].get('missing_reason') or 'no data')
     tpl=col['text'].get('cell_hover') or '{country} \u00b7 {full}: {show}.'
     m=_SafeD(x); m.update(country=name,full=col['full'],show=_tags(v),detail=_detail(col,x),meaning=(_COLS_meaning(col,x) if col['display']['kind']=='steps' else ''))
@@ -124,7 +126,7 @@ def dense_row(c,r,names,slugs,C,raw,prov):
         off='' if (_on(g,'visit') and role!='part') else ' off'
         sx=_cellsrc99(X,k)
         p=x.get('norm') if (x is not None and v is not None) else None
-        a='class="f t-%s%s%s%s%s" data-g="%s" data-k="%s"%s%s data-tip="%s"'%(t,' nd' if v is None else '',off,' part' if role=='part' else '',_pcls(p) if p is not None else '',g,k,(' data-cl="%s"'%cl) if cl else '',(' data-src="%s" data-surl="%s" data-ck="%s"'%(e(sx[0]),e(sx[1]),e(sx[2]))) if sx else '',e(_celltip(col,names[c],x,v) if (x is not None or v is None) else ''))
+        a='class="f t-%s%s%s%s%s" data-g="%s" data-k="%s"%s%s data-tip="%s"'%(t,' nd' if v is None else '',off,' part' if role=='part' else '',_pcls(p) if p is not None else '',g,k,(' data-cl="%s"'%cl) if cl else '',(' data-src="%s" data-surl="%s" data-ck="%s"'%(e(sx[0]),e(sx[1]),e(sx[2]))) if sx else '',e(_celltip(col,names[c],x,v,c) if (x is not None or v is None) else ''))
         tds+=('<td %s><i>\u2014</i></td>'%a if k=='visitor_access' else '<td %s><i role="img" aria-label="No Data">\u2014</i></td>'%a) if v is None else ('<td %s><b>%s</b></td>'%(a,v))
     bp=_bar(X)
     bar='<td class="g-bar"><span class="nci-stack" aria-hidden="true">'+''.join('<span class="nci-seg s-%s w%d"></span>'%(GKEY[t],min(100,round(bp[t]))) for t,_ in TAGS4)+'</span></td>'
