@@ -306,7 +306,7 @@
     "safety": 52.75,
     "nature": 73.65,
     "english": 63.38,
-    "flights": 29.56,
+    "flights": 13.77,
     "visafree": 63.48,
     "clarity": 100.0,
     "health": 52.72,
@@ -524,7 +524,7 @@
     "nonstop_destinations": {
      "value": 259,
      "display": "259 Destinations",
-     "normalised": 1.0,
+     "normalised": 0.711,
      "scored": true,
      "note": "MAD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Adolfo_Su%C3%A1rez_Madrid%E2%80%93Barajas_Airport",
@@ -863,7 +863,7 @@
     "nonstop_destinations": {
      "value": 177,
      "display": "177 Destinations",
-     "normalised": 0.596,
+     "normalised": 0.485,
      "scored": true,
      "note": "LIS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Wikipedia marks the Lisbon destinations list as incomplete (May 2026). Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Lisbon_Airport",
@@ -1198,6 +1198,16 @@
      "source": "https://nomadfests.com/fest/2026/09/colive-fukuoka",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 102,
+     "display": "102 Destinations",
+     "normalised": 0.278,
+     "scored": true,
+     "note": "HND: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Haneda_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 81.3,
@@ -1538,6 +1548,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 314,
+     "display": "314 Destinations",
+     "normalised": 0.862,
+     "scored": true,
+     "note": "DXB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Dubai_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 79.4,
      "display": "79.4 of 100",
@@ -1827,6 +1847,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 127,
+     "display": "127 Destinations",
+     "normalised": 0.347,
+     "scored": true,
+     "note": "OTP: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Bucharest_Henri_Coand%C4%83_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 67.5,
      "display": "67.5 of 100",
@@ -2089,7 +2119,7 @@
     "nonstop_destinations": {
      "value": 103,
      "display": "103 Destinations",
-     "normalised": 0.232,
+     "normalised": 0.281,
      "scored": true,
      "note": "HAN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Noi_Bai_International_Airport",
@@ -2414,6 +2444,16 @@
      "source": "https://nomad.watch/countries/CN/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 227,
+     "display": "227 Destinations",
+     "normalised": 0.623,
+     "scored": true,
+     "note": "PVG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Shanghai_Pudong_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 60.9,
@@ -2754,6 +2794,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 166,
+     "display": "166 Destinations",
+     "normalised": 0.455,
+     "scored": true,
+     "note": "BUD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Budapest_Ferenc_Liszt_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 73.8,
      "display": "73.8 of 100",
@@ -3052,6 +3102,16 @@
      "source": "https://www.linkedin.com/posts/nomada-festival_nomada-festival-2027-activity-7531347336845828096-CW-l",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 76,
+     "display": "76 Destinations",
+     "normalised": 0.207,
+     "scored": true,
+     "note": "LIM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Jorge_Ch%C3%A1vez_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 42.5,
@@ -3372,6 +3432,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 186,
+     "display": "186 Destinations",
+     "normalised": 0.51,
+     "scored": true,
+     "note": "WAW: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Warsaw_Chopin_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 77.1,
      "display": "77.1 of 100",
@@ -3691,6 +3761,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 35,
+     "display": "35 Destinations",
+     "normalised": 0.094,
+     "scored": true,
+     "note": "LJU: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Ljubljana_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 75.8,
      "display": "75.8 of 100",
@@ -3993,7 +4073,7 @@
     "nonstop_destinations": {
      "value": 158,
      "display": "158 Destinations",
-     "normalised": 0.502,
+     "normalised": 0.433,
      "scored": true,
      "note": "BKK: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Suvarnabhumi_Airport",
@@ -4319,6 +4399,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 29,
+     "display": "29 Destinations",
+     "normalised": 0.077,
+     "scored": true,
+     "note": "UIO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Mariscal_Sucre_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 34.9,
      "display": "34.9 of 100",
@@ -4638,6 +4728,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 56,
+     "display": "56 Destinations",
+     "normalised": 0.152,
+     "scored": true,
+     "note": "KTM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Tribhuvan_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 61.5,
      "display": "61.5 of 100",
@@ -4896,6 +4996,16 @@
      "source": "https://nomad.watch/countries/QA/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 206,
+     "display": "206 Destinations",
+     "normalised": 0.565,
+     "scored": true,
+     "note": "DOH: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Hamad_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 80.9,
@@ -5175,6 +5285,16 @@
      "source": "https://workation.taiwandigitalfest.com/events/taipei-2026/",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 108,
+     "display": "108 Destinations",
+     "normalised": 0.295,
+     "scored": true,
+     "note": "TPE: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Taoyuan_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 68.5,
@@ -5505,6 +5625,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 105,
+     "display": "105 Destinations",
+     "normalised": 0.287,
+     "scored": true,
+     "note": "SOF: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Sofia_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 68.0,
      "display": "68.0 of 100",
@@ -5803,6 +5933,16 @@
      "source": "https://7in7.co/",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 205,
+     "display": "205 Destinations",
+     "normalised": 0.562,
+     "scored": true,
+     "note": "YYZ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Toronto_Pearson_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "rw_tourist": {
      "value": "Allowed",
@@ -6122,6 +6262,16 @@
      "source": "https://nomad.watch/countries/CL/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 76,
+     "display": "76 Destinations",
+     "normalised": 0.207,
+     "scored": true,
+     "note": "SCL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Arturo_Merino_Ben%C3%ADtez_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 51.6,
@@ -6452,6 +6602,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 169,
+     "display": "169 Destinations",
+     "normalised": 0.463,
+     "scored": true,
+     "note": "ICN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Incheon_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 73.5,
      "display": "73.5 of 100",
@@ -6690,6 +6850,16 @@
      "source": "https://nomad.watch/countries/MO/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 45,
+     "display": "45 Destinations",
+     "normalised": 0.121,
+     "scored": true,
+     "note": "MFM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Macau_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 81.8,
@@ -6999,6 +7169,16 @@
      "source": "https://www.crossover.si/2021/07/22/zagreb-digital-nomad-week/",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 67,
+     "display": "67 Destinations",
+     "normalised": 0.182,
+     "scored": true,
+     "note": "ZAG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Zagreb_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 75.7,
@@ -7329,6 +7509,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 253,
+     "display": "253 Destinations",
+     "normalised": 0.694,
+     "scored": true,
+     "note": "FCO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Rome_Fiumicino_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 68.2,
      "display": "68.2 of 100",
@@ -7617,6 +7807,16 @@
      "source": "https://nomad.watch/countries/JO/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 105,
+     "display": "105 Destinations",
+     "normalised": 0.287,
+     "scored": true,
+     "note": "AMM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Queen_Alia_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 53.0,
@@ -7926,6 +8126,16 @@
      "source": "https://nomad.watch/countries/LT/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 83,
+     "display": "83 Destinations",
+     "normalised": 0.226,
+     "scored": true,
+     "note": "VNO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Vilnius_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 69.9,
@@ -8246,6 +8456,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 88,
+     "display": "88 Destinations",
+     "normalised": 0.24,
+     "scored": true,
+     "note": "RMO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Chi%C8%99in%C4%83u_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 61.2,
      "display": "61.2 of 100",
@@ -8525,6 +8745,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 117,
+     "display": "117 Destinations",
+     "normalised": 0.32,
+     "scored": true,
+     "note": "MLA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Malta_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 67.5,
      "display": "67.5 of 100",
@@ -8803,6 +9033,16 @@
      "source": "https://nomadarmenia.com/workation-2026",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 107,
+     "display": "107 Destinations",
+     "normalised": 0.292,
+     "scored": true,
+     "note": "EVN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Zvartnots_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 69.0,
@@ -9132,6 +9372,16 @@
      "source": "https://nomad.watch/countries/CY/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 119,
+     "display": "119 Destinations",
+     "normalised": 0.325,
+     "scored": true,
+     "note": "LCA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Larnaca_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 69.1,
@@ -9472,6 +9722,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 197,
+     "display": "197 Destinations",
+     "normalised": 0.54,
+     "scored": true,
+     "note": "PRG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/V%C3%A1clav_Havel_Airport_Prague",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 77.3,
      "display": "77.3 of 100",
@@ -9750,6 +10010,16 @@
      "source": "https://nomad.watch/countries/EG/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 150,
+     "display": "150 Destinations",
+     "normalised": 0.41,
+     "scored": true,
+     "note": "CAI: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Cairo_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 44.7,
@@ -10049,6 +10319,16 @@
      "source": "https://nomad.watch/countries/FR/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 296,
+     "display": "296 Destinations",
+     "normalised": 0.813,
+     "scored": true,
+     "note": "CDG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Paris_Charles_de_Gaulle_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 58.4,
@@ -10372,7 +10652,7 @@
     "nonstop_destinations": {
      "value": 152,
      "display": "152 Destinations",
-     "normalised": 0.473,
+     "normalised": 0.416,
      "scored": true,
      "note": "KUL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Kuala_Lumpur_International_Airport",
@@ -10718,6 +10998,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 68,
+     "display": "68 Destinations",
+     "normalised": 0.185,
+     "scored": true,
+     "note": "AKL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Auckland_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "rw_tourist": {
      "value": "Allowed",
      "display": "Allowed",
@@ -11016,6 +11306,16 @@
      "source": "https://turkiyenomadfest.com/",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 364,
+     "display": "364 Destinations",
+     "normalised": 1.0,
+     "scored": true,
+     "note": "IST: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Istanbul_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 51.9,
@@ -11336,6 +11636,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 122,
+     "display": "122 Destinations",
+     "normalised": 0.333,
+     "scored": true,
+     "note": "GRU: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/S%C3%A3o_Paulo/Guarulhos_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "rw_tourist": {
      "value": "Allowed",
      "display": "Allowed",
@@ -11594,6 +11904,16 @@
      "source": "https://nomad.watch/countries/BW/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 10,
+     "display": "10 Destinations",
+     "normalised": 0.025,
+     "scored": true,
+     "note": "GBE: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Sir_Seretse_Khama_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 63.0,
@@ -11897,7 +12217,7 @@
     "nonstop_destinations": {
      "value": 116,
      "display": "116 Destinations",
-     "normalised": 0.296,
+     "normalised": 0.317,
      "scored": true,
      "note": "BOG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/El_Dorado_International_Airport",
@@ -12202,6 +12522,16 @@
      "source": "https://nomad.watch/countries/DK/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 212,
+     "display": "212 Destinations",
+     "normalised": 0.581,
+     "scored": true,
+     "note": "CPH: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Copenhagen_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 87.6,
@@ -12531,6 +12861,16 @@
      "source": "https://nomad.watch/countries/GB/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 230,
+     "display": "230 Destinations",
+     "normalised": 0.631,
+     "scored": true,
+     "note": "LHR: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Heathrow_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "rw_tourist": {
      "value": "Allowed",
@@ -12871,6 +13211,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 198,
+     "display": "198 Destinations",
+     "normalised": 0.543,
+     "scored": true,
+     "note": "ATH: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Athens_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 68.5,
      "display": "68.5 of 100",
@@ -13190,6 +13540,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 302,
+     "display": "302 Destinations",
+     "normalised": 0.829,
+     "scored": true,
+     "note": "AMS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Amsterdam_Airport_Schiphol",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 78.6,
      "display": "78.6 of 100",
@@ -13489,6 +13849,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 12,
+     "display": "12 Destinations",
+     "normalised": 0.03,
+     "scored": true,
+     "note": "ASU: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Silvio_Pettirossi_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 43.4,
      "display": "43.4 of 100",
@@ -13757,6 +14127,16 @@
      "source": "https://nomad.watch/countries/RW/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 25,
+     "display": "25 Destinations",
+     "normalised": 0.066,
+     "scored": true,
+     "note": "KGL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Kigali_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 55.3,
@@ -14087,6 +14467,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 78,
+     "display": "78 Destinations",
+     "normalised": 0.212,
+     "scored": true,
+     "note": "BTS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Bratislava_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 70.5,
      "display": "70.5 of 100",
@@ -14406,6 +14796,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 44,
+     "display": "44 Destinations",
+     "normalised": 0.118,
+     "scored": true,
+     "note": "AEP: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Aeroparque_Jorge_Newbery",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 49.3,
      "display": "49.3 of 100",
@@ -14704,6 +15104,16 @@
      "source": "https://nomad.watch/countries/FI/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 144,
+     "display": "144 Destinations",
+     "normalised": 0.394,
+     "scored": true,
+     "note": "HEL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Helsinki_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 84.3,
@@ -15017,7 +15427,7 @@
     "nonstop_destinations": {
      "value": 63,
      "display": "63 Destinations",
-     "normalised": 0.034,
+     "normalised": 0.171,
      "scored": true,
      "note": "TBS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Tbilisi_International_Airport",
@@ -15346,7 +15756,7 @@
     "nonstop_destinations": {
      "value": 106,
      "display": "106 Destinations",
-     "normalised": 0.246,
+     "normalised": 0.289,
      "scored": true,
      "note": "CGK: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Soekarno%E2%80%93Hatta_International_Airport",
@@ -15631,6 +16041,16 @@
      "source": "https://nomad.watch/countries/KW/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 114,
+     "display": "114 Destinations",
+     "normalised": 0.311,
+     "scored": true,
+     "note": "KWI: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Kuwait_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 62.7,
@@ -15961,6 +16381,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 96,
+     "display": "96 Destinations",
+     "normalised": 0.262,
+     "scored": true,
+     "note": "RIX: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Riga_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 68.5,
      "display": "68.5 of 100",
@@ -16249,6 +16679,16 @@
      "source": "https://www.digitalnomadmorocco.com/",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 116,
+     "display": "116 Destinations",
+     "normalised": 0.317,
+     "scored": true,
+     "note": "CMN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Mohammed_V_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 52.3,
@@ -16539,6 +16979,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 50,
+     "display": "50 Destinations",
+     "normalised": 0.135,
+     "scored": true,
+     "note": "TGD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Podgorica_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 68.2,
      "display": "68.2 of 100",
@@ -16797,6 +17247,16 @@
      "source": "https://nomad.watch/countries/OM/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 92,
+     "display": "92 Destinations",
+     "normalised": 0.251,
+     "scored": true,
+     "note": "MCT: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Muscat_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 70.4,
@@ -17110,7 +17570,7 @@
     "nonstop_destinations": {
      "value": 97,
      "display": "97 Destinations",
-     "normalised": 0.202,
+     "normalised": 0.264,
      "scored": true,
      "note": "MNL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Ninoy_Aquino_International_Airport",
@@ -17425,6 +17885,16 @@
      "source": "https://serbianomadfest.com/",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 140,
+     "display": "140 Destinations",
+     "normalised": 0.383,
+     "scored": true,
+     "note": "BEG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Belgrade_Nikola_Tesla_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 55.4,
@@ -17744,6 +18214,16 @@
      "source": "https://arkiv.internetdagarna.se/2017/index.html%3Fp=21919.html",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 180,
+     "display": "180 Destinations",
+     "normalised": 0.493,
+     "scored": true,
+     "note": "ARN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Stockholm_Arlanda_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 77.6,
@@ -18084,6 +18564,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 242,
+     "display": "242 Destinations",
+     "normalised": 0.664,
+     "scored": true,
+     "note": "ATL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Hartsfield%E2%80%93Jackson_Atlanta_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 55.5,
      "display": "55.5 of 100",
@@ -18383,6 +18873,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 125,
+     "display": "125 Destinations",
+     "normalised": 0.342,
+     "scored": true,
+     "note": "TAS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Tashkent_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 44.4,
      "display": "44.4 of 100",
@@ -18641,6 +19141,16 @@
      "source": "https://nomad.watch/countries/XK/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 47,
+     "display": "47 Destinations",
+     "normalised": 0.127,
+     "scored": true,
+     "note": "PRN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Pristina_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 58.8,
@@ -18951,6 +19461,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 139,
+     "display": "139 Destinations",
+     "normalised": 0.38,
+     "scored": true,
+     "note": "TIA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Tirana_International_Airport_N%C3%ABn%C3%AB_Tereza",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 65.3,
      "display": "65.3 of 100",
@@ -19219,6 +19739,16 @@
      "source": "https://nomad.watch/countries/AU/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 108,
+     "display": "108 Destinations",
+     "normalised": 0.295,
+     "scored": true,
+     "note": "SYD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Sydney_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 76.5,
@@ -19518,6 +20048,16 @@
      "source": "https://nomad.watch/countries/AZ/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 82,
+     "display": "82 Destinations",
+     "normalised": 0.223,
+     "scored": true,
+     "note": "GYD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Heydar_Aliyev_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 51.2,
@@ -19838,6 +20378,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 208,
+     "display": "208 Destinations",
+     "normalised": 0.57,
+     "scored": true,
+     "note": "BRU: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Brussels_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 70.1,
      "display": "70.1 of 100",
@@ -20116,6 +20666,16 @@
      "source": "https://nomad.watch/countries/BO/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 24,
+     "display": "24 Destinations",
+     "normalised": 0.063,
+     "scored": true,
+     "note": "VVI: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Viru_Viru_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 46.4,
@@ -20406,6 +20966,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 316,
+     "display": "316 Destinations",
+     "normalised": 0.868,
+     "scored": true,
+     "note": "FRA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Frankfurt_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 75.9,
      "display": "75.9 of 100",
@@ -20694,6 +21264,16 @@
      "source": "https://nomad.watch/countries/HK/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 154,
+     "display": "154 Destinations",
+     "normalised": 0.421,
+     "scored": true,
+     "note": "HKG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Hong_Kong_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 78.2,
@@ -20993,6 +21573,16 @@
      "source": "https://nomadeire.com/",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 208,
+     "display": "208 Destinations",
+     "normalised": 0.57,
+     "scored": true,
+     "note": "DUB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Dublin_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 73.8,
@@ -21303,6 +21893,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 54,
+     "display": "54 Destinations",
+     "normalised": 0.146,
+     "scored": true,
+     "note": "SKP: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Skopje_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 57.0,
      "display": "57.0 of 100",
@@ -21612,6 +22212,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 40,
+     "display": "40 Destinations",
+     "normalised": 0.107,
+     "scored": true,
+     "note": "MRU: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Sir_Seewoosagur_Ramgoolam_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 65.3,
      "display": "65.3 of 100",
@@ -21904,7 +22514,7 @@
     "nonstop_destinations": {
      "value": 120,
      "display": "120 Destinations",
-     "normalised": 0.315,
+     "normalised": 0.328,
      "scored": true,
      "note": "MEX: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Mexico_City_International_Airport",
@@ -22210,6 +22820,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 214,
+     "display": "214 Destinations",
+     "normalised": 0.587,
+     "scored": true,
+     "note": "VIE: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Vienna_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 86.5,
      "display": "86.5 of 100",
@@ -22498,6 +23118,16 @@
      "source": "https://nomad.watch/countries/DZ/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 103,
+     "display": "103 Destinations",
+     "normalised": 0.281,
+     "scored": true,
+     "note": "ALG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Houari_Boumediene_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 39.9,
@@ -22811,7 +23441,7 @@
     "nonstop_destinations": {
      "value": 58,
      "display": "58 Destinations",
-     "normalised": 0.01,
+     "normalised": 0.157,
      "scored": true,
      "note": "TLL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Tallinn_Airport",
@@ -23147,6 +23777,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 66,
+     "display": "66 Destinations",
+     "normalised": 0.179,
+     "scored": true,
+     "note": "NBO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Jomo_Kenyatta_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 36.4,
      "display": "36.4 of 100",
@@ -23425,6 +24065,16 @@
      "source": "https://www.linkedin.com/posts/htpkyrgyzstan_we-invite-you-to-the-digital-nomad-forum-activity-7201144583886426112-vBKM",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 52,
+     "display": "52 Destinations",
+     "normalised": 0.14,
+     "scored": true,
+     "note": "BSZ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Manas_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 44.2,
@@ -23715,6 +24365,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 103,
+     "display": "103 Destinations",
+     "normalised": 0.281,
+     "scored": true,
+     "note": "ALA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Almaty_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 51.4,
      "display": "51.4 of 100",
@@ -23983,6 +24643,16 @@
      "source": "https://nomad.watch/countries/MG/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 18,
+     "display": "18 Destinations",
+     "normalised": 0.047,
+     "scored": true,
+     "note": "TNR: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Ivato_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 49.0,
@@ -24263,6 +24933,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 22,
+     "display": "22 Destinations",
+     "normalised": 0.058,
+     "scored": true,
+     "note": "WDH: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Hosea_Kutako_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 53.7,
      "display": "53.7 of 100",
@@ -24511,6 +25191,16 @@
      "source": "https://nomad.watch/countries/NI/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 12,
+     "display": "12 Destinations",
+     "normalised": 0.03,
+     "scored": true,
+     "note": "MGA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Augusto_C._Sandino_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 47.6,
@@ -24811,6 +25501,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 96,
+     "display": "96 Destinations",
+     "normalised": 0.262,
+     "scored": true,
+     "note": "PTY: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Tocumen_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 51.5,
      "display": "51.5 of 100",
@@ -25069,6 +25769,16 @@
      "source": "https://nomad.watch/countries/SA/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 155,
+     "display": "155 Destinations",
+     "normalised": 0.424,
+     "scored": true,
+     "note": "JED: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/King_Abdulaziz_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 59.9,
@@ -25348,6 +26058,16 @@
      "source": "https://nomad.watch/countries/TN/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 57,
+     "display": "57 Destinations",
+     "normalised": 0.154,
+     "scored": true,
+     "note": "TUN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Tunis%E2%80%93Carthage_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 47.9,
@@ -25648,6 +26368,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 17,
+     "display": "17 Destinations",
+     "normalised": 0.044,
+     "scored": true,
+     "note": "MVD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Carrasco_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 53.9,
      "display": "53.9 of 100",
@@ -25937,6 +26667,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 75,
+     "display": "75 Destinations",
+     "normalised": 0.204,
+     "scored": true,
+     "note": "BAH: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Bahrain_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 60.6,
      "display": "60.6 of 100",
@@ -26195,6 +26935,16 @@
      "source": "https://nomad.watch/countries/FJ/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 26,
+     "display": "26 Destinations",
+     "normalised": 0.069,
+     "scored": true,
+     "note": "NAN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Nadi_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 56.5,
@@ -26464,6 +27214,16 @@
      "source": "https://nomad.watch/countries/IR/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 53,
+     "display": "53 Destinations",
+     "normalised": 0.143,
+     "scored": true,
+     "note": "MHD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Mashhad_Shahid_Hasheminejad_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 32.6,
@@ -26744,6 +27504,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 68,
+     "display": "68 Destinations",
+     "normalised": 0.185,
+     "scored": true,
+     "note": "CMB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Bandaranaike_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 45.2,
      "display": "45.2 of 100",
@@ -27022,6 +27792,16 @@
      "source": "https://meanwhileinmongolia.com/work-from-ulaanbaatar/",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 39,
+     "display": "39 Destinations",
+     "normalised": 0.105,
+     "scored": true,
+     "note": "UBN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Chinggis_Khaan_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 59.9,
@@ -27335,7 +28115,7 @@
     "nonstop_destinations": {
      "value": 179,
      "display": "179 Destinations",
-     "normalised": 0.606,
+     "normalised": 0.49,
      "scored": true,
      "note": "SIN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Singapore_Changi_Airport",
@@ -27610,6 +28390,16 @@
      "source": "https://nomad.watch/countries/SR/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 14,
+     "display": "14 Destinations",
+     "normalised": 0.036,
+     "scored": true,
+     "note": "PBM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Johan_Adolf_Pengel_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 62.0,
@@ -27889,6 +28679,16 @@
      "source": "https://nomad.watch/countries/TZ/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 56,
+     "display": "56 Destinations",
+     "normalised": 0.152,
+     "scored": true,
+     "note": "DAR: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Julius_Nyerere_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 46.5,
@@ -28448,6 +29248,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 41,
+     "display": "41 Destinations",
+     "normalised": 0.11,
+     "scored": true,
+     "note": "ACC: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Accra_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 50.5,
      "display": "50.5 of 100",
@@ -28757,6 +29567,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 178,
+     "display": "178 Destinations",
+     "normalised": 0.488,
+     "scored": true,
+     "note": "DEL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 36.9,
      "display": "36.9 of 100",
@@ -29046,6 +29866,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 119,
+     "display": "119 Destinations",
+     "normalised": 0.325,
+     "scored": true,
+     "note": "LUX: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Luxembourg_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 75.2,
      "display": "75.2 of 100",
@@ -29324,6 +30154,16 @@
      "source": "https://nomad.watch/countries/PK/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 46,
+     "display": "46 Destinations",
+     "normalised": 0.124,
+     "scored": true,
+     "note": "ISB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Islamabad_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 41.9,
@@ -29604,6 +30444,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 29,
+     "display": "29 Destinations",
+     "normalised": 0.077,
+     "scored": true,
+     "note": "EBB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Entebbe_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 47.5,
      "display": "47.5 of 100",
@@ -29872,6 +30722,16 @@
      "source": "https://nomad.watch/countries/ZM/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 22,
+     "display": "22 Destinations",
+     "normalised": 0.058,
+     "scored": true,
+     "note": "LUN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Kenneth_Kaunda_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 52.5,
@@ -30152,6 +31012,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 45,
+     "display": "45 Destinations",
+     "normalised": 0.121,
+     "scored": true,
+     "note": "SJJ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Sarajevo_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 53.6,
      "display": "53.6 of 100",
@@ -30430,6 +31300,16 @@
      "source": "https://nomad.watch/countries/MZ/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 20,
+     "display": "20 Destinations",
+     "normalised": 0.052,
+     "scored": true,
+     "note": "MPM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Maputo_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 42.5,
@@ -30740,6 +31620,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 95,
+     "display": "95 Destinations",
+     "normalised": 0.259,
+     "scored": true,
+     "note": "JNB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/O._R._Tambo_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 26.8,
      "display": "26.8 of 100",
@@ -31029,6 +31919,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 31,
+     "display": "31 Destinations",
+     "normalised": 0.083,
+     "scored": true,
+     "note": "DAC: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Hazrat_Shahjalal_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 34.7,
      "display": "34.7 of 100",
@@ -31317,6 +32217,16 @@
      "source": "https://nomadfests.com/fest/2026/08/swiss-nomad-fest",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 235,
+     "display": "235 Destinations",
+     "normalised": 0.645,
+     "scored": true,
+     "note": "ZRH: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Zurich_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 87.0,
@@ -31630,7 +32540,7 @@
     "nonstop_destinations": {
      "value": 56,
      "display": "56 Destinations",
-     "normalised": 0.0,
+     "normalised": 0.152,
      "scored": true,
      "note": "SJO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
      "source": "https://en.wikipedia.org/wiki/Juan_Santamar%C3%ADa_International_Airport",
@@ -31916,6 +32826,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 59,
+     "display": "59 Destinations",
+     "normalised": 0.16,
+     "scored": true,
+     "note": "LOS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Murtala_Muhammed_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 33.2,
      "display": "33.2 of 100",
@@ -32195,6 +33115,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 27,
+     "display": "27 Destinations",
+     "normalised": 0.072,
+     "scored": true,
+     "note": "NBJ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Dr._Ant%C3%B3nio_Agostinho_Neto_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 41.3,
      "display": "41.3 of 100",
@@ -32453,6 +33383,16 @@
      "source": "https://nomad.watch/countries/BY/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 55,
+     "display": "55 Destinations",
+     "normalised": 0.149,
+     "scored": true,
+     "note": "MSQ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Minsk_National_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 47.2,
@@ -32743,6 +33683,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 93,
+     "display": "93 Destinations",
+     "normalised": 0.253,
+     "scored": true,
+     "note": "PUJ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Punta_Cana_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 42.5,
      "display": "42.5 of 100",
@@ -33001,6 +33951,16 @@
      "source": "https://nomad.watch/countries/ET/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 154,
+     "display": "154 Destinations",
+     "normalised": 0.421,
+     "scored": true,
+     "note": "ADD: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Addis_Ababa_Bole_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 45.4,
@@ -33290,6 +34250,16 @@
      "source": "https://nomad.watch/countries/IS/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 95,
+     "display": "95 Destinations",
+     "normalised": 0.259,
+     "scored": true,
+     "note": "KEF: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Keflav%C3%ADk_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 85.3,
@@ -33590,6 +34560,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 46,
+     "display": "46 Destinations",
+     "normalised": 0.124,
+     "scored": true,
+     "note": "KTI: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Techo_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 44.7,
      "display": "44.7 of 100",
@@ -33818,6 +34798,16 @@
      "source": "https://nomad.watch/countries/MV/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 68,
+     "display": "68 Destinations",
+     "normalised": 0.185,
+     "scored": true,
+     "note": "MLE: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Velana_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 46.8,
@@ -34088,6 +35078,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 51,
+     "display": "51 Destinations",
+     "normalised": 0.138,
+     "scored": true,
+     "note": "DYU: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Dushanbe_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 38.0,
      "display": "38.0 of 100",
@@ -34357,6 +35357,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 18,
+     "display": "18 Destinations",
+     "normalised": 0.047,
+     "scored": true,
+     "note": "HRE: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Robert_Gabriel_Mugabe_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 38.2,
      "display": "38.2 of 100",
@@ -34605,6 +35615,16 @@
      "source": "https://nomad.watch/countries/BN/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 24,
+     "display": "24 Destinations",
+     "normalised": 0.063,
+     "scored": true,
+     "note": "BWN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Brunei_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 75.0,
@@ -34864,6 +35884,16 @@
      "source": "https://nomad.watch/countries/CU/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 26,
+     "display": "26 Destinations",
+     "normalised": 0.069,
+     "scored": true,
+     "note": "HAV: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Jos%C3%A9_Mart%C3%AD_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 55.6,
@@ -35134,6 +36164,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 25,
+     "display": "25 Destinations",
+     "normalised": 0.066,
+     "scored": true,
+     "note": "GUA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/La_Aurora_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 38.3,
      "display": "38.3 of 100",
@@ -35402,6 +36442,16 @@
      "source": "https://nomad.watch/countries/HN/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 16,
+     "display": "16 Destinations",
+     "normalised": 0.041,
+     "scored": true,
+     "note": "SAP: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Ram%C3%B3n_Villeda_Morales_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 35.5,
@@ -35712,6 +36762,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 133,
+     "display": "133 Destinations",
+     "normalised": 0.364,
+     "scored": true,
+     "note": "TLV: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Ben_Gurion_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 43.1,
      "display": "43.1 of 100",
@@ -36010,6 +37070,16 @@
      "source": "https://nomad.watch/countries/NO/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 166,
+     "display": "166 Destinations",
+     "normalised": 0.455,
+     "scored": true,
+     "note": "OSL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Oslo_Airport%2C_Gardermoen",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "rw_tourist": {
      "value": "Not Allowed",
@@ -36320,6 +37390,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 101,
+     "display": "101 Destinations",
+     "normalised": 0.275,
+     "scored": true,
+     "note": "SVO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Sheremetyevo_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 35.4,
      "display": "35.4 of 100",
@@ -36598,6 +37678,16 @@
      "source": "https://nomad.watch/countries/SN/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 33,
+     "display": "33 Destinations",
+     "normalised": 0.088,
+     "scored": true,
+     "note": "DSS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Blaise_Diagne_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 45.0,
@@ -36888,6 +37978,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 34,
+     "display": "34 Destinations",
+     "normalised": 0.091,
+     "scored": true,
+     "note": "SAL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/El_Salvador_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 39.8,
      "display": "39.8 of 100",
@@ -37146,6 +38246,16 @@
      "source": "https://nomad.watch/countries/VE/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 56,
+     "display": "56 Destinations",
+     "normalised": 0.152,
+     "scored": true,
+     "note": "CCS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Sim%C3%B3n_Bol%C3%ADvar_International_Airport_%28Venezuela%29",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 26.2,
@@ -37426,6 +38536,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 37,
+     "display": "37 Destinations",
+     "normalised": 0.099,
+     "scored": true,
+     "note": "BZE: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Philip_S._W._Goldson_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 45.6,
      "display": "45.6 of 100",
@@ -37674,6 +38794,16 @@
      "source": "https://nomad.watch/countries/CI/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 45,
+     "display": "45 Destinations",
+     "normalised": 0.121,
+     "scored": true,
+     "note": "ABJ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/F%C3%A9lix-Houphou%C3%ABt-Boigny_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 40.6,
@@ -37933,6 +39063,16 @@
      "source": "https://nomad.watch/countries/IQ/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 33,
+     "display": "33 Destinations",
+     "normalised": 0.088,
+     "scored": true,
+     "note": "NJF: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Al_Najaf_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 37.2,
@@ -38203,6 +39343,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 54,
+     "display": "54 Destinations",
+     "normalised": 0.146,
+     "scored": true,
+     "note": "MBJ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Sangster_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 43.8,
      "display": "43.8 of 100",
@@ -38462,6 +39612,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 35,
+     "display": "35 Destinations",
+     "normalised": 0.094,
+     "scored": true,
+     "note": "MJI: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Mitiga_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 32.5,
      "display": "32.5 of 100",
@@ -38700,6 +39860,16 @@
      "source": "https://nomad.watch/countries/GY/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 16,
+     "display": "16 Destinations",
+     "normalised": 0.041,
+     "scored": true,
+     "note": "GEO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Cheddi_Jagan_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 37.8,
@@ -38969,6 +40139,16 @@
      "source": "https://nomad.watch/countries/LB/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 62,
+     "display": "62 Destinations",
+     "normalised": 0.168,
+     "scored": true,
+     "note": "BEY: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Beirut%E2%80%93Rafic_Hariri_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 30.2,
@@ -39249,6 +40429,16 @@
      "verified": false,
      "lastChecked": "unchecked"
     },
+    "nonstop_destinations": {
+     "value": 30,
+     "display": "30 Destinations",
+     "normalised": 0.08,
+     "scored": true,
+     "note": "POS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Piarco_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 36.0,
      "display": "36.0 of 100",
@@ -39498,6 +40688,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 20,
+     "display": "20 Destinations",
+     "normalised": 0.052,
+     "scored": true,
+     "note": "KBL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Kabul_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 19.6,
      "display": "19.6 of 100",
@@ -39736,6 +40936,16 @@
      "source": "https://nomad.watch/countries/MM/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 30,
+     "display": "30 Destinations",
+     "normalised": 0.08,
+     "scored": true,
+     "note": "RGN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Yangon_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 37.1,
@@ -39986,6 +41196,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 33,
+     "display": "33 Destinations",
+     "normalised": 0.088,
+     "scored": true,
+     "note": "POM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Port_Moresby_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 33.1,
      "display": "33.1 of 100",
@@ -40234,6 +41454,16 @@
      "source": "https://nomad.watch/countries/PR/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 63,
+     "display": "63 Destinations",
+     "normalised": 0.171,
+     "scored": true,
+     "note": "SJU: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Luis_Mu%C3%B1oz_Mar%C3%ADn_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 36.4,
@@ -40494,6 +41724,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 21,
+     "display": "21 Destinations",
+     "normalised": 0.055,
+     "scored": true,
+     "note": "DLA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Douala_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 25.6,
      "display": "25.6 of 100",
@@ -40743,6 +41983,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 24,
+     "display": "24 Destinations",
+     "normalised": 0.063,
+     "scored": true,
+     "note": "BDA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/L.F._Wade_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 90.0,
      "display": "90.0 of 100",
@@ -40981,6 +42231,16 @@
      "source": "https://nomad.watch/countries/CD/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 24,
+     "display": "24 Destinations",
+     "normalised": 0.063,
+     "scored": true,
+     "note": "FIH: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/N%27djili_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 21.0,
@@ -41251,6 +42511,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 60,
+     "display": "60 Destinations",
+     "normalised": 0.163,
+     "scored": true,
+     "note": "NAS: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Lynden_Pindling_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 46.2,
      "display": "46.2 of 100",
@@ -41459,6 +42729,16 @@
      "source": "https://nomad.watch/countries/YE/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 16,
+     "display": "16 Destinations",
+     "normalised": 0.041,
+     "scored": true,
+     "note": "ADE: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Aden_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 24.6,
@@ -41708,6 +42988,16 @@
      "source": "https://nomad.watch/countries/TM/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 21,
+     "display": "21 Destinations",
+     "normalised": 0.055,
+     "scored": true,
+     "note": "ASB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Ashgabat_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 42.0,
@@ -42177,6 +43467,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 41,
+     "display": "41 Destinations",
+     "normalised": 0.11,
+     "scored": true,
+     "note": "AUA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Queen_Beatrix_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 90.0,
      "display": "90.0 of 100",
@@ -42376,6 +43676,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 24,
+     "display": "24 Destinations",
+     "normalised": 0.063,
+     "scored": true,
+     "note": "CUR: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Cura%C3%A7ao_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 80.0,
      "display": "80.0 of 100",
@@ -42524,6 +43834,16 @@
      "source": "https://nomad.watch/countries/MS/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 2,
+     "display": "2 Destinations",
+     "normalised": 0.003,
+     "scored": true,
+     "note": "MNI: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/John_A._Osborne_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 70.0,
@@ -42733,6 +44053,16 @@
      "source": "https://www.zealremote.com/remote-living-summit",
      "verified": false,
      "lastChecked": "unchecked"
+    },
+    "nonstop_destinations": {
+     "value": 44,
+     "display": "44 Destinations",
+     "normalised": 0.118,
+     "scored": true,
+     "note": "BGI: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Grantley_Adams_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 67.7,
@@ -42963,6 +44293,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 18,
+     "display": "18 Destinations",
+     "normalised": 0.047,
+     "scored": true,
+     "note": "DCF: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Canefield_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 80.0,
      "display": "80.0 of 100",
@@ -43172,6 +44512,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 13,
+     "display": "13 Destinations",
+     "normalised": 0.033,
+     "scored": true,
+     "note": "GND: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Maurice_Bishop_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 80.0,
      "display": "80.0 of 100",
@@ -43300,6 +44650,16 @@
      "source": "https://nomad.watch/countries/AI/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 18,
+     "display": "18 Destinations",
+     "normalised": 0.047,
+     "scored": true,
+     "note": "AXA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Clayton_J._Lloyd_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 70.0,
@@ -43459,6 +44819,16 @@
      "source": "https://nomad.watch/countries/KN/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 17,
+     "display": "17 Destinations",
+     "normalised": 0.044,
+     "scored": true,
+     "note": "SKB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Robert_L._Bradshaw_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 70.0,
@@ -43659,6 +45029,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 5,
+     "display": "5 Destinations",
+     "normalised": 0.011,
+     "scored": true,
+     "note": "GIB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Gibraltar_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 90.0,
      "display": "90.0 of 100",
@@ -43857,6 +45237,16 @@
      "source": "https://nomad.watch/countries/GM/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 21,
+     "display": "21 Destinations",
+     "normalised": 0.055,
+     "scored": true,
+     "note": "BJL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Banjul_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 69.0,
@@ -44077,6 +45467,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 13,
+     "display": "13 Destinations",
+     "normalised": 0.033,
+     "scored": true,
+     "note": "UVF: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Hewanorra_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 70.0,
      "display": "70.0 of 100",
@@ -44275,6 +45675,16 @@
      "source": "https://nomad.watch/countries/GQ/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 14,
+     "display": "14 Destinations",
+     "normalised": 0.036,
+     "scored": true,
+     "note": "SSG: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Malabo_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 68.0,
@@ -44504,6 +45914,16 @@
      "source": "https://nomad.watch/countries/MW/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 13,
+     "display": "13 Destinations",
+     "normalised": 0.033,
+     "scored": true,
+     "note": "LLW: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Kamuzu_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "set_family": {
      "value": "No Programme",
@@ -45023,6 +46443,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 56,
+     "display": "56 Destinations",
+     "normalised": 0.152,
+     "scored": true,
+     "note": "SID: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Am%C3%ADlcar_Cabral_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "sb_quantity": {
      "value": 0.641,
      "display": "0.641 (#73)",
@@ -45211,6 +46641,16 @@
      "source": "https://nomad.watch/countries/BT/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 20,
+     "display": "20 Destinations",
+     "normalised": 0.052,
+     "scored": true,
+     "note": "PBH: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Paro_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 70.0,
@@ -45461,6 +46901,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 19,
+     "display": "19 Destinations",
+     "normalised": 0.05,
+     "scored": true,
+     "note": "SEZ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Seychelles_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 80.0,
      "display": "80.0 of 100",
@@ -45609,6 +47059,16 @@
      "source": "https://nomad.watch/countries/SZ/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 4,
+     "display": "4 Destinations",
+     "normalised": 0.008,
+     "scored": true,
+     "note": "SHO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/King_Mswati_III_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 47.0,
@@ -45828,6 +47288,16 @@
      "source": "https://nomad.watch/countries/TL/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 11,
+     "display": "11 Destinations",
+     "normalised": 0.028,
+     "scored": true,
+     "note": "DIL: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Presidente_Nicolau_Lobato_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 48.0,
@@ -46088,6 +47558,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 36,
+     "display": "36 Destinations",
+     "normalised": 0.096,
+     "scored": true,
+     "note": "ANU: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/V._C._Bird_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "set_family": {
      "value": "Yes",
      "display": "Yes",
@@ -46256,6 +47736,16 @@
      "source": "https://nomad.watch/countries/BI/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 7,
+     "display": "7 Destinations",
+     "normalised": 0.017,
+     "scored": true,
+     "note": "BJM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Melchior_Ndadaye_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 30.0,
@@ -46445,6 +47935,16 @@
      "source": "https://nomad.watch/countries/DJ/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 13,
+     "display": "13 Destinations",
+     "normalised": 0.033,
+     "scored": true,
+     "note": "JIB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Djibouti%E2%80%93Ambouli_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 38.0,
@@ -46675,6 +48175,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 1,
+     "display": "1 Destinations",
+     "normalised": 0.0,
+     "scored": true,
+     "note": "MSU: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Moshoeshoe_I_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 47.0,
      "display": "47.0 of 100",
@@ -46894,6 +48404,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 7,
+     "display": "7 Destinations",
+     "normalised": 0.017,
+     "scored": true,
+     "note": "OXB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Osvaldo_Vieira_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 36.0,
      "display": "36.0 of 100",
@@ -47103,6 +48623,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 16,
+     "display": "16 Destinations",
+     "normalised": 0.041,
+     "scored": true,
+     "note": "IOM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Isle_of_Man_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 80.3,
      "display": "80.3 of 100",
@@ -47301,6 +48831,16 @@
      "source": "https://nomad.watch/countries/SL/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 14,
+     "display": "14 Destinations",
+     "normalised": 0.036,
+     "scored": true,
+     "note": "FNA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Freetown_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 50.0,
@@ -47571,6 +49111,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 51,
+     "display": "51 Destinations",
+     "normalised": 0.138,
+     "scored": true,
+     "note": "VTE: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Wattay_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 51.0,
      "display": "51.0 of 100",
@@ -47779,6 +49329,16 @@
      "source": "https://nomad.watch/countries/SD/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 23,
+     "display": "23 Destinations",
+     "normalised": 0.061,
+     "scored": true,
+     "note": "KRT: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Khartoum_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 54.7,
@@ -48019,6 +49579,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 32,
+     "display": "32 Destinations",
+     "normalised": 0.085,
+     "scored": true,
+     "note": "LFW: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Lom%C3%A9%E2%80%93Tokoin_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 69.0,
      "display": "69.0 of 100",
@@ -48237,6 +49807,16 @@
      "source": "https://nomad.watch/countries/MR/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 14,
+     "display": "14 Destinations",
+     "normalised": 0.036,
+     "scored": true,
+     "note": "NKC: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Nouakchott%E2%80%93Oumtounsy_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 35.0,
@@ -48477,6 +50057,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 13,
+     "display": "13 Destinations",
+     "normalised": 0.033,
+     "scored": true,
+     "note": "COO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Cadjehoun_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 45.0,
      "display": "45.0 of 100",
@@ -48686,6 +50276,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 19,
+     "display": "19 Destinations",
+     "normalised": 0.05,
+     "scored": true,
+     "note": "BZV: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Maya-Maya_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 54.0,
      "display": "54.0 of 100",
@@ -48884,6 +50484,16 @@
      "source": "https://nomad.watch/countries/LR/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 13,
+     "display": "13 Destinations",
+     "normalised": 0.033,
+     "scored": true,
+     "note": "ROB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Roberts_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 45.0,
@@ -49094,6 +50704,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 17,
+     "display": "17 Destinations",
+     "normalised": 0.044,
+     "scored": true,
+     "note": "NIM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Diori_Hamani_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 37.0,
      "display": "37.0 of 100",
@@ -49302,6 +50922,16 @@
      "source": "https://nomad.watch/countries/CF/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 7,
+     "display": "7 Destinations",
+     "normalised": 0.017,
+     "scored": true,
+     "note": "BGF: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Bangui_M%27Poko_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 32.0,
@@ -49512,6 +51142,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 7,
+     "display": "7 Destinations",
+     "normalised": 0.017,
+     "scored": true,
+     "note": "ASM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Asmara_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 32.0,
      "display": "32.0 of 100",
@@ -49721,6 +51361,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 19,
+     "display": "19 Destinations",
+     "normalised": 0.05,
+     "scored": true,
+     "note": "GCI: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Guernsey_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "rw_tourist": {
      "value": "Not Allowed",
      "display": "Not Allowed",
@@ -49889,6 +51539,16 @@
      "source": "https://nomad.watch/countries/KP/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 8,
+     "display": "8 Destinations",
+     "normalised": 0.019,
+     "scored": true,
+     "note": "FNJ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Pyongyang_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 41.2,
@@ -50118,6 +51778,16 @@
      "source": "https://nomad.watch/countries/SY/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 35,
+     "display": "35 Destinations",
+     "normalised": 0.094,
+     "scored": true,
+     "note": "DAM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Damascus_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 20.9,
@@ -50358,6 +52028,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 20,
+     "display": "20 Destinations",
+     "normalised": 0.052,
+     "scored": true,
+     "note": "OUA: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Thomas_Sankara_International_Airport_Ouagadougou",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 41.0,
      "display": "41.0 of 100",
@@ -50586,6 +52266,16 @@
      "source": "https://nomad.watch/countries/HT/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 8,
+     "display": "8 Destinations",
+     "normalised": 0.019,
+     "scored": true,
+     "note": "PAP: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Toussaint_Louverture_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 31.1,
@@ -50816,6 +52506,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 10,
+     "display": "10 Destinations",
+     "normalised": 0.025,
+     "scored": true,
+     "note": "NDJ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/N%27Djamena_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 32.0,
      "display": "32.0 of 100",
@@ -51044,6 +52744,16 @@
      "source": "https://nomad.watch/countries/GA/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 29,
+     "display": "29 Destinations",
+     "normalised": 0.077,
+     "scored": true,
+     "note": "LBV: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/L%C3%A9on-Mba_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 45.0,
@@ -51274,6 +52984,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 22,
+     "display": "22 Destinations",
+     "normalised": 0.058,
+     "scored": true,
+     "note": "CKY: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Ahmed_S%C3%A9kou_Tour%C3%A9_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 39.0,
      "display": "39.0 of 100",
@@ -51502,6 +53222,16 @@
      "source": "https://nomad.watch/countries/ML/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 21,
+     "display": "21 Destinations",
+     "normalised": 0.055,
+     "scored": true,
+     "note": "BKO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Modibo_Keita_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 31.0,
@@ -51732,6 +53462,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 20,
+     "display": "20 Destinations",
+     "normalised": 0.052,
+     "scored": true,
+     "note": "MGQ: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Aden_Adde_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 26.9,
      "display": "26.9 of 100",
@@ -51941,6 +53681,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 33,
+     "display": "33 Destinations",
+     "normalised": 0.088,
+     "scored": true,
+     "note": "JER: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Jersey_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "set_family": {
      "value": "No Programme",
      "display": "No Programme",
@@ -52129,6 +53879,16 @@
      "source": "https://nomad.watch/countries/SS/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 6,
+     "display": "6 Destinations",
+     "normalised": 0.014,
+     "scored": true,
+     "note": "JUB: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Juba_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "safety": {
      "value": 10.0,
@@ -52379,6 +54139,16 @@
      "verified": false,
      "lastChecked": "2026-12-12"
     },
+    "nonstop_destinations": {
+     "value": 36,
+     "display": "36 Destinations",
+     "normalised": 0.096,
+     "scored": true,
+     "note": "GCM: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Owen_Roberts_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "safety": {
      "value": 60.5,
      "display": "60.5 of 100",
@@ -52567,6 +54337,16 @@
      "source": "https://nomad.watch/countries/SB/communities",
      "verified": false,
      "lastChecked": "2026-12-12"
+    },
+    "nonstop_destinations": {
+     "value": 3,
+     "display": "3 Destinations",
+     "normalised": 0.006,
+     "scored": true,
+     "note": "HIR: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+     "source": "https://en.wikipedia.org/wiki/Honiara_International_Airport",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "set_family": {
      "value": "No Programme",
