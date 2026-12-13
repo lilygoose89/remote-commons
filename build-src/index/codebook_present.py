@@ -56,13 +56,19 @@ def _detail(col,x):
     if k=='visa_wp':
         for w,m in d['words'].items():
             if x['show'].startswith(w): return ', '+m['meaning']
-        p=short_prog(x.get('prog')); return (', '+p) if p else ''
+        p=short_prog(x.get('prog')); s=(', '+p) if p else ''
+        m=_rep.search(r'out of 100\. (.*?)\. Total (-?\d+)( \(shown as 0\))?', x.get('note') or '')
+        if m:
+            fl=m.group(1).replace(' -',' −'); tot=m.group(2).replace('-','−')
+            s+=': '+fl+'. Total '+tot+(', shown as 0' if m.group(3) else '')
+        return s
     if k=='crowd_size':
         a=[]
         if x.get('now'): a.append('{:,} here now'.format(int(x['now'])))
         if x.get('visits'): a.append('{:,} member visits'.format(int(x['visits'])))
-        if not x.get('now') and x.get('visits'): return ', logged member visits only, no here-now figure'
-        return (', '+(' and '.join(a) if len(a)<2 else a[0]+' and '+a[1])) if a else ''
+        if not x.get('now') and x.get('visits'): return ', logged member visits only, no here-now figure'+((', scored %d of 100' % round(float(x['val']))) if x.get('val') is not None else '')
+        sc=(', scored %d of 100 from these' % round(float(x['val']))) if x.get('val') is not None else ''
+        return (', '+(' and '.join(a) if len(a)<2 else a[0]+' and '+a[1])+sc) if a else ''
     if k=='visitor_access':
         if x.get('share') is None: return ''
         return ', open to %d%% of passports, %s'%(round(x['share']),('median stay %d days'%round(x['med'])) if x.get('med') else 'no median stay stated')

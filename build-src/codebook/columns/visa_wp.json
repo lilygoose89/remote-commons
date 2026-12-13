@@ -55,12 +55,12 @@
   "of": "val",
   "words": {
    "No Programme in My Directory": {
-    "show": "None",
+    "show": "No",
     "meaning": "no programme in my Nomad Visa Database"
    },
    "Programme Closed": {
-    "show": "Closed",
-    "meaning": "the programme is closed"
+    "show": "No",
+    "meaning": "the programme is closed in my Nomad Visa Database"
    }
   }
  }

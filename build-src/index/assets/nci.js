@@ -109,7 +109,7 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
   var fm=tr.querySelector('.g-cn .fm'),ft=(r.pv?'Provisional':'');
   if(ft&&!fm){fm=document.createElement('span');fm.className='fm';fm.setAttribute('tabindex','0');fm.setAttribute('role','img');var wbr=document.createElement('wbr');tr.querySelector('.g-cn').appendChild(wbr);tr.querySelector('.g-cn').appendChild(fm)}
   if(fm){if(ft){fm.hidden=false;fm.textContent=(r.pv?'P':'');fm.setAttribute('data-note',ft);fm.setAttribute('aria-label',ft)}else fm.hidden=true}
-  for(var j=0;j<TAGS.length;j++){var seg=tr.querySelector('.nci-seg.s-'+BARS[j]);if(seg)seg.style.width=(r.av&&topF?100*(r.tg[TAGS[j][0]]||0)/r.av/topF:0)+'%'}
+  for(var j=0;j<TAGS.length;j++){var seg=tr.querySelector('.nci-seg.s-'+BARS[j]);if(seg)seg.style.width=(r.av?100*(r.tg[TAGS[j][0]]||0)/r.av:0)+'%'}
   list.appendChild(tr)});
  reorder();view();columns();R.forEach(tips);
  wpanel();
@@ -164,7 +164,7 @@ var wcl=document.getElementById('nci-wclose');if(wcl&&wp)wcl.addEventListener('c
 parse();
 render();
 var TIP=document.createElement('div');TIP.className='ng-tip';TIP.id='ng-tip';TIP.setAttribute('role','tooltip');TIP.hidden=true;document.body.appendChild(TIP);
-var tipFor=null,tipTimer=null,DESK=window.matchMedia('(min-width:1024px)');
+var tipFor=null,tipTimer=null,TOUCH=window.matchMedia('(hover:none)');
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function srcLine(el){var n=el.getAttribute('data-src'),u=el.getAttribute('data-surl'),ck=el.getAttribute('data-ck');if(!n)return '';return 'Source: '+(u?'<a href="'+esc(u)+'" rel="noopener">'+esc(n)+'</a>':esc(n))+(ck?(ck==='Unchecked'?' \u00b7 Unchecked':' \u00b7 Checked '+esc(ck)):'')}
 function WT(){var t=0;for(var q in W)t+=W[q]||0;return t}
@@ -177,7 +177,7 @@ function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line=
 function tipHtml(el){if(el.classList.contains('ng-tg'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-tip'))+'</b>';if(el.classList.contains('fm'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-note'))+'</b>';return el.tagName==='TH'?headTip(el):cellTip(el)}
 function cellTip(td){var t=td._tip||'';var i=t.indexOf('. ');var first=i<0?t:t.slice(0,i),pts=i<0?'':t.slice(i+2);
  return '<b class="ng-tip-h">'+esc(first)+'</b>'+(pts?'<span>'+esc(pts)+'</span>':'')+'<span class="ng-tip-s">'+srcLine(td)+'</span>'}
-function showTip(el,html){if(!DESK.matches)return;clearTimeout(tipTimer);TIP.innerHTML=html;TIP.hidden=false;tipFor=el;el.setAttribute('aria-describedby','ng-tip');
+function showTip(el,html){clearTimeout(tipTimer);TIP.innerHTML=html;TIP.hidden=false;tipFor=el;el.setAttribute('aria-describedby','ng-tip');
  var r=el.getBoundingClientRect(),b=TIP.getBoundingClientRect(),x=r.left,y=r.bottom+6;
  if(x+b.width>innerWidth-8)x=innerWidth-8-b.width;if(x<8)x=8;
  if(y+b.height>innerHeight-8)y=r.top-6-b.height;
@@ -185,13 +185,15 @@ function showTip(el,html){if(!DESK.matches)return;clearTimeout(tipTimer);TIP.inn
  TIP.style.left=Math.round(x+scrollX)+'px';TIP.style.top=Math.round(y+scrollY)+'px'}
 function hideTip(now){clearTimeout(tipTimer);var f=function(){if(tipFor)tipFor.removeAttribute('aria-describedby');tipFor=null;TIP.hidden=true};if(now)f();else tipTimer=setTimeout(f,180)}
 function tipTarget(t){if(!t||!t.closest)return null;var tg=t.closest('.ng-tg');if(tg)return tg;var fm=t.closest('.fm');if(fm)return fm;var th=t.closest('thead th.f');if(th)return th;var td=t.closest('td.f');return td}
-tbl.addEventListener('mouseover',function(ev){var el=tipTarget(ev.target);if(el&&el!==tipFor)showTip(el,tipHtml(el))});
-tbl.addEventListener('mouseout',function(ev){var el=tipTarget(ev.target);if(el&&!(ev.relatedTarget&&(el.contains(ev.relatedTarget)||TIP.contains(ev.relatedTarget))))hideTip()});
+tbl.addEventListener('mouseover',function(ev){if(TOUCH.matches)return;var el=tipTarget(ev.target);if(el&&el!==tipFor)showTip(el,tipHtml(el))});
+tbl.addEventListener('mouseout',function(ev){if(TOUCH.matches)return;var el=tipTarget(ev.target);if(el&&!(ev.relatedTarget&&(el.contains(ev.relatedTarget)||TIP.contains(ev.relatedTarget))))hideTip()});
 TIP.addEventListener('mouseenter',function(){clearTimeout(tipTimer)});
 TIP.addEventListener('mouseleave',function(){hideTip()});
-tbl.addEventListener('focusin',function(ev){var el=tipTarget(ev.target);if(el)showTip(el,tipHtml(el))});
+tbl.addEventListener('focusin',function(ev){if(TOUCH.matches)return;var el=tipTarget(ev.target);if(el)showTip(el,tipHtml(el))});
 tbl.addEventListener('focusout',function(ev){if(tipFor&&!(ev.relatedTarget&&TIP.contains(ev.relatedTarget)))hideTip(true)});
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')hideTip(true)});
+/* rev147: on touch screens a tap opens the same box and a second tap, or a tap elsewhere, closes it */
+document.addEventListener('click',function(ev){if(!TOUCH.matches)return;var el=tipTarget(ev.target);if(el&&tbl.contains(el)){if(el===tipFor)hideTip(true);else showTip(el,tipHtml(el))}else if(!(ev.target.closest&&ev.target.closest('.ng-tip')))hideTip(true)});
 window.addEventListener('scroll',function(){if(tipFor)hideTip(true)},{passive:true});
 
 

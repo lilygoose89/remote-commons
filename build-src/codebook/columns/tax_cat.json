@@ -10,50 +10,50 @@
  },
  "codes": {
   "Taxed on Worldwide Income If Resident": {
-   "show": "1/5",
+   "show": "1/6",
    "meaning": "taxed on worldwide income if resident",
    "points": 0.2,
-   "step": null,
+   "step": 1,
    "gloss": "",
-   "num": 0.2
+   "num": 0.1667
   },
   "Special Regime for Newcomers": {
-   "show": "2/5",
+   "show": "2/6",
    "meaning": "special regime for newcomers",
    "points": 0.6,
-   "step": null,
+   "step": 2,
    "gloss": "",
-   "num": 0.6
+   "num": 0.3333
   },
   "Remittance Basis": {
-   "show": "3/5",
+   "show": "3/6",
    "meaning": "remittance basis",
    "points": 0.7,
-   "step": null,
+   "step": 3,
    "gloss": "Foreign income is taxed when it is brought into the country.",
-   "num": 0.7
+   "num": 0.5
   },
   "Territorial, Foreign Income Not Taxed": {
-   "show": "3/5",
+   "show": "4/6",
    "meaning": "territorial",
    "points": 0.7,
-   "step": null,
+   "step": 4,
    "gloss": "Foreign income is not taxed.",
-   "num": 0.7
+   "num": 0.6667
   },
   "Exempt Under a Remote Work Visa": {
-   "show": "4/5",
+   "show": "5/6",
    "meaning": "exempt under a remote work visa",
    "points": 0.9,
-   "step": null,
+   "step": 5,
    "gloss": "",
-   "num": 0.9
+   "num": 0.8333
   },
   "No Personal Income Tax": {
-   "show": "5/5",
+   "show": "6/6",
    "meaning": "no personal income tax",
    "points": 1.0,
-   "step": null,
+   "step": 6,
    "gloss": "",
    "num": 1.0
   }
@@ -68,7 +68,7 @@
  },
  "sort": {
   "dir": 1,
-  "by": "points",
+  "by": "num",
   "missing": "last"
  },
  "rank": null,
@@ -80,7 +80,7 @@
   "header_hover": "How the country taxes foreign income.",
   "cell_hover": "{country} · {full}: {show}, {meaning}.",
   "methodology": "",
-  "header_after": "Steps, lowest to highest: {steps}.",
+  "header_after": "Steps, lowest to highest: {steps}. Remittance basis and territorial are different rules, so they are separate steps, but they score the same.",
   "weight_line": true,
   "missing_reason": "not yet researched",
   "country": {

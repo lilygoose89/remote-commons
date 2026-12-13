@@ -33,7 +33,7 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
 # Cache-busting versions for the Index page's own assets; bump the number when that file changes.
-INDEX_ASSET_V={'index.css':'146','nci.js':'146'}
+INDEX_ASSET_V={'index.css':'147','nci.js':'147'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={
@@ -165,7 +165,7 @@ def _crowd(x):
     return ('%s <em>visits</em>'%_compact(int(m.group(1).replace(',','')))) if m else None
 _STEP={'Permanent Residence':'Permanent','Unlimited Renewals':'Unlimited','No Path':'No Path','No Renewal or Residence Path':'No Path','No Programme':'None'}
 _TAX={'No Personal Income Tax':'No Income Tax','Exempt Under a Remote Work Visa':'Visa Exempt','Remittance Basis':'Remittance','Territorial, Foreign Income Not Taxed':'Territorial','Special Regime for Newcomers':'Special Regime','Taxed on Worldwide Income If Resident':'Worldwide'}
-_TAXSTEP={'Worldwide':('1/5','Taxed on Worldwide Income if Resident'),'Special Regime':('2/5','Special Regime for Newcomers'),'Remittance':('3/5','Remittance Basis'),'Territorial':('3/5','Territorial, Foreign Income Not Taxed'),'Visa Exempt':('4/5','Exempt Under a Remote Work Visa'),'No Income Tax':('5/5','No Personal Income Tax')}
+_TAXSTEP={'Worldwide':('1/6','Taxed on Worldwide Income if Resident'),'Special Regime':('2/6','Special Regime for Newcomers'),'Remittance':('3/6','Remittance Basis'),'Territorial':('4/6','Territorial, Foreign Income Not Taxed'),'Visa Exempt':('5/6','Exempt Under a Remote Work Visa'),'No Income Tax':('6/6','No Personal Income Tax')}
 def _yn(x): return 'Yes' if x['show'].startswith('Yes') else 'No'
 # key, header label, weight group (None for parts of Community), cell formatter (returns html or None for No Data), sort direction
 # rev85: cluster columns. Community and Entrepreneurship show one 0-100 score; their inputs open sideways. Labels are one word; full names and definitions are in the tooltips.

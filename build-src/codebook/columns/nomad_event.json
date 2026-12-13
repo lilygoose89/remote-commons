@@ -10,26 +10,26 @@
  },
  "codes": {
   "Absent": {
-   "show": "Absent",
+   "show": "0/2",
    "meaning": "none found in my search",
    "points": 0.0,
-   "step": null,
+   "step": 0,
    "gloss": "",
    "num": 0.0
   },
   "Partial": {
-   "show": "Partial",
+   "show": "1/2",
    "meaning": "not shown to recur",
    "points": 0.5,
-   "step": null,
+   "step": 1,
    "gloss": "",
    "num": 0.5
   },
   "Strong": {
-   "show": "Strong",
+   "show": "2/2",
    "meaning": "recurs",
    "points": 1.0,
-   "step": null,
+   "step": 2,
    "gloss": "",
    "num": 1.0
   }
@@ -56,7 +56,7 @@
   "header_hover": "Counts recurring nomad festivals, plus summits, conferences and similar gatherings. Partial means it is not shown to recur.",
   "cell_hover": "{country} · {full}: {show}, {meaning}.",
   "methodology": "",
-  "header_after": "",
+  "header_after": "Steps, lowest to highest: {steps}.",
   "weight_line": true,
   "missing_reason": "not yet researched",
   "country": {
