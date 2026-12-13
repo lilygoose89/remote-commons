@@ -509,3 +509,10 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 @media(max-width:479.98px){
  .nci-lead .nci-primary>.nci-fld{flex:1 1 100%}
 }
+
+/* rev105: sticky column labels. The header row stays pinned just under the sticky site header (4rem) while scrolling the countries. Desktop only: the table wrapper's overflow-x is released so sticky is relative to the viewport; below 1024px the wrapper keeps its horizontal scroll. Header cells get an opaque page background so tinted group headers don't show rows through. */
+@media(min-width:1024px){
+ .nci-lead .ng-wrap{overflow-x:visible}
+ .nci-tbl thead th{position:sticky;top:var(--header-h,4rem);z-index:5;background-color:var(--parchment,#f8f5f0)}
+ .nci-tbl thead th.f{background-image:linear-gradient(rgba(var(--h),.16),rgba(var(--h),.16))}
+}
