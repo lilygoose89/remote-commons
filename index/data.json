@@ -967,17 +967,17 @@
    "belowInternetFloor": false,
    "score": 77,
    "policyScore": 4,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 3,
      "score": 77,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 8,
      "score": 58,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 17,
@@ -1297,17 +1297,17 @@
    "belowInternetFloor": false,
    "score": 76,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 4,
      "score": 76,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 13,
      "score": 56,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 22,
@@ -1647,17 +1647,17 @@
    "belowInternetFloor": false,
    "score": 75,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 5,
      "score": 75,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 16,
      "score": 55,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 27,
@@ -1967,17 +1967,17 @@
    "belowInternetFloor": false,
    "score": 75,
    "policyScore": 4,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 6,
      "score": 75,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 36,
      "score": 50,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 43,
@@ -2317,17 +2317,17 @@
    "belowInternetFloor": false,
    "score": 75,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 7,
      "score": 75,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 12,
      "score": 57,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 40,
@@ -2657,17 +2657,17 @@
    "belowInternetFloor": false,
    "score": 73,
    "policyScore": 19,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 8,
      "score": 73,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 18,
      "score": 55,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 5,
@@ -2997,17 +2997,17 @@
    "belowInternetFloor": false,
    "score": 72,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 9,
      "score": 72,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 46,
      "score": 49,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 37,
@@ -3327,17 +3327,17 @@
    "belowInternetFloor": false,
    "score": 72,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 10,
      "score": 72,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 24,
      "score": 53,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 9,
@@ -3647,17 +3647,17 @@
    "belowInternetFloor": false,
    "score": 72,
    "policyScore": 12,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
      "rank": 11,
      "score": 72,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 21,
      "score": 54,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 7,
@@ -3953,21 +3953,21 @@
    "name": "Hungary",
    "region": "Europe",
    "url": "/index/hungary/",
-   "rank": 12,
+   "rank": 13,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 19,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 12,
+     "rank": 13,
      "score": 71,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 17,
      "score": 55,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 14,
@@ -4283,21 +4283,21 @@
    "name": "Ireland",
    "region": "Europe",
    "url": "/index/ireland/",
-   "rank": 13,
+   "rank": 14,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 13,
+     "rank": 14,
      "score": 71,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 37,
      "score": 50,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 65,
@@ -4613,21 +4613,21 @@
    "name": "Netherlands",
    "region": "Europe",
    "url": "/index/netherlands/",
-   "rank": 14,
+   "rank": 15,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 14,
+     "rank": 15,
      "score": 71,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 33,
      "score": 51,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 23,
@@ -4933,21 +4933,21 @@
    "name": "Poland",
    "region": "Europe",
    "url": "/index/poland/",
-   "rank": 15,
+   "rank": 16,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 15,
+     "rank": 16,
      "score": 71,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 30,
      "score": 52,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 49,
@@ -5253,21 +5253,21 @@
    "name": "Romania",
    "region": "Europe",
    "url": "/index/romania/",
-   "rank": 16,
+   "rank": 17,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 29,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 16,
+     "rank": 17,
      "score": 71,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 9,
      "score": 58,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 12,
@@ -5523,14 +5523,14 @@
    "name": "Colombia",
    "region": "Latin America and the Caribbean",
    "url": "/index/colombia/",
-   "rank": 17,
+   "rank": 18,
    "belowInternetFloor": false,
    "score": 70,
    "policyScore": 43,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 17,
+     "rank": 18,
      "score": 70,
      "coverage": 100
     },
@@ -5823,21 +5823,21 @@
    "name": "Germany",
    "region": "Europe",
    "url": "/index/germany/",
-   "rank": 18,
+   "rank": 19,
    "belowInternetFloor": false,
    "score": 70,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 18,
+     "rank": 19,
      "score": 70,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 47,
      "score": 49,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 42,
@@ -6143,21 +6143,21 @@
    "name": "Peru",
    "region": "Latin America and the Caribbean",
    "url": "/index/peru/",
-   "rank": 19,
+   "rank": 20,
    "belowInternetFloor": false,
    "score": 70,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 19,
+     "rank": 20,
      "score": 70,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 26,
      "score": 53,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 70,
@@ -6443,21 +6443,21 @@
    "name": "United Arab Emirates",
    "region": "Middle East and North Africa",
    "url": "/index/united-arab-emirates/",
-   "rank": 20,
+   "rank": 21,
    "belowInternetFloor": false,
    "score": 69,
    "policyScore": 43,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 20,
+     "rank": 21,
      "score": 69,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 3,
      "score": 65,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 3,
@@ -6733,21 +6733,21 @@
    "name": "Bulgaria",
    "region": "Europe",
    "url": "/index/bulgaria/",
-   "rank": 21,
+   "rank": 22,
    "belowInternetFloor": false,
    "score": 69,
    "policyScore": 22,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 21,
+     "rank": 22,
      "score": 69,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 19,
      "score": 54,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 15,
@@ -7033,21 +7033,21 @@
    "name": "Switzerland",
    "region": "Europe",
    "url": "/index/switzerland/",
-   "rank": 22,
+   "rank": 23,
    "belowInternetFloor": false,
    "score": 69,
    "policyScore": 5,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 22,
+     "rank": 23,
      "score": 69,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 54,
      "score": 48,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 47,
@@ -7333,21 +7333,21 @@
    "name": "Chile",
    "region": "Latin America and the Caribbean",
    "url": "/index/chile/",
-   "rank": 23,
+   "rank": 24,
    "belowInternetFloor": false,
    "score": 69,
    "policyScore": 14,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 23,
+     "rank": 24,
      "score": 69,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 23,
      "score": 53,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 48,
@@ -7643,21 +7643,21 @@
    "name": "Denmark",
    "region": "Europe",
    "url": "/index/denmark/",
-   "rank": 24,
+   "rank": 25,
    "belowInternetFloor": false,
    "score": 69,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 24,
+     "rank": 25,
      "score": 69,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 35,
      "score": 50,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 26,
@@ -7963,21 +7963,21 @@
    "name": "Belgium",
    "region": "Europe",
    "url": "/index/belgium/",
-   "rank": 25,
+   "rank": 26,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 25,
+     "rank": 26,
      "score": 68,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 53,
      "score": 48,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 41,
@@ -8273,21 +8273,21 @@
    "name": "China",
    "region": "East Asia",
    "url": "/index/china/",
-   "rank": 26,
+   "rank": 27,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 11,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 26,
+     "rank": 27,
      "score": 68,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 15,
      "score": 55,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 36,
@@ -8593,21 +8593,21 @@
    "name": "Ecuador",
    "region": "Latin America and the Caribbean",
    "url": "/index/ecuador/",
-   "rank": 27,
+   "rank": 28,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 29,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 27,
+     "rank": 28,
      "score": 68,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 14,
      "score": 56,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 13,
@@ -8903,21 +8903,21 @@
    "name": "New Zealand",
    "region": "Oceania",
    "url": "/index/new-zealand/",
-   "rank": 28,
+   "rank": 29,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 13,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 28,
+     "rank": 29,
      "score": 68,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 43,
      "score": 50,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 45,
@@ -9203,21 +9203,21 @@
    "name": "Sweden",
    "region": "Europe",
    "url": "/index/sweden/",
-   "rank": 29,
+   "rank": 30,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 29,
+     "rank": 30,
      "score": 68,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 59,
      "score": 48,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 46,
@@ -9533,14 +9533,14 @@
    "name": "Thailand",
    "region": "Southeast Asia",
    "url": "/index/thailand/",
-   "rank": 30,
+   "rank": 31,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 29,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 30,
+     "rank": 31,
      "score": 68,
      "coverage": 100
     },
@@ -9853,14 +9853,14 @@
    "name": "Vietnam",
    "region": "Southeast Asia",
    "url": "/index/vietnam/",
-   "rank": 31,
+   "rank": 32,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 4,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 31,
+     "rank": 32,
      "score": 68,
      "coverage": 100
     },
@@ -10173,21 +10173,21 @@
    "name": "Argentina",
    "region": "Latin America and the Caribbean",
    "url": "/index/argentina/",
-   "rank": 32,
+   "rank": 33,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 11,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 32,
+     "rank": 33,
      "score": 67,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 45,
      "score": 49,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 106,
@@ -10463,21 +10463,21 @@
    "name": "Austria",
    "region": "Europe",
    "url": "/index/austria/",
-   "rank": 33,
+   "rank": 34,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 33,
+     "rank": 34,
      "score": 67,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 67,
      "score": 46,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 35,
@@ -10783,21 +10783,21 @@
    "name": "Brazil",
    "region": "Latin America and the Caribbean",
    "url": "/index/brazil/",
-   "rank": 34,
+   "rank": 35,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 15,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 34,
+     "rank": 35,
      "score": 67,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 20,
      "score": 54,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 25,
@@ -11103,21 +11103,21 @@
    "name": "Czechia",
    "region": "Europe",
    "url": "/index/czechia/",
-   "rank": 35,
+   "rank": 36,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 4,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 35,
+     "rank": 36,
      "score": 67,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 69,
      "score": 46,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 8,
@@ -11423,21 +11423,21 @@
    "name": "Greece",
    "region": "Europe",
    "url": "/index/greece/",
-   "rank": 36,
+   "rank": 37,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 22,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 36,
+     "rank": 37,
      "score": 67,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 29,
      "score": 52,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 10,
@@ -11743,21 +11743,21 @@
    "name": "Croatia",
    "region": "Europe",
    "url": "/index/croatia/",
-   "rank": 37,
+   "rank": 38,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 19,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 37,
+     "rank": 38,
      "score": 67,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 32,
      "score": 51,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 11,
@@ -12063,21 +12063,21 @@
    "name": "Lithuania",
    "region": "Europe",
    "url": "/index/lithuania/",
-   "rank": 38,
+   "rank": 39,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 38,
+     "rank": 39,
      "score": 67,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 42,
      "score": 50,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 34,
@@ -12373,21 +12373,21 @@
    "name": "Malta",
    "region": "Europe",
    "url": "/index/malta/",
-   "rank": 39,
+   "rank": 40,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 26,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 39,
+     "rank": 40,
      "score": 67,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 25,
      "score": 53,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 62,
@@ -12673,21 +12673,21 @@
    "name": "Türkiye",
    "region": "Europe",
    "url": "/index/t-rkiye/",
-   "rank": 40,
+   "rank": 41,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 8,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 40,
+     "rank": 41,
      "score": 67,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 51,
      "score": 49,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 16,
@@ -12993,21 +12993,21 @@
    "name": "Finland",
    "region": "Europe",
    "url": "/index/finland/",
-   "rank": 41,
+   "rank": 42,
    "belowInternetFloor": false,
    "score": 66,
    "policyScore": 4,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 41,
+     "rank": 42,
      "score": 66,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 75,
      "score": 45,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 39,
@@ -13313,21 +13313,21 @@
    "name": "Israel",
    "region": "Middle East and North Africa",
    "url": "/index/israel/",
-   "rank": 42,
+   "rank": 43,
    "belowInternetFloor": false,
    "score": 66,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 42,
+     "rank": 43,
      "score": 66,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 56,
      "score": 48,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 60,
@@ -13633,21 +13633,21 @@
    "name": "Montenegro",
    "region": "Europe",
    "url": "/index/montenegro/",
-   "rank": 43,
+   "rank": 44,
    "belowInternetFloor": false,
    "score": 66,
    "policyScore": 4,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 43,
+     "rank": 44,
      "score": 66,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 61,
      "score": 47,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 72,
@@ -13893,14 +13893,14 @@
    "name": "Malaysia",
    "region": "Southeast Asia",
    "url": "/index/malaysia/",
-   "rank": 44,
+   "rank": 45,
    "belowInternetFloor": false,
    "score": 66,
    "policyScore": 54,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 44,
+     "rank": 45,
      "score": 66,
      "coverage": 100
     },
@@ -14223,21 +14223,21 @@
    "name": "Armenia",
    "region": "Caucasus and Central Asia",
    "url": "/index/armenia/",
-   "rank": 45,
+   "rank": 46,
    "belowInternetFloor": false,
    "score": 65,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 45,
+     "rank": 46,
      "score": 65,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 52,
      "score": 48,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 57,
@@ -14533,21 +14533,21 @@
    "name": "Latvia",
    "region": "Europe",
    "url": "/index/latvia/",
-   "rank": 46,
+   "rank": 47,
    "belowInternetFloor": false,
    "score": 65,
    "policyScore": 4,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 46,
+     "rank": 47,
      "score": 65,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 77,
      "score": 45,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 20,
@@ -14853,21 +14853,21 @@
    "name": "Slovakia",
    "region": "Europe",
    "url": "/index/slovakia/",
-   "rank": 47,
+   "rank": 48,
    "belowInternetFloor": false,
    "score": 65,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 47,
+     "rank": 48,
      "score": 65,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 64,
      "score": 47,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 64,
@@ -15183,21 +15183,21 @@
    "name": "Cyprus",
    "region": "Europe",
    "url": "/index/cyprus/",
-   "rank": 48,
+   "rank": 49,
    "belowInternetFloor": false,
    "score": 64,
    "policyScore": 11,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 48,
+     "rank": 49,
      "score": 64,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 55,
      "score": 48,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 33,
@@ -15513,21 +15513,21 @@
    "name": "Paraguay",
    "region": "Latin America and the Caribbean",
    "url": "/index/paraguay/",
-   "rank": 49,
+   "rank": 50,
    "belowInternetFloor": false,
    "score": 64,
    "policyScore": 16,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 49,
+     "rank": 50,
      "score": 64,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 44,
      "score": 50,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 115,
@@ -15783,21 +15783,21 @@
    "name": "Qatar",
    "region": "Middle East and North Africa",
    "url": "/index/qatar/",
-   "rank": 50,
+   "rank": 51,
    "belowInternetFloor": false,
    "score": 64,
    "policyScore": 16,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 50,
+     "rank": 51,
      "score": 64,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 27,
      "score": 53,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 21,
@@ -16053,21 +16053,21 @@
    "name": "Serbia",
    "region": "Europe",
    "url": "/index/serbia/",
-   "rank": 51,
+   "rank": 52,
    "belowInternetFloor": false,
    "score": 64,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 51,
+     "rank": 52,
      "score": 64,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 63,
      "score": 47,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 75,
@@ -16383,14 +16383,14 @@
    "name": "Estonia",
    "region": "Europe",
    "url": "/index/estonia/",
-   "rank": 52,
+   "rank": 53,
    "belowInternetFloor": false,
    "score": 63,
    "policyScore": 29,
    "coverage": 92,
    "views": {
     "visit": {
-     "rank": 52,
+     "rank": 53,
      "score": 63,
      "coverage": 92
     },
@@ -16733,21 +16733,21 @@
    "name": "Norway",
    "region": "Europe",
    "url": "/index/norway/",
-   "rank": 53,
+   "rank": 54,
    "belowInternetFloor": false,
    "score": 63,
    "policyScore": 5,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 53,
+     "rank": 54,
      "score": 63,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
-     "rank": 93,
+     "rank": 94,
      "score": 42,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 53,
@@ -17053,14 +17053,14 @@
    "name": "Philippines",
    "region": "Southeast Asia",
    "url": "/index/philippines/",
-   "rank": 54,
+   "rank": 55,
    "belowInternetFloor": false,
    "score": 63,
    "policyScore": 9,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 54,
+     "rank": 55,
      "score": 63,
      "coverage": 100
     },
@@ -17353,21 +17353,21 @@
    "name": "Albania",
    "region": "Europe",
    "url": "/index/albania/",
-   "rank": 55,
+   "rank": 56,
    "belowInternetFloor": false,
    "score": 62,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 55,
+     "rank": 56,
      "score": 62,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 73,
      "score": 45,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 78,
@@ -17633,21 +17633,21 @@
    "name": "Moldova",
    "region": "Europe",
    "url": "/index/moldova/",
-   "rank": 56,
+   "rank": 57,
    "belowInternetFloor": false,
    "score": 62,
    "policyScore": 22,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 56,
+     "rank": 57,
      "score": 62,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 48,
      "score": 49,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 66,
@@ -17913,21 +17913,21 @@
    "name": "Bolivia",
    "region": "Latin America and the Caribbean",
    "url": "/index/bolivia/",
-   "rank": 57,
+   "rank": 58,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 16,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 57,
+     "rank": 58,
      "score": 61,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 68,
      "score": 46,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 120,
@@ -18173,14 +18173,14 @@
    "name": "Georgia",
    "region": "Caucasus and Central Asia",
    "url": "/index/georgia/",
-   "rank": 58,
+   "rank": 59,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 58,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 58,
+     "rank": 59,
      "score": 61,
      "coverage": 100
     },
@@ -18463,14 +18463,14 @@
    "name": "Indonesia",
    "region": "Southeast Asia",
    "url": "/index/indonesia/",
-   "rank": 59,
+   "rank": 60,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 40,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 59,
+     "rank": 60,
      "score": 61,
      "coverage": 100
     },
@@ -18803,21 +18803,21 @@
    "name": "India",
    "region": "South Asia",
    "url": "/index/india/",
-   "rank": 60,
+   "rank": 61,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 11,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 60,
+     "rank": 61,
      "score": 61,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 57,
      "score": 48,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 68,
@@ -19123,21 +19123,21 @@
    "name": "Iceland",
    "region": "Europe",
    "url": "/index/iceland/",
-   "rank": 61,
+   "rank": 62,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 4,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 61,
+     "rank": 62,
      "score": 61,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 97,
+     "rank": 98,
      "score": 41,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 61,
@@ -19443,21 +19443,21 @@
    "name": "Nepal",
    "region": "South Asia",
    "url": "/index/nepal/",
-   "rank": 62,
+   "rank": 63,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 4,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 62,
+     "rank": 63,
      "score": 61,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 84,
      "score": 44,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 74,
@@ -19743,21 +19743,21 @@
    "name": "Ukraine",
    "region": "Europe",
    "url": "/index/ukraine/",
-   "rank": 63,
+   "rank": 64,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 11,
-   "coverage": 83,
+   "coverage": 87,
    "views": {
     "visit": {
-     "rank": 63,
+     "rank": 64,
      "score": 61,
-     "coverage": 83
+     "coverage": 87
     },
     "stay": {
      "rank": 65,
      "score": 47,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 81,
@@ -20043,21 +20043,21 @@
    "name": "Uruguay",
    "region": "Latin America and the Caribbean",
    "url": "/index/uruguay/",
-   "rank": 64,
+   "rank": 65,
    "belowInternetFloor": false,
    "score": 61,
    "policyScore": 15,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 64,
+     "rank": 65,
      "score": 61,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 72,
      "score": 46,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 18,
@@ -20333,21 +20333,21 @@
    "name": "Kyrgyzstan",
    "region": "Caucasus and Central Asia",
    "url": "/index/kyrgyzstan/",
-   "rank": 65,
+   "rank": 66,
    "belowInternetFloor": false,
    "score": 60,
    "policyScore": 33,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 65,
+     "rank": 66,
      "score": 60,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 39,
      "score": 50,
-     "coverage": 92
+     "coverage": 95
     },
     "settle": {
      "rank": 111,
@@ -20603,21 +20603,21 @@
    "name": "Nicaragua",
    "region": "Latin America and the Caribbean",
    "url": "/index/nicaragua/",
-   "rank": 66,
+   "rank": 67,
    "belowInternetFloor": false,
    "score": 60,
    "policyScore": 22,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 66,
+     "rank": 67,
      "score": 60,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 79,
      "score": 45,
-     "coverage": 92
+     "coverage": 95
     },
     "settle": {
      "rank": 118,
@@ -20873,21 +20873,21 @@
    "name": "Panama",
    "region": "Latin America and the Caribbean",
    "url": "/index/panama/",
-   "rank": 67,
+   "rank": 68,
    "belowInternetFloor": false,
    "score": 60,
    "policyScore": 19,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 67,
+     "rank": 68,
      "score": 60,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 49,
      "score": 49,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 24,
@@ -21113,21 +21113,21 @@
    "name": "Egypt",
    "region": "Middle East and North Africa",
    "url": "/index/egypt/",
-   "rank": 68,
+   "rank": 69,
    "belowInternetFloor": false,
    "score": 59,
    "policyScore": 11,
-   "coverage": 83,
+   "coverage": 87,
    "views": {
     "visit": {
-     "rank": 68,
+     "rank": 69,
      "score": 59,
-     "coverage": 83
+     "coverage": 87
     },
     "stay": {
      "rank": 70,
      "score": 46,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 82,
@@ -21383,21 +21383,21 @@
    "name": "Jordan",
    "region": "Middle East and North Africa",
    "url": "/index/jordan/",
-   "rank": 69,
+   "rank": 70,
    "belowInternetFloor": false,
    "score": 59,
    "policyScore": 16,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 69,
+     "rank": 70,
      "score": 59,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 38,
      "score": 50,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 50,
@@ -21683,14 +21683,14 @@
    "name": "Mexico",
    "region": "Latin America and the Caribbean",
    "url": "/index/mexico/",
-   "rank": 70,
+   "rank": 71,
    "belowInternetFloor": false,
    "score": 59,
    "policyScore": 4,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 70,
+     "rank": 71,
      "score": 59,
      "coverage": 100
     },
@@ -22013,21 +22013,21 @@
    "name": "Bahrain",
    "region": "Middle East and North Africa",
    "url": "/index/bahrain/",
-   "rank": 71,
+   "rank": 72,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 21,
-   "coverage": 83,
+   "coverage": 87,
    "views": {
     "visit": {
-     "rank": 71,
+     "rank": 72,
      "score": 58,
-     "coverage": 83
+     "coverage": 87
     },
     "stay": {
      "rank": 60,
      "score": 47,
-     "coverage": 94
+     "coverage": 97
     },
     "settle": {
      "rank": 58,
@@ -22313,14 +22313,14 @@
    "name": "Costa Rica",
    "region": "Latin America and the Caribbean",
    "url": "/index/costa-rica/",
-   "rank": 72,
+   "rank": 73,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 44,
    "coverage": 100,
    "views": {
     "visit": {
-     "rank": 72,
+     "rank": 73,
      "score": 58,
      "coverage": 100
     },
@@ -22613,21 +22613,21 @@
    "name": "Morocco",
    "region": "Middle East and North Africa",
    "url": "/index/morocco/",
-   "rank": 73,
+   "rank": 75,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 11,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 73,
+     "rank": 75,
      "score": 58,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 78,
      "score": 45,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 83,
@@ -22893,21 +22893,21 @@
    "name": "Nigeria",
    "region": "Sub-Saharan Africa",
    "url": "/index/nigeria/",
-   "rank": 74,
+   "rank": 76,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 74,
+     "rank": 76,
      "score": 58,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 92,
+     "rank": 93,
      "score": 42,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 94,
@@ -23173,21 +23173,21 @@
    "name": "Russia",
    "region": "Europe",
    "url": "/index/russia/",
-   "rank": 75,
+   "rank": 77,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 5,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 75,
+     "rank": 77,
      "score": 58,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
-     "rank": 102,
+     "rank": 104,
      "score": 40,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 88,
@@ -23483,21 +23483,21 @@
    "name": "El Salvador",
    "region": "Latin America and the Caribbean",
    "url": "/index/el-salvador/",
-   "rank": 76,
+   "rank": 78,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 16,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 76,
+     "rank": 78,
      "score": 58,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 85,
      "score": 44,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 128,
@@ -23753,21 +23753,21 @@
    "name": "North Macedonia",
    "region": "Europe",
    "url": "/index/north-macedonia/",
-   "rank": 77,
+   "rank": 79,
    "belowInternetFloor": false,
    "score": 57,
    "policyScore": 11,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 77,
+     "rank": 79,
      "score": 57,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 82,
      "score": 44,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 76,
@@ -24063,21 +24063,21 @@
    "name": "Mauritius",
    "region": "Sub-Saharan Africa",
    "url": "/index/mauritius/",
-   "rank": 78,
+   "rank": 80,
    "belowInternetFloor": false,
    "score": 57,
    "policyScore": 15,
-   "coverage": 83,
+   "coverage": 87,
    "views": {
     "visit": {
-     "rank": 78,
+     "rank": 80,
      "score": 57,
-     "coverage": 83
+     "coverage": 87
     },
     "stay": {
      "rank": 89,
      "score": 43,
-     "coverage": 94
+     "coverage": 97
     },
     "settle": {
      "rank": 73,
@@ -24323,21 +24323,21 @@
    "name": "Guatemala",
    "region": "Latin America and the Caribbean",
    "url": "/index/guatemala/",
-   "rank": 79,
+   "rank": 81,
    "belowInternetFloor": false,
    "score": 56,
    "policyScore": 22,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 79,
+     "rank": 81,
      "score": 56,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 76,
      "score": 45,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 67,
@@ -24593,21 +24593,21 @@
    "name": "Sri Lanka",
    "region": "South Asia",
    "url": "/index/sri-lanka/",
-   "rank": 80,
+   "rank": 82,
    "belowInternetFloor": false,
    "score": 56,
    "policyScore": 29,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 80,
+     "rank": 82,
      "score": 56,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 58,
      "score": 48,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 30,
@@ -24873,21 +24873,21 @@
    "name": "Madagascar",
    "region": "Sub-Saharan Africa",
    "url": "/index/madagascar/",
-   "rank": 81,
+   "rank": 83,
    "belowInternetFloor": false,
    "score": 56,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 81,
+     "rank": 83,
      "score": 56,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 108,
+     "rank": 110,
      "score": 39,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 131,
@@ -25143,21 +25143,21 @@
    "name": "Oman",
    "region": "Middle East and North Africa",
    "url": "/index/oman/",
-   "rank": 82,
+   "rank": 84,
    "belowInternetFloor": false,
    "score": 56,
    "policyScore": 11,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 82,
+     "rank": 84,
      "score": 56,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 71,
      "score": 46,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 63,
@@ -25443,21 +25443,21 @@
    "name": "Uzbekistan",
    "region": "Caucasus and Central Asia",
    "url": "/index/uzbekistan/",
-   "rank": 83,
+   "rank": 85,
    "belowInternetFloor": false,
    "score": 56,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 83,
+     "rank": 85,
      "score": 56,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 66,
      "score": 47,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 71,
@@ -25743,21 +25743,21 @@
    "name": "Azerbaijan",
    "region": "Caucasus and Central Asia",
    "url": "/index/azerbaijan/",
-   "rank": 84,
+   "rank": 86,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 84,
+     "rank": 86,
      "score": 55,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 87,
      "score": 43,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 85,
@@ -26033,21 +26033,21 @@
    "name": "Bosnia and Herzegovina",
    "region": "Europe",
    "url": "/index/bosnia-and-herzegovina/",
-   "rank": 85,
+   "rank": 87,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 11,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 85,
+     "rank": 87,
      "score": 55,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 91,
      "score": 42,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 80,
@@ -26333,21 +26333,21 @@
    "name": "Bangladesh",
    "region": "South Asia",
    "url": "/index/bangladesh/",
-   "rank": 86,
+   "rank": 88,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 86,
+     "rank": 88,
      "score": 55,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
-     "rank": 99,
+     "rank": 100,
      "score": 40,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 98,
@@ -26623,21 +26623,21 @@
    "name": "Dominican Republic",
    "region": "Latin America and the Caribbean",
    "url": "/index/dominican-republic/",
-   "rank": 87,
+   "rank": 89,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 16,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 87,
+     "rank": 89,
      "score": 55,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 81,
      "score": 44,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 79,
@@ -26903,21 +26903,21 @@
    "name": "Cambodia",
    "region": "Southeast Asia",
    "url": "/index/cambodia/",
-   "rank": 88,
+   "rank": 90,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 11,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 88,
+     "rank": 90,
      "score": 55,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 88,
      "score": 43,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 87,
@@ -27183,21 +27183,21 @@
    "name": "Mongolia",
    "region": "East Asia",
    "url": "/index/mongolia/",
-   "rank": 89,
+   "rank": 91,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 9,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 89,
+     "rank": 91,
      "score": 55,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 83,
      "score": 44,
-     "coverage": 86
+     "coverage": 89
     },
     "settle": {
      "rank": 117,
@@ -27463,21 +27463,21 @@
    "name": "Tanzania",
    "region": "Sub-Saharan Africa",
    "url": "/index/tanzania/",
-   "rank": 90,
+   "rank": 92,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 90,
+     "rank": 92,
      "score": 55,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 104,
+     "rank": 106,
      "score": 40,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 132,
@@ -27733,21 +27733,21 @@
    "name": "South Africa",
    "region": "Sub-Saharan Africa",
    "url": "/index/south-africa/",
-   "rank": 91,
+   "rank": 93,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 11,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 91,
+     "rank": 93,
      "score": 55,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 86,
      "score": 44,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 84,
@@ -28053,21 +28053,21 @@
    "name": "Belarus",
    "region": "Europe",
    "url": "/index/belarus/",
-   "rank": 92,
+   "rank": 94,
    "belowInternetFloor": false,
    "score": 54,
    "policyScore": 5,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 92,
+     "rank": 94,
      "score": 54,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
-     "rank": 110,
+     "rank": 112,
      "score": 38,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 92,
@@ -28333,21 +28333,21 @@
    "name": "Honduras",
    "region": "Latin America and the Caribbean",
    "url": "/index/honduras/",
-   "rank": 93,
+   "rank": 95,
    "belowInternetFloor": false,
    "score": 54,
    "policyScore": 11,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 93,
+     "rank": 95,
      "score": 54,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 95,
+     "rank": 96,
      "score": 41,
-     "coverage": 92
+     "coverage": 95
     },
     "settle": {
      "rank": 133,
@@ -28603,21 +28603,21 @@
    "name": "Kuwait",
    "region": "Middle East and North Africa",
    "url": "/index/kuwait/",
-   "rank": 94,
+   "rank": 96,
    "belowInternetFloor": false,
    "score": 54,
    "policyScore": 23,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 94,
+     "rank": 96,
      "score": 54,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 40,
      "score": 50,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 51,
@@ -28873,21 +28873,21 @@
    "name": "Kazakhstan",
    "region": "Caucasus and Central Asia",
    "url": "/index/kazakhstan/",
-   "rank": 95,
+   "rank": 97,
    "belowInternetFloor": false,
    "score": 54,
    "policyScore": 36,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 95,
+     "rank": 97,
      "score": 54,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 41,
      "score": 50,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 44,
@@ -29173,21 +29173,21 @@
    "name": "Algeria",
    "region": "Middle East and North Africa",
    "url": "/index/algeria/",
-   "rank": 96,
+   "rank": 98,
    "belowInternetFloor": false,
    "score": 53,
    "policyScore": 5,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 96,
+     "rank": 98,
      "score": 53,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
-     "rank": 101,
+     "rank": 102,
      "score": 40,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 89,
@@ -29433,21 +29433,21 @@
    "name": "Saudi Arabia",
    "region": "Middle East and North Africa",
    "url": "/index/saudi-arabia/",
-   "rank": 97,
+   "rank": 99,
    "belowInternetFloor": false,
    "score": 53,
    "policyScore": 22,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 97,
+     "rank": 99,
      "score": 53,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 50,
      "score": 49,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 54,
@@ -29753,21 +29753,21 @@
    "name": "Uganda",
    "region": "Sub-Saharan Africa",
    "url": "/index/uganda/",
-   "rank": 98,
+   "rank": 102,
    "belowInternetFloor": false,
    "score": 52,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 98,
+     "rank": 102,
      "score": 52,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 115,
+     "rank": 117,
      "score": 38,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 136,
@@ -30023,21 +30023,21 @@
    "name": "Ghana",
    "region": "Sub-Saharan Africa",
    "url": "/index/ghana/",
-   "rank": 99,
+   "rank": 105,
    "belowInternetFloor": false,
    "score": 51,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
-     "rank": 99,
+     "rank": 105,
      "score": 51,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
-     "rank": 111,
+     "rank": 113,
      "score": 38,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 86,
@@ -30303,21 +30303,21 @@
    "name": "Rwanda",
    "region": "Sub-Saharan Africa",
    "url": "/index/rwanda/",
-   "rank": 100,
+   "rank": 106,
    "belowInternetFloor": false,
    "score": 51,
    "policyScore": 14,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 100,
+     "rank": 106,
      "score": 51,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 90,
      "score": 43,
-     "coverage": 92
+     "coverage": 95
     },
     "settle": {
      "rank": 77,
@@ -30593,21 +30593,21 @@
    "name": "Tajikistan",
    "region": "Caucasus and Central Asia",
    "url": "/index/tajikistan/",
-   "rank": 101,
+   "rank": 107,
    "belowInternetFloor": false,
    "score": 51,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 101,
+     "rank": 107,
      "score": 51,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 120,
+     "rank": 122,
      "score": 36,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 143,
@@ -30863,21 +30863,21 @@
    "name": "Venezuela",
    "region": "Latin America and the Caribbean",
    "url": "/index/venezuela/",
-   "rank": 102,
+   "rank": 108,
    "belowInternetFloor": false,
    "score": 51,
    "policyScore": 11,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 102,
+     "rank": 108,
      "score": 51,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
-     "rank": 105,
+     "rank": 107,
      "score": 40,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 99,
@@ -31143,21 +31143,21 @@
    "name": "Senegal",
    "region": "Sub-Saharan Africa",
    "url": "/index/senegal/",
-   "rank": 103,
+   "rank": 109,
    "belowInternetFloor": false,
    "score": 50,
    "policyScore": 16,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 103,
+     "rank": 109,
      "score": 50,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
-     "rank": 113,
+     "rank": 115,
      "score": 38,
-     "coverage": 92
+     "coverage": 95
     },
     "settle": {
      "rank": 90,
@@ -31413,21 +31413,21 @@
    "name": "Côte d'Ivoire",
    "region": "Sub-Saharan Africa",
    "url": "/index/c-te-d-ivoire/",
-   "rank": 104,
+   "rank": 110,
    "belowInternetFloor": false,
    "score": 49,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 104,
+     "rank": 110,
      "score": 49,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 122,
+     "rank": 124,
      "score": 33,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 145,
@@ -31673,21 +31673,21 @@
    "name": "Iraq",
    "region": "Middle East and North Africa",
    "url": "/index/iraq/",
-   "rank": 105,
+   "rank": 112,
    "belowInternetFloor": false,
    "score": 49,
    "policyScore": 16,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
-     "rank": 105,
+     "rank": 112,
      "score": 49,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
-     "rank": 112,
+     "rank": 114,
      "score": 38,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 93,
@@ -31943,21 +31943,21 @@
    "name": "Jamaica",
    "region": "Latin America and the Caribbean",
    "url": "/index/jamaica/",
-   "rank": 106,
+   "rank": 114,
    "belowInternetFloor": false,
    "score": 48,
    "policyScore": 5,
-   "coverage": 83,
+   "coverage": 87,
    "views": {
     "visit": {
-     "rank": 106,
+     "rank": 114,
      "score": 48,
-     "coverage": 83
+     "coverage": 87
     },
     "stay": {
-     "rank": 118,
+     "rank": 120,
      "score": 36,
-     "coverage": 92
+     "coverage": 95
     },
     "settle": {
      "rank": 96,
@@ -32203,21 +32203,21 @@
    "name": "Trinidad and Tobago",
    "region": "Latin America and the Caribbean",
    "url": "/index/trinidad-and-tobago/",
-   "rank": 107,
+   "rank": 115,
    "belowInternetFloor": false,
    "score": 48,
    "policyScore": 11,
-   "coverage": 83,
+   "coverage": 87,
    "views": {
     "visit": {
-     "rank": 107,
+     "rank": 115,
      "score": 48,
-     "coverage": 83
+     "coverage": 87
     },
     "stay": {
-     "rank": 114,
+     "rank": 116,
      "score": 38,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 95,
@@ -32483,21 +32483,21 @@
    "name": "Mozambique",
    "region": "Sub-Saharan Africa",
    "url": "/index/mozambique/",
-   "rank": 108,
+   "rank": 116,
    "belowInternetFloor": false,
    "score": 47,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 108,
+     "rank": 116,
      "score": 47,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 119,
+     "rank": 121,
      "score": 36,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 142,
@@ -32743,21 +32743,21 @@
    "name": "Zimbabwe",
    "region": "Sub-Saharan Africa",
    "url": "/index/zimbabwe/",
-   "rank": 109,
+   "rank": 119,
    "belowInternetFloor": false,
    "score": 46,
    "policyScore": 16,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 109,
+     "rank": 119,
      "score": 46,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 116,
+     "rank": 118,
      "score": 38,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 137,
@@ -33003,21 +33003,21 @@
    "name": "DR Congo",
    "region": "Sub-Saharan Africa",
    "url": "/index/dr-congo/",
-   "rank": 110,
+   "rank": 122,
    "belowInternetFloor": false,
    "score": 40,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 110,
+     "rank": 122,
      "score": 40,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
-     "rank": 124,
+     "rank": 126,
      "score": 29,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 156,
@@ -33273,21 +33273,21 @@
    "name": "Dominica",
    "region": "Latin America and the Caribbean",
    "url": "/index/dominica/",
-   "rank": 111,
+   "rank": 123,
    "belowInternetFloor": false,
    "score": 79,
    "policyScore": 37,
-   "coverage": 21,
+   "coverage": 22,
    "views": {
     "visit": {
-     "rank": 111,
+     "rank": 123,
      "score": 79,
-     "coverage": 21
+     "coverage": 22
     },
     "stay": {
-     "rank": 129,
+     "rank": 132,
      "score": 53,
-     "coverage": 44
+     "coverage": 45
     },
     "settle": {
      "rank": 102,
@@ -33453,21 +33453,21 @@
    "name": "Macao",
    "region": "East Asia",
    "url": "/index/macao/",
-   "rank": 112,
+   "rank": 124,
    "belowInternetFloor": false,
    "score": 79,
    "policyScore": 16,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
-     "rank": 112,
+     "rank": 124,
      "score": 79,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
-     "rank": 127,
+     "rank": 130,
      "score": 55,
-     "coverage": 72
+     "coverage": 74
     },
     "settle": {
      "rank": 109,
@@ -33653,21 +33653,21 @@
    "name": "Anguilla",
    "region": "Latin America and the Caribbean",
    "url": "/index/anguilla/",
-   "rank": 113,
+   "rank": 125,
    "belowInternetFloor": false,
    "score": 78,
    "policyScore": 23,
    "coverage": 17,
    "views": {
     "visit": {
-     "rank": 113,
+     "rank": 125,
      "score": 78,
      "coverage": 17
     },
     "stay": {
-     "rank": 137,
+     "rank": 140,
      "score": 44,
-     "coverage": 42
+     "coverage": 43
     },
     "settle": {
      "rank": 101,
@@ -33783,21 +33783,21 @@
    "name": "Montserrat",
    "region": "Latin America and the Caribbean",
    "url": "/index/montserrat/",
-   "rank": 114,
+   "rank": 126,
    "belowInternetFloor": false,
    "score": 77,
    "policyScore": 51,
    "coverage": 17,
    "views": {
     "visit": {
-     "rank": 114,
+     "rank": 126,
      "score": 77,
      "coverage": 17
     },
     "stay": {
-     "rank": 126,
+     "rank": 129,
      "score": 61,
-     "coverage": 42
+     "coverage": 43
     },
     "settle": {
      "rank": 107,
@@ -33933,21 +33933,21 @@
    "name": "Singapore",
    "region": "Southeast Asia",
    "url": "/index/singapore/",
-   "rank": 115,
+   "rank": 127,
    "belowInternetFloor": false,
    "score": 75,
    "policyScore": 16,
-   "coverage": 75,
+   "coverage": 78,
    "views": {
     "visit": {
-     "rank": 115,
+     "rank": 127,
      "score": 75,
-     "coverage": 75
+     "coverage": 78
     },
     "stay": {
-     "rank": 132,
+     "rank": 135,
      "score": 51,
-     "coverage": 77
+     "coverage": 79
     },
     "settle": {
      "rank": 32,
@@ -34223,21 +34223,21 @@
    "name": "Hong Kong",
    "region": "East Asia",
    "url": "/index/hong-kong/",
-   "rank": 116,
+   "rank": 128,
    "belowInternetFloor": false,
    "score": 74,
    "policyScore": 16,
-   "coverage": 67,
+   "coverage": 70,
    "views": {
     "visit": {
-     "rank": 116,
+     "rank": 128,
      "score": 74,
-     "coverage": 67
+     "coverage": 70
     },
     "stay": {
-     "rank": 130,
+     "rank": 133,
      "score": 53,
-     "coverage": 77
+     "coverage": 79
     },
     "settle": {
      "rank": 28,
@@ -34473,21 +34473,21 @@
    "name": "Saint Lucia",
    "region": "Latin America and the Caribbean",
    "url": "/index/saint-lucia/",
-   "rank": 117,
+   "rank": 129,
    "belowInternetFloor": false,
    "score": 74,
    "policyScore": 11,
-   "coverage": 21,
+   "coverage": 22,
    "views": {
     "visit": {
-     "rank": 117,
+     "rank": 129,
      "score": 74,
-     "coverage": 21
+     "coverage": 22
     },
     "stay": {
-     "rank": 143,
+     "rank": 144,
      "score": 35,
-     "coverage": 44
+     "coverage": 45
     },
     "settle": {
      "rank": 134,
@@ -34673,21 +34673,21 @@
    "name": "Taiwan",
    "region": "East Asia",
    "url": "/index/taiwan/",
-   "rank": 118,
+   "rank": 12,
    "belowInternetFloor": false,
    "score": 72,
    "policyScore": 51,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 118,
+     "rank": 12,
      "score": 72,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
      "rank": 2,
      "score": 66,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 1,
@@ -34943,21 +34943,21 @@
    "name": "Luxembourg",
    "region": "Europe",
    "url": "/index/luxembourg/",
-   "rank": 119,
+   "rank": 130,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 5,
-   "coverage": 63,
+   "coverage": 65,
    "views": {
     "visit": {
-     "rank": 119,
+     "rank": 130,
      "score": 71,
-     "coverage": 63
+     "coverage": 65
     },
     "stay": {
-     "rank": 136,
+     "rank": 139,
      "score": 45,
-     "coverage": 75
+     "coverage": 77
     },
     "settle": {
      "rank": 52,
@@ -35213,21 +35213,21 @@
    "name": "Seychelles",
    "region": "Sub-Saharan Africa",
    "url": "/index/seychelles/",
-   "rank": 120,
+   "rank": 131,
    "belowInternetFloor": false,
    "score": 71,
    "policyScore": 33,
-   "coverage": 38,
+   "coverage": 39,
    "views": {
     "visit": {
-     "rank": 120,
+     "rank": 131,
      "score": 71,
-     "coverage": 38
+     "coverage": 39
     },
     "stay": {
-     "rank": 131,
+     "rank": 134,
      "score": 52,
-     "coverage": 62
+     "coverage": 64
     },
     "settle": {
      "rank": 104,
@@ -35403,21 +35403,21 @@
    "name": "Gibraltar",
    "region": "Europe",
    "url": "/index/gibraltar/",
-   "rank": 121,
+   "rank": 132,
    "belowInternetFloor": false,
    "score": 70,
    "policyScore": 16,
-   "coverage": 33,
+   "coverage": 35,
    "views": {
     "visit": {
-     "rank": 121,
+     "rank": 132,
      "score": 70,
-     "coverage": 33
+     "coverage": 35
     },
     "stay": {
-     "rank": 135,
+     "rank": 138,
      "score": 46,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 112,
@@ -35593,21 +35593,21 @@
    "name": "Andorra",
    "region": "Europe",
    "url": "/index/andorra/",
-   "rank": 122,
+   "rank": 133,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 11,
-   "coverage": 58,
+   "coverage": 61,
    "views": {
     "visit": {
-     "rank": 122,
+     "rank": 133,
      "score": 68,
-     "coverage": 58
+     "coverage": 61
     },
     "stay": {
-     "rank": 134,
+     "rank": 137,
      "score": 47,
-     "coverage": 76
+     "coverage": 78
     },
     "settle": {
      "rank": 103,
@@ -35833,21 +35833,21 @@
    "name": "Isle of Man",
    "region": "Europe",
    "url": "/index/isle-of-man/",
-   "rank": 123,
+   "rank": 134,
    "belowInternetFloor": false,
    "score": 68,
    "policyScore": 5,
-   "coverage": 42,
+   "coverage": 43,
    "views": {
     "visit": {
-     "rank": 123,
+     "rank": 134,
      "score": 68,
-     "coverage": 42
+     "coverage": 43
     },
     "stay": {
-     "rank": 142,
+     "rank": 143,
      "score": 35,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 126,
@@ -36033,21 +36033,21 @@
    "name": "Guernsey",
    "region": "Europe",
    "url": "/index/guernsey/",
-   "rank": 124,
+   "rank": 135,
    "belowInternetFloor": false,
    "score": 67,
    "policyScore": 5,
-   "coverage": 33,
+   "coverage": 35,
    "views": {
     "visit": {
-     "rank": 124,
+     "rank": 135,
      "score": 67,
-     "coverage": 33
+     "coverage": 35
     },
     "stay": {
-     "rank": 149,
+     "rank": 150,
      "score": 30,
-     "coverage": 52
+     "coverage": 54
     },
     "settle": {
      "rank": 157,
@@ -36223,21 +36223,21 @@
    "name": "Djibouti",
    "region": "Sub-Saharan Africa",
    "url": "/index/djibouti/",
-   "rank": 125,
+   "rank": 136,
    "belowInternetFloor": false,
    "score": 66,
    "policyScore": 16,
-   "coverage": 29,
+   "coverage": 30,
    "views": {
     "visit": {
-     "rank": 125,
+     "rank": 136,
      "score": 66,
-     "coverage": 29
+     "coverage": 30
     },
     "stay": {
-     "rank": 146,
+     "rank": 147,
      "score": 33,
-     "coverage": 42
+     "coverage": 43
     },
     "settle": {
      "rank": 148,
@@ -36423,21 +36423,21 @@
    "name": "Saint Kitts and Nevis",
    "region": "Latin America and the Caribbean",
    "url": "/index/saint-kitts-and-nevis/",
-   "rank": 126,
+   "rank": 137,
    "belowInternetFloor": false,
    "score": 63,
    "policyScore": 16,
-   "coverage": 33,
+   "coverage": 35,
    "views": {
     "visit": {
-     "rank": 126,
+     "rank": 137,
      "score": 63,
-     "coverage": 33
+     "coverage": 35
     },
     "stay": {
-     "rank": 140,
+     "rank": 141,
      "score": 38,
-     "coverage": 54
+     "coverage": 56
     },
     "settle": {
      "rank": 127,
@@ -36623,21 +36623,21 @@
    "name": "Burundi",
    "region": "Sub-Saharan Africa",
    "url": "/index/burundi/",
-   "rank": 127,
+   "rank": 138,
    "belowInternetFloor": false,
    "score": 62,
    "policyScore": 5,
-   "coverage": 21,
+   "coverage": 22,
    "views": {
     "visit": {
-     "rank": 127,
+     "rank": 138,
      "score": 62,
-     "coverage": 21
+     "coverage": 22
     },
     "stay": {
-     "rank": 159,
+     "rank": 160,
      "score": 24,
-     "coverage": 42
+     "coverage": 43
     },
     "settle": {
      "rank": 172,
@@ -36803,21 +36803,21 @@
    "name": "Equatorial Guinea",
    "region": "Sub-Saharan Africa",
    "url": "/index/equatorial-guinea/",
-   "rank": 128,
+   "rank": 139,
    "belowInternetFloor": false,
    "score": 59,
    "policyScore": 5,
-   "coverage": 29,
+   "coverage": 30,
    "views": {
     "visit": {
-     "rank": 128,
+     "rank": 139,
      "score": 59,
-     "coverage": 29
+     "coverage": 30
     },
     "stay": {
-     "rank": 151,
+     "rank": 152,
      "score": 29,
-     "coverage": 42
+     "coverage": 43
     },
     "settle": {
      "rank": 144,
@@ -37013,21 +37013,21 @@
    "name": "Barbados",
    "region": "Latin America and the Caribbean",
    "url": "/index/barbados/",
-   "rank": 129,
+   "rank": 140,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 59,
-   "coverage": 67,
+   "coverage": 70,
    "views": {
     "visit": {
-     "rank": 129,
+     "rank": 140,
      "score": 58,
-     "coverage": 67
+     "coverage": 70
     },
     "stay": {
-     "rank": 128,
+     "rank": 131,
      "score": 54,
-     "coverage": 76
+     "coverage": 78
     },
     "settle": {
      "rank": 105,
@@ -37293,21 +37293,21 @@
    "name": "Iran",
    "region": "South Asia",
    "url": "/index/iran/",
-   "rank": 130,
+   "rank": 74,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 5,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 130,
+     "rank": 74,
      "score": 58,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
-     "rank": 96,
+     "rank": 97,
      "score": 41,
-     "coverage": 81
+     "coverage": 84
     },
     "settle": {
      "rank": 91,
@@ -37553,21 +37553,21 @@
    "name": "Maldives",
    "region": "South Asia",
    "url": "/index/maldives/",
-   "rank": 131,
+   "rank": 141,
    "belowInternetFloor": false,
    "score": 58,
    "policyScore": 5,
-   "coverage": 58,
+   "coverage": 61,
    "views": {
     "visit": {
-     "rank": 131,
+     "rank": 141,
      "score": 58,
-     "coverage": 58
+     "coverage": 61
     },
     "stay": {
-     "rank": 139,
+     "rank": 103,
      "score": 40,
-     "coverage": 78
+     "coverage": 80
     },
     "settle": {
      "rank": 135,
@@ -37783,21 +37783,21 @@
    "name": "Aruba",
    "region": "Latin America and the Caribbean",
    "url": "/index/aruba/",
-   "rank": 132,
+   "rank": 142,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 11,
-   "coverage": 38,
+   "coverage": 39,
    "views": {
     "visit": {
-     "rank": 132,
+     "rank": 142,
      "score": 55,
-     "coverage": 38
+     "coverage": 39
     },
     "stay": {
-     "rank": 141,
+     "rank": 142,
      "score": 36,
-     "coverage": 62
+     "coverage": 64
     },
     "settle": {
      "rank": 119,
@@ -37993,21 +37993,21 @@
    "name": "Cabo Verde",
    "region": "Sub-Saharan Africa",
    "url": "/index/cabo-verde/",
-   "rank": 133,
+   "rank": 143,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 19,
-   "coverage": 75,
+   "coverage": 78,
    "views": {
     "visit": {
-     "rank": 133,
+     "rank": 143,
      "score": 55,
-     "coverage": 75
+     "coverage": 78
     },
     "stay": {
-     "rank": 100,
+     "rank": 101,
      "score": 40,
-     "coverage": 86
+     "coverage": 89
     },
     "settle": {
      "rank": 114,
@@ -38233,21 +38233,21 @@
    "name": "Kosovo",
    "region": "Europe",
    "url": "/index/kosovo/",
-   "rank": 134,
+   "rank": 144,
    "belowInternetFloor": false,
    "score": 55,
    "policyScore": 11,
-   "coverage": 71,
+   "coverage": 74,
    "views": {
     "visit": {
-     "rank": 134,
+     "rank": 144,
      "score": 55,
-     "coverage": 71
+     "coverage": 74
     },
     "stay": {
-     "rank": 94,
+     "rank": 95,
      "score": 42,
-     "coverage": 92
+     "coverage": 95
     },
     "settle": {
      "rank": 122,
@@ -38473,21 +38473,21 @@
    "name": "Fiji",
    "region": "Oceania",
    "url": "/index/fiji/",
-   "rank": 135,
+   "rank": 145,
    "belowInternetFloor": false,
    "score": 54,
    "policyScore": 14,
-   "coverage": 67,
+   "coverage": 70,
    "views": {
     "visit": {
-     "rank": 135,
+     "rank": 145,
      "score": 54,
-     "coverage": 67
+     "coverage": 70
     },
     "stay": {
-     "rank": 138,
+     "rank": 92,
      "score": 42,
-     "coverage": 78
+     "coverage": 80
     },
     "settle": {
      "rank": 121,
@@ -38723,21 +38723,21 @@
    "name": "Cayman Islands",
    "region": "Latin America and the Caribbean",
    "url": "/index/cayman-islands/",
-   "rank": 136,
+   "rank": 146,
    "belowInternetFloor": false,
    "score": 54,
    "policyScore": 21,
-   "coverage": 42,
+   "coverage": 43,
    "views": {
     "visit": {
-     "rank": 136,
+     "rank": 146,
      "score": 54,
-     "coverage": 42
+     "coverage": 43
     },
     "stay": {
-     "rank": 147,
+     "rank": 148,
      "score": 32,
-     "coverage": 62
+     "coverage": 64
     },
     "settle": {
      "rank": 141,
@@ -38943,21 +38943,21 @@
    "name": "Syria",
    "region": "Middle East and North Africa",
    "url": "/index/syria/",
-   "rank": 137,
+   "rank": 100,
    "belowInternetFloor": false,
    "score": 53,
    "policyScore": 16,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 137,
+     "rank": 100,
      "score": 53,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
-     "rank": 103,
+     "rank": 105,
      "score": 40,
-     "coverage": 81
+     "coverage": 84
     },
     "settle": {
      "rank": 100,
@@ -39193,21 +39193,21 @@
    "name": "Curaçao",
    "region": "Latin America and the Caribbean",
    "url": "/index/cura-ao/",
-   "rank": 138,
+   "rank": 147,
    "belowInternetFloor": false,
    "score": 52,
    "policyScore": 44,
-   "coverage": 38,
+   "coverage": 39,
    "views": {
     "visit": {
-     "rank": 138,
+     "rank": 147,
      "score": 52,
-     "coverage": 38
+     "coverage": 39
     },
     "stay": {
-     "rank": 133,
+     "rank": 136,
      "score": 49,
-     "coverage": 62
+     "coverage": 64
     },
     "settle": {
      "rank": 130,
@@ -39363,21 +39363,21 @@
    "name": "Guinea-Bissau",
    "region": "Sub-Saharan Africa",
    "url": "/index/guinea-bissau/",
-   "rank": 139,
+   "rank": 148,
    "belowInternetFloor": false,
    "score": 52,
    "policyScore": 5,
-   "coverage": 29,
+   "coverage": 30,
    "views": {
     "visit": {
-     "rank": 139,
+     "rank": 148,
      "score": 52,
-     "coverage": 29
+     "coverage": 30
     },
     "stay": {
-     "rank": 161,
+     "rank": 162,
      "score": 24,
-     "coverage": 42
+     "coverage": 43
     },
     "settle": {
      "rank": 167,
@@ -39563,21 +39563,21 @@
    "name": "Suriname",
    "region": "Latin America and the Caribbean",
    "url": "/index/suriname/",
-   "rank": 140,
+   "rank": 101,
    "belowInternetFloor": false,
    "score": 52,
    "policyScore": 5,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 140,
+     "rank": 101,
      "score": 52,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
-     "rank": 98,
+     "rank": 99,
      "score": 41,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 123,
@@ -39803,21 +39803,21 @@
    "name": "Brunei",
    "region": "Southeast Asia",
    "url": "/index/brunei/",
-   "rank": 141,
+   "rank": 103,
    "belowInternetFloor": false,
    "score": 51,
    "policyScore": 23,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 141,
+     "rank": 103,
      "score": 51,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
      "rank": 74,
      "score": 45,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 113,
@@ -40053,21 +40053,21 @@
    "name": "Belize",
    "region": "Latin America and the Caribbean",
    "url": "/index/belize/",
-   "rank": 142,
+   "rank": 104,
    "belowInternetFloor": false,
    "score": 51,
    "policyScore": 33,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 142,
+     "rank": 104,
      "score": 51,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
      "rank": 80,
      "score": 44,
-     "coverage": 92
+     "coverage": 95
     },
     "settle": {
      "rank": 110,
@@ -40313,21 +40313,21 @@
    "name": "Eswatini",
    "region": "Sub-Saharan Africa",
    "url": "/index/eswatini/",
-   "rank": 143,
+   "rank": 149,
    "belowInternetFloor": false,
    "score": 51,
    "policyScore": 16,
-   "coverage": 29,
+   "coverage": 30,
    "views": {
     "visit": {
-     "rank": 143,
+     "rank": 149,
      "score": 51,
-     "coverage": 29
+     "coverage": 30
     },
     "stay": {
-     "rank": 145,
+     "rank": 146,
      "score": 34,
-     "coverage": 42
+     "coverage": 43
     },
     "settle": {
      "rank": 146,
@@ -40513,21 +40513,21 @@
    "name": "Grenada",
    "region": "Latin America and the Caribbean",
    "url": "/index/grenada/",
-   "rank": 144,
+   "rank": 150,
    "belowInternetFloor": false,
    "score": 50,
    "policyScore": 15,
-   "coverage": 42,
+   "coverage": 43,
    "views": {
     "visit": {
-     "rank": 144,
+     "rank": 150,
      "score": 50,
-     "coverage": 42
+     "coverage": 43
     },
     "stay": {
-     "rank": 144,
+     "rank": 145,
      "score": 34,
-     "coverage": 62
+     "coverage": 64
     },
     "settle": {
      "rank": 125,
@@ -40683,21 +40683,21 @@
    "name": "Guyana",
    "region": "Latin America and the Caribbean",
    "url": "/index/guyana/",
-   "rank": 145,
+   "rank": 111,
    "belowInternetFloor": false,
    "score": 49,
    "policyScore": 5,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 145,
+     "rank": 111,
      "score": 49,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
-     "rank": 117,
+     "rank": 119,
      "score": 36,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 140,
@@ -40933,21 +40933,21 @@
    "name": "Palestine",
    "region": "Middle East and North Africa",
    "url": "/index/palestine/",
-   "rank": 146,
+   "rank": 151,
    "belowInternetFloor": false,
    "score": 49,
    "policyScore": 5,
-   "coverage": 71,
+   "coverage": 74,
    "views": {
     "visit": {
-     "rank": 146,
+     "rank": 151,
      "score": 49,
-     "coverage": 71
+     "coverage": 74
     },
     "stay": {
-     "rank": 153,
+     "rank": 154,
      "score": 28,
-     "coverage": 72
+     "coverage": 74
     },
     "settle": {
      "rank": 150,
@@ -41183,21 +41183,21 @@
    "name": "Botswana",
    "region": "Sub-Saharan Africa",
    "url": "/index/botswana/",
-   "rank": 147,
+   "rank": 113,
    "belowInternetFloor": false,
    "score": 48,
    "policyScore": 5,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 147,
+     "rank": 113,
      "score": 48,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
-     "rank": 109,
+     "rank": 111,
      "score": 38,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 124,
@@ -41443,21 +41443,21 @@
    "name": "Puerto Rico",
    "region": "Latin America and the Caribbean",
    "url": "/index/puerto-rico/",
-   "rank": 148,
+   "rank": 117,
    "belowInternetFloor": false,
    "score": 47,
    "policyScore": 5,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 148,
+     "rank": 117,
      "score": 47,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
-     "rank": 121,
+     "rank": 123,
      "score": 34,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 97,
@@ -41683,21 +41683,21 @@
    "name": "Zambia",
    "region": "Sub-Saharan Africa",
    "url": "/index/zambia/",
-   "rank": 149,
+   "rank": 118,
    "belowInternetFloor": false,
    "score": 47,
    "policyScore": 16,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 149,
+     "rank": 118,
      "score": 47,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
-     "rank": 106,
+     "rank": 108,
      "score": 40,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 129,
@@ -41933,21 +41933,21 @@
    "name": "Benin",
    "region": "Sub-Saharan Africa",
    "url": "/index/benin/",
-   "rank": 150,
+   "rank": 152,
    "belowInternetFloor": false,
    "score": 46,
    "policyScore": 5,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
-     "rank": 150,
+     "rank": 152,
      "score": 46,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
      "rank": 164,
      "score": 23,
-     "coverage": 54
+     "coverage": 56
     },
     "settle": {
      "rank": 163,
@@ -42163,21 +42163,21 @@
    "name": "Bhutan",
    "region": "South Asia",
    "url": "/index/bhutan/",
-   "rank": 151,
+   "rank": 153,
    "belowInternetFloor": false,
    "score": 46,
    "policyScore": 16,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
-     "rank": 151,
+     "rank": 153,
      "score": 46,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
-     "rank": 148,
+     "rank": 149,
      "score": 30,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 139,
@@ -42393,21 +42393,21 @@
    "name": "Jersey",
    "region": "Europe",
    "url": "/index/jersey/",
-   "rank": 152,
+   "rank": 154,
    "belowInternetFloor": false,
    "score": 46,
    "policyScore": 5,
-   "coverage": 54,
+   "coverage": 57,
    "views": {
     "visit": {
-     "rank": 152,
+     "rank": 154,
      "score": 46,
-     "coverage": 54
+     "coverage": 57
     },
     "stay": {
-     "rank": 158,
+     "rank": 159,
      "score": 25,
-     "coverage": 70
+     "coverage": 72
     },
     "settle": {
      "rank": 169,
@@ -42603,21 +42603,21 @@
    "name": "Laos",
    "region": "Southeast Asia",
    "url": "/index/laos/",
-   "rank": 153,
+   "rank": 155,
    "belowInternetFloor": false,
    "score": 45,
    "policyScore": 0,
-   "coverage": 71,
+   "coverage": 74,
    "views": {
     "visit": {
-     "rank": 153,
+     "rank": 155,
      "score": 45,
-     "coverage": 71
+     "coverage": 74
     },
     "stay": {
-     "rank": 152,
+     "rank": 153,
      "score": 28,
-     "coverage": 66
+     "coverage": 68
     },
     "settle": {
      "rank": 153,
@@ -42853,21 +42853,21 @@
    "name": "Papua New Guinea",
    "region": "Oceania",
    "url": "/index/papua-new-guinea/",
-   "rank": 154,
+   "rank": 120,
    "belowInternetFloor": false,
    "score": 45,
    "policyScore": 5,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 154,
+     "rank": 120,
      "score": 45,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
-     "rank": 123,
+     "rank": 125,
      "score": 31,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 149,
@@ -43113,21 +43113,21 @@
    "name": "Timor-Leste",
    "region": "Southeast Asia",
    "url": "/index/timor-leste/",
-   "rank": 155,
+   "rank": 156,
    "belowInternetFloor": false,
    "score": 45,
    "policyScore": 5,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
-     "rank": 155,
+     "rank": 156,
      "score": 45,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
      "rank": 166,
      "score": 23,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 161,
@@ -43353,21 +43353,21 @@
    "name": "Sierra Leone",
    "region": "Sub-Saharan Africa",
    "url": "/index/sierra-leone/",
-   "rank": 156,
+   "rank": 157,
    "belowInternetFloor": false,
    "score": 44,
    "policyScore": 14,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
-     "rank": 156,
+     "rank": 157,
      "score": 44,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
-     "rank": 154,
+     "rank": 155,
      "score": 28,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 151,
@@ -43583,21 +43583,21 @@
    "name": "The Gambia",
    "region": "Sub-Saharan Africa",
    "url": "/index/the-gambia/",
-   "rank": 157,
+   "rank": 158,
    "belowInternetFloor": false,
    "score": 43,
    "policyScore": 5,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
-     "rank": 157,
+     "rank": 158,
      "score": 43,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
-     "rank": 156,
+     "rank": 157,
      "score": 26,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 147,
@@ -43813,21 +43813,21 @@
    "name": "Malawi",
    "region": "Sub-Saharan Africa",
    "url": "/index/malawi/",
-   "rank": 158,
+   "rank": 159,
    "belowInternetFloor": false,
    "score": 43,
    "policyScore": 16,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
-     "rank": 158,
+     "rank": 159,
      "score": 43,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
-     "rank": 157,
+     "rank": 158,
      "score": 26,
-     "coverage": 52
+     "coverage": 54
     },
     "settle": {
      "rank": 168,
@@ -44043,21 +44043,21 @@
    "name": "Bermuda",
    "region": "North America",
    "url": "/index/bermuda/",
-   "rank": 159,
+   "rank": 160,
    "belowInternetFloor": false,
    "score": 41,
    "policyScore": 21,
-   "coverage": 63,
+   "coverage": 65,
    "views": {
     "visit": {
-     "rank": 159,
+     "rank": 160,
      "score": 41,
-     "coverage": 63
+     "coverage": 65
     },
     "stay": {
-     "rank": 125,
+     "rank": 127,
      "score": 28,
-     "coverage": 80
+     "coverage": 82
     },
     "settle": {
      "rank": 138,
@@ -44273,21 +44273,21 @@
    "name": "Bahamas",
    "region": "Latin America and the Caribbean",
    "url": "/index/bahamas/",
-   "rank": 160,
+   "rank": 121,
    "belowInternetFloor": false,
    "score": 41,
    "policyScore": 36,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 160,
+     "rank": 121,
      "score": 41,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
-     "rank": 107,
+     "rank": 109,
      "score": 39,
-     "coverage": 92
+     "coverage": 95
     },
     "settle": {
      "rank": 116,
@@ -44527,17 +44527,17 @@
    "belowInternetFloor": false,
    "score": 41,
    "policyScore": 5,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
      "rank": 161,
      "score": 41,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
      "rank": 165,
      "score": 23,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 160,
@@ -44777,17 +44777,17 @@
    "belowInternetFloor": false,
    "score": 41,
    "policyScore": 5,
-   "coverage": 63,
+   "coverage": 65,
    "views": {
     "visit": {
      "rank": 162,
      "score": 41,
-     "coverage": 63
+     "coverage": 65
     },
     "stay": {
      "rank": 167,
      "score": 22,
-     "coverage": 72
+     "coverage": 74
     },
     "settle": {
      "rank": 170,
@@ -44997,17 +44997,17 @@
    "belowInternetFloor": false,
    "score": 40,
    "policyScore": 5,
-   "coverage": 71,
+   "coverage": 74,
    "views": {
     "visit": {
      "rank": 163,
      "score": 40,
-     "coverage": 71
+     "coverage": 74
     },
     "stay": {
      "rank": 172,
      "score": 20,
-     "coverage": 72
+     "coverage": 74
     },
     "settle": {
      "rank": 174,
@@ -45247,17 +45247,17 @@
    "belowInternetFloor": false,
    "score": 39,
    "policyScore": 21,
-   "coverage": 46,
+   "coverage": 48,
    "views": {
     "visit": {
      "rank": 164,
      "score": 39,
-     "coverage": 46
+     "coverage": 48
     },
     "stay": {
-     "rank": 150,
+     "rank": 151,
      "score": 29,
-     "coverage": 66
+     "coverage": 68
     },
     "settle": {
      "rank": 155,
@@ -45467,17 +45467,17 @@
    "belowInternetFloor": false,
    "score": 38,
    "policyScore": 5,
-   "coverage": 71,
+   "coverage": 74,
    "views": {
     "visit": {
      "rank": 165,
      "score": 38,
-     "coverage": 71
+     "coverage": 74
     },
     "stay": {
      "rank": 168,
      "score": 21,
-     "coverage": 72
+     "coverage": 74
     },
     "settle": {
      "rank": 166,
@@ -45717,17 +45717,17 @@
    "belowInternetFloor": false,
    "score": 37,
    "policyScore": 5,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
      "rank": 166,
      "score": 37,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
      "rank": 173,
      "score": 20,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 171,
@@ -45937,17 +45937,17 @@
    "belowInternetFloor": false,
    "score": 37,
    "policyScore": 5,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
      "rank": 167,
      "score": 37,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
-     "rank": 162,
+     "rank": 163,
      "score": 24,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 154,
@@ -46157,17 +46157,17 @@
    "belowInternetFloor": false,
    "score": 37,
    "policyScore": 5,
-   "coverage": 75,
+   "coverage": 78,
    "views": {
     "visit": {
      "rank": 168,
      "score": 37,
-     "coverage": 75
+     "coverage": 78
     },
     "stay": {
-     "rank": 163,
+     "rank": 128,
      "score": 24,
-     "coverage": 78
+     "coverage": 80
     },
     "settle": {
      "rank": 162,
@@ -46407,17 +46407,17 @@
    "belowInternetFloor": false,
    "score": 35,
    "policyScore": 0,
-   "coverage": 63,
+   "coverage": 65,
    "views": {
     "visit": {
      "rank": 169,
      "score": 35,
-     "coverage": 63
+     "coverage": 65
     },
     "stay": {
      "rank": 174,
      "score": 20,
-     "coverage": 66
+     "coverage": 68
     },
     "settle": {
      "rank": 177,
@@ -46627,17 +46627,17 @@
    "belowInternetFloor": false,
    "score": 34,
    "policyScore": 5,
-   "coverage": 42,
+   "coverage": 43,
    "views": {
     "visit": {
      "rank": 170,
      "score": 34,
-     "coverage": 42
+     "coverage": 43
     },
     "stay": {
      "rank": 179,
      "score": 17,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 179,
@@ -46847,17 +46847,17 @@
    "belowInternetFloor": false,
    "score": 33,
    "policyScore": 0,
-   "coverage": 63,
+   "coverage": 65,
    "views": {
     "visit": {
      "rank": 171,
      "score": 33,
-     "coverage": 63
+     "coverage": 65
     },
     "stay": {
      "rank": 175,
      "score": 19,
-     "coverage": 66
+     "coverage": 68
     },
     "settle": {
      "rank": 175,
@@ -47087,17 +47087,17 @@
    "belowInternetFloor": false,
    "score": 32,
    "policyScore": 5,
-   "coverage": 63,
+   "coverage": 65,
    "views": {
     "visit": {
      "rank": 172,
      "score": 32,
-     "coverage": 63
+     "coverage": 65
     },
     "stay": {
      "rank": 171,
      "score": 20,
-     "coverage": 72
+     "coverage": 74
     },
     "settle": {
      "rank": 158,
@@ -47317,17 +47317,17 @@
    "belowInternetFloor": false,
    "score": 32,
    "policyScore": 5,
-   "coverage": 63,
+   "coverage": 65,
    "views": {
     "visit": {
      "rank": 173,
      "score": 32,
-     "coverage": 63
+     "coverage": 65
     },
     "stay": {
      "rank": 169,
      "score": 21,
-     "coverage": 72
+     "coverage": 74
     },
     "settle": {
      "rank": 165,
@@ -47557,17 +47557,17 @@
    "belowInternetFloor": false,
    "score": 31,
    "policyScore": 16,
-   "coverage": 42,
+   "coverage": 43,
    "views": {
     "visit": {
      "rank": 174,
      "score": 31,
-     "coverage": 42
+     "coverage": 43
     },
     "stay": {
-     "rank": 155,
+     "rank": 156,
      "score": 27,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 152,
@@ -47747,17 +47747,17 @@
    "belowInternetFloor": false,
    "score": 30,
    "policyScore": 5,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
      "rank": 175,
      "score": 30,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
      "rank": 178,
      "score": 18,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 176,
@@ -47977,17 +47977,17 @@
    "belowInternetFloor": false,
    "score": 29,
    "policyScore": 5,
-   "coverage": 58,
+   "coverage": 61,
    "views": {
     "visit": {
      "rank": 176,
      "score": 29,
-     "coverage": 58
+     "coverage": 61
     },
     "stay": {
      "rank": 177,
      "score": 18,
-     "coverage": 70
+     "coverage": 72
     },
     "settle": {
      "rank": 178,
@@ -48187,17 +48187,17 @@
    "belowInternetFloor": false,
    "score": 28,
    "policyScore": 16,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
      "rank": 177,
      "score": 28,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
-     "rank": 160,
+     "rank": 161,
      "score": 24,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 159,
@@ -48397,17 +48397,17 @@
    "belowInternetFloor": false,
    "score": 26,
    "policyScore": 5,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
      "rank": 178,
      "score": 26,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
      "rank": 176,
      "score": 18,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 173,
@@ -48617,17 +48617,17 @@
    "belowInternetFloor": false,
    "score": 26,
    "policyScore": 5,
-   "coverage": 50,
+   "coverage": 52,
    "views": {
     "visit": {
      "rank": 179,
      "score": 26,
-     "coverage": 50
+     "coverage": 52
     },
     "stay": {
      "rank": 170,
      "score": 21,
-     "coverage": 60
+     "coverage": 62
     },
     "settle": {
      "rank": 164,
@@ -48827,17 +48827,17 @@
    "belowInternetFloor": true,
    "score": 56,
    "policyScore": 29,
-   "coverage": 83,
+   "coverage": 87,
    "views": {
     "visit": {
      "rank": 180,
      "score": 56,
-     "coverage": 83
+     "coverage": 87
     },
     "stay": {
      "rank": 180,
      "score": 46,
-     "coverage": 94
+     "coverage": 97
     },
     "settle": {
      "rank": 184,
@@ -49087,17 +49087,17 @@
    "belowInternetFloor": true,
    "score": 55,
    "policyScore": 22,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 181,
      "score": 55,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 181,
      "score": 43,
-     "coverage": 97
+     "coverage": 100
     },
     "settle": {
      "rank": 180,
@@ -49367,17 +49367,17 @@
    "belowInternetFloor": true,
    "score": 54,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
      "rank": 182,
      "score": 54,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 186,
      "score": 35,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 186,
@@ -49617,17 +49617,17 @@
    "belowInternetFloor": true,
    "score": 54,
    "policyScore": 5,
-   "coverage": 96,
+   "coverage": 100,
    "views": {
     "visit": {
      "rank": 183,
      "score": 54,
-     "coverage": 96
+     "coverage": 100
     },
     "stay": {
      "rank": 183,
      "score": 39,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 182,
@@ -49917,17 +49917,17 @@
    "belowInternetFloor": true,
    "score": 53,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
      "rank": 184,
      "score": 53,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 182,
      "score": 40,
-     "coverage": 95
+     "coverage": 98
     },
     "settle": {
      "rank": 183,
@@ -50187,17 +50187,17 @@
    "belowInternetFloor": true,
    "score": 51,
    "policyScore": 16,
-   "coverage": 92,
+   "coverage": 96,
    "views": {
     "visit": {
      "rank": 185,
      "score": 51,
-     "coverage": 92
+     "coverage": 96
     },
     "stay": {
      "rank": 184,
      "score": 38,
-     "coverage": 93
+     "coverage": 96
     },
     "settle": {
      "rank": 181,
@@ -50453,21 +50453,21 @@
    "name": "Libya",
    "region": "Middle East and North Africa",
    "url": "/index/libya/",
-   "rank": 186,
+   "rank": 187,
    "belowInternetFloor": true,
    "score": 48,
    "policyScore": 16,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 186,
+     "rank": 187,
      "score": 48,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 185,
      "score": 38,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 185,
@@ -50703,21 +50703,21 @@
    "name": "Myanmar",
    "region": "Southeast Asia",
    "url": "/index/myanmar/",
-   "rank": 187,
+   "rank": 188,
    "belowInternetFloor": true,
    "score": 47,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 187,
+     "rank": 188,
      "score": 47,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 188,
      "score": 35,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 189,
@@ -50963,21 +50963,21 @@
    "name": "Angola",
    "region": "Sub-Saharan Africa",
    "url": "/index/angola/",
-   "rank": 188,
+   "rank": 189,
    "belowInternetFloor": true,
    "score": 44,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 188,
+     "rank": 189,
      "score": 44,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 189,
      "score": 34,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 188,
@@ -51233,21 +51233,21 @@
    "name": "Cameroon",
    "region": "Sub-Saharan Africa",
    "url": "/index/cameroon/",
-   "rank": 189,
+   "rank": 190,
    "belowInternetFloor": true,
    "score": 44,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 189,
+     "rank": 190,
      "score": 44,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 191,
      "score": 31,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 192,
@@ -51493,21 +51493,21 @@
    "name": "Yemen",
    "region": "Middle East and North Africa",
    "url": "/index/yemen/",
-   "rank": 190,
+   "rank": 192,
    "belowInternetFloor": true,
    "score": 39,
    "policyScore": 5,
-   "coverage": 88,
+   "coverage": 91,
    "views": {
     "visit": {
-     "rank": 190,
+     "rank": 192,
      "score": 39,
-     "coverage": 88
+     "coverage": 91
     },
     "stay": {
      "rank": 192,
      "score": 28,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 193,
@@ -51733,21 +51733,21 @@
    "name": "Ethiopia",
    "region": "Sub-Saharan Africa",
    "url": "/index/ethiopia/",
-   "rank": 191,
+   "rank": 186,
    "belowInternetFloor": true,
    "score": 50,
    "policyScore": 0,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 191,
+     "rank": 186,
      "score": 50,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
      "rank": 187,
      "score": 35,
-     "coverage": 84
+     "coverage": 87
     },
     "settle": {
      "rank": 187,
@@ -51973,21 +51973,21 @@
    "name": "Togo",
    "region": "Sub-Saharan Africa",
    "url": "/index/togo/",
-   "rank": 192,
+   "rank": 193,
    "belowInternetFloor": true,
    "score": 42,
    "policyScore": 5,
-   "coverage": 71,
+   "coverage": 74,
    "views": {
     "visit": {
-     "rank": 192,
+     "rank": 193,
      "score": 42,
-     "coverage": 71
+     "coverage": 74
     },
     "stay": {
      "rank": 193,
      "score": 24,
-     "coverage": 72
+     "coverage": 74
     },
     "settle": {
      "rank": 191,
@@ -52223,21 +52223,21 @@
    "name": "Afghanistan",
    "region": "South Asia",
    "url": "/index/afghanistan/",
-   "rank": 193,
+   "rank": 191,
    "belowInternetFloor": true,
    "score": 41,
    "policyScore": 5,
-   "coverage": 79,
+   "coverage": 83,
    "views": {
     "visit": {
-     "rank": 193,
+     "rank": 191,
      "score": 41,
-     "coverage": 79
+     "coverage": 83
     },
     "stay": {
      "rank": 190,
      "score": 33,
-     "coverage": 90
+     "coverage": 93
     },
     "settle": {
      "rank": 190,
@@ -52467,17 +52467,17 @@
    "belowInternetFloor": true,
    "score": 31,
    "policyScore": 5,
-   "coverage": 63,
+   "coverage": 65,
    "views": {
     "visit": {
      "rank": 194,
      "score": 31,
-     "coverage": 63
+     "coverage": 65
     },
     "stay": {
      "rank": 194,
      "score": 18,
-     "coverage": 72
+     "coverage": 74
     },
     "settle": {
      "rank": 194,

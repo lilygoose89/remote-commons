@@ -49,7 +49,7 @@ function scrape(){
 /* ---- Index scoring, exactly as the Index weights panel does it (default sub-weights) ---- */
 function calc(W){
   var R=B.c.map(function(c){var got=0,av=0,al=0;
-    B.g.forEach(function(g){var w=W[g.k]||0;if(!w)return;al+=w;var n=0,t=0;
+    B.g.forEach(function(g){var w=W[g.k]||0;if(!w)return;if(g.k==='flights'&&!g.f.some(function(k){return c.v[k]!=null}))return;al+=w;var n=0,t=0;
       g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});
       if(!n||n<(B.mp[g.k]||1))return;av+=w;got+=w*t/n});
     return {c:c,s:av?Math.round(100*got/av):null,cov:al?Math.round(100*av/al):0,gt:c.mb!=null&&c.mb<B.fl}});
