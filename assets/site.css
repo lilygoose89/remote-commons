@@ -797,3 +797,7 @@ dialog.expert-dialog .person .details-wrap{display:none}
   .hero .hero-qr-text{flex:1 1 auto;min-width:0}
   .hero .hero-qr-img{flex:none;width:180px;height:180px}
 }
+
+/* Methodology below the Index: no dead gap after the table */
+main>.nci-app+#methodology{margin-top:var(--space-8)}
+#methodology{padding-top:var(--space-8)}
