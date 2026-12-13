@@ -25,6 +25,15 @@ function parse(){var h=location.hash.replace(/^#/,'');if(!h)return false;var ok=
  if(CUSTOM)BASEW=clone(W);return ok}
 function clone(o){var r={};for(var k in o)r[k]=o[k];return r}
 function clusterVal(c,t){var ps=SB[t].p,sh=subShare(t),n=0,sw=0,acc=0;ps.forEach(function(p){var v=c.v[p.k];if(v==null)return;n++;sw+=sh[p.k];acc+=sh[p.k]*v});if(!n||n<(t==='e'?2:1))return null;if(t==='c'&&c.v.crowd_size==null&&!ps.some(function(p){return p.k!=='crowd_size'&&c.v[p.k]>0}))return null;/* rev154: no Nomads.com figure and every other part zero or none found stays blank (median), as in the build */return sw>0?acc/sw:null}
+function commSubsDefault(){return SB.c.p.every(function(p){return Math.abs((SW[p.k]||0)-SDEF[p.k])<0.001})}
+/* rev158: with changed Community sub-weights the Community cell, its hover and its sort show the rebuilt value the score uses; the originals are kept and put back on reset */
+var CORIG={};function commCells(){var cust=!commSubsDefault();C.forEach(function(c){var tr=rows[c.c];if(!tr)return;var td=tr.querySelector('td[data-k="comm_score"]');if(!td)return;if(!CORIG[c.c])CORIG[c.c]={html:td.innerHTML,cls:td.className,tip:td.getAttribute('data-tip'),x:c.x.comm_score,nd:td.classList.contains('nd')};var o=CORIG[c.c];
+ if(!cust){if(td.innerHTML!==o.html)td.innerHTML=o.html;td.className=o.cls;if(o.tip==null)td.removeAttribute('data-tip');else td.setAttribute('data-tip',o.tip);if(o.x==null)delete c.x.comm_score;else c.x.comm_score=o.x;c._cv=undefined;return}
+ var v=clusterVal(c,'c');c._cv=v;
+ if(v==null){if(!o.nd){td.innerHTML='<i role="img" aria-label="No Data">—</i>';td.className=o.cls.replace(/\bp\d+\b/,'').replace(/\s+$/,'')+' nd'}delete c.x.comm_score;return}
+ var pc=Math.round(v*100),txt=(Math.round(v*1000)/10).toFixed(1);
+ td.innerHTML='<b>'+txt+'</b>';td.className=o.cls.replace(/\bnd\b/,'').replace(/\bp\d+\b/,'p'+pc);if(/\bnd\b/.test(td.className)===false&&!/\bp\d+\b/.test(td.className))td.className+=' p'+pc;
+ td.setAttribute('data-tip',c.n+' \u00b7 Community Score: '+txt+'.');c.x.comm_score=v*100})}
 var MEDC={};function med(a){a.sort(function(x,y){return x-y});var n=a.length;return n?(n%2?a[(n-1)/2]:(a[n/2-1]+a[n/2])/2):null}
 function gmed(k){if((k==='community'||k==='entre')&&!subsDefault()){var key=k+JSON.stringify(SW);if(!(key in MEDC)){var t=k==='community'?'c':'e',a=[];C.forEach(function(c){var v=clusterVal(c,t);if(v!=null)a.push(v)});MEDC[key]=med(a)}return MEDC[key]}return (D.md||{})[k]}
 function score(c){var got=0,av=0,al=0,tg={};G.forEach(function(g){var w=W[g.k];if(!w)return;if(CO.indexOf(g.k)>=0&&!g.f.some(function(k){return c.v[k]!=null}))return;al+=w;var n=0,t=0,val=null;if((g.k==='community'||g.k==='entre')&&!subsDefault()){val=clusterVal(c,g.k==='community'?'c':'e')}else{g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});if(n&&n>=(MP[g.k]||1))val=t/n}if(val!=null)av+=w;else val=gmed(g.k);if(val==null){al-=w;return}got+=w*val;tg[g.t]=(tg[g.t]||0)+w*val});var s=av?Math.round(100*got/al):null,bon=0;if(BO.view&&VIEW===BO.view&&s!=null){var wk=c.v[BO.fact];bon=wk!=null?BO.max*Math.max(0,wk-BO.from)/(1-BO.from):0;var s2=Math.min(100,Math.round(s+bon));bon=s2-s;s=s2;if(bon&&al)tg.Given=(tg.Given||0)+bon/100*al}return {s:s,cov:al?Math.round(100*av/al):0,av:al,tg:tg}}
@@ -41,7 +50,7 @@ function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k];if(!h)return;var val=td.classList.contains('nd')?'No Data':td.textContent.trim(),t=td.getAttribute('data-tip')||(c.n+' \u00b7 '+h.full+': '+(val==='No Data'?'\u2014':val)+'.');
   if(val==='No Data'){var wm=W[g]||0,md=gmed(g);if(g==='walk'||!wm)t+=' Not scored.';else if(td.classList.contains('part'))t+=' Left out of this input; the other inputs share its weight.';else if(ng[g])t+=' Left out; the other facts in this column share its weight.';else if(md!=null)t+=' The score uses the median for this column, '+round1(md*100)+' out of 100. Adds '+round1(wm*md*100/av)+' points. Weight '+round1(wm)+'.';else t+=' Left out of the score.'}
   else{var w=W[g]||0,pts=null,wt=null;
-   if(k==='comm_score'){if(ng[g]){pts=w*c.v[k]*100/av;wt=w}}
+   if(k==='comm_score'){var cv=(c._cv!=null)?c._cv:c.v[k];if(cv!=null&&(ng[g]||c._cv!=null)){pts=w*cv*100/av;wt=w}}
    else if(k==='entre'){if(ng[g]){var s=0;GR[g].f.forEach(function(f){if(c.v[f]!=null)s+=c.v[f]});pts=w*(s/ng[g])*100/av;wt=w}else t+=' Counts only with at least two inputs.'}
    else if(td.classList.contains('part')){if(g==='entre'){if(ng[g]&&c.v[k]!=null){pts=(w/ng[g])*c.v[k]*100/av;wt=w/ng[g]}}else t+=' An input to the Community score.'}
    else if(ng[g]&&c.v[k]!=null){pts=w*c.v[k]*100/av;wt=w}
@@ -111,7 +120,7 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
   if(fm){if(ft){fm.hidden=false;fm.textContent=(r.pv?'P':'');fm.setAttribute('data-note',ft);fm.setAttribute('aria-label',ft)}else fm.hidden=true}
   for(var j=0;j<TAGS.length;j++){var seg=tr.querySelector('.nci-seg.s-'+BARS[j]);if(seg)seg.style.width=(r.av?100*(r.tg[TAGS[j][0]]||0)/r.av:0)+'%'}
   list.appendChild(tr)});
- reorder();view();columns();R.forEach(tips);
+ commCells(); reorder();view();columns();R.forEach(tips);
  wpanel();
  Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(b){var on=!CUSTOM&&b.getAttribute('data-v')===VIEW;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',on?'true':'false')});
  var ab=document.getElementById('nci-adj');if(ab){ab.classList.toggle('is-custom',CUSTOM);ab.setAttribute('aria-pressed',CUSTOM?'true':'false')}
