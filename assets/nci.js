@@ -191,7 +191,8 @@ if(wpn){wpn.addEventListener('mouseover',function(ev){var b=slBox(ev.target);if(
  wpn.addEventListener('mouseout',function(ev){var b=slBox(ev.target);if(b&&!(ev.relatedTarget&&(b.contains(ev.relatedTarget)||TIP.contains(ev.relatedTarget))))hideTip()});
  wpn.addEventListener('focusin',function(ev){var b=slBox(ev.target);if(b)showTip(b,b.classList.contains('nci-sub')?subTip(b):sliderTip(b))});
  wpn.addEventListener('focusout',function(ev){if(tipFor&&!(ev.relatedTarget&&TIP.contains(ev.relatedTarget)))hideTip(true)});
- wpn.addEventListener('input',function(){if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sl'))TIP.innerHTML=sliderTip(tipFor);if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sub'))TIP.innerHTML=subTip(tipFor)})}
+ Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(vb){var vt=function(){var v=vb.getAttribute('data-v');if(VN[v])showTip(vb,'<b class="ng-tip-h">'+esc(vb.textContent.trim())+'</b><span>'+esc(VN[v])+'</span>')};vb.addEventListener('mouseenter',vt);vb.addEventListener('focus',vt);vb.addEventListener('mouseleave',function(){hideTip()});vb.addEventListener('blur',function(){hideTip(true)})});
+wpn.addEventListener('input',function(){if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sl'))TIP.innerHTML=sliderTip(tipFor);if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sub'))TIP.innerHTML=subTip(tipFor)})}
 var rst=document.getElementById('nci-reset');
 if(rst)rst.addEventListener('click',function(){setView(VIEW);GATE=true;render();hash()});
 
