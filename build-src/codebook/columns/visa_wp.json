@@ -11,7 +11,7 @@
  "codes": null,
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -36,7 +36,12 @@
   "methodology": "",
   "header_after": "Provisional. My Nomad Visa Database is still being filled in, so these scores will change.",
   "weight_line": true,
-  "missing_reason": "no data"
+  "missing_reason": "no data",
+  "country": {
+   "label": "Nomad Visa Score",
+   "full": "Nomad Visa Score",
+   "measures": "My 2023 Digital Nomad Visa Scoring System, out of 100, for the country’s best programme. No programme scores 0."
+  }
  },
  "calls": [],
  "grid": {

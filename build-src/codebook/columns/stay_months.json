@@ -60,7 +60,7 @@
  },
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -78,7 +78,12 @@
  "text": {
   "header_hover": "",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "country": {
+   "label": "Longest Visa Stay",
+   "full": "Longest Stay on the Visa",
+   "measures": "Longest total stay on the remote work visa, including renewals."
+  }
  },
  "calls": []
 }

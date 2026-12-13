@@ -18,6 +18,7 @@ if os.environ.get('NCI_LEGACY')!='1':
     INTERNET_FLOOR=0   # rev126: no gate; slow internet only costs points
     THR['internet']=float(INTERNET_ZERO)   # weak-value cue: at or under the zero point
     VNOTE.update(_V['vnote']); VSHORT.update(_V['vshort']); VBIAS.update(_V['vbias'])
+    _CB_F.update({k:(c['text']['country']['label'],c['text']['country']['full'],c['text']['country']['measures']) for k,c in CBK['columns'].items() if (c.get('text') or {}).get('country')})   # country-page labels and hovers
     exec(open(os.path.join(HERE,'codebook_present.py'),encoding='utf-8').read())   # grid, headers, hovers, sort values from the codebook
     def load():
         codes,raw=CB.build_raw(CBK); CB.compute_medians(CBK,raw)

@@ -28,7 +28,7 @@
  },
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -50,7 +50,12 @@
   "methodology": "<p class=\"measure\"><strong>Talent</strong> counts a country as Yes when an official government page shows a visa or permit for skilled or talented people who do not need a local job offer. It leaves out permanent-residence points programmes and investment visas. I checked all 20 Yes values against that definition on 13 Dec 2026 and removed three: Canada’s Federal Skilled Worker Program (a permanent-residence points programme), the United States O-1A (a U.S. employer or agent must file the petition) and Thailand’s SMART Visa Smart T (it needs an employment or service contract with a Thai entity). I record No only where an official list of visa types documents no such route; otherwise the cell stays blank and reads not yet researched. So far no country has a Talent No.</p>",
   "header_after": "",
   "weight_line": true,
-  "missing_reason": "not yet researched, so not a No"
+  "missing_reason": "not yet researched, so not a No",
+  "country": {
+   "label": "Talent Visa",
+   "full": "Talent Visa",
+   "measures": "A visa or permit for skilled or talented people without a local job offer, excluding permanent-residence points programmes and investment visas."
+  }
  },
  "calls": [],
  "grid": {

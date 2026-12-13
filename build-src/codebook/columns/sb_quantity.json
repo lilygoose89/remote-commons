@@ -11,7 +11,7 @@
  "codes": null,
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -33,7 +33,12 @@
   "methodology": "",
   "header_after": "",
   "weight_line": true,
-  "missing_reason": "no data"
+  "missing_reason": "no data",
+  "country": {
+   "label": "Startup Activity",
+   "full": "Startup Activity",
+   "measures": "StartupBlink’s Quantity Score for the size of a country’s startup scene, with its worldwide rank."
+  }
  },
  "calls": [],
  "grid": {

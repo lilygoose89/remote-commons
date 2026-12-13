@@ -11,7 +11,7 @@
  "codes": null,
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -35,7 +35,12 @@
  "text": {
   "header_hover": "",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "country": {
+   "label": "Double Tax Treaties",
+   "full": "Double Tax Treaties",
+   "measures": "Agreements that stop the same income being taxed twice."
+  }
  },
  "calls": [
   "2026-12-13: Dataset attribution (Lily: attribute the dataset, do not check each figure). Edition and retrieval date taken from the saved 12 Dec 2026 source snapshots; stored values match those snapshots."

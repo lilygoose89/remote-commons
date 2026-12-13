@@ -11,7 +11,7 @@
  "codes": null,
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -29,7 +29,12 @@
  "text": {
   "header_hover": "",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "country": {
+   "label": "Entrepreneur Route",
+   "full": "Other Entrepreneur Route",
+   "measures": "Another route for entrepreneurs where there is no dedicated founder visa."
+  }
  },
  "calls": []
 }

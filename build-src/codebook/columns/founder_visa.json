@@ -28,7 +28,7 @@
  },
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -47,10 +47,15 @@
  "text": {
   "header_hover": "Whether the country offers one.",
   "cell_hover": "{country} · {full}: {show}, {meaning}.",
-  "methodology": "<p class=\"measure\"><strong>Founder</strong> counts a country as Yes when an official government page shows a startup or founder visa. I record No only where an official list of permit types documents no such route (Kenya, checked 13 Dec 2026); otherwise the cell stays blank and reads not yet researched. A blank is left out of the score, not counted as zero.</p>",
+  "methodology": "<p class=\"measure\"><strong>Founder</strong> counts a country as Yes when an official government page shows a startup or founder visa. I record No only where an official list of permit types documents no such route (Kenya, checked 13 Dec 2026); otherwise the cell stays blank and reads not yet researched. A blank is left out of the Entrepreneurship average, not counted as zero.</p>",
   "header_after": "",
   "weight_line": true,
-  "missing_reason": "not yet researched, so not a No"
+  "missing_reason": "not yet researched, so not a No",
+  "country": {
+   "label": "Founder Visa",
+   "full": "Startup or Founder Visa",
+   "measures": "Whether the country offers a visa for people starting a company."
+  }
  },
  "calls": [],
  "grid": {

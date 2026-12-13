@@ -11,7 +11,7 @@
  "codes": null,
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -49,10 +49,16 @@
  "text": {
   "header_hover": "The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival, or with an e-visa or ETA.",
   "cell_hover": "{country} · {full}: {show}{detail}.",
-  "methodology": "",
+  "methodology": "<p class=\"measure\">Visitor Access measures how open a country’s own visitor rules are, not any one passport. It is my chosen method, and you are welcome to challenge it. It has two halves, and they count equally.</p><p class=\"measure\"><strong>Openness</strong> is the share of all passports that can enter visa-free, on arrival, or with an e-visa or ETA.</p><p class=\"measure\"><strong>Default Stay</strong> is the median stay allowed for the passports that get a stated number of days. I score it 30 days = 50, 90 days = 80, 180 days or more = 100, with straight lines between. If fewer than three passports have a stated number of days, this half is blank and Openness counts alone.</p><p class=\"measure\">Both come from the open <a href=\"https://github.com/ilyankou/passport-index-dataset\" rel=\"noopener\">Passport Index dataset</a>, all 199 passports, read for each destination. I last checked it on 12 Dec 2026. The repository’s latest commit was 18 Feb 2026, so rules may have changed since.</p>",
   "header_after": "",
   "weight_line": true,
-  "missing_reason": "fewer than three passports have a stated number of days, or no data"
+  "missing_reason": "fewer than three passports have a stated number of days, or no data",
+  "methodology_title": "Visitor Access",
+  "country": {
+   "label": "Visitor Access",
+   "full": "Visitor Access",
+   "measures": "How open the country’s own entry rules are: the share of passports that can enter visa-free, on arrival or with an e-visa, and the median stay (Passport Index dataset)."
+  }
  },
  "calls": [],
  "grid": {

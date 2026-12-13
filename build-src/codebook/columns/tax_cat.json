@@ -60,7 +60,7 @@
  },
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -82,7 +82,12 @@
   "methodology": "",
   "header_after": "Steps, lowest to highest: {steps}.",
   "weight_line": true,
-  "missing_reason": "not yet researched"
+  "missing_reason": "not yet researched",
+  "country": {
+   "label": "Tax on Foreign Income",
+   "full": "Tax on Foreign Income",
+   "measures": "How the country taxes income earned abroad by someone living there."
+  }
  },
  "calls": [],
  "grid": {

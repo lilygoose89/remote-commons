@@ -28,7 +28,7 @@
  },
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -50,7 +50,12 @@
   "methodology": "",
   "header_after": "",
   "weight_line": true,
-  "missing_reason": "not yet researched"
+  "missing_reason": "not yet researched",
+  "country": {
+   "label": "Foreign Ownership",
+   "full": "Foreign Ownership Open",
+   "measures": "Whether foreigners may own businesses outside a few sensitive sectors."
+  }
  },
  "calls": [],
  "grid": {

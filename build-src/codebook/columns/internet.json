@@ -11,7 +11,7 @@
  "codes": null,
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -42,7 +42,13 @@
   "note_suffix": " Scored on a straight line: {zero} Mbps or less scores 0 and {full} Mbps or more scores 100.",
   "header_after": "Scores 0 at {zero_mbps} Mbps or less and 100 at {full_mbps} Mbps or more, in a straight line between.",
   "weight_line": true,
-  "missing_reason": "no data"
+  "missing_reason": "no data",
+  "methodology_title": "Internet Speed",
+  "country": {
+   "label": "Median Broadband Speed",
+   "full": "Median Fixed Broadband Speed",
+   "measures": "Median download speed on home and office broadband (Speedtest Global Index). Slow internet lowers the Internet score; it never moves a country below the rest."
+  }
  },
  "calls": [
   "2026-12-13: Dataset attribution (Lily: attribute the dataset, do not check each figure). Edition and retrieval date taken from the saved 12 Dec 2026 source snapshots; stored values match those snapshots."

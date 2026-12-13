@@ -11,7 +11,7 @@
  "codes": null,
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Fewer than two inputs have data, so Entrepreneurship is a missing column and takes the median for scoring.",
   "in_coverage": true
  },
  "transform": {
@@ -32,7 +32,12 @@
   "header_hover": "Plain average of the 0 to 100 scores of the startup inputs a country has.",
   "header_after": "",
   "weight_line": true,
-  "missing_reason": "no data"
+  "missing_reason": "no data",
+  "country": {
+   "label": "Entrepreneurship Score",
+   "full": "Entrepreneurship Score",
+   "measures": "The plain average of the 0 to 100 scores for the five inputs below that the country has."
+  }
  },
  "calls": [],
  "grid": {

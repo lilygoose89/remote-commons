@@ -87,7 +87,7 @@ _GCOL={c['key']:c for c in _GC}
 SORTX=[(c['key'],c['full'],c['sort']['dir']) for c in _GC]
 HSRC85={c['key']:(c['source']['name'],c['source']['url']) for c in _GC}
 HSRC85['nature']=HSRC85['climate']
-for _c in _GC: COLDEF[_c['key']]=(_c['full'],_rt(_c['text'].get('header_hover') or _c.get('measures',''),_c))
+for _c in _COLS.values(): COLDEF[_c['key']]=(_c['full'],_rt(_c['text'].get('header_hover') or _c.get('measures',''),_c))
 _COLDEF_HEAD.clear()
 def sortval(k,x):
     if x is None: return None
@@ -135,3 +135,30 @@ def dense_row(c,r,names,slugs,C,raw,prov):
             '<td class="g-sc">%s</td>%s%s</tr>')%(
             ' is-prov' if prov else '',c,e(C[c]['region']),' hidden' if r['rank']>20 else '',slugs[c],slugs[c],COUNTRY_BREAK.get(c,e(names[c])),e(C[c]['region']),e(fl),('<wbr><span class="fm" tabindex="0" role="img" aria-label="'+e(fl)+'" data-note="'+e(fl)+'">P</span>' if fl else ''),
             r['score'] if r['score'] is not None else '\u2014',bar,tds+'<td class="g-sp" aria-hidden="true"></td>')
+# ---- Methodology below the Index table, generated from the codebook (stage 2, push B) ----
+# Sections and their order are in codebook/copy/methodology.json. A column section reads columns/<key>.json text.methodology and
+# text.methodology_title; the views, weights table and every {token} come from views.json and the values, so the text and the numbers cannot drift.
+_MCOPY=json.load(open(os.path.join(ROOT,'codebook','copy','methodology.json'),encoding='utf-8'))
+def _mtokens():
+    return {'zero':'%g'%INTERNET_ZERO,'full':'%g'%INTERNET_FULL,'zero_mbps':'%g'%INTERNET_ZERO,'full_mbps':'%g'%INTERNET_FULL,'threshold':'%g'%THRESH_,'n_countries':str(len(CBK['countries'])),
+            'english_ef_n':str(sum(1 for r in CBK['values']['english'] if r['show'] and not json.loads(r['extra'] or '{}').get('native'))),
+            'english_missing_n':str(len(CBK['countries'])-sum(1 for r in CBK['values']['english'] if r['show'])),
+            'walk_n':str(sum(1 for r in CBK['values']['walk'] if r['show'])),'mipex_n':str(sum(1 for r in CBK['values']['mipex_pr'] if r['show']))}
+def _mfill(s):
+    tk=_mtokens(); return _rep.sub(r'\{(\w+)\}',lambda q:tk.get(q.group(1),q.group(0)),s)
+def how_html(groups_li,order):
+    h=''
+    for sec in _MCOPY['sections']:
+        if 'column' in sec:
+            t=_COLS[sec['column']]['text']; b=t['methodology']
+            h+=('<h3>%s</h3>'%t['methodology_title'] if t.get('methodology_title') else '')+(b if b.lstrip().startswith('<') else '<p class="measure">%s</p>'%b)
+        elif 'sources' in sec:
+            h+='<h3>%s</h3><ul class="measure nci-src">'%sec['title']+''.join('<li>%s</li>'%s['html'] for s in sec['sources'])+'</ul>'+sec.get('after','')
+        elif sec.get('generated')=='views':
+            h+='<h2>%s</h2>'%sec['title']+sec['html']
+            for v in VORDER:
+                h+='<h3>%s</h3><p class="measure">%s</p><p class="measure small"><strong>Weights:</strong> %s.</p>'%(VNAME[v],e(VNOTE[v]),e(wlist(v)))+_MCOPY.get('views_after',{}).get(v,'')
+        else:
+            h+='<h3>%s</h3>'%sec['title']+sec['html'].replace('{weights_table}',_wtable126())
+    return _ids('<section class="nci-how" id="how">'+_mfill(h)+'</section>')
+

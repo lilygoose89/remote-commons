@@ -36,7 +36,7 @@
  },
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": true
  },
  "transform": {
@@ -58,7 +58,12 @@
   "methodology": "",
   "header_after": "",
   "weight_line": true,
-  "missing_reason": "not yet researched"
+  "missing_reason": "not yet researched",
+  "country": {
+   "label": "Non-Resident Bank Account",
+   "full": "Bank Account for Non-Residents",
+   "measures": "Whether a non-resident can open a bank account."
+  }
  },
  "calls": [],
  "grid": {

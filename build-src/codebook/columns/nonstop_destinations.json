@@ -11,7 +11,7 @@
  "codes": null,
  "missing": {
   "show": "—",
-  "meaning": "Left out of the score, not counted as zero.",
+  "meaning": "Shown as a dash. For scoring the column takes the median of the countries that have it (see Missing Values).",
   "in_coverage": false
  },
  "transform": {
@@ -39,7 +39,12 @@
   "methodology": "",
   "header_after": "Scaled from the fewest to the most destinations among the countries with data. A country with no destination table is left out of the score and of coverage.",
   "weight_line": true,
-  "missing_reason": "no airport destination table found"
+  "missing_reason": "no airport destination table found",
+  "country": {
+   "label": "Nonstop Destinations",
+   "full": "Nonstop Flight Destinations",
+   "measures": "Places you can fly to nonstop from the main airport."
+  }
  },
  "calls": [
   "2026-12-13: Dataset attribution (Lily: attribute the dataset, do not check each figure). Edition and retrieval date taken from the saved 12 Dec 2026 source snapshots; stored values match those snapshots."
