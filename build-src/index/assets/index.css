@@ -368,3 +368,17 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .sv-tbl td,.sv-tbl td:first-child,.sv-tbl td:last-child{background:transparent;border:0;border-bottom:var(--hair) solid var(--rule);border-radius:0}
 .sv-tbl .grp td,.sv-tbl .grp td:first-child,.sv-tbl .grp td:last-child{border-bottom:var(--hair) solid var(--ink)}
 .sv-tbl .n:nth-child(2){width:11rem}
+/* rev152: Save Your View results table fits a 375px phone without sideways scrolling. Phones only (up to 30em); the desktop look is unchanged. Headers and factor names may wrap or hyphenate, cell padding tightens, and the weight bar moves under its number so every column takes only the space its content needs. */
+@media (max-width:30em){
+.sv-page{padding-inline:var(--space-2)}
+.sv-scroll{overflow-x:visible}
+.sv-tbl{font-size:.875rem}
+.sv-tbl th,.sv-tbl td{padding:var(--space-2) var(--space-1)}
+.sv-tbl th:first-child,.sv-tbl td:first-child{padding-left:0}
+.sv-tbl th:last-child,.sv-tbl td:last-child{padding-right:0}
+.sv-tbl thead th,.sv-tbl thead th.n{white-space:normal;hyphens:auto;vertical-align:bottom}
+.sv-tbl tbody th[scope=row]{white-space:normal;hyphens:auto}
+.sv-tbl .n:nth-child(2){width:auto}
+.sv-w{flex-direction:column;align-items:flex-end;gap:var(--space-1)}
+.sv-bar{width:calc(var(--v) * .025rem)}
+}
