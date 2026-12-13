@@ -67,7 +67,7 @@ def nav_drawer_html(up,cur):
     return pre+group+post
 org=lambda o:__import__('re').sub(r'\s*\(.*?\)\s*',' ',o).strip()
 FONTS='https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500&family=Instrument+Sans:ital,wght@0,400;0,600;1,400&display=swap'
-MARK='<svg class="mk" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><rect x="6.15" y="0" width="1.7" height="14"/><rect x="0" y="6.15" width="14" height="1.7"/><circle cx="7" cy="7" r="3.5"/></svg>'
+MARK='<svg class="mk" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><g class="mk-on-dark"><path d="M157.47 337.56L195.51 299.51L152.00 256.00L195.51 212.49L157.47 174.44L24.00 256.00ZM337.56 354.53L299.51 316.49L256.00 360.00L212.49 316.49L174.44 354.53L256.00 488.00ZM354.53 174.44L316.49 212.49L360.00 256.00L316.49 299.51L354.53 337.56L488.00 256.00Z" fill="#f8f5f0" fill-rule="evenodd"/><path d="M174.44 157.47L212.49 195.51L256.00 152.00L299.51 195.51L337.56 157.47L256.00 24.00Z" fill="#fe5f54"/></g><g class="mk-on-light"><path d="M157.47 337.56L195.51 299.51L152.00 256.00L195.51 212.49L157.47 174.44L24.00 256.00ZM337.56 354.53L299.51 316.49L256.00 360.00L212.49 316.49L174.44 354.53L256.00 488.00ZM354.53 174.44L316.49 212.49L360.00 256.00L316.49 299.51L354.53 337.56L488.00 256.00Z" fill="#00272b" fill-rule="evenodd"/><path d="M174.44 157.47L212.49 195.51L256.00 152.00L299.51 195.51L337.56 157.47L256.00 24.00Z" fill="#fe5f54"/></g></svg>'  # rev100a: 01b Solid Star, dark-ground and light-ground versions
 SHARE_ICON='''
 <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.7 10.6 6.6-3.8M8.7 13.4l6.6 3.8"/></svg>'''
 # PDF links open in a new tab (Lily, 4 Dec): applied to every page this builder writes.
@@ -85,7 +85,9 @@ def _pdf_a(m):
     return tag[:-1]+' target="_blank">'
 def pdf_new_tab(s):
     return re.sub(r'<a\s[^>]*>', _pdf_a, s)
-def page(path,title,desc,body,cur,extra='',canonical=None,head=''):
+ASSET_V='?v=108'  # cache-busting query on the Index stylesheets (rev108); bump when index.css, country.css or tokens.css change
+FAVICONS='<link rel="icon" href="{up}assets/favicon.svg" type="image/svg+xml"><link rel="icon" href="{up}assets/favicon-32.png" type="image/png" sizes="32x32"><link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png" sizes="180x180">'
+def page(path,title,desc,body,cur,extra='',canonical=None,head='',refresh=None):
     up='../'*path.count('/')
     nav_w=nav_wide_html(up,cur)
     nav_d=nav_drawer_html(up,cur)
@@ -100,14 +102,14 @@ def page(path,title,desc,body,cur,extra='',canonical=None,head=''):
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
 <title>{e(title)}</title>
-<meta name="description" content="{e(desc)}">
+{('<meta http-equiv="refresh" content="0; url='+e(refresh)+'">'+chr(10)) if refresh else ''}<meta name="description" content="{e(desc)}">
 <link rel="canonical" href="{e(can)}">
 {head}
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{e(FONTS)}">
-<link rel="stylesheet" href="{up}assets/tokens.css">
-<link rel="stylesheet" href="{up}assets/site.css"></head><body>
+<link rel="stylesheet" href="{up}assets/tokens.css{ASSET_V if path.startswith('index/') else ''}">
+<link rel="stylesheet" href="{up}assets/site.css">{FAVICONS.format(up=up)}</head><body>
 <a class="skip" href="#main">Skip to Content</a>
 <div class="draft"><span><b>DRAFT PREVIEW</b> · Not the live site · Not approved · All wording is draft</span></div>
 <header class="top"><div class="inner">
@@ -326,6 +328,11 @@ def coming_soon_body(md_name, sketch_name, related=None):
 # rev72: Nomad Countries Index ported from the 12 Dec 2026 hackathon build (front end only; no backend).
 import sys as _sys; _sys.path.insert(0,os.path.join(_H,'..','index')); import nci_port
 NCI_PAGES=nci_port.build(page, e, OUT)
+import brief_data; _cwd=os.getcwd(); brief_data.build(OUT); os.chdir(_cwd)  # index/brief-data.json from the same numbers as data.json
+# static, hand-written files the pages load (site CSS and JS, favicons, brief panel, expert photos): copied as they are
+for _r,_d,_fs in os.walk(os.path.join(_H,'static')):
+    for _f in _fs:
+        _s=os.path.join(_r,_f); _t=os.path.join(OUT,os.path.relpath(_s,os.path.join(_H,'static'))); os.makedirs(os.path.dirname(_t),exist_ok=True); shutil.copy2(_s,_t)
 _t,_d,_b=coming_soon_body('visas.md','visas.svg')
 page('nomad-visas/',_t,_d,_b,'nomad-visas/')
 _t,_d,_b=coming_soon_body('relocation-programs.md','relocation-programs.svg')
@@ -538,7 +545,7 @@ for _old in ('kpmg-digital-nomad-remote-work-visa-options-2023','kpmg-digital-no
       f'<link rel="canonical" href="{_to}">\n'
       '<title>Digital Nomad and Remote Work visa options · KPMG · Remote Commons library</title>\n'
       f'<script>location.replace("../{KPMG_ID}/"+location.search+location.hash);</script>\n'
-      f'</head><body><p>This edition is now part of <a href="../{KPMG_ID}/">Digital Nomad and Remote Work visa options (KPMG)</a>.</p></body></html>\n')
+      +FAVICONS.format(up='../../')+f'</head><body><p>This edition is now part of <a href="../{KPMG_ID}/">Digital Nomad and Remote Work visa options (KPMG)</a>.</p></body></html>\n')
 open(OUT+'/robots.txt','w').write('# DRAFT preview: do not index\nUser-agent: *\nDisallow: /\n')
 open(OUT+'/.nojekyll','w').write('')
 sk_out=os.path.join(OUT,'assets','sketches')
@@ -597,6 +604,7 @@ with open(os.path.join(OUT,'library.csv'),'w',encoding='utf-8',newline='') as f:
     w.writeheader()
     for r in rows: w.writerow(lib_row(r))
 pages=['/','/whitepaper/','/library/','/about/','/editorials/','/editorials/why-remote-commons/','/contribute/','/nomad-visas/','/relocation-programs/','/experts/']+NCI_PAGES+['/library/%s/'%d['id'] for d in D]
+pages=[u for u in pages if u!='/index/methodology/']  # a redirect to /index/#methodology since rev99r, so not listed
 open(os.path.join(OUT,'sitemap.xml'),'w',encoding='utf-8').write(
   '<?xml version="1.0" encoding="UTF-8"?>\n'
   '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
@@ -637,3 +645,10 @@ Access values: free, registration, paid, not_found, link. link means a page to v
 """)
 
 print('built',len(D),'works,',len(experts),'experts')
+
+# Page-specific copy kept in site/copy/page-extras.json (hand-added live copy, now part of the build)
+_PX=json.load(open(os.path.join(_H,'copy','page-extras.json'),encoding='utf-8'))
+for _x in _PX['edits']:
+    _p=os.path.join(OUT,_x['page']); _s=open(_p,encoding='utf-8').read()
+    if _s.count(_x['find'])!=1: raise SystemExit('page-extras.json: find text matches %d times in %s'%(_s.count(_x['find']),_x['page']))
+    open(_p,'w',encoding='utf-8').write(_s.replace(_x['find'],_x['replace'],1))

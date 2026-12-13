@@ -1,0 +1,12 @@
+{
+ "_about": "rev109 (13 Dec 2026): Thailand revoked its 60-day visa exemption from 15 Sep 2026. The Passport Index dataset (last commit 18 Feb 2026) still lists 60 days for most passports. Each passport's Thailand stay was updated to the Thai MFA lists of the revised visa exemption and visa-on-arrival schemes: 78 passports now have a stated number of days and their median is 30. Openness (141 of 198 passports) is unchanged.",
+ "TH": {
+  "median_days": 30,
+  "n_days": 78,
+  "checked": "2026-12-13",
+  "src": "https://image.mfa.go.th/mfa/0/kjBTSaxCcf/%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%8A%E0%B8%B2%E0%B8%8A%E0%B8%99/%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%84%E0%B8%B3%E0%B8%A3%E0%B9%89%E0%B8%AD%E0%B8%87%E0%B8%9A%E0%B8%A3%E0%B8%B4%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%94%E0%B9%89%E0%B8%B2%E0%B8%99%E0%B8%81%E0%B8%B2%E0%B8%A3%E0%B8%81%E0%B8%87%E0%B8%AA%E0%B8%B8%E0%B8%A5/PR_Thailand_visa_schemes_01.09.2026_English.pdf",
+  "src_name": "Thai Ministry of Foreign Affairs summary of the revised visa exemption and VoA schemes, effective 15 Sep 2026",
+  "score_with_old_stay": true
+ },
+ "_score_with_old_stay": "KNOWN BUG kept so the rebuild matches the live preview (rev111): the published Thailand scores and the page script still use the pre-rev109 Visitor Access (median 60 days, 0.6811), while the shown figure is the corrected 30 days (0.606). Set score_with_old_stay to false once Lily approves the resulting score and rank change."
+}

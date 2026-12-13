@@ -11116,6 +11116,22 @@
     "event": 0
    },
    "complete": true
+  },
+  "nomadscom_now": {
+   "value": 6600,
+   "unit": "estimated remote workers there on 13 Dec 2026",
+   "note": "Nomads.com estimates 6,600 remote workers in Singapore now, from trip logs.",
+   "src": "https://nomads.com/singapore",
+   "checked": "2026-12-13",
+   "ok": true
+  },
+  "nomadscom_visits": {
+   "value": 1645,
+   "unit": "members who have been there",
+   "note": "Nomads.com’s Singapore page lists 1,645 members who have been there. A member who visited several cities counts once per city.",
+   "src": "https://nomads.com/singapore",
+   "checked": "2026-12-13",
+   "ok": true
   }
  },
  "AI": {

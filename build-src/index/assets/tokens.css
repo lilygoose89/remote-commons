@@ -22,6 +22,16 @@
   --header-h:4rem;         /* sticky header height (.top .inner min-height) */
   --coral-text:#c52b20;   /* reserved: small coral text if ever needed, 5.2:1 */
   --scrim:rgb(0 39 43 / .2);
+  /* Index group colours: tints of the ink, plus coral for Entrepreneurship. The -rgb triplets feed the cell tints. */
+  --grp-given:#9fc0bf;--grp-given-rgb:159,192,191;
+  --grp-infra:#3d7378;--grp-infra-rgb:61,115,120;
+  --grp-community:#d8c9a8;--grp-community-rgb:216,201,168;
+  --grp-entre:rgba(254,95,84,.55);--grp-entre-rgb:254,95,84;
+  --grp-policy:#00272b;--grp-policy-rgb:0,39,43;
+  /* ink washes for small UI lines and marks */
+  --ink-10:rgba(0,39,43,.1);--ink-20:rgba(0,39,43,.2);--ink-30:rgba(0,39,43,.3);--ink-35:rgba(0,39,43,.35);
+  --tip-shadow:0 1px 3px rgba(0,39,43,.08); /* hover info box lift */
+  --ctl-h:2.25rem;         /* toolbar control height: tabs, buttons, search */
   /* cover-only (whitepaper JPG on the teal band): light edge + lift. Not for UI. */
   --cov-lift:0 0 0 2px var(--parchment),0 .35rem .7rem rgb(0 39 43 / .35),0 1rem 2rem rgb(0 39 43 / .45);
   /* expert portraits: 4:5 cutout on coral, parchment edge. No UI shadow. */

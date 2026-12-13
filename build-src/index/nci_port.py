@@ -233,7 +233,7 @@ def load():
     d=D['nonstop_destinations']
     for c,v in d['values'].items():
         if c in raw and v and v.get('value') not in (None,''):
-            raw[c]['nonstop_destinations']=dict(num=float(v['value']),val=v['value'],show=NUM['nonstop_destinations'][2](v['value']),note=v.get('note') or '',src=v.get('url') or d['source_url'],ok=True)
+            raw[c]['nonstop_destinations']=dict(num=float(v['value']),val=v['value'],show=NUM['nonstop_destinations'][2](v['value']),note=v.get('note') or '',src=v.get('url') or d['source_url'],ok=True,**({'checked':v['checked']} if v.get('checked') else {}))
     d=D['foreign_ownership']; YN={'yes':1.0,'partial':0.5,'no':0.0}; FOS={1.0:'Open',0.5:'Partial',0.0:'Restricted'}
     for c,v in d['values'].items():
         if c not in raw or not v or str(v.get('value','')).lower() not in YN: continue
@@ -455,7 +455,7 @@ def how_html(groups_li,order):
       '<li>Coliving: space pages listed on <a href="https://coliving.com/" rel="noopener">Coliving.com</a>, counted by country from its sitemap and country pages, cross-checked against its company directory and the Outsite location list. Read 12 Dec 2026. It leans toward the US, France and Spain, and includes student and young-professional coliving, so it under-counts what nomads use in Asia and Latin America.</li>'
       '<li>Community: the here-now estimate and logged visits from <a href="https://nomads.com/" rel="noopener">Nomads.com</a> city pages, associations from each association\u2019s own site or LinkedIn page, linked on its country row, and events coded from pages found by web search. Nomads.com is a paid community, so its counts lean toward members who log trips; both are proxies, not a census.</li>'
       '<li>Health care: <a href="https://www.numbeo.com/health-care/rankings_by_country.jsp" rel="noopener">Numbeo Health Care Index</a>, for the countries Numbeo covers.</li>'
-      '<li>Flights and Access: nonstop destinations from the main airport (Wikipedia airport tables). I have this for the first 12 countries only; elsewhere it drops out and the other weights renormalise.</li>'
+      '<li>Flights and Access: nonstop destinations from the main airport (Wikipedia airport tables). I have this for the first 12 countries and Singapore only; elsewhere it drops out and the other weights renormalise.</li>'
       '<li>Remote work visa and long stay: my Nomad Visa Database (2026 rebuild), which lists programmes that require proof of remote work, each with an official government source, checked 3 Dec 2026. A dedicated open programme counts as Strong. For countries the directory does not cover, I used official pages found with Exa.</li>'
       '<li>Startup visa, bank account access, business registration and tax rules: official government pages for each country, found with Exa and linked on each country page. I code these first for countries with a digital nomad visa. Beyond the first 12 countries, Exa read each official page and suggested the level, so those values are marked Unverified until the official page is read closely. On 12 Dec 2026 I read many of them on the official page, corrected some, and marked them verified.</li>'
       '<li>Foreign ownership: <a href="https://www.state.gov/reports/2025-investment-climate-statements/" rel="noopener">US Department of State, 2025 Investment Climate Statements</a>, coded by Exa beyond the first 12 countries.</li>'

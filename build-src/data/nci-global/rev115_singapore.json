@@ -1,0 +1,25 @@
+{
+ "SG": {
+  "_about": "54f42f0f (13 Dec 2026): Singapore facts read on their official or primary pages after the 12 Dec crawl missed them (city-state pages have no country breadcrumb). Crowd figures are in community.json and Flights in dimensions.json; these two records are applied as they are.",
+  "foreign_ownership": {
+   "num": 0.0,
+   "norm": 0.0,
+   "val": "No, Restricted in Several Sectors",
+   "show": "No, Restricted in Several Sectors",
+   "note": "Exceptions to Singapore’s general openness to foreign investment exist in sectors considered critical to national security, including telecommunications, broadcasting, domestic news media, financial services, legal and accounting services, ports, airports, and property ownership. The page also says the local free-to-air broadcasting, cable and newspaper sectors are effectively closed to foreign firms, and that the Broadcasting Act restricts foreign equity ownership of companies broadcasting in Singapore to 49 percent or less. Fact scored: foreigners may own businesses outside a few sensitive sectors. Yes 100, No 0.",
+   "src": "https://www.state.gov/reports/2025-investment-climate-statements/singapore",
+   "ok": true,
+   "checked": "2026-12-13"
+  },
+  "bank_account": {
+   "num": 0.0,
+   "norm": 0.0,
+   "val": "Needs Residence or Extra Conditions",
+   "show": "No, Needs Residence or Extra Conditions",
+   "note": "DBS lists the documents a foreigner who is not using Singpass must provide to open a personal account: a passport, plus “Proof of Employment/ Study in Singapore/ Dependent or Long Term visit pass”, such as an Employment, S Pass, Student, Dependant’s or Long-Term Visit Pass. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0.",
+   "src": "https://www.dbs.com.sg/personal/support/bank-account-opening-documents-required.html",
+   "ok": true,
+   "checked": "2026-12-13"
+  }
+ }
+}

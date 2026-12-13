@@ -32,6 +32,8 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
  'settle':dict(ladder=20,health=18,safety=18,cost=14,community=8,internet=8,tax=6,nature=3,bank=2,entre=3),
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
+# Cache-busting versions for the Index page's own assets; bump the number when that file changes.
+INDEX_ASSET_V={'index.css':'119','nci.js':'119'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={
@@ -600,40 +602,40 @@ def build(page, e_unused, OUT):
         ps,pcov=score(raw[c],VIEWS['stay'],POLICY); res[c].update(policy=ps,pcov=pcov)
     order=sorted(codes,key=lambda c:res[c]['rank'])
     os.makedirs(os.path.join(OUT,'assets'),exist_ok=True)
-    for f in ['index.css','nci.js','country.js','country.css']: shutil.copy2(os.path.join(HERE,'assets',f),os.path.join(OUT,'assets',f))
+    for f in ['index.css','nci.js','country.js','country.css','tokens.css']: shutil.copy2(os.path.join(HERE,'assets',f),os.path.join(OUT,'assets',f))
     data=dict(name='Nomad Countries Index',publisher='Remote Commons',built=BUILT,
       disclaimer='Research, not legal, tax or immigration advice. Check official sources before acting.',
       weights=dict(method='Points out of 100 per view. Missing facts drop out and the rest renormalise. Weights marked decided are Lily Szabo\u2019s; the rest are proposed starting weights. All three views are drafts.',
         defaultView='visit',internetGate=dict(floorMbps=INTERNET_FLOOR,fullMarksMbps=INTERNET_FULL,rule='In every view a country with median fixed broadband under the floor is listed below every country that passes. Countries with no internet data are not gated. Internet score is min(1, Mbps / fullMarksMbps).'),
+        walkBonus=dict(view='visit',rule='Walkability is a bonus only in Visit. Bonus = %d x max(0, (Walkability - %d) / %d) points, added after the weighted score is rounded; the final score is capped at 100 and rounded to a whole number. Missing or low Walkability never lowers a score and is not counted in coverage or Provisional.'%(WALK_BONUS,round(100*WALK_BONUS_FROM),round(100*(1-WALK_BONUS_FROM)))),
         groups=[dict(key=g['k'],name=g['n'],tag=g['tag'],factors=g['f']) for g in GROUPS],
         views={v:dict(name=VNAME[v],note=VNOTE[v],weights=VIEWS[v],decided=sorted(DECIDED.get(v,()))) for v in VORDER}),
       scoring='score = sum(weight x normalised value) / sum(weight of facts with data) x 100, per view. Stay visa: my 2023 Digital Nomad Visa Scoring System points, capped 0-100, no programme 0. Settle: deepest sourced step, unlimited renewals 0.6, permanent residence 0.85, citizenship path 1.0 (proposed, open to tuning), no programme 0, unclear missing. Other policy levers are yes/no facts (yes 1, no 0). Tax on foreign income: none 1, exempt under a remote work visa 0.9, remittance or territorial 0.7, special regime 0.6, worldwide if resident 0.2. Visitor Access = half Openness (share of all passports with visa-free, visa on arrival, e-visa or ETA entry) and half Default Stay (median stay of passports with a stated number of days, 30 days 50, 90 days 80, 180 days or more 100, straight line between; fewer than 3 such passports means No Data and Openness alone), Passport Index dataset, my method. Climate = mean of the 12 monthly Holiday Climate Index for cities values (0 to 100) in the highest-ranked Nomad List city, or the capital where Nomad List has no city, rounded to one decimal, divided by 100. Safety = plain average of whichever of these a country has, each 0 to 100: Safest Countries Index (TravelSafe Abroad, via World Population Review), Numbeo Safety Index, U.S. News public safety rank turned into 0 to 100. Internet = min(1, Mbps/400), gate at 50 Mbps. Community Score = 50% Who\u2019s There, 20% Coliving, 20% Coworking, 5% association, 5% festival. Entrepreneurship = equal fifths of StartupBlink Quantity (log scale), startup or founder visa, talent visa, B-READY Business Entry / 100, foreign ownership open. Values shown but not scored: income floor, fees, longest stay, tax treaties, MIPEX, remote work on a tourist stay, short-stay tax. Provisional below 80% of a view\u2019s weight with data.',
       topChanges='priority = (best peer normalised value - country normalised value) x factor weight x number of peers ahead, for policy levers only',
       countries=[dict(code=c,name=names[c],region=C[c]['region'],url='/index/%s/'%slugs[c],rank=res[c]['rank'],belowInternetFloor=bool(res[c]['gated']),score=res[c]['score'],policyScore=res[c]['policy'],coverage=res[c]['cov'],
         views={v:dict(rank=RESV[v][c]['rank'],score=RESV[v][c]['score'],coverage=RESV[v][c]['cov']) for v in VORDER},
-        values={k:dict(value=x.get('val',x['show']),display=x['show'],normalised=(None if x.get('nc') or x.get('norm') is None else round(x['norm'],3)),scored=k in BDG,note=x['note']+((' '+x['ctx']) if x.get('ctx') else ''),source=x['src'],verified=x['ok'],lastChecked=(x.get('checked') or UNCHECKED)) for k,x in raw[c].items()}) for c in order])
+        values={k:dict(value=x.get('val',x['show']),display=x['show'],normalised=(None if x.get('nc') or x.get('norm') is None else round(x['norm'],3)),scored=k in BDG and BDG[k] not in BONUS_ONLY,note=x['note']+((' '+x['ctx']) if x.get('ctx') else ''),source=x['src'],verified=x['ok'],lastChecked=(x.get('checked') or UNCHECKED)) for k,x in raw[c].items()}) for c in order])
     import validate_index; validate_index.check(data)  # P1-4/P1-2: fail the build on cut or malformed values and bad check dates
     open(_mk(OUT),'w',encoding='utf-8').write(json.dumps(data,ensure_ascii=False,indent=1)+'\n')
     js=dict(g=[dict(k=g['k'],n=g['n'],w=g['w'],t=g['tag'],f=g['f']) for g in GROUPS],tg=[list(t) for t in TAGS4],th=THRESH,fl=INTERNET_FLOOR,
       vw=VIEWS,vn=VSHORT,mp=MINPARTS,vo=VORDER,pm=_pm85(),gm=_gm86(),sb=dict(_subs86(),p=dict(g='policy',p=_psubs86())),sd={k:d for k,_l,d in SORTX},sl={k:l for k,l,_d in SORTX},
       c=[dict(c=c,n=names[c],r=C[c]['region'],s=slugs[c],mb=(round(raw[c]['internet']['num'],1) if 'internet' in raw[c] else None),
-        v=dict({k:round(raw[c][k]['norm'],4) for k in raw[c] if k in BDG and raw[c][k].get('norm') is not None},**{k:round(raw[c][k]['norm'],4) for k in _CPARTS if k in raw[c] and raw[c][k].get('norm') is not None and not raw[c][k].get('nc')}),
+        v=dict({k:round(raw[c][k].get('score_norm',raw[c][k]['norm']),4) for k in raw[c] if k in BDG and raw[c][k].get('norm') is not None},**{k:round(raw[c][k]['norm'],4) for k in _CPARTS if k in raw[c] and raw[c][k].get('norm') is not None and not raw[c][k].get('nc')}),
         x=_xs(raw[c])) for c in codes])
-    head='<link rel="stylesheet" href="../assets/index.css">'
+    head='<link rel="stylesheet" href="../assets/index.css?v='+INDEX_ASSET_V['index.css']+'">'
     page('index/','Nomad Countries Index · Remote Commons',
       'Compare countries for a visit, a year-long stay, settling or starting up, on sourced facts about visas, tax, cost, internet and community.',
       index_body(order,res,names,slugs,C,raw),'index/',
-      extra='<script>window.NCI='+json.dumps(js,ensure_ascii=False,separators=(',',':'))+'</script><script src="../assets/nci.js" defer></script>',head=head)
-    mbody=('<section class="hero nci-hero"><div class="in"><h1>Methodology</h1></div><span class="hero-sentinel" aria-hidden="true"></span></section>'
-      +how_html('',order).replace('<h2>How This Works</h2>','<p class="measure"><a href="../">Back to the Index</a></p><h2>How This Works</h2>',1))
+      extra='<script>window.NCI='+json.dumps(_nci_order(js),ensure_ascii=False,separators=(',',':'))+'</script><script src="../assets/nci.js?v='+INDEX_ASSET_V['nci.js']+'" defer></script>',head=head)
+    # rev99r: the methodology sits below the Index table; the old page only redirects there
     page('index/methodology/','Methodology · Nomad Countries Index · Remote Commons',
       'How the Nomad Countries Index scores each country: the facts, the weights in each view, Visitor Access, and the sources with check dates.',
-      mbody,'index/',head='<link rel="stylesheet" href="../../assets/index.css">')
+      '<section class="nci-how"><p class="measure"><a href="../#methodology">Methodology</a></p></section>','index/',canonical='https://remotecommons.org/index/#methodology',refresh='../#methodology')
     pages=['/index/','/index/methodology/']
     for c in codes:
         page('index/%s/'%slugs[c],'%s · Nomad Countries Index · Remote Commons'%names[c],
           'Internet speed, cost of living, safety, visa and tax facts for %s, with the source and check date for each, then its rank in each view.'%names[c],
-          country_body(c,codes,res,names,slugs,C,MOD,M,raw),'index/',head='<link rel="stylesheet" href="../../assets/index.css"><link rel="stylesheet" href="../../assets/country.css">',extra='<script src="../../assets/country.js" defer><\/script>')
+          country_body(c,codes,res,names,slugs,C,MOD,M,raw),'index/',head='<link rel="stylesheet" href="../../assets/country.css?v=108">',extra='<script src="../../assets/country.js" defer><\/script>')
         pages.append('/index/%s/'%slugs[c])
     return pages
 # rev81: within a group, missing facts drop out and the facts with data share its weight (as Community does);
@@ -683,3 +685,6 @@ exec(open(os.path.join(HERE,'onevisa.py'),encoding='utf-8').read())  # one visa 
 exec(open(os.path.join(HERE,'ct_add.py')).read())  # rev85c country-page top
 
 exec(open(os.path.join(HERE,'cb_add.py'),encoding='utf-8').read())  # rev85d country-page data breakdown
+exec(open(os.path.join(HERE,'rev104_111.py'),encoding='utf-8').read())  # rev104 English, rev107 Walk, rev109 Thailand, rev110 Flights coverage, rev111 Visit weights and Walk bonus
+exec(open(os.path.join(HERE,'live99.py'),encoding='utf-8').read())  # Index page presentation, rev99q to rev111
+exec(open(os.path.join(HERE,'country99.py'),encoding='utf-8').read())  # country pages, rev99q to rev111

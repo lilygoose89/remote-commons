@@ -1,0 +1,50 @@
+{
+ "_about": "Page-specific copy added on the live site by hand after the generator stopped being the source (rev109 Thailand Brief button and Other Avenues, the Taiwan Remote Work Visa hover sentence, the 54f42f0f Singapore hover sentences). site/build_site.py applies each edit to the built page; each find must match exactly once or the build stops. Edit the wording here.",
+ "edits": [
+  {
+   "page": "index/thailand/index.html",
+   "find": "<link rel=\"stylesheet\" href=\"../../assets/breakdown.css\"><link rel=\"icon\" href=\"../../assets/favicon.svg\" type=\"image/svg+xml\">",
+   "replace": "<link rel=\"stylesheet\" href=\"../../assets/breakdown.css\"><link rel=\"stylesheet\" href=\"../../assets/brief.css\"><style>.oa h2{margin-bottom:var(--space-2)}.oa-i{display:grid;grid-template-columns:var(--cb-side) minmax(0,1fr);gap:var(--space-5);padding:var(--space-3) 0 var(--space-4);border-top:1px solid var(--rule)}.oa-i:first-of-type{border-top:3px solid var(--ink)}.oa-i h3{margin:0;font-size:1.3rem}.oa-i p{margin:0;max-width:42rem}.oa-i p.small{margin-top:var(--space-2)}.oa-dtv{margin-top:var(--space-2)}</style><link rel=\"icon\" href=\"../../assets/favicon.svg\" type=\"image/svg+xml\">"
+  },
+  {
+   "page": "index/thailand/index.html",
+   "find": "</div><p class=\"nci-back\">",
+   "replace": "</div><div class=\"ct-acts\"><button type=\"button\" class=\"bf-open\" data-bf-code=\"TH\" data-bf-tip=\"Make a one-page brief for this country. Index numbers stay locked and sourced.\" aria-haspopup=\"dialog\">Brief</button><p class=\"nci-back\">"
+  },
+  {
+   "page": "index/thailand/index.html",
+   "find": "<a href=\"../\">Back to the Index</a></p></div>",
+   "replace": "<a href=\"../\">Back to the Index</a></p></div></div>"
+  },
+  {
+   "page": "index/thailand/index.html",
+   "find": "<a href=\"../#methodology\">Methodology</a></p></section>",
+   "replace": "<a href=\"../#methodology\">Methodology</a></p><p class=\"cb-more oa-dtv\">Destination Thailand Visa sources: <a href=\"https://image.mfa.go.th/mfa/0/xJ3BrCz2xe/DTV_Infographic.pdf\" rel=\"noopener\">MFA DTV Infographic, July 2024</a>, checked 12 Dec 2026 · <a href=\"https://www.thaievisa.go.th/visa/dtv-visa\" rel=\"noopener\">Thailand e-Visa, DTV Page</a>, checked 12 Dec 2026, and for the fee 3 Dec 2026.</p></section><section class=\"nci-sec cb oa\" id=\"other-avenues\"><h2>Other Avenues</h2><p class=\"cb-lede\">Other ways to stay in Thailand. I do not score any of them in the Index.</p><div class=\"oa-i\"><h3>Entering Without a Visa</h3><div><p>From 15 Sep 2026 a country or territory can have only one visa exemption scheme: 30 days for tourism for 60 countries and territories, and 15 days for two, with the 60-day scheme revoked. These schemes apply to tourism only. I score entry rules in Visit as Visitor Access, not in Stay.</p><p class=\"small\">Source: <a href=\"https://thailand.prd.go.th/en/content/category/detail/id/48/iid/538547-\" rel=\"noopener\">Government Public Relations Department, 4 Sep 2026</a> · Checked 13 Dec 2026</p></div></div><div class=\"oa-i\"><h3>Long-Term Resident Visa</h3><div><p>The Board of Investment’s Work-from-Thailand Professional category is for remote workers employed by well-established overseas companies. It asks for average personal income of US$80,000 a year over the past two years, or US$40,000 or more with a master’s degree or higher, and gives five years that can be extended for five more if the qualifications are met. I do not score it, because Stay uses one visa per country, and for Thailand that is the DTV.</p><p class=\"small\">Source: <a href=\"https://ltr.boi.go.th/\" rel=\"noopener\">Thailand Board of Investment, LTR Visa</a> · Checked 13 Dec 2026</p></div></div><div class=\"oa-i\"><h3>Education Visa</h3><div><p>A study visa for school, university, Thai or English short courses and Muay Thai training, listed on the e-Visa site as single entry and valid for 3 months. I do not score it, because Stay uses one visa per country, and for Thailand that is the DTV.</p><p class=\"small\">Source: <a href=\"https://www.thaievisa.go.th/visa/non-immigrant-ed\" rel=\"noopener\">Thailand e-Visa, Studying Visas</a> · Checked 13 Dec 2026</p></div></div><div class=\"oa-i\"><h3>Thailand Privilege Card</h3><div><p>A paid membership programme run by a state enterprise whose sole shareholder is the Tourism Authority of Thailand. It has five tiers, from Bronze at 650,000 THB for 5 years to Reserve at 5,000,000 THB for 20+ years. I do not score it, because Stay uses one visa per country, and this is a paid membership.</p><p class=\"small\">Source: <a href=\"https://www.thailandprivilege.co.th/why-thailand/compare-thailand-privilege-card-membership-packages-find-the-perfect-fit-for-you\" rel=\"noopener\">Thailand Privilege, Compare Packages</a>, <a href=\"https://www.thailandprivilege.co.th/about\" rel=\"noopener\">Thailand Privilege, Who We Are</a> · Checked 13 Dec 2026</p></div></div></section>"
+  },
+  {
+   "page": "index/thailand/index.html",
+   "find": "</script>\n</body>",
+   "replace": "</script><script src=\"../../assets/brief.js\" defer></script>\n</body>"
+  },
+  {
+   "page": "index/taiwan/index.html",
+   "find": " official National Development Council page on 13 Dec 2026. Not yet verified against a second source. 35 of 179 countrie",
+   "replace": " official National Development Council page on 13 Dec 2026. Shown, not scored: whether a remote work visa exists and how long it allows in total, including renewals. Yes, 100. Not yet verified against a second source. 35 of 179 countrie"
+  },
+  {
+   "page": "index/singapore/index.html",
+   "find": "m’s Singapore page lists 1,645 members who have been there. Rank 32 of 175 countries with data, where 1st is the best fo",
+   "replace": "m’s Singapore page lists 1,645 members who have been there. A member who visited several cities counts once per city. Rank 32 of 175 countries with data, where 1st is the best fo"
+  },
+  {
+   "page": "index/singapore/index.html",
+   "find": "counting services, ports, airports, and property ownership. 23 of 51 countries with data share this result.\" data-tw=\"On",
+   "replace": "counting services, ports, airports, and property ownership. The page also says the local free-to-air broadcasting, cable and newspaper sectors are effectively closed to foreign firms, and that the Broadcasting Act restricts foreign equity ownership of companies broadcasting in Singapore to 49 percent or less. 23 of 51 countries with data share this result.\" data-tw=\"On"
+  },
+  {
+   "page": "index/singapore/index.html",
+   "find": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. 31 of 89 countries with data share this result.\" data-tw=\"Wo",
+   "replace": "ment, S Pass, Student, Dependant’s or Long-Term Visit Pass. Fact scored: non-residents can open an account with a passport and stated documents. Yes 100, No 0. 31 of 89 countries with data share this result.\" data-tw=\"Wo"
+  }
+ ]
+}

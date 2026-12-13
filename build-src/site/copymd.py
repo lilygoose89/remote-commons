@@ -9,6 +9,8 @@ ROOT = Path(__file__).resolve().parent
 COPY = ROOT / 'copy'
 
 
+ANCHOR_KEEP = {'Nomad Visa Database': 'nomad-visa-directory'}  # published anchor kept when the heading was renamed from Directory (rev99p); nothing links to it
+
 def load(name: str):
     path = COPY / name
     text = path.read_text(encoding='utf-8')
@@ -127,7 +129,7 @@ def parse(text: str):
         if line.startswith('## '):
             flush_buf()
             heading = line[3:].strip()
-            current = {'heading': heading, 'id': slug(heading), 'paras': [], 'lists': [], 'cue': None}
+            current = {'heading': heading, 'id': ANCHOR_KEEP.get(heading, slug(heading)), 'paras': [], 'lists': [], 'cue': None}
             sections.append(current)
             i += 1
             continue

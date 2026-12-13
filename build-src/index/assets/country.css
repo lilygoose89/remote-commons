@@ -1,3 +1,90 @@
+/* rev108: the rules country pages used from index.css, moved here unchanged and in their original order, so /index/ can have its own stylesheet. To tidy onto tokens with the country pages job. */
+.nci-sec,.nci-how{max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+.nci-sec+.nci-sec,.nci-sec+.nci-how{margin-top:var(--section-space)}
+.nci-how{border-top:var(--hair) solid var(--ink);padding-top:var(--section-space)}
+.nci-how h3{font-size:1.3rem;margin:var(--space-8) 0 var(--space-3)}
+.nci-how ul{padding-left:1.1em}
+.nci-how li{margin-bottom:var(--space-2)}
+.nci-track{display:block;height:.9rem;background:var(--rule);border-radius:0;overflow:hidden}
+.nci-fill{display:block;height:100%;background:var(--ink);transition:width .2s ease}
+@media(prefers-reduced-motion:reduce){
+ .nci-fill{transition:none}
+}
+.nci-bars{border-top:var(--hair) solid var(--ink)}
+.nci-bar{display:grid;grid-template-columns:minmax(10rem,15rem) minmax(0,1fr) 3.5rem minmax(6rem,12rem);align-items:center;gap:var(--space-4);padding:var(--space-3) 0;border-bottom:var(--hair) solid var(--rule);color:inherit;text-decoration:none}
+.nci-bn{display:flex;flex-direction:column;font-weight:600;color:var(--ink);line-height:1.25}
+.nci-bn small{font-weight:400;font-size:var(--t-small);color:var(--meta)}
+.nci-bp{font:var(--font-heading-weight) 1.35rem/1 var(--font-heading);color:var(--ink);text-align:right}
+.nci-tbar{grid-template-columns:minmax(10rem,15rem) minmax(0,1fr) 3.5rem}
+.nci-tbar .nci-bn{flex-direction:row;gap:var(--space-3);align-items:baseline}
+.nci-tbar:hover .nci-bn{text-decoration:underline}
+.nci-tk{font:var(--font-heading-weight) 1.2rem/1 var(--font-heading);color:var(--ink);min-width:1.5rem}
+@media(max-width:767.98px){
+ .nci-bar{grid-template-columns:minmax(0,1fr) 3rem;grid-template-areas:"bn bp" "tr tr" "rw rw";gap:var(--space-2) var(--space-3)}
+ .nci-bar .nci-bn{grid-area:bn}
+ .nci-bar .nci-track{grid-area:tr}
+ .nci-bar .nci-bp{grid-area:bp}
+ .nci-tbar{grid-template-areas:"bn bp" "tr tr"}
+}
+.nci-sec h3{font-size:1.3rem;margin:var(--space-8) 0 var(--space-3)}
+.nci-plans{border-top:var(--hair) solid var(--ink)}
+.nci-plan{border-bottom:var(--hair) solid var(--rule)}
+.nci-plan summary{cursor:pointer;display:flex;align-items:baseline;gap:var(--space-3);padding:var(--space-3) 0;font:var(--font-heading-weight) 1.2rem/1.3 var(--font-heading);color:var(--ink)}
+.nci-pp{margin-left:auto;font:var(--t-small)/1.3 var(--font-body);color:var(--meta)}
+.nci-plan dl{margin:0 0 var(--space-4);display:grid;grid-template-columns:11rem minmax(0,1fr);gap:var(--space-2) var(--space-4)}
+.nci-plan dt{font-weight:600;color:var(--ink)}
+.nci-plan dd{margin:0}
+.nci-plan dd ul{margin:0;padding-left:1.1em}
+@media(max-width:639.98px){
+ .nci-plan dl{grid-template-columns:1fr}
+ .nci-plan dt{margin-top:var(--space-2)}
+}
+.nci-hero{padding-block:var(--space-4) var(--space-3);margin-bottom:var(--space-3)}
+.nci-hero h1{font-size:clamp(1.6rem,3vw,2.2rem);margin:0}
+main:has(.nci-lead) .nci-hero h1{font-size:var(--t-display)}
+main>.nci-hero+*{margin-top:0}
+[data-gs] i{font-style:normal;font-weight:400;color:var(--meta);font-size:.75rem}
+@media(max-width:639.98px){
+ .nci-hero{padding-block:var(--space-3) var(--space-2)}
+}
+.s-p{background:#00272b}
+.s-i{background:#3d7378}
+.s-g{background:#9fc0bf}
+.s-c{background:#d8c9a8}
+.nci-sw{display:inline-block;width:.8rem;height:.8rem;margin-right:.35rem;vertical-align:-.1rem}
+.nci-legend{display:flex;flex-wrap:wrap;gap:.2rem 1.1rem;margin:0 0 var(--space-2);color:var(--ink)}
+.nci-lg[hidden]{display:none}
+.nci-lg b{font-weight:600}
+.nci-stack{display:flex;height:.85rem;background:var(--rule);overflow:hidden;min-width:0}
+.nci-seg{display:block;height:100%;flex:none;transition:width .2s ease}
+@media(prefers-reduced-motion:reduce){
+ .nci-seg{transition:none}
+}
+.nci-back{margin:var(--space-3) 0 0;font-size:var(--t-small)}
+.nci-back a{color:var(--parchment)}
+@media(min-width:768px){
+ .nci-sec .nci-bars .nci-bar:not(.nci-tbar){grid-template-columns:minmax(10rem,15rem) minmax(0,1fr) 3.5rem minmax(11rem,22rem)}
+}
+.s-e{background:#fe5f54;opacity:.55}
+.t-p{--h:0,39,43;--m:.34;--bc:#00272b}
+.t-i{--h:61,115,120;--m:.4;--bc:#3d7378}
+.t-g{--h:159,192,191;--m:.6;--bc:#9fc0bf}
+.t-c{--h:216,201,168;--m:.7;--bc:#d8c9a8}
+.t-e{--h:254,95,84;--m:.3;--bc:rgba(254,95,84,.55)}
+@media(min-width:1024px){
+ main>.hero.nci-hero{padding-block:1.1rem .9rem;margin-bottom:var(--space-3)}
+}
+@media(max-width:1023.98px){
+ .nci-legend{display:none}
+}
+.ng-tip{position:absolute;z-index:60;max-width:19rem;background:var(--ink);color:var(--parchment,#f8f5f0);border:1px solid var(--ink);border-radius:0;padding:.5rem .65rem;font:400 .76rem/1.35 var(--font-body);display:flex;flex-direction:column;gap:.25rem;box-shadow:none}
+.ng-tip[hidden]{display:none}
+.ng-tip-h{font:var(--font-heading-weight) .95rem/1.2 var(--font-heading);color:inherit}
+.ng-tip-s{color:inherit;opacity:.85;font-size:.72rem}
+.ng-tip a{color:inherit;text-decoration:underline}
+.ng-tip{background:var(--parchment,#f8f5f0);color:var(--ink,#00272b);border:1px solid rgba(0,39,43,.35);box-shadow:0 1px 3px rgba(0,39,43,.08)}
+.ng-tip-s{opacity:.8}
+
 /* rev85c: country page top */
 .ct-hero{padding-block:var(--space-4) var(--space-3);margin-bottom:var(--space-4)}
 .ct-hero .in{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--space-4);flex-wrap:wrap}

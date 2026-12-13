@@ -635,6 +635,12 @@
     "value": 56,
     "url": "https://en.wikipedia.org/wiki/Juan_Santamar%C3%ADa_International_Airport",
     "note": "SJO: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice."
+   },
+   "SG": {
+    "value": 179,
+    "url": "https://en.wikipedia.org/wiki/Singapore_Changi_Airport",
+    "note": "SIN: unique destination entries in the passenger airlines-and-destinations table(s), cargo excluded; includes domestic and seasonal routes. Counted as unique Wikipedia airport links, so two airports serving the same city count twice.",
+    "checked": "2026-12-13"
    }
   }
  },

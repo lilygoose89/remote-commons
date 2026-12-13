@@ -14,26 +14,26 @@ function pshares(){if(PSHARE)return PSHARE;var o={},tot=gtot('p');
  if(tot>0){PKEYS.forEach(function(k){o[k]=(W[k]||0)/tot})}else{o=pdef(VIEW)}return o}
 function applyPShare(sh){var tot=gtot('p');PKEYS.forEach(function(k){W[k]=pactive(k)?tot*(sh[k]||0):0})}
 function pdefaultNow(){var d=pdef(VIEW),sh=pshares();return PKEYS.every(function(k){return Math.abs((sh[k]||0)-(d[k]||0))<0.0005})}
-var W={},OPEN={};function setView(v){VIEW=v;CUSTOM=false;BASEW=null;PSHARE=null;resetSubs();G.forEach(function(g){W[g.k]=+(VW[v][g.k]||0)})}
+var W={},OPEN={};function setView(v){VIEW=v;CUSTOM=false;BASEW=null;PSHARE=null;resetSubs();G.forEach(function(g){W[g.k]=+(VW[v][g.k]||0)});W.walk=0}
 setView('visit');
 function parse(){var h=location.hash.replace(/^#/,'');if(!h)return false;var ok=false;
  h.split('&').forEach(function(p){var kv=p.split('=');if(kv[0]==='v'&&VW[kv[1]]){setView(kv[1]);ok=true}
   if(kv[0]==='s'&&(kv[1]===''||SD[kv[1]]!=null)){SORT=kv[1]||'';REV=false;ok=true}
   if(kv[0]==='d'&&kv[1]==='r'){REV=true;ok=true}
   if(kv[0]==='o'&&kv[1]){kv[1].split(',').forEach(function(x){OPEN[x]=true});ok=true}
-  if(kv[0]==='w'&&kv[1]){kv[1].split(',').forEach(function(q){var a=q.split(':');if(a[0]==='gate'){GATE=a[1]!=='0';return}if(a[0] in SDEF&&!isNaN(+a[1])){SW[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true;return}if(a[0] in W&&!isNaN(+a[1])){W[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true}});ok=true}});
+  if(kv[0]==='w'&&kv[1]){kv[1].split(',').forEach(function(q){var a=q.split(':');if(a[0]==='gate'){GATE=a[1]!=='0';return}if(a[0] in SDEF&&!isNaN(+a[1])){SW[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true;return}if(a[0] in W&&a[0]!=='walk'&&!isNaN(+a[1])){W[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true}});ok=true}});
  if(CUSTOM)BASEW=clone(W);return ok}
 function clone(o){var r={};for(var k in o)r[k]=o[k];return r}
 function clusterVal(c,t){var ps=SB[t].p,sh=subShare(t),n=0,sw=0,acc=0;ps.forEach(function(p){var v=c.v[p.k];if(v==null)return;n++;sw+=sh[p.k];acc+=sh[p.k]*v});if(!n||n<(t==='e'?2:1))return null;return sw>0?acc/sw:null}
-function score(c){var got=0,av=0,al=0,tg={};G.forEach(function(g){var w=W[g.k];if(!w)return;al+=w;var n=0,t=0;if((g.k==='community'||g.k==='entre')&&!subsDefault()){var cv=clusterVal(c,g.k==='community'?'c':'e');if(cv==null)return;av+=w;got+=w*cv;tg[g.t]=(tg[g.t]||0)+w*cv;return}g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});if(!n||n<(MP[g.k]||1))return;av+=w;got+=w*t/n;tg[g.t]=(tg[g.t]||0)+w*t/n});return {s:av?Math.round(100*got/av):null,cov:al?Math.round(100*av/al):0,av:av,tg:tg}}
+function score(c){var got=0,av=0,al=0,tg={};G.forEach(function(g){var w=W[g.k];if(!w)return;if(g.k==='flights'&&!g.f.some(function(k){return c.v[k]!=null}))return;al+=w;var n=0,t=0;if((g.k==='community'||g.k==='entre')&&!subsDefault()){var cv=clusterVal(c,g.k==='community'?'c':'e');if(cv==null)return;av+=w;got+=w*cv;tg[g.t]=(tg[g.t]||0)+w*cv;return}g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});if(!n||n<(MP[g.k]||1))return;av+=w;got+=w*t/n;tg[g.t]=(tg[g.t]||0)+w*t/n});var s=av?Math.round(100*got/av):null,bon=0;if(VIEW==='visit'&&s!=null){var wk=c.v.walk;bon=wk!=null?3*Math.max(0,wk-0.5)/0.5:0;var s2=Math.min(100,Math.round(s+bon));bon=s2-s;s=s2;if(bon&&av)tg.Given=(tg.Given||0)+bon/100*av}return {s:s,cov:al?Math.round(100*av/al):0,av:av,tg:tg}}
 var tbl=document.getElementById('nci-tbl');var list=document.getElementById('nci-list');var rows={};Array.prototype.forEach.call(list.children,function(tr){rows[tr.getAttribute('data-c')]=tr});
 var cols=Array.prototype.slice.call(tbl.querySelectorAll('.f'));
 var HEAD={};Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){HEAD[th.getAttribute('data-k')]={full:th.getAttribute('data-full'),def:th.getAttribute('data-def'),g:th.getAttribute('data-g')}});
 function round1(x){return Math.round(x*10)/10}
-function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),part=el.classList.contains('part'),cl=el.getAttribute('data-cl');el.classList.toggle('off',!(W[g]>0)||(part&&!OPEN[cl]))});
+function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),part=el.classList.contains('part'),cl=el.getAttribute('data-cl');el.classList.toggle('off',(el.classList.contains('ph')||g==='walk')?VIEW!=='visit':(!(W[g]>0)||(part&&!OPEN[cl])))});
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-w'),function(el){el.textContent=round1(W[el.getAttribute('data-g')]||0)});
   Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){th.removeAttribute('title')});
- Array.prototype.forEach.call(tbl.querySelectorAll('.ng-tg'),function(b){var cl=b.getAttribute('data-cl'),o=!!OPEN[cl];b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'\u2039':'\u203a';var nm=cl==='entre'?'Entrepreneurship':'Community';b.setAttribute('aria-label',(o?'Hide ':'Show ')+nm+' Inputs');b.title=(o?'Hide ':'Show ')+nm+' Inputs'})}
+ chevrons()}
 function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  G.forEach(function(g){var w=W[g.k];if(!w)return;var n=g.f.filter(function(k){return c.v[k]!=null}).length;if(n&&n>=(MP[g.k]||1))ng[g.k]=n});
  Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.querySelector('i[aria-label="No Data"]')?'No Data':td.textContent.trim(),t=c.n+' \u00b7 '+h.full+': '+val+(td.getAttribute('data-mean')?', '+td.getAttribute('data-mean'):'')+'.';
@@ -100,14 +100,14 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
  if(SORT==='country'){var dn=REV?-1:1;R.sort(function(a,b){return dn*ncmp(a,b)||((b.s||0)-(a.s||0))})}
  else if(SORT){var d=(SD[SORT]||1)*(REV?-1:1);R.sort(function(a,b){var x=a.c.x[SORT],y=b.c.x[SORT];if(x==null&&y==null)return (b.s||0)-(a.s||0);if(x==null)return 1;if(y==null)return -1;return d*(y-x)||((b.s||0)-(a.s||0))})}
  else R.sort(function(a,b){return ((a.gt|0)-(b.gt|0))||((a.pv|0)-(b.pv|0))||(REV?-1:1)*((b.s||0)-(a.s||0))});
+ var topF=0;R.forEach(function(r){if(r.av){var f=0;for(var t in r.tg)f+=r.tg[t]||0;if(f/r.av>topF)topF=f/r.av}});
  R.forEach(function(r,i){var tr=rows[r.c.c];tr.classList.toggle('is-prov',r.pv);tr.classList.toggle('is-gated',r.gt);
-  tr.querySelector('.g-rk').textContent=(SORT&&SORT!=='country'&&r.c.x[SORT]==null)?'\u2013':(i+1);
-  tr.querySelector('.g-sc').textContent=r.s==null?'\u2014':r.s;
+  tr.querySelector('.g-sc').textContent=r.s==null?'—':r.s;
   tr.querySelector('.g-cn .fl').textContent=(r.pv?'Provisional':'')+(r.pv&&r.gt?' \u00b7 ':'')+(r.gt?'Below Internet Floor':'');
   var fm=tr.querySelector('.g-cn .fm'),ft=(r.pv?'Provisional':'')+(r.pv&&r.gt?' \u00b7 ':'')+(r.gt?'Below Internet Floor':'');
   if(ft&&!fm){fm=document.createElement('span');fm.className='fm';fm.setAttribute('tabindex','0');fm.setAttribute('role','img');tr.querySelector('.g-cn').appendChild(fm)}
   if(fm){if(ft){fm.hidden=false;fm.textContent=(r.pv?'P':'')+(r.gt?'!':'');fm.setAttribute('data-note',ft);fm.setAttribute('aria-label',ft)}else fm.hidden=true}
-  for(var j=0;j<TAGS.length;j++){var seg=tr.querySelector('.nci-seg.s-'+BARS[j]);if(seg)seg.style.width=(r.av?100*(r.tg[TAGS[j][0]]||0)/r.av:0)+'%'}
+  for(var j=0;j<TAGS.length;j++){var seg=tr.querySelector('.nci-seg.s-'+BARS[j]);if(seg)seg.style.width=(r.av&&topF?100*(r.tg[TAGS[j][0]]||0)/r.av/topF:0)+'%'}
   list.appendChild(tr)});
  reorder();view();columns();R.forEach(tips);
  wpanel();
@@ -135,7 +135,7 @@ if(allb)allb.addEventListener('click',function(){ALL=!ALL;view();if(!ALL)tbl.scr
 function hash(){var o=Object.keys(OPEN).filter(function(k){return OPEN[k]}).join(',');var h='v='+VIEW+(SORT?'&s='+SORT:'')+(REV?'&d=r':'')+(o?'&o='+o:'');if(CUSTOM||!GATE)h+='&w='+G.map(function(g){return g.k+':'+(Math.round(W[g.k]*100)/100)}).join(',')+(GATE?'':',gate:0');if(!subsDefault()){var ks=[];SK.forEach(function(t){SB[t].p.forEach(function(p){ks.push(p.k+':'+(Math.round(SW[p.k]*100)/100))})});h+=(CUSTOM||!GATE?'':('&w=')) +','+ks.join(',')};history.replaceState(null,'','#'+h)}
 Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-v'));render();hash()})});
 Array.prototype.forEach.call(tbl.querySelectorAll('thead th.ng-s'),function(th){th.addEventListener('click',function(ev){if(ev.target.closest&&ev.target.closest('.ng-tg'))return;var k=th.getAttribute('data-k')||'';if(SORT===k){REV=!REV}else{SORT=k;REV=false}render();hash()})});
-Array.prototype.forEach.call(tbl.querySelectorAll('.ng-tg'),function(b){b.addEventListener('click',function(ev){ev.stopPropagation();var cl=b.getAttribute('data-cl');OPEN[cl]=!OPEN[cl];columns();hash()})});
+tbl.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.ng-tg');if(!b)return;ev.stopPropagation();var cl=b.getAttribute('data-cl');OPEN[cl]=!OPEN[cl];columns();hash()});
 list.addEventListener('click',function(ev){var tr=ev.target.closest&&ev.target.closest('tr.gr');if(!tr||(ev.target.closest&&ev.target.closest('a')))return;if(window.getSelection&&String(window.getSelection()))return;var h=tr.getAttribute('data-href');if(h)location.href=h});
 var ssel=document.getElementById('nci-sort');if(ssel)ssel.addEventListener('change',function(){SORT=ssel.value;render();hash()});
 Array.prototype.forEach.call(document.querySelectorAll('.nci-sub input'),function(inp){inp.addEventListener('input',function(){var box=inp.closest('.nci-sub'),k=box.getAttribute('data-p');
@@ -161,14 +161,17 @@ var TIP=document.createElement('div');TIP.className='ng-tip';TIP.id='ng-tip';TIP
 var tipFor=null,tipTimer=null,DESK=window.matchMedia('(min-width:1024px)');
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function srcLine(el){var n=el.getAttribute('data-src'),u=el.getAttribute('data-surl'),ck=el.getAttribute('data-ck');if(!n)return '';return 'Source: '+(u?'<a href="'+esc(u)+'" rel="noopener">'+esc(n)+'</a>':esc(n))+(ck?(ck==='Unchecked'?' \u00b7 Unchecked':' \u00b7 Checked '+esc(ck)):'')}
+function WT(){var t=0;for(var q in W)t+=W[q]||0;return t}
 function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
- if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of 100 in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
- else line=h.def+' Weight '+round1(w)+' of 100 in this view.';
+ if(th.classList.contains('ph')){return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>The data is coming.</span>'}
+ if(k==='walk'){return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(h.def+' A bonus in Visit only: a score above 50 adds up to 3 points, and a missing or low score never lowers a country.')+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
+ if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of '+round1(WT())+' in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
+ else line=h.def+' Weight '+round1(w)+' of '+round1(WT())+' in this view.';
  if(k==='visa_wp')line+=' Provisional. My Nomad Visa Database is still being filled in, so these scores will change.';
  if(k==='tax_cat')line+=' Steps, lowest to highest: 1/5 taxed on worldwide income if resident, 2/5 special regime for newcomers, 3/5 remittance basis or territorial, 4/5 exempt under a remote work visa, 5/5 no personal income tax.';
  if(k==='nomad_event'&&h.def)line=h.def+' '+line;
  return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(line)+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
-function tipHtml(el){if(el.classList.contains('fm'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-note'))+'</b>';return el.tagName==='TH'?headTip(el):cellTip(el)}
+function tipHtml(el){if(el.classList.contains('ng-tg'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-tip'))+'</b>';if(el.classList.contains('fm'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-note'))+'</b>';return el.tagName==='TH'?headTip(el):cellTip(el)}
 function cellTip(td){var t=td._tip||'';var i=t.indexOf('. ');var first=i<0?t:t.slice(0,i),pts=i<0?'':t.slice(i+2);
  return '<b class="ng-tip-h">'+esc(first)+'</b>'+(pts?'<span>'+esc(pts)+'</span>':'')+'<span class="ng-tip-s">'+srcLine(td)+'</span>'}
 function showTip(el,html){if(!DESK.matches)return;clearTimeout(tipTimer);TIP.innerHTML=html;TIP.hidden=false;tipFor=el;el.setAttribute('aria-describedby','ng-tip');
@@ -178,7 +181,7 @@ function showTip(el,html){if(!DESK.matches)return;clearTimeout(tipTimer);TIP.inn
  if(el.closest&&el.closest('.nci-rail')){x=r.left-6-b.width;y=r.top;if(x<8)x=r.right+6;if(y+b.height>innerHeight-8)y=innerHeight-8-b.height;if(y<8)y=8}
  TIP.style.left=Math.round(x+scrollX)+'px';TIP.style.top=Math.round(y+scrollY)+'px'}
 function hideTip(now){clearTimeout(tipTimer);var f=function(){if(tipFor)tipFor.removeAttribute('aria-describedby');tipFor=null;TIP.hidden=true};if(now)f();else tipTimer=setTimeout(f,180)}
-function tipTarget(t){if(!t||!t.closest)return null;if(t.closest('.ng-tg'))return null;var fm=t.closest('.fm');if(fm)return fm;var th=t.closest('thead th.f');if(th)return th;var td=t.closest('td.f');return td}
+function tipTarget(t){if(!t||!t.closest)return null;var tg=t.closest('.ng-tg');if(tg)return tg;var fm=t.closest('.fm');if(fm)return fm;var th=t.closest('thead th.f');if(th)return th;var td=t.closest('td.f');return td}
 tbl.addEventListener('mouseover',function(ev){var el=tipTarget(ev.target);if(el&&el!==tipFor)showTip(el,tipHtml(el))});
 tbl.addEventListener('mouseout',function(ev){var el=tipTarget(ev.target);if(el&&!(ev.relatedTarget&&(el.contains(ev.relatedTarget)||TIP.contains(ev.relatedTarget))))hideTip()});
 TIP.addEventListener('mouseenter',function(){clearTimeout(tipTimer)});
@@ -203,5 +206,35 @@ if(wpn){wpn.addEventListener('mouseover',function(ev){var b=slBox(ev.target);if(
 wpn.addEventListener('input',function(){if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sl'))TIP.innerHTML=sliderTip(tipFor);if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sub'))TIP.innerHTML=subTip(tipFor)})}
 var rst=document.getElementById('nci-reset');
 if(rst)rst.addEventListener('click',function(){setView(VIEW);GATE=true;render();hash()});
+
+
+/* rev112: one width rule, no measured pixels. The table lays itself out (auto layout); each column is as wide as its widest header or value, Mix takes the rest.
+   So sorting, Show All, search and expanding never move a column, every header carries a hidden copy of that column's distinct values from all rows (sizers),
+   including rows that are not shown. Widths are therefore content-relative (em/ch from the type itself) and scale with it. */
+function sizers(){var rowsAll=Array.prototype.slice.call(list.children);
+ Array.prototype.forEach.call(tbl.querySelectorAll('thead th'),function(th){
+  if(th.classList.contains('g-bar')||th.classList.contains('g-sp'))return;
+  var cn=th.classList.contains('g-cn'),sc=th.classList.contains('g-sc'),k=th.getAttribute('data-k');
+  var sel=cn?'th.g-cn':sc?'td.g-sc':'td.f[data-k="'+k+'"]',seen={},out=[];
+  function add(key,html,cls){if(seen[key])return;seen[key]=1;out.push('<span class="gz '+cls+'">'+html+'</span>')}
+  rowsAll.forEach(function(tr){var c=tr.querySelector(sel);if(!c)return;
+   if(cn){var a=c.querySelector('.g-n');if(!a)return;var ls=a.innerHTML.split(/<br\s*\/?>/i);
+    ls.forEach(function(l){add(l,'<span class="g-n">'+l+'</span>','gz-cn')});return}
+   var wrap=!cn&&!sc&&getComputedStyle(c).whiteSpace==='normal';
+   if(wrap){var tag=c.querySelector('i')?'i':'b';c.textContent.trim().split(/\s+/).forEach(function(w){add(tag+w,'<'+tag+'>'+esc(w)+'</'+tag+'>','')});return}
+   add(c.innerHTML.replace(/\d/g,'0'),c.innerHTML,sc?'gz-sc':'')});
+  var z=document.createElement('span');z.className='ng-sz';z.setAttribute('aria-hidden','true');z.innerHTML=out.join('');th.appendChild(z)})}
+/* Accordion: a small chevron inside the Comm. and Entrep. header cells opens and closes the group's input columns. */
+function chevrons(){var any=false;
+ Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f[data-cl]:not(.part)'),function(th){var cl=th.getAttribute('data-cl'),b=th.querySelector('.ng-tg');
+  if(!b){b=document.createElement('button');b.type='button';b.className='ng-tg';b.setAttribute('data-cl',cl);th.querySelector('.ng-h').appendChild(b)}
+  var o=!!OPEN[cl],nm=cl==='entre'?'Entrepreneurship':'Community',tip=(o?'Hide ':'Show ')+nm+' Inputs';if(o)any=true;
+  b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',tip);b.setAttribute('data-tip',tip);b.textContent=o?'\u2039':'\u203a'});
+ tbl.classList.toggle('has-open',any);var app=tbl.closest('.nci-app');if(app)app.classList.toggle('has-open',any);fitWrap()}
+/* Expanded groups stay inside the container; scroll inside the wrapper only if the table is wider than it. */
+var nwrap=tbl.closest('.ng-wrap');
+function fitWrap(){if(!nwrap)return;requestAnimationFrame(function(){nwrap.classList.toggle('is-scroll',tbl.classList.contains('has-open')&&tbl.getBoundingClientRect().width>nwrap.clientWidth+1)})}
+window.addEventListener('resize',fitWrap);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitWrap);
+sizers();columns();
 
 })();

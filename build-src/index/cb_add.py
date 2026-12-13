@@ -219,6 +219,6 @@ def build(page,e_unused,OUT):
         if os.path.basename(os.path.dirname(f))=='methodology': continue
         s=open(f,encoding='utf-8').read()
         if L in s or 'id="breakdown"' not in s: continue
-        s=s.replace('</head>',L+'</head>',1)
+        s=s.replace('<link rel="icon"',L+'<link rel="icon"',1) if '<link rel="icon"' in s else s.replace('</head>',L+'</head>',1)
         open(f,'w',encoding='utf-8').write(s)
     return r
