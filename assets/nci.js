@@ -19,7 +19,7 @@ function parse(){var h=location.hash.replace(/^#/,'');if(!h)return false;var ok=
  h.split('&').forEach(function(p){var kv=p.split('=');if(kv[0]==='v'&&VW[kv[1]]){setView(kv[1]);ok=true}
   if(kv[0]==='s'&&(kv[1]===''||SD[kv[1]]!=null)){SORT=kv[1]||'';ok=true}
   if(kv[0]==='o'&&kv[1]){kv[1].split(',').forEach(function(x){OPEN[x]=true});ok=true}
-  if(kv[0]==='w'&&kv[1]){kv[1].split(',').forEach(function(q){var a=q.split(':');if(a[0]==='gate'){GATE=a[1]!=='0';return}if(a[0] in SDEF&&!isNaN(+a[1])){SW[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true;return}if(a[0] in W&&!isNaN(+a[1])){W[a[0]]=Math.max(0,Math.min(40,+a[1]));CUSTOM=true}});ok=true}});
+  if(kv[0]==='w'&&kv[1]){kv[1].split(',').forEach(function(q){var a=q.split(':');if(a[0]==='gate'){GATE=a[1]!=='0';return}if(a[0] in SDEF&&!isNaN(+a[1])){SW[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true;return}if(a[0] in W&&!isNaN(+a[1])){W[a[0]]=Math.max(0,Math.min(100,+a[1]));CUSTOM=true}});ok=true}});
  if(CUSTOM)BASEW=clone(W);return ok}
 function clone(o){var r={};for(var k in o)r[k]=o[k];return r}
 function clusterVal(c,t){var ps=SB[t].p,sh=subShare(t),n=0,sw=0,acc=0;ps.forEach(function(p){var v=c.v[p.k];if(v==null)return;n++;sw+=sh[p.k];acc+=sh[p.k]*v});if(!n||n<(t==='e'?2:1))return null;return sw>0?acc/sw:null}
@@ -122,7 +122,8 @@ function view(){var t=fold(q&&q.value.trim()),rg=reg?reg.value:'',f=!!(t||rg),n=
  Array.prototype.forEach.call(list.children,function(tr){var ok=(!rg||tr.getAttribute('data-r')===rg)&&(!t||fold(tr.querySelector('.g-n').textContent).indexOf(t)>=0);
   if(ok)n++;var on=ok&&(f||ALL||n<=TOP);tr.hidden=!on;if(on)shown++});
  var by=SORT?' Ranked by '+SL[SORT]+' alone.':'';
- if(cnt)cnt.textContent=(f?(n+(n===1?' match.':' matches.')):(ALL?'All '+C.length+' countries and territories.':'Top '+TOP+' of '+C.length+' countries and territories.'))+by;
+ if(cnt){cnt.textContent=(f?(n+(n===1?' match.':' matches.')):(ALL?'All '+C.length+' countries and territories.':'Top '+TOP+' of '+C.length+' countries and territories.'));
+  if(by){cnt.appendChild(document.createElement('br'));cnt.appendChild(document.createTextNode(by.slice(1)))}}
  if(allb){allb.hidden=f;allb.textContent=ALL?'Show Top '+TOP:'Show All '+C.length}}
 if(q)q.addEventListener('input',view);if(reg)reg.addEventListener('change',view);
 if(allb)allb.addEventListener('click',function(){ALL=!ALL;view();if(!ALL)tbl.scrollIntoView({block:'start'})});

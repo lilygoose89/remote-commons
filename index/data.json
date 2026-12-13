@@ -4,7 +4,7 @@
  "lastChecked": "2026-12-12",
  "disclaimer": "Research, not legal, tax or immigration advice. Check official sources before acting.",
  "weights": {
-  "method": "Points out of 100 per view. Missing facts drop out and the rest renormalise. Weights marked decided are Lily Szabo’s; the rest are proposed starting weights. All four views are drafts.",
+  "method": "Points out of 100 per view. Missing facts drop out and the rest renormalise. Weights marked decided are Lily Szabo’s; the rest are proposed starting weights. All three views are drafts.",
   "defaultView": "visit",
   "internetGate": {
    "floorMbps": 50,
@@ -241,7 +241,7 @@
    }
   }
  },
- "scoring": "score = sum(weight x normalised value) / sum(weight of facts with data) x 100, per view. Stay visa: my 2023 Digital Nomad Visa Scoring System points, capped 0-100, no programme 0. Settle: deepest sourced step, unlimited renewals 0.6, permanent residence 0.85, citizenship path 1.0 (proposed, open to tuning), no programme 0, unclear missing. Other policy levers are yes/no facts (yes 1, no 0). Tax on foreign income: none 1, exempt under a remote work visa 0.9, remittance or territorial 0.7, special regime 0.6, worldwide if resident 0.2. Visitor Access = half Openness (share of all passports with visa-free, visa on arrival, e-visa or ETA entry) and half Default Stay (median stay of passports with a stated number of days, 30 days 50, 90 days 80, 180 days or more 100, straight line between; fewer than 3 such passports means No Data and Openness alone), Passport Index dataset, my method. Climate = mean of the 12 monthly Holiday Climate Index for cities values (0 to 100) in the main city, rounded to one decimal, divided by 100. Safety = plain average of whichever of these a country has, each 0 to 100: Safest Countries Index (TravelSafe Abroad, via World Population Review), Numbeo Safety Index, U.S. News public safety rank turned into 0 to 100. Internet = min(1, Mbps/400), gate at 50 Mbps. Community Score = 50% Who’s There, 20% Coliving, 20% Coworking, 5% association, 5% festival. Entrepreneurship = equal fifths of StartupBlink Quantity (log scale), startup or founder visa, talent visa, B-READY Business Entry / 100, foreign ownership open. Values shown but not scored: income floor, fees, longest stay, tax treaties, MIPEX, remote work on a tourist stay, short-stay tax. Provisional below 80% of a view’s weight with data.",
+ "scoring": "score = sum(weight x normalised value) / sum(weight of facts with data) x 100, per view. Stay visa: my 2023 Digital Nomad Visa Scoring System points, capped 0-100, no programme 0. Settle: deepest sourced step, unlimited renewals 0.6, permanent residence 0.85, citizenship path 1.0 (proposed, open to tuning), no programme 0, unclear missing. Other policy levers are yes/no facts (yes 1, no 0). Tax on foreign income: none 1, exempt under a remote work visa 0.9, remittance or territorial 0.7, special regime 0.6, worldwide if resident 0.2. Visitor Access = half Openness (share of all passports with visa-free, visa on arrival, e-visa or ETA entry) and half Default Stay (median stay of passports with a stated number of days, 30 days 50, 90 days 80, 180 days or more 100, straight line between; fewer than 3 such passports means No Data and Openness alone), Passport Index dataset, my method. Climate = mean of the 12 monthly Holiday Climate Index for cities values (0 to 100) in the highest-ranked Nomad List city, or the capital where Nomad List has no city, rounded to one decimal, divided by 100. Safety = plain average of whichever of these a country has, each 0 to 100: Safest Countries Index (TravelSafe Abroad, via World Population Review), Numbeo Safety Index, U.S. News public safety rank turned into 0 to 100. Internet = min(1, Mbps/400), gate at 50 Mbps. Community Score = 50% Who’s There, 20% Coliving, 20% Coworking, 5% association, 5% festival. Entrepreneurship = equal fifths of StartupBlink Quantity (log scale), startup or founder visa, talent visa, B-READY Business Entry / 100, foreign ownership open. Values shown but not scored: income floor, fees, longest stay, tax treaties, MIPEX, remote work on a tourist stay, short-stay tax. Provisional below 80% of a view’s weight with data.",
  "topChanges": "priority = (best peer normalised value - country normalised value) x factor weight x number of peers ahead, for policy levers only",
  "countries": [
   {
@@ -3233,14 +3233,14 @@
      "lastChecked": "2026-12-12"
     },
     "stay_visa": {
-     "value": 6,
-     "display": "No, up to 6 Months",
-     "normalised": 0.0,
+     "value": 24,
+     "display": "Yes, up to 24 Months",
+     "normalised": 1.0,
      "scored": true,
-     "note": "Digital Nomad Visitor Visa: 6 months, multiple-entry visitor visa, so 6 months in total with renewals. From my Nomad Visa Directory, read on an official page on 3 Dec 2026. Shown, not scored: whether a remote work visa exists and how long it allows in total, including renewals. No, 0.",
-     "source": "https://www.boca.gov.tw/cp-158-7718-c0382-2.html",
+     "note": "Digital Nomad Visitor Visa: six months, multiple entries, and extensions may be granted for a total stay of up to two years, so 24 months in total with renewals. Read on the official National Development Council page on 13 Dec 2026. Shown, not scored: whether a remote work visa exists and how long it allows in total, including renewals. Yes, 100.",
+     "source": "https://foreigntalentact.ndc.gov.tw/en/Content_List.aspx?n=577532E67D4448BB",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-13"
     },
     "set_family": {
      "value": "Yes",
@@ -3283,14 +3283,14 @@
      "lastChecked": "2026-12-12"
     },
     "stay_months": {
-     "value": 6,
-     "display": "6 Months",
+     "value": 24,
+     "display": "24 Months",
      "normalised": null,
      "scored": false,
-     "note": "Longest total stay on the remote work visa, including renewals. Shown, not scored. Digital Nomad Visitor Visa: 6 months, multiple-entry visitor visa, so 6 months in total with renewals. From my Nomad Visa Directory, read on an official page on 3 Dec 2026.",
-     "source": "https://www.boca.gov.tw/cp-158-7718-c0382-2.html",
+     "note": "Longest total stay on the remote work visa, including renewals. Shown, not scored. Digital Nomad Visitor Visa: six months, multiple entries, and extensions may be granted for a total stay of up to two years, so 24 months in total with renewals. Read on the official National Development Council page on 13 Dec 2026.",
+     "source": "https://foreigntalentact.ndc.gov.tw/en/Content_List.aspx?n=577532E67D4448BB",
      "verified": false,
-     "lastChecked": "2026-12-12"
+     "lastChecked": "2026-12-13"
     },
     "set_renew": {
      "value": "Yes",
