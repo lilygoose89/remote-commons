@@ -415,3 +415,26 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .nci-tbl thead th.g-cn.ng-s{padding:0}
 .nci-tbl thead th.g-cn.ng-s .ng-h{min-height:0}
 .nci-tbl thead th.g-cn.ng-s .ng-hk{display:block;width:100%;padding:.45rem .5rem;text-align:left}
+
+/* phone layout: below 760px a row shows only the rank, the country and the score bar; every raw data column and the score number are hidden. Tapping a row opens the country page. Desktop (1024px and up) is untouched. */
+.nci-desknote{display:none}
+@media(max-width:759.98px){
+ .nci-desknote{display:block;margin:0 0 var(--space-2);color:var(--meta)}
+ .nci-tbl{table-layout:fixed;width:100%}
+ .nci-tbl .g-sc{display:none}
+ .nci-tbl thead th.g-sc{display:table-cell}
+ .nci-tbl tbody .g-bar{display:table-cell}
+ .nci-tbl thead th.g-rk{width:12%}
+ .nci-tbl thead th.g-cn{width:46%}
+ .nci-tbl thead th.g-sc{width:42%;padding:0}
+ .nci-tbl thead th.g-sc .ng-hk{display:block;width:100%;text-align:left;padding:var(--space-2) var(--space-3)}
+ .nci-tbl thead th.g-cn.ng-s .ng-hk{padding:var(--space-2) var(--space-2)}
+ .nci-tbl thead th.ng-s .ng-hk::after{content:"";display:inline-block;width:.375rem;height:.25rem;margin-left:var(--space-1);vertical-align:.1em;background:rgba(0,39,43,.3);clip-path:polygon(0 0,100% 0,50% 100%)}
+ .nci-tbl thead th.ng-s[aria-sort="descending"] .ng-hk::after{background:var(--ink)}
+ .nci-tbl thead th.ng-s[aria-sort="ascending"] .ng-hk::after{background:var(--ink);clip-path:polygon(50% 0,100% 100%,0 100%)}
+ .nci-tbl tbody td.g-bar{padding-inline:var(--space-3)}
+ .nci-tbl tbody .g-bar .nci-stack{width:100%}
+ .nci-tbl tbody tr.gr>*{padding-block:var(--space-3)}
+ .nci-tbl tbody tr.gr{min-height:3rem}
+ .g-cn small{max-width:100%}
+}

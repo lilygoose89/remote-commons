@@ -7,3 +7,10 @@
 - No weight presets Lily did not ask for (for example "Policy Only").
 - Keep the controls area free of helper or explanatory lines. If a view needs explaining, put it in a light hover info box.
 - Relative spacing: use %, rem, flex or grid fractions for spacing and sizing, never fixed pixel values, so the layout stays smooth and consistent.
+
+## Index on Phones
+
+- Below 760px, each Index row shows only the rank, the country and the score bar. Every raw data column and the score number are hidden; the raw data lives on the country page, which opens when a row is tapped. There is no expand and no copy feature on phones.
+- One quiet line above the table says the full table is best viewed on desktop.
+- The Score header stays above the bars so the list can still be sorted by score, and Country sorts A to Z. Sorting never changes widths or layout.
+- Tablet widths from 760px to 1023px keep the earlier compact list, and the desktop table from 1024px is unchanged.
