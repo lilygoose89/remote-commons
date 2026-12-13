@@ -1787,6 +1787,16 @@
      "verified": true,
      "lastChecked": "2026-12-12"
     },
+    "founder_visa": {
+     "value": "Golden visa, Entrepreneurs category",
+     "display": "Yes, Golden visa, Entrepreneurs category",
+     "normalised": 1.0,
+     "scored": true,
+     "note": "Dedicated startup or founder route: Golden visa, Entrepreneurs category, from the official UAE government platform. Eligible categories include “Entrepreneurs | 5 years | Proof of innovative or technical projects, documents proving project value, letter from a business incubator or relevant authority in the emirate”. The investor categories are listed separately. The earlier coding treated the Golden visa as a general route only (founder_route). Checked 2026-12-13.",
+     "source": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/golden-visa",
+     "verified": true,
+     "lastChecked": "2026-12-13"
+    },
     "healthcare": {
      "value": 70.8,
      "display": "Index 70.8",
@@ -18252,6 +18262,16 @@
      "source": "https://www.state.gov/reports/2025-investment-climate-statements/latvia",
      "verified": true,
      "lastChecked": "unchecked"
+    },
+    "founder_visa": {
+     "value": "Residence permit for innovative product creation or development (start-up activities)",
+     "display": "Yes, Residence permit for innovative product creation or development (start-up activities)",
+     "normalised": 1.0,
+     "scored": true,
+     "note": "Dedicated startup or founder route: residence permit for a person who intends to create or develop innovative products (start-up activities), from the Office of Citizenship and Migration Affairs: “The documents you must submit if you wish to obtain a residence permit in the Republic of Latvia as a person who intends to carry out activities in order to create or develop innovative products in the Republic of Latvia”. The OCMA also says the first of its video guides “is designed to explain how a start-up founder can obtain a residence permit in Latvia”. Checked 2026-12-13.",
+     "source": "https://www.pmlp.gov.lv/en/innovative-product-creation-or-development-start-activities",
+     "verified": true,
+     "lastChecked": "2026-12-13"
     },
     "healthcare": {
      "value": 63.7,
