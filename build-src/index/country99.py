@@ -6,7 +6,7 @@ _CB_EW={
  'english':('English Proficiency','How well people in the country speak English, 0 to 100. Higher is better. For most countries it is the EF English Proficiency Index 2026 score divided by 8, since EF scores run to 800. Places where English is the most common first language get 100.'),
  'walk':('Walkability','Share of urban residents within a 15-minute walk of key services, 0 to 100, from the UN SDSN pedestrian accessibility indicators. Higher is more walkable.')}
 def _cb_ew_tw(k):
-    if k=='walk': return 'A bonus in Visit only: a score above %d adds up to %d points. A missing or low score never lowers a country.'%(round(100*WALK_BONUS_FROM),WALK_BONUS)
+    if k=='walk': return 'Shown for reference. It has no weight in any view.'
     return 'Worth %g of %g points in Visit.'%(VIEWS['visit'][k],sum(VIEWS['visit'].values()))
 _cb_row99=_cb_row
 def _cb_row(k,c,X,SL):

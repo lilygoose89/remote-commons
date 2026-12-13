@@ -1,5 +1,5 @@
 {
- "note": "Weights are points out of 100 per view. The weights block is a slot: survey-derived weights replace it when they land (see weights_source).",
+ "note": "Weights are points out of 100 per view, from four published sources (see weights_source). A column with no value takes the median of the countries that have it (missing_fill).",
  "order": [
   "visit",
   "stay",
@@ -12,17 +12,17 @@
  },
  "weights": {
   "visit": {
-   "community": 23,
-   "cost": 18,
-   "internet": 14,
-   "safety": 9,
-   "nature": 9,
-   "english": 9,
+   "community": 8,
+   "cost": 34,
+   "internet": 11,
+   "safety": 22,
+   "nature": 15,
+   "english": 2,
    "walk": 0,
-   "flights": 5,
+   "flights": 0,
    "visafree": 5,
    "clarity": 0,
-   "health": 4,
+   "health": 3,
    "stay": 0,
    "visa": 0,
    "ladder": 0,
@@ -30,68 +30,71 @@
    "settle": 0,
    "tax": 0,
    "bank": 0,
-   "entre": 4
+   "entre": 0
   },
   "stay": {
-   "community": 18,
-   "cost": 18,
-   "internet": 12,
-   "safety": 8,
-   "nature": 8,
-   "english": 0,
-   "walk": 0,
-   "flights": 3,
-   "visafree": 0,
-   "clarity": 0,
-   "health": 3,
-   "stay": 0,
-   "visa": 20,
-   "ladder": 0,
-   "mipex": 0,
-   "settle": 0,
-   "tax": 6,
-   "bank": 2,
-   "entre": 2
-  },
-  "settle": {
-   "community": 8,
-   "cost": 14,
-   "internet": 8,
-   "safety": 18,
-   "nature": 3,
-   "english": 0,
+   "community": 7,
+   "cost": 31,
+   "internet": 10,
+   "safety": 19,
+   "nature": 14,
+   "english": 1,
    "walk": 0,
    "flights": 0,
    "visafree": 0,
    "clarity": 0,
-   "health": 18,
+   "health": 3,
    "stay": 0,
-   "visa": 0,
-   "ladder": 20,
+   "visa": 5,
+   "ladder": 0,
    "mipex": 0,
    "settle": 0,
-   "tax": 6,
-   "bank": 2,
-   "entre": 3
+   "tax": 5,
+   "bank": 5,
+   "entre": 0
+  },
+  "settle": {
+   "community": 7,
+   "cost": 31,
+   "internet": 10,
+   "safety": 19,
+   "nature": 14,
+   "english": 1,
+   "walk": 0,
+   "flights": 0,
+   "visafree": 0,
+   "clarity": 0,
+   "health": 3,
+   "stay": 0,
+   "visa": 0,
+   "ladder": 5,
+   "mipex": 0,
+   "settle": 0,
+   "tax": 5,
+   "bank": 5,
+   "entre": 0
   }
  },
  "weights_source": {
-  "status": "current working weights (Lily set the Visit core on 12 Dec 2026; the rest are my proposed starting weights)",
+  "status": "four-source weights computed 13 Dec 2026; tax, bank and the Settle path are editorial",
   "decided": {
-   "visit": [
-    "community",
-    "cost",
-    "english",
-    "flights",
-    "internet",
-    "nature",
-    "safety",
-    "visafree",
-    "walk"
+   "visit": [],
+   "stay": [],
+   "settle": []
+  },
+  "editorial": {
+   "stay": [
+    "tax",
+    "bank"
+   ],
+   "settle": [
+    "ladder",
+    "tax",
+    "bank"
    ]
   },
-  "method": null,
-  "evidence": null,
+  "method": "Each source’s factors are mapped to Index columns and ranked (ties share the average rank); the four rankings are combined with a Borda count (partial-list average-score treatment, arXiv:1405.7714 section 4, sources equal); the order becomes weights by rank-order centroid weighting (Barron & Barrett 1996, Management Science 42(11):1515-1523), scaled to 100 and rounded by largest remainder. Stay and Settle scale the survey part to 90 and add tax 5 and bank 5 (and Settle path 5) as editorial weights.",
+  "evidence": "Grider 2022 Global Digital Nomad Study (Digital Nomad Nation 2025, p.365); Bruns & Lee 2023 Digital Nomad Visa Whitepaper (p.22); Flatio Digital Nomad Report 2023 (p.6); Cook & Hannonen 2026, Annals of Tourism Research 116, 104066 (pp.1, 10). Working in the methodology below the Index table.",
   "last_changed": "2026-12-13"
  },
  "groups": [
@@ -293,7 +296,7 @@
   ],
   "fact": "walk",
   "view": "visit",
-  "max_points": 3,
+  "max_points": 0,
   "from": 0.5
  },
  "internet": {
@@ -308,9 +311,9 @@
  ],
  "rounding": "half_up",
  "vnote": {
-  "visit": "Visit ranks where you can land on a tourist entry and work for up to about three months. It values community, cost, internet, safety, climate, English proficiency, walkability, flights and how open its visitor rules are. Its bias: popular hubs and easy entry do well, and visas and residency do not count.",
-  "stay": "Stay ranks where you can live and work on a remote work visa. I score each country’s best programme with my 2023 Digital Nomad Visa Scoring System, which rewards visas that are easy to get, open to everyone and multiple entry, alongside daily life, tax and banking. A country with no programme scores 0 for the visa. Its bias: countries without a programme fall, however good daily life is. Provisional. My Nomad Visa Database is still being filled in, so these scores will change.",
-  "settle": "Settle ranks where a remote worker can stay indefinitely. Its visa factor is the deepest step you can reach without starting over: unlimited renewals, permanent residence or a path to citizenship. Health care and safety weigh more here. Its bias: it rewards formal paths and stability over a lively scene."
+  "visit": "Visit ranks where you can land on a tourist entry and work for up to about three months. It values cost, safety, climate, internet, community, how open its visitor rules are, health care and English proficiency. Its bias: low-cost, safe places with a good climate do well, and visas and residency do not count.",
+  "stay": "Stay ranks where you can live and work on a remote work visa. I score each country’s best programme with my 2023 Digital Nomad Visa Scoring System, which rewards visas that are easy to get, open to everyone and multiple entry, alongside daily life, tax and banking. A country with no programme scores 0 for the visa. Its bias: daily life decides it, because the visa itself carries 5 of 100 points, so a country with no programme loses only those points. Provisional. My Nomad Visa Database is still being filled in, so these scores will change.",
+  "settle": "Settle ranks where a remote worker can stay indefinitely. Its visa factor is the deepest step you can reach without starting over: unlimited renewals, permanent residence or a path to citizenship. No source I use ranks settling, so Settle weights daily life the way Stay does, and the path counts for a small, editorial 5 of 100 points. Its bias: like Stay, daily life decides it, and a formal path adds only a little."
  },
  "vshort": {
   "visit": "Where you can land on a tourist entry and work for up to three months.",
@@ -318,8 +321,14 @@
   "settle": "Where a remote worker can stay indefinitely, on a path to residence or citizenship."
  },
  "vbias": {
-  "visit": "Its bias: popular hubs and easy entry do well, and visas and residency do not count.",
-  "stay": "Its bias: countries without a programme fall, however good daily life is.",
-  "settle": "Its bias: it rewards formal paths and stability over a lively scene."
+  "visit": "Its bias: low-cost, safe places with a good climate do well, and visas and residency do not count.",
+  "stay": "Its bias: daily life decides it, because the visa itself carries 5 of 100 points.",
+  "settle": "Its bias: like Stay, daily life decides it, and a formal path adds only a little."
+ },
+ "missing_fill": {
+  "method": "median",
+  "citation": "OECD/JRC Handbook on Constructing Composite Indicators, 2008, ISBN 978-92-64-04345-9, doi 10.1787/9789264043466-en, printed pp.24 and 55-56",
+  "last_checked": "2026-12-13",
+  "note": "A weighted group with no value takes the median of the countries that have the group. Coverage and Provisional count only real data. Groups in coverage_optional (Flights) are never filled."
  }
 }

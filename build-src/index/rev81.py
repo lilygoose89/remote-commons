@@ -33,7 +33,7 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
 # Cache-busting versions for the Index page's own assets; bump the number when that file changes.
-INDEX_ASSET_V={'index.css':'134','nci.js':'134'}
+INDEX_ASSET_V={'index.css':'135','nci.js':'135'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={
@@ -692,3 +692,4 @@ exec(open(os.path.join(HERE,'rev104_111.py'),encoding='utf-8').read())  # rev104
 exec(open(os.path.join(HERE,'saveview.py'),encoding='utf-8').read())  # save-your-view invite and results page
 exec(open(os.path.join(HERE,'live99.py'),encoding='utf-8').read())  # Index page presentation, rev99q to rev111
 exec(open(os.path.join(HERE,'country99.py'),encoding='utf-8').read())  # country pages, rev99q to rev111
+exec(open(os.path.join(HERE,'weights126.py'),encoding='utf-8').read())  # four-source weights: median-aware bar, methodology text, data.json notes

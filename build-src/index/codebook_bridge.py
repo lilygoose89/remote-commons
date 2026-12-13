@@ -19,7 +19,7 @@ if os.environ.get('NCI_LEGACY')!='1':
     THR['internet']=float(INTERNET_ZERO)   # weak-value cue: at or under the zero point
     VNOTE.update(_V['vnote']); VSHORT.update(_V['vshort']); VBIAS.update(_V['vbias'])
     def load():
-        codes,raw=CB.build_raw(CBK)
+        codes,raw=CB.build_raw(CBK); CB.compute_medians(CBK,raw)
         C={c['code']:dict(name=c['name'],region=c['region'],f={}) for c in CBK['countries']}
         return C,J(NCI+'/model.json'),J(NCI+'/metrics.json'),codes,raw
     def avail(rc,g): return CB.avail(CBK,rc,g)

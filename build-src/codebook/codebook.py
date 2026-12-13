@@ -153,9 +153,23 @@ def half_up(x):
 def avail(cb,rc,g):
     ks=[k for k in g['f'] if k in rc and rc[k].get('norm') is not None]
     return ks if len(ks)>=cb['views']['min_parts'].get(g['k'],1) else []
+def compute_medians(cb,raw):
+    """Median of each group's 0 to 1 value over the countries that have the group (missing_fill, OECD/JRC Handbook 2008). Stored in cb['medians']."""
+    import statistics
+    V=cb['views']; cb['medians']={}
+    if (V.get('missing_fill') or {}).get('method')!='median': return cb['medians']
+    for g in V['groups']:
+        if g['k'] in V.get('bonus',{}).get('groups',[]): continue
+        vals=[]
+        for rc in raw.values():
+            ks=avail(cb,rc,g)
+            if ks: vals.append(sum(_q(rc[k]['norm']) for k in ks)/len(ks))
+        if vals: cb['medians'][g['k']]=round(statistics.median(vals),6)
+    return cb['medians']
 def score(cb,rc,gw,only=None,view=None):
-    """Weighted mean of the points a country has, times 100 (half-up). Returns (score, coverage %)."""
-    V=cb['views']; bonus=V.get('bonus',{}); got=av=al=0.0
+    """Weighted mean of the points a country has, times 100 (half-up). A group with no value takes cb['medians'] when missing_fill is median,
+    so the weight stays in the score; coverage still counts only real data. Returns (score, coverage %)."""
+    V=cb['views']; bonus=V.get('bonus',{}); got=av=al=0.0; med=cb.get('medians') or {}
     for g in V['groups']:
         if only and g['k'] not in only: continue
         if g['k'] in bonus.get('groups',[]): continue
@@ -164,9 +178,14 @@ def score(cb,rc,gw,only=None,view=None):
         ks=avail(cb,rc,g)
         if not ks and g['k'] in V['coverage_optional']: continue
         al+=w
-        if not ks: continue
+        if not ks:
+            if med:
+                m=med.get(g['k'])
+                if m is None: al-=w
+                else: got+=w*m
+            continue
         av+=w; got+=w*sum(_q(rc[k]['norm']) for k in ks)/len(ks)
-    s=half_up(100*got/av) if av else None
+    s=half_up(100*got/(al if med else av)) if av else None
     if s is not None and only is None and view==bonus.get('view'):
         s=min(100,half_up(s+bonus_points(cb,rc)))
     return s,(half_up(100*av/al) if al else 0)
