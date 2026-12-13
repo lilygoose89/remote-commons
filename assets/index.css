@@ -206,9 +206,12 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 
 /* Expanded groups: the table takes the page width instead of the narrower reading column, and the added columns use tight content-fit */
 @media(min-width:1024px){
- .nci-app.has-open:not(.w-open) .nci-rank>.ng-wrap{--bw:min(calc(100vw - 2.5rem),96rem);width:var(--bw);margin-inline:calc((100% - var(--bw))/2)}
- .nci-tbl.has-open thead th.part .ng-hk{padding-inline:.125rem;font-size:.68rem}
- .nci-tbl.has-open td.part{padding-inline:.125rem}
+ .nci-app.has-open:not(.w-open) .nci-rank>.ng-wrap{--bw:min(calc(100vw - 1.5rem),96rem);width:var(--bw);margin-inline:calc((100% - var(--bw))/2)}
+ .nci-tbl.has-open{--mix-min:3.5rem}
+ .nci-tbl.has-open thead th.part .ng-hk{padding-inline:.1rem;font-size:.62rem}
+ .nci-tbl.has-open thead th.part .ng-hk::after{margin-left:.15rem}
+ .nci-tbl.has-open td.part{padding-inline:.1rem;font-size:.66rem}
+ .nci-tbl.has-open thead th.part .gz{padding-inline:.1rem;font-size:.66rem}
 }
 
 /* Below 1024px: rank, country and score; the data columns are desktop only */

@@ -221,8 +221,7 @@ function sizers(){var rowsAll=Array.prototype.slice.call(list.children);
    add(c.innerHTML.replace(/\d/g,'0'),c.innerHTML,sc?'gz-sc':'')});
   var z=document.createElement('span');z.className='ng-sz';z.setAttribute('aria-hidden','true');z.innerHTML=out.join('');th.appendChild(z)})}
 /* The group band: a slim row above the header, one cell per expandable group, spanning the group's visible columns. */
-var BAND=null;
-function band(){var thead=tbl.tHead;if(!BAND){BAND=document.createElement('tr');BAND.className='ng-band';thead.insertBefore(BAND,thead.firstChild);tbl.classList.add('has-band')}
+function band(){var thead=tbl.tHead,BAND=thead.querySelector('tr.ng-band');if(!BAND){BAND=document.createElement('tr');BAND.className='ng-band';thead.insertBefore(BAND,thead.firstChild);tbl.classList.add('has-band')}
  var hr=thead.querySelector('tr:not(.ng-band)');
  var hs=Array.prototype.filter.call(hr.children,function(x){return x.tagName==='TH'&&!x.classList.contains('off')&&!x.classList.contains('g-sp')});
  var out=[],gap=0,i=0,any=false;
