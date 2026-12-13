@@ -30,7 +30,7 @@ function gmed(k){if((k==='community'||k==='entre')&&!subsDefault()){var key=k+JS
 function score(c){var got=0,av=0,al=0,tg={};G.forEach(function(g){var w=W[g.k];if(!w)return;if(CO.indexOf(g.k)>=0&&!g.f.some(function(k){return c.v[k]!=null}))return;al+=w;var n=0,t=0,val=null;if((g.k==='community'||g.k==='entre')&&!subsDefault()){val=clusterVal(c,g.k==='community'?'c':'e')}else{g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});if(n&&n>=(MP[g.k]||1))val=t/n}if(val!=null)av+=w;else val=gmed(g.k);if(val==null){al-=w;return}got+=w*val;tg[g.t]=(tg[g.t]||0)+w*val});var s=av?Math.round(100*got/al):null,bon=0;if(BO.view&&VIEW===BO.view&&s!=null){var wk=c.v[BO.fact];bon=wk!=null?BO.max*Math.max(0,wk-BO.from)/(1-BO.from):0;var s2=Math.min(100,Math.round(s+bon));bon=s2-s;s=s2;if(bon&&al)tg.Given=(tg.Given||0)+bon/100*al}return {s:s,cov:al?Math.round(100*av/al):0,av:al,tg:tg}}
 var tbl=document.getElementById('nci-tbl');var list=document.getElementById('nci-list');var rows={};Array.prototype.forEach.call(list.children,function(tr){rows[tr.getAttribute('data-c')]=tr});
 var cols=Array.prototype.slice.call(tbl.querySelectorAll('.f'));
-var HEAD={};Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){HEAD[th.getAttribute('data-k')]={full:th.getAttribute('data-full'),def:th.getAttribute('data-def'),g:th.getAttribute('data-g')}});
+var HEAD={};Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){HEAD[th.getAttribute('data-k')]={full:th.getAttribute('data-full'),def:th.getAttribute('data-def'),after:th.getAttribute('data-after')||'',nowt:th.hasAttribute('data-nowt'),g:th.getAttribute('data-g')}});
 function round1(x){return Math.round(x*10)/10}
 function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),part=el.classList.contains('part'),cl=el.getAttribute('data-cl');el.classList.toggle('off',(el.classList.contains('ph')||g==='walk')?VIEW!=='visit':(!(W[g]>0)||(part&&!OPEN[cl])))});
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-w'),function(el){el.textContent=round1(W[el.getAttribute('data-g')]||0)});
@@ -38,7 +38,7 @@ function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),par
  chevrons()}
 function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  G.forEach(function(g){var w=W[g.k];if(!w)return;var n=g.f.filter(function(k){return c.v[k]!=null}).length;if(n&&n>=(MP[g.k]||1))ng[g.k]=n});
- Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.querySelector('i[aria-label="No Data"]')?'No Data':td.textContent.trim(),t=c.n+' \u00b7 '+h.full+': '+val+(td.getAttribute('data-mean')?', '+td.getAttribute('data-mean'):'')+'.';
+ Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.classList.contains('nd')?'No Data':td.textContent.trim(),t=td.getAttribute('data-tip')||(c.n+' \u00b7 '+h.full+': '+(val==='No Data'?'\u2014':val)+'.');
   if(val==='No Data'){var wm=W[g]||0,md=gmed(g);if(g==='walk'||!wm)t+=' Not scored.';else if(td.classList.contains('part'))t+=' Left out of this input; the other inputs share its weight.';else if(ng[g])t+=' Left out; the other facts in this column share its weight.';else if(md!=null)t+=' The score uses the median for this column, '+round1(md*100)+' out of 100. Adds '+round1(wm*md*100/av)+' points. Weight '+round1(wm)+'.';else t+=' Left out of the score.'}
   else{var w=W[g]||0,pts=null,wt=null;
    if(k==='comm_score'){if(ng[g]){pts=w*c.v[k]*100/av;wt=w}}
@@ -168,14 +168,11 @@ var tipFor=null,tipTimer=null,DESK=window.matchMedia('(min-width:1024px)');
 function esc(t){return String(t==null?'':t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 function srcLine(el){var n=el.getAttribute('data-src'),u=el.getAttribute('data-surl'),ck=el.getAttribute('data-ck');if(!n)return '';return 'Source: '+(u?'<a href="'+esc(u)+'" rel="noopener">'+esc(n)+'</a>':esc(n))+(ck?(ck==='Unchecked'?' \u00b7 Unchecked':' \u00b7 Checked '+esc(ck)):'')}
 function WT(){var t=0;for(var q in W)t+=W[q]||0;return t}
-function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line;
+function headTip(th){var k=th.getAttribute('data-k'),h=HEAD[k],w=W[h.g]||0,line=h.def;
  if(th.classList.contains('ph')){return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>The data is coming.</span>'}
- if(k==='walk'){return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(h.def+' Shown for reference. It has no weight in any view.')+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
- if(th.classList.contains('part')){line=h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of '+round1(WT())+' in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.'}
- else line=h.def+' Weight '+round1(w)+' of '+round1(WT())+' in this view.';
- if(k==='visa_wp')line+=' Provisional. My Nomad Visa Database is still being filled in, so these scores will change.';
- if(k==='tax_cat')line+=' Steps, lowest to highest: 1/5 taxed on worldwide income if resident, 2/5 special regime for newcomers, 3/5 remittance basis or territorial, 4/5 exempt under a remote work visa, 5/5 no personal income tax.';
- if(k==='nomad_event'&&h.def)line=h.def+' '+line;
+ if(th.classList.contains('part')){line+=' '+(h.g==='entre'?'One of the Entrepreneurship inputs. The group weight of '+round1(w)+' of '+round1(WT())+' in this view is shared equally across the inputs a country has.':'An input to the Community score. It is shown here and not scored on its own.')}
+ else if(!h.nowt)line+=' Weight '+round1(w)+' of '+round1(WT())+' in this view.';
+ if(h.after)line+=' '+h.after;
  return '<b class="ng-tip-h">'+esc(h.full)+'</b><span>'+esc(line)+'</span><span class="ng-tip-s">'+srcLine(th)+'</span>'}
 function tipHtml(el){if(el.classList.contains('ng-tg'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-tip'))+'</b>';if(el.classList.contains('fm'))return '<b class="ng-tip-h">'+esc(el.getAttribute('data-note'))+'</b>';return el.tagName==='TH'?headTip(el):cellTip(el)}
 function cellTip(td){var t=td._tip||'';var i=t.indexOf('. ');var first=i<0?t:t.slice(0,i),pts=i<0?'':t.slice(i+2);

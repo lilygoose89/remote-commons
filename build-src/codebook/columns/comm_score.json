@@ -27,6 +27,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "val",
   "missing": "last"
  },
  "rank": null,
@@ -35,9 +36,24 @@
   "url": "#sources"
  },
  "text": {
-  "header_hover": "My 0 to 100 score from Who’s There, Coliving, Coworking, Nomad Association and Nomad Festival.",
+  "header_hover": "My 0 to 100 score from Who’s There, Coliving, Coworking, Nomad Association and Nomad Festival, weighted {community_weights}.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 8,
+  "role": "cluster",
+  "cluster": "community",
+  "head_label": "Comm."
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%d",
+  "of": "val",
+  "round": true
+ }
 }

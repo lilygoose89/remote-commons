@@ -11,15 +11,19 @@
  "codes": {
   "Yes": {
    "show": "Yes",
-   "meaning": "Yes",
-   "num": 1.0,
-   "points": 1.0
+   "meaning": "foreigners may own businesses outside a few sensitive sectors",
+   "points": 1.0,
+   "step": null,
+   "gloss": "",
+   "num": 1.0
   },
   "No, Restricted in Several Sectors": {
-   "show": "No, Restricted in Several Sectors",
-   "meaning": "No, Restricted in Several Sectors",
-   "num": 0.0,
-   "points": 0.0
+   "show": "No",
+   "meaning": "restricted in several sectors",
+   "points": 0.0,
+   "step": null,
+   "gloss": "",
+   "num": 0.0
   }
  },
  "missing": {
@@ -32,6 +36,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "points",
   "missing": "last"
  },
  "rank": null,
@@ -41,8 +46,19 @@
  },
  "text": {
   "header_hover": "Whether foreigners may own businesses outside a few sensitive sectors.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}, {meaning}.",
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "not yet researched"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 19,
+  "role": "part",
+  "cluster": "entre"
+ },
+ "display": {
+  "kind": "steps"
+ }
 }

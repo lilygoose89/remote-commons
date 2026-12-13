@@ -3,7 +3,7 @@
  "label": "Association",
  "full": "Nomad Association",
  "tag": "Community",
- "group": null,
+ "group": "community",
  "measures": "A national digital nomad association: Strong, Partial or Absent.",
  "raw": {
   "type": "category"
@@ -11,21 +11,27 @@
  "codes": {
   "Absent": {
    "show": "Absent",
-   "meaning": "Absent",
-   "num": 0.0,
-   "points": 0.0
+   "meaning": "none found in my search",
+   "points": 0.0,
+   "step": null,
+   "gloss": "",
+   "num": 0.0
   },
   "Partial": {
    "show": "Partial",
-   "meaning": "Partial",
-   "num": 0.5,
-   "points": 0.5
+   "meaning": "shown only by a LinkedIn page or post, or its site shows no recent dated activity",
+   "points": 0.5,
+   "step": null,
+   "gloss": "",
+   "num": 0.5
   },
   "Strong": {
    "show": "Strong",
-   "meaning": "Strong",
-   "num": 1.0,
-   "points": 1.0
+   "meaning": "its own website with dated activity in the last year",
+   "points": 1.0,
+   "step": null,
+   "gloss": "",
+   "num": 1.0
   }
  },
  "missing": {
@@ -38,6 +44,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "points",
   "missing": "last"
  },
  "rank": null,
@@ -47,9 +54,20 @@
  },
  "text": {
   "header_hover": "A national digital nomad association: Strong, Partial or Absent.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}, {meaning}.",
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
  "calls": [],
- "part_name": "Nomad Association"
+ "part_name": "Nomad Association",
+ "grid": {
+  "order": 12,
+  "role": "part",
+  "cluster": "community"
+ },
+ "display": {
+  "kind": "steps"
+ }
 }

@@ -38,6 +38,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "num",
   "missing": "last"
  },
  "rank": null,
@@ -47,8 +48,19 @@
  },
  "text": {
   "header_hover": "The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival, or with an e-visa or ETA.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}{detail}.",
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "fewer than three passports have a stated number of days, or no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 20,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "days"
+ }
 }

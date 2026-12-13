@@ -3,7 +3,7 @@
  "label": "Festival",
  "full": "Nomad Festival",
  "tag": "Community",
- "group": null,
+ "group": "community",
  "measures": "Counts recurring nomad festivals, plus summits, conferences and similar gatherings. Partial means it is not shown to recur.",
  "raw": {
   "type": "category"
@@ -11,21 +11,27 @@
  "codes": {
   "Absent": {
    "show": "Absent",
-   "meaning": "Absent",
-   "num": 0.0,
-   "points": 0.0
+   "meaning": "none found in my search",
+   "points": 0.0,
+   "step": null,
+   "gloss": "",
+   "num": 0.0
   },
   "Partial": {
    "show": "Partial",
-   "meaning": "Partial",
-   "num": 0.5,
-   "points": 0.5
+   "meaning": "not shown to recur",
+   "points": 0.5,
+   "step": null,
+   "gloss": "",
+   "num": 0.5
   },
   "Strong": {
    "show": "Strong",
-   "meaning": "Strong",
-   "num": 1.0,
-   "points": 1.0
+   "meaning": "recurs",
+   "points": 1.0,
+   "step": null,
+   "gloss": "",
+   "num": 1.0
   }
  },
  "missing": {
@@ -38,6 +44,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "points",
   "missing": "last"
  },
  "rank": null,
@@ -47,9 +54,20 @@
  },
  "text": {
   "header_hover": "Counts recurring nomad festivals, plus summits, conferences and similar gatherings. Partial means it is not shown to recur.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}, {meaning}.",
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "not yet researched"
  },
  "calls": [],
- "part_name": "Nomad Festival"
+ "part_name": "Nomad Festival",
+ "grid": {
+  "order": 13,
+  "role": "part",
+  "cluster": "community"
+ },
+ "display": {
+  "kind": "steps"
+ }
 }

@@ -19,6 +19,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "num",
   "missing": "last"
  },
  "rank": {
@@ -27,13 +28,26 @@
   "style": "index"
  },
  "source": {
-  "name": "",
-  "url": ""
+  "name": "Numbeo",
+  "url": "https://www.numbeo.com/health-care/rankings_by_country.jsp"
  },
  "text": {
   "header_hover": "Numbeo Health Care Index. Higher is better.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "Scaled across the countries with data, from the lowest to the highest.",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 6,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%.1f",
+  "of": "num"
+ }
 }

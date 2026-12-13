@@ -3,7 +3,7 @@
  "label": "Coworking",
  "full": "Coworking Spaces",
  "tag": "Community",
- "group": null,
+ "group": "community",
  "measures": "Spaces listed on Coworker.com.",
  "raw": {
   "type": "number"
@@ -20,6 +20,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "val",
   "missing": "last"
  },
  "rank": null,
@@ -30,8 +31,21 @@
  "text": {
   "header_hover": "Spaces listed on Coworker.com.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
  "calls": [],
- "part_name": "Coworking"
+ "part_name": "Coworking",
+ "grid": {
+  "order": 10,
+  "role": "part",
+  "cluster": "community"
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%d",
+  "of": "val"
+ }
 }

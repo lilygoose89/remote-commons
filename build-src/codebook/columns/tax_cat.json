@@ -10,40 +10,52 @@
  },
  "codes": {
   "Taxed on Worldwide Income If Resident": {
-   "show": "Taxed on Worldwide Income If Resident",
-   "meaning": "Taxed on Worldwide Income If Resident",
-   "num": 0.2,
-   "points": 0.2
-  },
-  "No Personal Income Tax": {
-   "show": "No Personal Income Tax",
-   "meaning": "No Personal Income Tax",
-   "num": 1.0,
-   "points": 1.0
-  },
-  "Exempt Under a Remote Work Visa": {
-   "show": "Exempt Under a Remote Work Visa",
-   "meaning": "Exempt Under a Remote Work Visa",
-   "num": 0.9,
-   "points": 0.9
-  },
-  "Territorial, Foreign Income Not Taxed": {
-   "show": "Territorial, Foreign Income Not Taxed",
-   "meaning": "Territorial, Foreign Income Not Taxed",
-   "num": 0.7,
-   "points": 0.7
+   "show": "1/5",
+   "meaning": "taxed on worldwide income if resident",
+   "points": 0.2,
+   "step": null,
+   "gloss": "",
+   "num": 0.2
   },
   "Special Regime for Newcomers": {
-   "show": "Special Regime for Newcomers",
-   "meaning": "Special Regime for Newcomers",
-   "num": 0.6,
-   "points": 0.6
+   "show": "2/5",
+   "meaning": "special regime for newcomers",
+   "points": 0.6,
+   "step": null,
+   "gloss": "",
+   "num": 0.6
   },
   "Remittance Basis": {
-   "show": "Remittance Basis",
-   "meaning": "Remittance Basis",
-   "num": 0.7,
-   "points": 0.7
+   "show": "3/5",
+   "meaning": "remittance basis",
+   "points": 0.7,
+   "step": null,
+   "gloss": "Foreign income is taxed when it is brought into the country.",
+   "num": 0.7
+  },
+  "Territorial, Foreign Income Not Taxed": {
+   "show": "3/5",
+   "meaning": "territorial",
+   "points": 0.7,
+   "step": null,
+   "gloss": "Foreign income is not taxed.",
+   "num": 0.7
+  },
+  "Exempt Under a Remote Work Visa": {
+   "show": "4/5",
+   "meaning": "exempt under a remote work visa",
+   "points": 0.9,
+   "step": null,
+   "gloss": "",
+   "num": 0.9
+  },
+  "No Personal Income Tax": {
+   "show": "5/5",
+   "meaning": "no personal income tax",
+   "points": 1.0,
+   "step": null,
+   "gloss": "",
+   "num": 1.0
   }
  },
  "missing": {
@@ -56,6 +68,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "points",
   "missing": "last"
  },
  "rank": null,
@@ -65,8 +78,19 @@
  },
  "text": {
   "header_hover": "How the country taxes foreign income.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}, {meaning}.",
+  "methodology": "",
+  "header_after": "Steps, lowest to highest: {steps}.",
+  "weight_line": true,
+  "missing_reason": "not yet researched"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 23,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "steps"
+ }
 }

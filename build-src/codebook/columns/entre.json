@@ -1,0 +1,50 @@
+{
+ "key": "entre",
+ "label": "Entrepreneurship",
+ "full": "Entrepreneurship Score",
+ "tag": "Entrepreneurship",
+ "group": "entre",
+ "measures": "Plain average of the 0 to 100 scores of the startup inputs a country has.",
+ "raw": {
+  "type": "number"
+ },
+ "codes": null,
+ "missing": {
+  "show": "—",
+  "meaning": "Left out of the score, not counted as zero.",
+  "in_coverage": true
+ },
+ "transform": {
+  "fn": "composite_mean",
+  "min_parts": 2
+ },
+ "sort": {
+  "dir": 1,
+  "by": "num",
+  "missing": "last"
+ },
+ "rank": null,
+ "source": {
+  "name": "StartupBlink, official visa pages, World Bank B-READY, US State Dept",
+  "url": "#sources"
+ },
+ "text": {
+  "header_hover": "Plain average of the 0 to 100 scores of the startup inputs a country has.",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "no data"
+ },
+ "calls": [],
+ "grid": {
+  "order": 14,
+  "role": "cluster",
+  "cluster": "entre",
+  "head_label": "Entrep."
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%d",
+  "of": "val",
+  "round": true
+ }
+}

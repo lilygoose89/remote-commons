@@ -11,9 +11,11 @@
  "codes": {
   "Yes": {
    "show": "Yes",
-   "meaning": "Yes",
-   "num": 1.0,
-   "points": 1.0
+   "meaning": "the country offers a talent route that does not need a local job offer",
+   "points": 1.0,
+   "step": null,
+   "gloss": "",
+   "num": 1.0
   }
  },
  "missing": {
@@ -26,6 +28,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "points",
   "missing": "last"
  },
  "rank": null,
@@ -35,8 +38,19 @@
  },
  "text": {
   "header_hover": "Whether the country offers one.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}, {meaning}.",
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "not yet researched, so not a No"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 17,
+  "role": "part",
+  "cluster": "entre"
+ },
+ "display": {
+  "kind": "steps"
+ }
 }

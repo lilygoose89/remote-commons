@@ -10,34 +10,44 @@
  },
  "codes": {
   "Permanent Residence": {
-   "show": "Permanent Residence",
-   "meaning": "Permanent Residence",
-   "num": 85,
-   "points": 0.85
+   "show": "Permanent",
+   "meaning": "permanent residence is the deepest step reachable",
+   "points": 0.85,
+   "step": null,
+   "gloss": "",
+   "num": 85
   },
-  "No Programme": {
-   "show": "No Programme",
-   "meaning": "No Programme",
-   "num": 0,
-   "points": 0.0
+  "Unlimited Renewals": {
+   "show": "Unlimited",
+   "meaning": "unlimited renewals are the deepest step reachable",
+   "points": 0.6,
+   "step": null,
+   "gloss": "",
+   "num": 60
   },
   "No Path": {
    "show": "No Path",
-   "meaning": "No Path",
-   "num": 0,
-   "points": 0.0
+   "meaning": "no renewal or residence path",
+   "points": 0.0,
+   "step": null,
+   "gloss": "",
+   "num": 0
   },
   "No Renewal or Residence Path": {
-   "show": "No Renewal or Residence Path",
-   "meaning": "No Renewal or Residence Path",
-   "num": 0,
-   "points": 0.0
+   "show": "No Path",
+   "meaning": "no renewal or residence path",
+   "points": 0.0,
+   "step": null,
+   "gloss": "",
+   "num": 0
   },
-  "Unlimited Renewals": {
-   "show": "Unlimited Renewals",
-   "meaning": "Unlimited Renewals",
-   "num": 60,
-   "points": 0.6
+  "No Programme": {
+   "show": "None",
+   "meaning": "no programme in my Nomad Visa Database",
+   "points": 0.0,
+   "step": null,
+   "gloss": "",
+   "num": 0
   }
  },
  "missing": {
@@ -50,6 +60,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "num",
   "missing": "last"
  },
  "rank": null,
@@ -59,8 +70,19 @@
  },
  "text": {
   "header_hover": "The deepest step reachable without starting over.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}, {meaning}.",
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "path not yet sourced"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 22,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "steps"
+ }
 }

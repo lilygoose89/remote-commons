@@ -33,7 +33,7 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
 # Cache-busting versions for the Index page's own assets; bump the number when that file changes.
-INDEX_ASSET_V={'index.css':'140','nci.js':'140'}
+INDEX_ASSET_V={'index.css':'141','nci.js':'141'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={
@@ -638,7 +638,7 @@ def build(page, e_unused, OUT):
     for c in codes:
         page('index/%s/'%slugs[c],'%s · Nomad Countries Index · Remote Commons'%names[c],
           'Internet speed, cost of living, safety, visa and tax facts for %s, with the source and check date for each, then its rank in each view.'%names[c],
-          country_body(c,codes,res,names,slugs,C,MOD,M,raw),'index/',head='<link rel="stylesheet" href="../../assets/country.css?v=108">',extra='<script src="../../assets/country.js" defer><\/script>')
+          country_body(c,codes,res,names,slugs,C,MOD,M,raw),'index/',head='<link rel="stylesheet" href="../../assets/country.css?v=108">',extra='<script src="../../assets/country.js" defer></script>')
         pages.append('/index/%s/'%slugs[c])
     return pages
 # rev81: within a group, missing facts drop out and the facts with data share its weight (as Community does);

@@ -22,6 +22,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "val",
   "missing": "last"
  },
  "rank": null,
@@ -31,8 +32,31 @@
  },
  "text": {
   "header_hover": "My 2023 Digital Nomad Visa Scoring System, out of 100.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}{detail}.",
+  "methodology": "",
+  "header_after": "Provisional. My Nomad Visa Database is still being filled in, so these scores will change.",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 21,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "number_or_words",
+  "fmt": "%d",
+  "of": "val",
+  "words": {
+   "No Programme in My Directory": {
+    "show": "None",
+    "meaning": "no programme in my Nomad Visa Database"
+   },
+   "Programme Closed": {
+    "show": "Closed",
+    "meaning": "the programme is closed"
+   }
+  }
+ }
 }

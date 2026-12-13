@@ -20,6 +20,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "num",
   "missing": "last"
  },
  "rank": {
@@ -34,7 +35,20 @@
  "text": {
   "header_hover": "Plain average of the 0 to 100 safety scores I have for the country. Higher is safer.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 5,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%.1f",
+  "of": "val"
+ }
 }

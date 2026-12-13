@@ -3,7 +3,7 @@
  "label": "Crowd",
  "full": "Nomad Crowd",
  "tag": "Community",
- "group": null,
+ "group": "community",
  "measures": "Remote workers here now, or logged visits where there is no here-now figure (Nomads.com).",
  "raw": {
   "type": "number"
@@ -21,6 +21,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "val",
   "missing": "last"
  },
  "rank": null,
@@ -30,9 +31,20 @@
  },
  "text": {
   "header_hover": "Remote workers here now, or logged visits where there is no here-now figure (Nomads.com).",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}{detail}.",
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
  "calls": [],
- "part_name": "Who’s There"
+ "part_name": "Who’s There",
+ "grid": {
+  "order": 9,
+  "role": "part",
+  "cluster": "community"
+ },
+ "display": {
+  "kind": "crowd"
+ }
 }

@@ -19,6 +19,7 @@
  },
  "sort": {
   "dir": -1,
+  "by": "num",
   "missing": "last"
  },
  "rank": {
@@ -33,7 +34,20 @@
  "text": {
   "header_hover": "Numbeo Cost of Living Index, excluding rent, New York = 100. Lower is cheaper.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "Scaled across the countries with data: the cheapest scores 100 and the dearest 0.",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 0,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%.1f",
+  "of": "num"
+ }
 }

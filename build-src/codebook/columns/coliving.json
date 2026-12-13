@@ -3,7 +3,7 @@
  "label": "Coliving",
  "full": "Coliving Spaces",
  "tag": "Community",
- "group": null,
+ "group": "community",
  "measures": "Coliving space pages listed on Coliving.com.",
  "raw": {
   "type": "number"
@@ -20,6 +20,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "val",
   "missing": "last"
  },
  "rank": null,
@@ -30,8 +31,21 @@
  "text": {
   "header_hover": "Coliving space pages listed on Coliving.com.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "not yet counted"
  },
  "calls": [],
- "part_name": "Coliving"
+ "part_name": "Coliving",
+ "grid": {
+  "order": 11,
+  "role": "part",
+  "cluster": "community"
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%d",
+  "of": "val"
+ }
 }

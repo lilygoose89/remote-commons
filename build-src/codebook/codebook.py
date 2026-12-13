@@ -78,7 +78,7 @@ def build_raw(cb):
                 try: x['val']=json.loads(v)
                 except ValueError: x['val']=v
             if fn=='steps':
-                m=col['codes'][r['raw']]; x['num']=m['num']; x['norm']=m['points']
+                m=col['codes'][r['raw']]; x['num']=m.get('num',m['points']); x['norm']=m['points']; x['_raw']=r['raw']
             else:
                 x['num']=_num(r['raw'])
             raw[r['code']][k]=x

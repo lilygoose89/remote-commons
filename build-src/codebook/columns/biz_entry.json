@@ -19,6 +19,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "val",
   "missing": "last"
  },
  "rank": null,
@@ -29,7 +30,21 @@
  "text": {
   "header_hover": "World Bank B-READY Business Entry score, 0 to 100.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 18,
+  "role": "part",
+  "cluster": "entre"
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%d",
+  "of": "val",
+  "round": true
+ }
 }

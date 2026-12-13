@@ -19,6 +19,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "pct",
   "missing": "last"
  },
  "rank": null,
@@ -28,8 +29,21 @@
  },
  "text": {
   "header_hover": "How well people in the country speak English, 0 to 100: the EF English Proficiency Index 2026 score divided by 8, since EF scores run to 800. The 12 places where English is the most common first language get 100. Higher is better.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "cell_hover": "{country} · {full}: {show}{detail}.",
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 2,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%d",
+  "of": "val"
+ }
 }

@@ -19,6 +19,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "num",
   "missing": "last"
  },
  "rank": {
@@ -33,7 +34,21 @@
  "text": {
   "header_hover": "Nonstop destinations from the main airport.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "Scaled from the fewest to the most destinations among the countries with data. A country with no destination table is left out of the score and of coverage.",
+  "weight_line": true,
+  "missing_reason": "no airport destination table found"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 7,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%d",
+  "of": "num",
+  "unit": "dest"
+ }
 }

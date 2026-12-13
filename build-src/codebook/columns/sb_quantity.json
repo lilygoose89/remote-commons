@@ -19,6 +19,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "val",
   "missing": "last"
  },
  "rank": null,
@@ -29,7 +30,21 @@
  "text": {
   "header_hover": "StartupBlink Quantity Score.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "",
+  "weight_line": true,
+  "missing_reason": "no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 15,
+  "role": "part",
+  "cluster": "entre",
+  "head_label": "Activity"
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%.2f",
+  "of": "val"
+ }
 }

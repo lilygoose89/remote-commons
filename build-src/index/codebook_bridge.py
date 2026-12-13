@@ -18,6 +18,7 @@ if os.environ.get('NCI_LEGACY')!='1':
     INTERNET_FLOOR=0   # rev126: no gate; slow internet only costs points
     THR['internet']=float(INTERNET_ZERO)   # weak-value cue: at or under the zero point
     VNOTE.update(_V['vnote']); VSHORT.update(_V['vshort']); VBIAS.update(_V['vbias'])
+    exec(open(os.path.join(HERE,'codebook_present.py'),encoding='utf-8').read())   # grid, headers, hovers, sort values from the codebook
     def load():
         codes,raw=CB.build_raw(CBK); CB.compute_medians(CBK,raw)
         C={c['code']:dict(name=c['name'],region=c['region'],f={}) for c in CBK['countries']}
@@ -82,7 +83,7 @@ if os.environ.get('NCI_LEGACY')!='1':
         for c in codes:
             page('index/%s/'%slugs[c],'%s \u00b7 Nomad Countries Index \u00b7 Remote Commons'%names[c],
               'Internet speed, cost of living, safety, visa and tax facts for %s, with the source and check date for each, then its rank in each view.'%names[c],
-              country_body(c,codes,res,names,slugs,C,MOD,M,raw),'index/',head='<link rel="stylesheet" href="../../assets/country.css?v=108">',extra='<script src="../../assets/country.js" defer><'+chr(92)+'/script>')
+              country_body(c,codes,res,names,slugs,C,MOD,M,raw),'index/',head='<link rel="stylesheet" href="../../assets/country.css?v=108">',extra='<script src="../../assets/country.js" defer></script>')
             pages.append('/index/%s/'%slugs[c])
         return pages
     _build85d=_cb_core

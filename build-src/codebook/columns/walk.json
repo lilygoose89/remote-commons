@@ -19,6 +19,7 @@
  },
  "sort": {
   "dir": 1,
+  "by": "pct",
   "missing": "last"
  },
  "rank": null,
@@ -29,7 +30,20 @@
  "text": {
   "header_hover": "Share of urban residents within a 15-minute walk of key services, 0 to 100, from the UN SDSN pedestrian accessibility indicators. Higher is more walkable.",
   "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "methodology": "",
+  "header_after": "Shown for reference. It has no weight in any view.",
+  "weight_line": false,
+  "missing_reason": "no data"
  },
- "calls": []
+ "calls": [],
+ "grid": {
+  "order": 3,
+  "role": "single",
+  "cluster": null
+ },
+ "display": {
+  "kind": "fmt",
+  "fmt": "%d",
+  "of": "val"
+ }
 }
