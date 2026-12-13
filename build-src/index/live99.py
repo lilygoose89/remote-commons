@@ -130,7 +130,7 @@ def _nci_order(js):
     # The weights panel and hovers in window.NCI keep their published text: the slider for the Stay visa score is
     # labelled Nomad, and Visitor Access keeps its short definition (the table header changes in rev114, rev117 and
     # 2e462f9e were made to the header cells only).
-    PANEL={'visa':{'l':'Visa'},'visafree':{'d':'Share of passports that can enter visa-free, on arrival or with an e-visa, and the median stay in days.'}}
+    PANEL={'visa':{'l':'Visa'},'visafree':{'l':'Entry','d':'Share of passports that can enter visa-free, on arrival or with an e-visa, and the median stay in days.'}}
     for k,o in PANEL.items():
         if k in js.get('pm',{}): js['pm'][k].update(o)
     for gm in js.get('gm',{}).values():

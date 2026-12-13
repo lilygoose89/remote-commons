@@ -89,7 +89,7 @@ function vname(v){return v.charAt(0).toUpperCase()+v.slice(1)}
 function sliderTip(box){var t=box.getAttribute('data-t'),g=GM[t],w=gtot(t),d=g.d[VIEW],bw=BASEW||VW[VIEW],bt=gtot(t,bw),inc,spl;
  inc=g.m.filter(function(m){return (bw[m.k]||0)>0||(bt<=0&&g.sp[VIEW][m.k]>0)});
  spl=inc.map(function(m){var p=bt>0?(bw[m.k]||0)/bt:g.sp[VIEW][m.k];return m.l+' '+Math.round(p*100)+'%'}).join(', ');
- var l1=inc.length?'Includes '+inc.map(function(m){return m.l}).join(', ')+'.':'';
+ var l1=(t==='p'?g.m:inc).length?'Includes '+(t==='p'?g.m:inc).map(function(m){return m.l}).join(', ')+'.':'';
  var l2=inc.length>1?'Default split: '+spl+(bt<=0&&g.sp[VIEW+'_from']!==VIEW?(g.sp[VIEW+'_from']==='equal'?'.':' (the '+vname(g.sp[VIEW+'_from'])+' split)'):'')+'.':'';
  var eff=w?'Counts for '+round1(w)+' points in this ranking.':'Does not count in this ranking.';
  var df='Default: '+Object.keys(VW).map(function(v){return vname(v)+' '+round1(g.d[v])}).join(', ')+'.';

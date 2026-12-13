@@ -33,7 +33,7 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
 # Cache-busting versions for the Index page's own assets; bump the number when that file changes.
-INDEX_ASSET_V={'index.css':'122','nci.js':'122'}
+INDEX_ASSET_V={'index.css':'123','nci.js':'123'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={
@@ -516,7 +516,7 @@ def _subs86():
         tot=sum(ws.values())
         out[key]=dict(g=gk,p=[dict(k=k,l=_SUBLAB[k],n=COLDEF[k][0],d=COLDEF[k][1],s=SRC85.get(k,('',''))[0],ck=CK85.get(k,''),w=round(100.0*ws[k]/tot,4)) for k in ks])
     return out
-_PPARTS=[('visafree','Visa'),('visa','Visa'),('ladder','Path'),('tax','Tax'),('bank','Bank')]
+_PPARTS=[('visafree','Entry'),('visa','Visa'),('ladder','Path'),('tax','Tax'),('bank','Bank')]
 def _psubs86():
     pm=_pm85(); out=[]
     for k,l in _PPARTS:
