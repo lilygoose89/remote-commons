@@ -206,7 +206,8 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
    and the added columns use tight content-fit type. Only if the table still cannot fit does the wrapper scroll sideways inside the container,
    with Country kept in view (nci.js adds .is-scroll only when the table is wider than its wrapper). */
 @media(min-width:1024px){
- .nci-tbl.has-open{--mix-min:3.5rem}
+ .nci-tbl.has-open{--mix-min:2rem}
+ .ng-wrap.is-scroll .nci-tbl thead th{top:0}
  .nci-lead .ng-wrap.is-scroll{overflow-x:auto}
  .ng-wrap.is-scroll .nci-tbl .g-cn{position:sticky;left:0;z-index:3;background-color:var(--parchment)}
  .ng-wrap.is-scroll .nci-tbl thead th.g-cn{z-index:6}
