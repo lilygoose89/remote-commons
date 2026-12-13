@@ -1,6 +1,6 @@
 (function(){
 var D=window.NCI;if(!D)return;
-var G=D.g,C=D.c,TH=D.th,FL=D.fl,GATE=true,VW=D.vw,VN=D.vn,VIEW='visit',SORT='',REV=false,CUSTOM=false,TAGS=D.tg;
+var G=D.g,C=D.c,TH=D.th,FL=D.fl,GATE=true,VW=D.vw,VN=D.vn,VIEW='visit',SORT='',REV=false,CUSTOM=false,STASH=null,TAGS=D.tg;
 var POL=G.filter(function(g){return g.t==='Policy Lever'}).map(function(g){return g.k});
 var GR={};G.forEach(function(g){GR[g.k]=g});
 var SD=D.sd||{},SL=D.sl||{},MP=D.mp||{};var PM=D.pm||{},GM=D.gm||{},GK=TAGS.map(function(t){return t[1]}),BASEW=null;var SB=D.sb||{},SK=['c','e'],SW={},SDEF={};SK.forEach(function(t){if(SB[t])SB[t].p.forEach(function(p){SDEF[p.k]=p.w})});SD.country=-1;SL.country='Country';var NC=null;function ncmp(a,b){NC=NC||new Intl.Collator(undefined,{sensitivity:'base'});return NC.compare(a.c.n,b.c.n)}
@@ -112,7 +112,9 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
  reorder();view();columns();R.forEach(tips);
  wpanel();
  var gb=document.getElementById('nci-gate');if(gb)gb.checked=GATE;
- Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(b){var on=b.getAttribute('data-v')===VIEW;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',on?'true':'false')});
+ Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(b){var on=!CUSTOM&&b.getAttribute('data-v')===VIEW;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',on?'true':'false')});
+ var ab=document.getElementById('nci-adj');if(ab){ab.classList.toggle('is-custom',CUSTOM);ab.setAttribute('aria-pressed',CUSTOM?'true':'false')}
+ var fr=document.getElementById('nci-from');if(fr)fr.textContent='Starts From '+vname(VIEW);var rt=document.getElementById('nci-reset');if(rt)rt.textContent='Reset to '+vname(VIEW);
  var vn=document.getElementById('nci-vnote');if(vn)vn.textContent=VN[VIEW]+(CUSTOM?' You have changed the weights.':'');
  var pol=isPolicy();Array.prototype.forEach.call(document.querySelectorAll('.nci-pre'),function(b){b.classList.toggle('is-on',pol);b.setAttribute('aria-pressed',pol?'true':'false')});
  Array.prototype.forEach.call(tbl.querySelectorAll('thead th.ng-s'),function(th){var k=th.getAttribute('data-k')||'',on=k===SORT;th.classList.toggle('is-on',on);var b=th.querySelector('.ng-hk');b.classList.toggle('is-on',on);th.setAttribute('aria-sort',on?(((SORT?(SD[SORT]||1):1)*(REV?-1:1))>0?'descending':'ascending'):'none')});
@@ -133,7 +135,9 @@ function view(){var t=fold(q&&q.value.trim()),rg=reg?reg.value:'',f=!!(t||rg),n=
 if(q)q.addEventListener('input',view);if(reg)reg.addEventListener('change',view);
 if(allb)allb.addEventListener('click',function(){ALL=!ALL;view();if(!ALL)tbl.scrollIntoView({block:'start'})});
 function hash(){var o=Object.keys(OPEN).filter(function(k){return OPEN[k]}).join(',');var h='v='+VIEW+(SORT?'&s='+SORT:'')+(REV?'&d=r':'')+(o?'&o='+o:'');if(CUSTOM||!GATE)h+='&w='+G.map(function(g){return g.k+':'+(Math.round(W[g.k]*100)/100)}).join(',')+(GATE?'':',gate:0');if(!subsDefault()){var ks=[];SK.forEach(function(t){SB[t].p.forEach(function(p){ks.push(p.k+':'+(Math.round(SW[p.k]*100)/100))})});h+=(CUSTOM||!GATE?'':('&w=')) +','+ks.join(',')};history.replaceState(null,'','#'+h)}
-Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(b){b.addEventListener('click',function(){setView(b.getAttribute('data-v'));render();hash()})});
+Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(b){b.addEventListener('click',function(){if(CUSTOM)STASH={v:VIEW,W:clone(W),SW:clone(SW),P:PSHARE?clone(PSHARE):null,G:GATE,B:BASEW?clone(BASEW):null};setView(b.getAttribute('data-v'));GATE=true;render();hash()})});
+function restore(){var s=STASH;if(!s)return;setView(s.v);var k;for(k in s.W)W[k]=s.W[k];for(k in s.SW)SW[k]=s.SW[k];PSHARE=s.P;BASEW=s.B;GATE=s.G;CUSTOM=true;STASH=null}
+var RAF=0;function later(){if(RAF)return;RAF=requestAnimationFrame(function(){RAF=0;render();hash()})}
 Array.prototype.forEach.call(tbl.querySelectorAll('thead th.ng-s'),function(th){th.addEventListener('click',function(ev){if(ev.target.closest&&ev.target.closest('.ng-tg'))return;var k=th.getAttribute('data-k')||'';if(SORT===k){REV=!REV}else{SORT=k;REV=false}render();hash()})});
 tbl.addEventListener('click',function(ev){var b=ev.target.closest&&ev.target.closest('.ng-tg');if(!b)return;ev.stopPropagation();var cl=b.getAttribute('data-cl');OPEN[cl]=!OPEN[cl];columns();hash()});
 list.addEventListener('click',function(ev){var tr=ev.target.closest&&ev.target.closest('tr.gr');if(!tr||(ev.target.closest&&ev.target.closest('a')))return;if(window.getSelection&&String(window.getSelection()))return;var h=tr.getAttribute('data-href');if(h)location.href=h});
@@ -141,8 +145,8 @@ var ssel=document.getElementById('nci-sort');if(ssel)ssel.addEventListener('chan
 Array.prototype.forEach.call(document.querySelectorAll('.nci-sub input'),function(inp){inp.addEventListener('input',function(){var box=inp.closest('.nci-sub'),k=box.getAttribute('data-p');
    if(box.closest('.nci-subs').getAttribute('data-t')==='p'){var sh=clone(pshares());sh[k]=+inp.value/100;var tt=PKEYS.reduce(function(a,q){return a+(pactive(q)?(sh[q]||0):0)},0);
      if(tt<=0){sh=pdef(VIEW)}PSHARE=sh;applyPShare(sh)}
-   else SW[k]=+inp.value;CUSTOM=true;render();hash()})});
-Array.prototype.forEach.call(document.querySelectorAll('.nci-sl input'),function(inp){inp.addEventListener('input',function(){setGroup(inp.closest('.nci-sl').getAttribute('data-t'),+inp.value);CUSTOM=true;render();hash()})});
+   else SW[k]=+inp.value;CUSTOM=true;later()})});
+Array.prototype.forEach.call(document.querySelectorAll('.nci-sl input'),function(inp){inp.addEventListener('input',function(){setGroup(inp.closest('.nci-sl').getAttribute('data-t'),+inp.value);CUSTOM=true;later()})});
 Array.prototype.forEach.call(document.querySelectorAll('.nci-pre'),function(b){b.addEventListener('click',function(){
  if(isPolicy()){setView(VIEW)}else{var base=VW[VIEW];G.forEach(function(g){W[g.k]=POL.indexOf(g.k)>=0?+(base[g.k]||0):0});if(!POL.some(function(k){return W[k]})){POL.forEach(function(k){W[k]=+(VW.stay[k]||0)})}CUSTOM=true}
  BASEW=null;render();hash()})});
@@ -151,8 +155,8 @@ document.getElementById('nci-copy').addEventListener('click',function(){hash();v
  function done(){msg.textContent='Link copied. It opens the ranking with your priorities.'}
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(u).then(done,function(){msg.textContent=u})}else{msg.textContent=u}});
 var adj=document.getElementById('nci-adj'),wp=document.getElementById('nci-wpanel');
-function railOpen(o){wp.hidden=!o;adj.setAttribute('aria-expanded',o?'true':'false');adj.classList.toggle('is-on',o);var app=wp.closest('.nci-app');if(app)app.classList.toggle('w-open',o)}
-if(adj&&wp)adj.addEventListener('click',function(){railOpen(wp.hidden)});
+function railOpen(o){wp.hidden=!o;adj.setAttribute('aria-expanded',o?'true':'false');var app=wp.closest('.nci-app');if(app)app.classList.toggle('w-open',o)}
+if(adj&&wp)adj.addEventListener('click',function(){if(STASH&&!CUSTOM){restore();render();hash();railOpen(true)}else railOpen(wp.hidden)});
 var wcl=document.getElementById('nci-wclose');if(wcl&&wp)wcl.addEventListener('click',function(){railOpen(false);adj.focus()});
 var gbx=document.getElementById('nci-gate');if(gbx)gbx.addEventListener('change',function(){GATE=gbx.checked;CUSTOM=CUSTOM||!GATE;render();hash()});
 parse();
@@ -205,7 +209,7 @@ if(wpn){wpn.addEventListener('mouseover',function(ev){var b=slBox(ev.target);if(
  Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(vb){var vt=function(){var v=vb.getAttribute('data-v');if(VN[v])showTip(vb,'<b class="ng-tip-h">'+esc(vb.textContent.trim())+'</b><span>'+esc(VN[v])+'</span>')};vb.addEventListener('mouseenter',vt);vb.addEventListener('focus',vt);vb.addEventListener('mouseleave',function(){hideTip()});vb.addEventListener('blur',function(){hideTip(true)})});
 wpn.addEventListener('input',function(){if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sl'))TIP.innerHTML=sliderTip(tipFor);if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sub'))TIP.innerHTML=subTip(tipFor)})}
 var rst=document.getElementById('nci-reset');
-if(rst)rst.addEventListener('click',function(){setView(VIEW);GATE=true;render();hash()});
+if(rst)rst.addEventListener('click',function(){setView(VIEW);GATE=true;STASH=null;render();hash()});
 
 
 /* rev112: one width rule, no measured pixels. The table lays itself out (auto layout); each column is as wide as its widest header or value, Mix takes the rest.

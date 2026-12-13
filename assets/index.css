@@ -22,10 +22,13 @@ main>.nci-hero+*{margin-top:0}
 .nci-view+.nci-view{border-left:var(--hair) solid var(--ink)}
 .nci-view:hover{background:var(--hover-tint-strong)}
 .nci-view.is-on{background:var(--ink);color:var(--parchment);font-weight:600}
-.nci-modes{display:flex;margin:0}
-#nci-adj{height:calc(var(--ctl-h) + 2*var(--hair));min-height:calc(var(--ctl-h) + 2*var(--hair));background:var(--coral);color:var(--ink)}
+/* Set Your Own Weights is the fourth segment of the same outlined control: solid coral, same height and type as the tabs. Its ink ring marks the custom state only (the filled tabs going blank is the main signal); aria-expanded, not the ring, tracks the open panel. */
+#nci-adj{flex:0 0 auto;background:var(--coral);color:var(--ink);border-left:var(--hair) solid var(--ink)}
 #nci-adj:hover{box-shadow:inset 0 0 0 100vmax var(--hover-tint-strong)}
-#nci-adj:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+#nci-adj.is-custom{box-shadow:inset 0 0 0 2px var(--ink)}
+#nci-adj.is-custom:hover{box-shadow:inset 0 0 0 2px var(--ink),inset 0 0 0 100vmax var(--hover-tint-strong)}
+#nci-adj:focus-visible{outline:2px solid var(--ink);outline-offset:-4px}
+.nci-view,#nci-adj{transition:background-color .15s ease,color .15s ease,box-shadow .15s ease}
 .nci-primary>.nci-fld{order:2;flex:0 1 16rem;min-width:0;margin:0 0 0 auto;display:flex;flex-direction:column}
 .nci-fld input{width:100%;min-width:0;height:var(--ctl-h);min-height:var(--ctl-h);padding:.3em .6em;font:400 var(--t-small)/1.3 var(--font-body);color:var(--ink);background:transparent;border:var(--hair) solid var(--rule-strong);border-radius:0;box-sizing:border-box}
 .nci-fld input:focus{border-color:var(--ink)}
@@ -47,7 +50,11 @@ main>.nci-hero+*{margin-top:0}
 .t-p{--h:var(--grp-policy-rgb);--m:.34;--bc:var(--grp-policy)}
 .nci-stack{display:flex;height:.8rem;background:var(--rule);overflow:hidden;min-width:0}
 .nci-seg{display:block;height:100%;flex:none;transition:width .2s ease}
-@media(prefers-reduced-motion:reduce){.nci-seg{transition:none}}
+/* Motion: 150 to 250 ms, opacity and transform only (the bars' width easing is inside a fixed-size track). The panel eases in; rows dim and brighten. Off for reduced motion. */
+.nci-panel:not([hidden]){animation:nci-in .2s ease-out}
+@keyframes nci-in{from{opacity:0;transform:translateY(.375rem)}to{opacity:1;transform:none}}
+.nci-sub,.nci-sl .nci-sln,.nci-sl output,.gr td.f,.gr .g-sc{transition:opacity .2s ease}
+@media(prefers-reduced-motion:reduce){.nci-seg,.nci-view,#nci-adj,.nci-sub,.nci-sl .nci-sln,.nci-sl output,.gr td.f,.gr .g-sc{transition:none}.nci-panel:not([hidden]){animation:none}}
 
 /* Table */
 .ng-wrap{overflow-x:auto;border-top:var(--hair) solid var(--ink)}
@@ -107,17 +114,23 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .nci-panel{background:var(--raised);border:var(--hair) solid var(--ink);border-radius:var(--radius);padding:var(--space-4);margin:0 0 var(--space-3)}
 .nci-panel[hidden]{display:none}
 .nci-app.w-open .nci-rail{padding:.7rem .9rem .75rem}
-.nci-rail .nci-wh{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem;margin:0 0 .25rem}
+.nci-rail .nci-wh{display:flex;align-items:flex-start;justify-content:space-between;gap:.5rem;margin:0 0 .35rem}
+.nci-from{margin:.15rem 0 0;color:var(--meta)}
 .nci-rail h2{margin:0;font-size:1.25rem;line-height:1.15;white-space:nowrap}
 .nci-x{background:none;border:0;font:400 1.4rem/1 var(--font-body);color:var(--ink);cursor:pointer;padding:0 .1rem}
 .nci-wbar{margin:0 0 .2rem}
 .nci-wtrack{display:flex;height:.55rem;background:var(--rule)}
 .nci-wtot{margin:.3rem 0 0;color:var(--meta);text-align:right}
 .nci-wsls{display:flex;flex-direction:column;gap:.15rem}
-.nci-sl{display:block;padding:0;cursor:default}
-.nci-slh{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem}
+/* One grid for every slider row: label, slider, value. The value column is the same width in group and input rows, so values share one right edge and every track ends at the same x. Numerals are tabular and right-aligned, so changing numbers never shift anything. */
+.nci-wsls{--vcol:2.75rem;--vgap:.4rem}
+.nci-sl{display:grid;grid-template-columns:minmax(0,1fr) var(--vcol);column-gap:var(--vgap);align-items:center;padding:0;cursor:default}
+.nci-slh{display:contents}
+.nci-sl .nci-sln{grid-column:1;grid-row:1}
+.nci-sl output{grid-column:2;grid-row:1/3;align-self:center;min-width:var(--vcol);white-space:nowrap}
+.nci-sl .nci-rng{grid-column:1;grid-row:2}
 .nci-sl .nci-sln{font-weight:600;font-size:var(--t-small);color:var(--ink)}
-.nci-sl output{font:var(--font-heading-weight) 1.15rem/1 var(--font-heading);font-variant-numeric:tabular-nums;color:var(--ink);text-align:right}
+.nci-sl output{font:var(--font-heading-weight) 1.15rem/1 var(--font-heading);font-variant-numeric:tabular-nums lining-nums;font-feature-settings:"tnum" 1,"lnum" 1;color:var(--ink);text-align:right}
 .nci-rng{position:relative;height:1rem;margin-top:.05rem}
 .nci-rng input{-webkit-appearance:none;appearance:none;display:block;width:100%;height:1rem;margin:0;background:transparent;cursor:pointer}
 .nci-rng input::-webkit-slider-runnable-track{height:6px;border-radius:0;background:linear-gradient(to right,var(--c) var(--f,0%),var(--rule) var(--f,0%))}
@@ -130,7 +143,7 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .nci-sl.is-zero input::-webkit-slider-thumb{background:var(--raised);box-shadow:inset 0 0 0 2px var(--meta)}
 .nci-sl.is-zero input::-moz-range-thumb{background:var(--raised);box-shadow:inset 0 0 0 2px var(--meta)}
 .nci-subs{margin:0 0 .1rem .55rem;padding-left:.6rem;border-left:2px solid var(--c)}
-.nci-sub{display:grid;grid-template-columns:4.6rem minmax(0,1fr) 2rem;align-items:center;gap:0 .4rem;padding:0}
+.nci-sub{display:grid;grid-template-columns:4.6rem minmax(0,1fr) var(--vcol);align-items:center;gap:0 var(--vgap);padding:0}
 .nci-sub .nci-sln{font-weight:400;font-size:.74rem;color:var(--meta)}
 .nci-sub output{font:400 .74rem/1 var(--font-body);color:var(--meta);font-variant-numeric:tabular-nums;text-align:right}
 .nci-sub .nci-rng,.nci-sub .nci-rng input{height:.8rem;margin:0}
@@ -248,6 +261,11 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-tbl tbody td.g-bar{padding-inline:var(--space-3)}
  .nci-tbl tbody .g-bar .nci-stack{width:100%}
  .nci-tbl tbody tr.gr>*{padding-block:var(--space-3)}
+}
+@media(max-width:759.98px){
+ .nci-views{flex-wrap:wrap}
+ .nci-view{flex:1 1 0}
+ #nci-adj{flex:1 1 100%;border-left:0;border-top:var(--hair) solid var(--ink)}
 }
 @media(max-width:479.98px){.nci-primary>.nci-fld{flex:1 1 100%}}
 
