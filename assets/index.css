@@ -128,9 +128,8 @@ main>.nci-hero+*{margin-top:0}
 .nci-tbl tbody td.f{border-left:var(--hair) solid var(--rule)}
 .nci-tbl thead th{border-bottom:var(--hair) solid var(--ink);font:600 .74rem/1.1 var(--font-body);color:var(--ink);vertical-align:bottom}
 .nci-tbl thead th.f{padding:0;background:rgba(var(--h),.16);border-top:3px solid var(--bc)}
-.nci-tbl thead th.g-rk,.nci-tbl thead th.g-cn,.nci-tbl thead th.g-bar{padding:.45rem .5rem;font:600 .74rem/1.1 var(--font-body)}
+.nci-tbl thead th.g-cn,.nci-tbl thead th.g-bar{padding:.45rem .5rem;font:600 .74rem/1.1 var(--font-body)}
 .nci-tbl thead th.g-sc{padding:0}
-.g-rk{font:var(--font-heading-weight) 1.05rem/1 var(--font-heading);color:var(--ink)}
 .g-n{font:var(--font-heading-weight) 1.05rem/1.1 var(--font-heading);color:var(--ink);text-decoration:none}
 .g-n:hover,.g-n:visited{text-decoration:none;color:var(--ink);background:none;box-shadow:none}
 .g-n:focus-visible{text-decoration:none;color:var(--ink);outline:2px solid var(--ink);outline-offset:2px}
@@ -178,7 +177,6 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-tbl .f,.nci-tbl .g-bar{display:none}
  .nci-tbl th,.nci-tbl td{padding:.5rem .4rem;white-space:normal}
  .nci-tbl thead th.g-sc{font-size:.72rem}
- .g-rk{width:2rem}
  .g-n{display:block;font-size:1.08rem;line-height:1.1}
  .g-cn small{display:block;margin:0;font:400 .66rem/1.25 var(--font-body);max-width:12rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
  .g-cn .rg{display:inline}
@@ -382,9 +380,9 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 /* rev99c: one column grid for the Index table (desktop). Fixed layout, so sorting, expanding and collapsing never move a column.
    Every column is its content (the "fit" tokens, in tiers) plus one gutter on each side. Mix is the only flexible column and takes the spare width. */
 @media(min-width:1024px){
- .nci-tbl{--gut:.1875rem;--fit-rank:1.875rem;--fit-country:8.875rem;--fit-score:3.125rem;--mix-min:2.5rem;
+ .nci-tbl{--gut:.1875rem;--fit-country:8.875rem;--fit-score:3.125rem;--mix-min:2.5rem;
   --fit-1:3rem;--fit-2:3.375rem;--fit-3:3.875rem;--fit-4:4.375rem;--fit-5:4.5rem;--fit-6:4.75rem;--fit-tax:4rem;--fit-path:3.875rem;--fit-nomad:3.125rem;
-  --base:calc(var(--fit-rank) + var(--fit-country) + var(--fit-score) + var(--mix-min) + 3*var(--fit-1) + 3*var(--fit-2) + var(--fit-3) + var(--fit-5) + var(--fit-6) + 26*var(--gut));
+  --base:calc(var(--fit-country) + var(--fit-score) + var(--mix-min) + 3*var(--fit-1) + 3*var(--fit-2) + var(--fit-3) + var(--fit-5) + var(--fit-6) + 24*var(--gut));
   --add-c:calc(2*var(--fit-2) + var(--fit-colive,3.625rem) + var(--fit-4) + var(--fit-assoc,4.875rem) + 10*var(--gut) + var(--mix-exp) - var(--mix-min));
   --add-e:calc(3*var(--fit-3) + var(--fit-1) + var(--fit-2) + 10*var(--gut) + var(--mix-exp) - var(--mix-min));
   --min:var(--base);--mix-exp:10rem;
@@ -400,7 +398,6 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-tbl:has(th.part.t-c:not(.off)):has(th.part.t-e:not(.off)){--min:calc(var(--base) + var(--add-c) + var(--add-e) + var(--pv, 0rem) - var(--mix-exp) + var(--mix-min))}
  .nci-tbl th,.nci-tbl td{padding-inline:var(--gut);overflow:hidden}
  .nci-tbl thead th.f,.nci-tbl thead th.g-sc{padding-inline:0}
- .nci-tbl thead th.g-rk{width:calc(var(--fit-rank) + 2*var(--gut))}
  .nci-tbl thead th.g-cn{width:calc(var(--fit-country) + 2*var(--gut))}
  .nci-tbl thead th.g-sc{width:calc(var(--fit-score) + 2*var(--gut))}
  .nci-tbl thead th.g-bar{width:auto}
@@ -436,7 +433,6 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-tbl .g-sc{display:none}
  .nci-tbl thead th.g-sc{display:table-cell}
  .nci-tbl tbody .g-bar{display:table-cell}
- .nci-tbl thead th.g-rk{width:2.5rem}
  .nci-tbl thead th.g-cn{width:8.25rem}
  .nci-tbl tbody .g-cn .g-n{white-space:normal;overflow-wrap:normal}
  .nci-tbl tbody .g-cn small{white-space:normal;overflow:visible;text-overflow:clip}

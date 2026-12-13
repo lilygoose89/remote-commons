@@ -101,7 +101,6 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
  else if(SORT){var d=(SD[SORT]||1)*(REV?-1:1);R.sort(function(a,b){var x=a.c.x[SORT],y=b.c.x[SORT];if(x==null&&y==null)return (b.s||0)-(a.s||0);if(x==null)return 1;if(y==null)return -1;return d*(y-x)||((b.s||0)-(a.s||0))})}
  else R.sort(function(a,b){return ((a.gt|0)-(b.gt|0))||((a.pv|0)-(b.pv|0))||(REV?-1:1)*((b.s||0)-(a.s||0))});
  R.forEach(function(r,i){var tr=rows[r.c.c];tr.classList.toggle('is-prov',r.pv);tr.classList.toggle('is-gated',r.gt);
-  tr.querySelector('.g-rk').textContent=(SORT&&SORT!=='country'&&r.c.x[SORT]==null)?'\u2013':(i+1);
   tr.querySelector('.g-sc').textContent=r.s==null?'No Data':r.s;
   tr.querySelector('.g-cn .fl').textContent=(r.pv?'Provisional':'')+(r.pv&&r.gt?' \u00b7 ':'')+(r.gt?'Below Internet Floor':'');
   var fm=tr.querySelector('.g-cn .fm'),ft=(r.pv?'Provisional':'')+(r.pv&&r.gt?' \u00b7 ':'')+(r.gt?'Below Internet Floor':'');
