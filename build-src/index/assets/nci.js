@@ -36,7 +36,7 @@ function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),par
  Array.prototype.forEach.call(tbl.querySelectorAll('.ng-tg'),function(b){var cl=b.getAttribute('data-cl'),o=!!OPEN[cl];b.setAttribute('aria-expanded',o?'true':'false');b.textContent=o?'\u2039':'\u203a';var nm=cl==='entre'?'Entrepreneurship':'Community';b.setAttribute('aria-label',(o?'Hide ':'Show ')+nm+' Inputs');b.title=(o?'Hide ':'Show ')+nm+' Inputs'})}
 function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  G.forEach(function(g){var w=W[g.k];if(!w)return;var n=g.f.filter(function(k){return c.v[k]!=null}).length;if(n&&n>=(MP[g.k]||1))ng[g.k]=n});
- Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.classList.contains('nd')?'No Data':td.textContent.trim(),t=c.n+' \u00b7 '+h.full+': '+val+'.';
+ Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.querySelector('i[aria-label="No Data"]')?'No Data':td.textContent.trim(),t=c.n+' \u00b7 '+h.full+': '+val+'.';
   if(val==='No Data'){t+=' Left out of the score, not counted as zero.'}
   else{var w=W[g]||0,pts=null,wt=null;
    if(k==='comm_score'){if(ng[g]){pts=w*c.v[k]*100/av;wt=w}}
