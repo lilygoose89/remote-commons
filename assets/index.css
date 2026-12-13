@@ -178,10 +178,10 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-rank>.nci-legend{grid-column:2;margin:.2rem 0;flex-wrap:nowrap;justify-content:flex-end;align-items:center;gap:.2rem 1rem;min-width:0}
  .nci-rank>.nci-more{margin:var(--space-3) 0 0}
  /* weights open (rev123): the section keeps the same container, so the toolbar, caption and table left edge never move.
-    The rail overlays the right side of the table inside that container, starting on the table header row; order keeps it from
-    disturbing auto-placement of the caption row. The table keeps its column widths and the wrapper scrolls sideways past a
+    The rail overlays the right side of the table inside that container, starting on the table header row. It is positioned absolutely in the table's grid
+    area, so it takes no grid cell and never pushes the table down. The table keeps its column widths and the wrapper scrolls sideways past a
     trailing spacer as wide as the rail, with Country pinned (so the covered columns can be brought into view). */
- .nci-app.w-open .nci-rank>.nci-rail{grid-column:1/-1;grid-row:3/span 3;justify-self:end;order:10;position:sticky;top:calc(var(--header-h) + 1rem);align-self:start;z-index:8;width:14.5rem;box-sizing:border-box;margin:0 -1.625rem 0 0;padding:.9rem 1rem 1rem;max-height:calc(100vh - var(--header-h) - 2rem);overflow-y:auto}
+ .nci-app.w-open .nci-rank>.nci-rail{grid-column:1/-1;grid-row:3/span 3;justify-self:end;position:absolute;align-self:start;z-index:8;width:14.5rem;box-sizing:border-box;margin:0 -1.625rem 0 0;padding:.9rem 1rem 1rem;max-height:calc(100vh - var(--header-h) - 2rem);overflow-y:auto}
  .nci-app.w-open .ng-wrap>.nci-tbl{flex:0 0 100%;width:100%}
  .nci-app.w-open .ng-wrap::after{content:"";flex:0 0 15.75rem}
  .nci-app.w-open .ng-wrap .nci-tbl thead th{top:0}
