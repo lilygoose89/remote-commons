@@ -192,6 +192,8 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-tbl .f{font-size:.72rem}
  .g-n{font-size:1rem}
  .nci-tbl tbody th.g-cn{white-space:normal}
+ /* Country: the column is only as wide as its longest name line (the hidden name sizers). width:0 lets each cell shrink to its minimum content width, so the Provisional P badge never widens it; a badge that does not fit beside its name wraps under it */
+ .nci-tbl thead th.g-cn,.nci-tbl tbody th.g-cn{width:0}
  .nci-tbl tbody th.g-cn small{display:none}
  .nci-tbl tbody th.g-cn .fm{display:inline;white-space:nowrap;margin-left:.35rem;font:600 .62rem/1 var(--font-body);color:var(--meta);border:1px solid var(--rule-strong);padding:.08rem .2rem;vertical-align:.12rem;cursor:help}
  .nci-tbl tbody th.g-cn .fm[hidden]{display:none}
