@@ -382,7 +382,7 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 /* rev99c: one column grid for the Index table (desktop). Fixed layout, so sorting, expanding and collapsing never move a column.
    Every column is its content (the "fit" tokens, in tiers) plus one gutter on each side. Mix is the only flexible column and takes the spare width. */
 @media(min-width:1024px){
- .nci-tbl{--gut:.25rem;--fit-rank:1.75rem;--fit-country:12.75rem;--fit-score:3rem;--mix-min:2.5rem;
+ .nci-tbl{--gut:.25rem;--fit-rank:1.75rem;--fit-country:10.875rem;--fit-score:3rem;--mix-min:2.5rem;
   --fit-1:3rem;--fit-2:3.625rem;--fit-3:4.25rem;--fit-4:4.875rem;--fit-5:6rem;--fit-6:8rem;
   --base:calc(var(--fit-rank) + var(--fit-country) + var(--fit-score) + var(--mix-min) + 3*var(--fit-1) + 3*var(--fit-2) + var(--fit-3) + var(--fit-5) + var(--fit-6) + 26*var(--gut));
   --add-c:calc(3*var(--fit-2) + 2*var(--fit-4) + 10*var(--gut));
@@ -439,4 +439,10 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-tbl tbody tr.gr>*{padding-block:var(--space-3)}
  .nci-tbl tbody tr.gr{min-height:3rem}
  .g-cn small{max-width:100%}
+}
+/* country width: the Country column fits typical names with their badge (e.g. Antigua and Barbuda) with a small gap; the few longer names wrap onto two lines. The freed width goes to Mix. Desktop only. */
+@media(min-width:1024px){
+ .nci-tbl tbody th.g-cn{white-space:normal}
+ .nci-tbl tbody th.g-cn small{display:none}
+ .nci-tbl tbody th.g-cn .fm{display:inline;white-space:nowrap}
 }
