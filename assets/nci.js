@@ -230,7 +230,11 @@ function chevrons(){var any=false;
   if(!b){b=document.createElement('button');b.type='button';b.className='ng-tg';b.setAttribute('data-cl',cl);th.querySelector('.ng-h').appendChild(b)}
   var o=!!OPEN[cl],nm=cl==='entre'?'Entrepreneurship':'Community',tip=(o?'Hide ':'Show ')+nm+' Inputs';if(o)any=true;
   b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',tip);b.setAttribute('data-tip',tip);b.textContent=o?'\u2039':'\u203a'});
- tbl.classList.toggle('has-open',any);var app=tbl.closest('.nci-app');if(app)app.classList.toggle('has-open',any)}
+ tbl.classList.toggle('has-open',any);var app=tbl.closest('.nci-app');if(app)app.classList.toggle('has-open',any);fitWrap()}
+/* Expanded groups stay inside the container; scroll inside the wrapper only if the table is wider than it. */
+var nwrap=tbl.closest('.ng-wrap');
+function fitWrap(){if(!nwrap)return;requestAnimationFrame(function(){nwrap.classList.toggle('is-scroll',tbl.classList.contains('has-open')&&tbl.getBoundingClientRect().width>nwrap.clientWidth+1)})}
+window.addEventListener('resize',fitWrap);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitWrap);
 sizers();columns();
 
 })();

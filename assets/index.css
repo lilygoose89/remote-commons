@@ -200,10 +200,14 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
  .nci-tbl tbody td[data-k=tax_cat],.nci-tbl tbody td[data-k=settle_step],.nci-tbl tbody td[data-k=visa_wp]{white-space:normal}
 }
 
-/* Expanded groups: the table takes the page width instead of the narrower reading column, and the added columns use tight content-fit */
+/* Expanded groups: the table stays in the same container as the toolbar and caption. Mix shrinks first (down to its smaller minimum),
+   and the added columns use tight content-fit type. Only if the table still cannot fit does the wrapper scroll sideways inside the container,
+   with Country kept in view (nci.js adds .is-scroll only when the table is wider than its wrapper). */
 @media(min-width:1024px){
- .nci-app.has-open:not(.w-open) .nci-rank>.ng-wrap{--bw:min(calc(100vw - 1.5rem),96rem);width:var(--bw);margin-inline:calc((100% - var(--bw))/2)}
  .nci-tbl.has-open{--mix-min:3.5rem}
+ .nci-lead .ng-wrap.is-scroll{overflow-x:auto}
+ .ng-wrap.is-scroll .nci-tbl .g-cn{position:sticky;left:0;z-index:3;background-color:var(--parchment)}
+ .ng-wrap.is-scroll .nci-tbl thead th.g-cn{z-index:6}
  .nci-tbl.has-open thead th.part .ng-hk{padding-inline:.1rem;font-size:.62rem}
  .nci-tbl.has-open thead th.part .ng-hk::after{margin-left:.15rem}
  .nci-tbl.has-open td.part{padding-inline:.1rem;font-size:.66rem}
