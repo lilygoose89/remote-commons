@@ -362,7 +362,7 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .nci-how .nci-wtab thead th{border-bottom:1px solid var(--ink)}
 .nci-how .nci-wtab tfoot th,.nci-how .nci-wtab tfoot td{border-top:1px solid var(--ink);border-bottom:0}
 .nci-how .nci-wtab{width:auto}
-.nci-how .nci-wtab th,.nci-how .nci-wtab td{background:transparent}
+.nci-how .nci-wtab,.nci-how .nci-wtab th,.nci-how .nci-wtab td{background:transparent;border-left:0;border-right:0}
 
 .sv-tbl{border-collapse:collapse;border-spacing:0;margin:0}
 .sv-tbl td,.sv-tbl td:first-child,.sv-tbl td:last-child{background:transparent;border:0;border-bottom:var(--hair) solid var(--rule);border-radius:0}
