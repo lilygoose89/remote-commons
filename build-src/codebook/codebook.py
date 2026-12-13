@@ -137,16 +137,26 @@ def build_raw(cb):
         if tr['fn']!='composite': continue
         for c in codes:
             X=raw[c]; req=X.get(tr['requires'])
-            if not req: continue
+            if not req and not tr.get('fallback_without_required'): continue
             parts=[]
             for p,w in tr['parts'].items():
                 y=X.get(p)
                 if not y or y.get('nc') or y.get('norm') is None: continue
                 parts.append((cb['columns'][p].get('part_name',p),w,100*y['norm'] if 'score' not in y or y['score'] is None else y['score']))
+            if not req:
+                # no required part (e.g. no Nomads.com crowd figure): build the score from the other parts present,
+                # unless every part present is zero or none found, which is not evidence of zero (D8): then it stays blank
+                if not parts or all(v==0 for _,_,v in parts): continue
             ws=sum(w for _,w,_ in parts); s=sum(w*v for _,w,v in parts)/ws
             X[k]=dict(num=s/100,norm=s/100,val=round(s,1),show='%.1f of 100'%s,score=s,complete=len(parts)==len(tr['parts']),
-              note='Community Score %.1f of 100, from '%s+', '.join('%s %.0f (%s%%)'%(n,v,format(100*w/ws,'.3g')) for n,w,v in parts)+'. Missing parts are left out and the rest count for more.'+('' if req.get('now') else ' Who\u2019s There rests on logged visits alone.'),
-              src=req['src'],ok=req['ok'],checked=req['checked'])
+              note='Community Score %.1f of 100, from '%s+', '.join('%s %.0f (%s%%)'%(n,v,format(100*w/ws,'.3g')) for n,w,v in parts)+'. Missing parts are left out and the rest count for more.'+('' if (not req or req.get('now')) else ' Who\u2019s There rests on logged visits alone.'),
+              src=(req['src'] if req else None),ok=(req['ok'] if req else None),checked=(req['checked'] if req else None))
+            if not req:
+                used=[X[p] for p in tr['parts'] if p!=tr['requires'] and X.get(p) and not X[p].get('nc') and X[p].get('norm') is not None]
+                lead=max(used,key=lambda y:(y.get('norm') or 0))
+                cks=[y['checked'] for y in used if y.get('checked')]
+                X[k].update(built=True,src=lead['src'],ok=all(y.get('ok') for y in used if (y.get('norm') or 0)>0),checked=(min(cks) if cks else None),
+                  note='Community Score %.1f of 100, built from '%s+', '.join('%s %.0f (%s%%)'%(n,v,format(100*w/ws,'.3g')) for n,w,v in parts)+', because Nomads.com has no crowd figure for this country. Missing parts are left out and the rest count for more.')
     return codes,raw
 
 def _q(x): return round(x,4)
