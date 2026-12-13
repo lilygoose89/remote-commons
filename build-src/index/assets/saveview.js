@@ -3,7 +3,7 @@ var D=window.NCI,API=window.NCIAPI,box=document.getElementById('nci-save');if(!D
 var CONVEX='https://calm-hare-950.convex.cloud';
 var G=D.g,GN={};G.forEach(function(g){GN[g.k]=g.n});
 var form=document.getElementById('sv-form'),errEl=document.getElementById('sv-err'),btn=document.getElementById('sv-go');
-function norm(o){var t=0,r={};G.forEach(function(g){t+=+o[g.k]||0});G.forEach(function(g){r[g.k]=t>0?Math.round(1000*(+o[g.k]||0)/t*100)/10:0});return r}
+function norm(o){var t=0,r={};G.forEach(function(g){t+=+o[g.k]||0});G.forEach(function(g){r[g.k]=t>0?Math.round(1000*(+o[g.k]||0)/t)/10:0});return r}
 function names(a){return a.map(function(r){return r.n})}
 function list(a){if(a.length<2)return a.join('');return a.slice(0,-1).join(', ')+' and '+a[a.length-1]}
 function vname(v){return v.charAt(0).toUpperCase()+v.slice(1)}
@@ -15,7 +15,8 @@ function update(){var st=API.state();if(!st.custom){box.hidden=true;return}
  document.getElementById('sv-vs').textContent=same?'That is the same top three as the '+vname(st.view)+' default, so the difference is in the order further down.':'The '+vname(st.view)+' default puts '+list(b3)+' on top.';
  var ul=document.getElementById('sv-shifts');ul.textContent='';
  sh.forEach(function(r){var li=document.createElement('li');var b=document.createElement('b');b.textContent=(r.x>0?'+':'\u2212')+Math.abs(Math.round(r.x*10)/10).toFixed(1);li.appendChild(b);li.appendChild(document.createTextNode(' '+GN[r.k]));ul.appendChild(li)});
- ul.hidden=!sh.length;box.hidden=false}
+ ul.hidden=!sh.length;fill('sv-l-mine',mine.slice(0,5));fill('sv-l-base',base.slice(0,5));box.hidden=false}
+function fill(id,a){var ol=document.getElementById(id);ol.textContent='';a.forEach(function(r){var li=document.createElement('li');var s=document.createElement('span');s.textContent=r.n;var b=document.createElement('b');b.textContent=String(Math.round(r.s*10)/10);li.appendChild(s);li.appendChild(b);ol.appendChild(li)})}
 var tm=0;function later(){clearTimeout(tm);tm=setTimeout(update,250)}
 document.addEventListener('input',later);document.addEventListener('click',later);
 function fail(t){errEl.textContent=t;btn.disabled=false;btn.textContent='Save Your View and See How You Compare'}
