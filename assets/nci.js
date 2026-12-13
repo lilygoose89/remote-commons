@@ -114,7 +114,7 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
  var vn=document.getElementById('nci-vnote');if(vn)vn.textContent=VN[VIEW]+(CUSTOM?' You have changed the weights.':'');
  var pol=isPolicy();Array.prototype.forEach.call(document.querySelectorAll('.nci-pre'),function(b){b.classList.toggle('is-on',pol);b.setAttribute('aria-pressed',pol?'true':'false')});
  Array.prototype.forEach.call(tbl.querySelectorAll('thead th.ng-s'),function(th){var k=th.getAttribute('data-k')||'',on=k===SORT;th.classList.toggle('is-on',on);var b=th.querySelector('.ng-hk');b.classList.toggle('is-on',on);th.setAttribute('aria-sort',on?(((SORT?(SD[SORT]||1):1)*(REV?-1:1))>0?'descending':'ascending'):'none')});
- var ss=document.getElementById('nci-sort');if(ss)ss.value=SORT;
+ tbl.classList.toggle('by-fact',!!SORT);var ss=document.getElementById('nci-sort');if(ss)ss.value=SORT;
 }
 function isPolicy(){var any=false;return G.every(function(g){if(POL.indexOf(g.k)<0)return !W[g.k];if(W[g.k])any=true;return true})&&any}
 var q=document.getElementById('nci-q'),reg=document.getElementById('nci-reg'),allb=document.getElementById('nci-all'),cnt=document.getElementById('nci-count'),ALL=false,TOP=20;

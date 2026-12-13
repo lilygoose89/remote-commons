@@ -7,6 +7,8 @@
   --meta:#456162;         /* dates, labels, metadata: 72% ink, 6.15:1 (AA) */
   --rule:#d5d8d4;         /* hairlines: 14% ink into parchment (non-text) */
   --rule-strong:#aeb7b5;  /* dashed slots, input edges: 30% ink (non-text) */
+  --hover-tint:rgba(0,39,43,.06);   /* hover and focus wash over a cell or row: 6% ink */
+  --hover-tint-strong:rgba(0,39,43,.08);  /* the same on a sortable header: 8% ink */
   --parchment:#f8f5f0;    /* cool warm paper, never #fff, no yellow cast */
   --white:#ffffff;         /* sketch / wireframe panel only */
   --raised:#fcfaf8;       /* raised surfaces: 50% parchment + white */

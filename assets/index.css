@@ -61,6 +61,7 @@
 /* rev75: index data leads; rows open to the raw figures and the three groups */
 .nci-hero{padding-block:var(--space-4) var(--space-3);margin-bottom:var(--space-3)}
 .nci-hero h1{font-size:clamp(1.6rem,3vw,2.2rem);margin:0}
+main:has(.nci-lead) .nci-hero h1{font-size:var(--t-display)}
 main>.nci-hero+*{margin-top:0}
 .nci-lead{display:block}
 .nci-lead .nci-tools{display:flex;gap:var(--space-2);margin:0;flex:1 1 20rem}
@@ -131,7 +132,8 @@ main>.nci-hero+*{margin-top:0}
 .nci-tbl thead th.g-sc{padding:0}
 .g-rk{font:var(--font-heading-weight) 1.05rem/1 var(--font-heading);color:var(--ink)}
 .g-n{font:var(--font-heading-weight) 1.05rem/1.1 var(--font-heading);color:var(--ink);text-decoration:none}
-.g-n:hover,.g-n:focus,.g-n:visited{text-decoration:none;color:var(--ink);outline:none;background:none;box-shadow:none}
+.g-n:hover,.g-n:visited{text-decoration:none;color:var(--ink);background:none;box-shadow:none}
+.g-n:focus-visible{text-decoration:none;color:var(--ink);outline:2px solid var(--ink);outline-offset:2px}
 .g-cn small{font:400 .68rem/1 var(--font-body);color:var(--meta);margin-left:.45rem}
 .g-cn .rg{display:none}
 .g-sc{font:var(--font-heading-weight) 1.3rem/1 var(--font-heading);color:var(--ink)}
@@ -148,16 +150,17 @@ main>.nci-hero+*{margin-top:0}
 .ng-hk small{font-weight:400;font-size:.64rem;color:var(--meta);margin-left:.3rem}
 .ng-hk:focus-visible,.ng-tg:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
 .ng-s{cursor:pointer}
-.ng-s:hover{box-shadow:inset 0 0 0 999px rgba(0,39,43,.08)}
+.ng-s:hover{background-image:linear-gradient(var(--hover-tint-strong),var(--hover-tint-strong))}
 .ng-s.is-on{box-shadow:inset 0 -3px 0 var(--ink)}
-.ng-s.is-on:hover{box-shadow:inset 0 -3px 0 var(--ink),inset 0 0 0 999px rgba(0,39,43,.08)}
+.ng-s.is-on:hover{box-shadow:inset 0 -3px 0 var(--ink);background-image:linear-gradient(var(--hover-tint-strong),var(--hover-tint-strong))}
 .ng-tg{flex:0 0 1.6rem;background:none;border:0;border-left:var(--hair) solid rgba(0,39,43,.2);font:600 1.05rem/1 var(--font-body);color:var(--ink);cursor:pointer;padding:0}
 .ng-tg:hover{background:rgba(0,39,43,.1)}
 tr.gr{cursor:pointer}
-@media(hover:hover){tr.gr:hover>*{box-shadow:inset 0 0 0 999px rgba(0,39,43,.06)}}
+@media(hover:hover){tr.gr:hover>*{background-image:linear-gradient(var(--hover-tint),var(--hover-tint))}}
 tr.gr:focus-within{outline:2px solid var(--ink);outline-offset:-2px}
-tr.gr:focus-within>*{box-shadow:inset 0 0 0 999px rgba(0,39,43,.06)}
-.gr.is-prov .g-sc,.gr.is-gated .g-sc{color:var(--meta)}
+tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--hover-tint))}
+.gr.is-prov .g-sc,.gr.is-gated .g-sc,.nci-tbl.by-fact td.g-sc{color:var(--meta)}
+.nci-tbl.by-fact thead th.g-sc .ng-hk{color:var(--meta)}
 .gr.is-gated td.f{opacity:.55}
 .nci-lead .nci-more{margin-top:var(--space-4)}
 @media(min-width:1024px){
@@ -227,7 +230,6 @@ tr.gr:focus-within>*{box-shadow:inset 0 0 0 999px rgba(0,39,43,.06)}
 .ng-tip-h{font:var(--font-heading-weight) .95rem/1.2 var(--font-heading);color:inherit}
 .ng-tip-s{color:inherit;opacity:.85;font-size:.72rem}
 .ng-tip a{color:inherit;text-decoration:underline}
-.nci-tbl td.f:focus-visible,.nci-tbl td.f:focus{outline:2px solid var(--ink);outline-offset:-2px}
 
 
 
