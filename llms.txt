@@ -15,7 +15,7 @@ This preview is marked noindex, nofollow, and robots.txt disallows crawling. The
 - /contribute/ — Ways to contribute (data, research, hosting a paper, the expert directory, sponsorship, consulting or speaking) and a contact form
 - /index/ — Nomad Countries Index: country ranking with adjustable weights (first version, 12 countries)
 - /index/{country}/ — One page per country: at a glance, what makes it attractive to nomads, top policy changes, every figure with its source
-- /nomad-visas/ — Nomad Visa Directory (coming soon)
+- /nomad-visas/ — Nomad Visa Database (coming soon)
 - /relocation-programs/ — Relocation Programs (coming soon)
 - /experts/ — Expert directory (listed under Resources)
 - /library/{id}/ — One page per work, with access, source links and last-checked date
