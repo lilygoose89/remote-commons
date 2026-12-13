@@ -3,7 +3,7 @@ var D=window.NCI;if(!D)return;
 var G=D.g,C=D.c,TH=D.th,FL=D.fl,GATE=true,VW=D.vw,VN=D.vn,VIEW='visit',SORT='',CUSTOM=false,TAGS=D.tg;
 var POL=G.filter(function(g){return g.t==='Policy Lever'}).map(function(g){return g.k});
 var GR={};G.forEach(function(g){GR[g.k]=g});
-var SD=D.sd||{},SL=D.sl||{},MP=D.mp||{};
+var SD=D.sd||{},SL=D.sl||{},MP=D.mp||{};var PM=D.pm||{};
 var W={},OPEN={};function setView(v){VIEW=v;CUSTOM=false;G.forEach(function(g){W[g.k]=+(VW[v][g.k]||0)})}
 setView('visit');
 function parse(){var h=location.hash.replace(/^#/,'');if(!h)return false;var ok=false;
@@ -50,6 +50,23 @@ function reorder(){var hs={};Array.prototype.forEach.call(tbl.querySelectorAll('
  keys.filter(function(k){return out.indexOf(k)<0}).forEach(function(k){out.push(k)});
  var hr=tbl.querySelector('thead tr');out.forEach(function(k){hr.appendChild(hs[k])});var sp=hr.querySelector('.g-sp');if(sp)hr.appendChild(sp);
  Array.prototype.forEach.call(list.children,function(tr){var cs={};Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(t){cs[t.getAttribute('data-k')]=t});out.forEach(function(k){if(cs[k])tr.appendChild(cs[k])});var s2=tr.querySelector('.g-sp');if(s2)tr.appendChild(s2)})}
+
+function wpanel(){var tot={},all=0,dv=VW[VIEW],dflt=!!GATE;
+ G.forEach(function(g){var w=W[g.k]||0;tot[g.t]=(tot[g.t]||0)+w;all+=w;if(w!==(dv[g.k]||0))dflt=false;
+  var box=document.querySelector('.nci-sl[data-g="'+g.k+'"]');if(!box)return;
+  box.querySelector('input').value=w;box.querySelector('output').textContent=String(round1(w));
+  box.style.setProperty('--f',(100*w/40)+'%');box.style.setProperty('--d',(dv[g.k]||0)/40);box.classList.toggle('is-zero',!w)});
+ TAGS.forEach(function(t){var seg=document.querySelector('.nci-wtrack .nci-seg.s-'+t[1]);if(seg)seg.style.width=(all?100*(tot[t[0]]||0)/all:0)+'%';
+  var b=document.querySelector('.nci-wleg [data-t="'+t[1]+'"]');if(b)b.textContent=String(round1(tot[t[0]]||0))});
+ var tt=document.getElementById('nci-wtot');if(tt)tt.textContent='Total '+round1(all)+(Math.abs(all-100)>0.05?' \u00b7 Rescaled to 100':'');
+ var rb=document.getElementById('nci-reset');if(rb)rb.disabled=dflt}
+function vname(v){return v.charAt(0).toUpperCase()+v.slice(1)}
+function sliderTip(box){var k=box.getAttribute('data-g'),m=PM[k]||{},w=W[k]||0,dv=VW[VIEW][k]||0,eff;
+ if(!w)eff=dv?'You set this to 0, so it does not count.':((m.z&&m.z[VIEW])||'Not counted in this view.');
+ else eff='Counts for '+round1(w)+' points in this ranking. A better value earns more of them.';
+ var df='Default: '+Object.keys(VW).map(function(v){return vname(v)+' '+round1(VW[v][k]||0)}).join(', ')+'.';
+ var src=m.s?'Source: '+(m.u?'<a href="'+esc(m.u)+'" rel="noopener">'+esc(m.s)+'</a>':esc(m.s))+(m.ck?' \u00b7 Checked '+esc(m.ck):''):'';
+ return '<b class="ng-tip-h">'+esc(m.n||k)+'</b>'+(m.d?'<span>'+esc(m.d)+'</span>':'')+'<span>'+esc(eff)+'</span><span>'+esc(df)+'</span>'+(src?'<span class="ng-tip-s">'+src+'</span>':'')}
 function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
  R.forEach(function(r){r.gt=GATE&&r.c.mb!=null&&r.c.mb<FL;r.pv=r.cov<TH});
  if(SORT){var d=SD[SORT]||1;R.sort(function(a,b){var x=a.c.x[SORT],y=b.c.x[SORT];if(x==null&&y==null)return (b.s||0)-(a.s||0);if(x==null)return 1;if(y==null)return -1;return d*(y-x)||((b.s||0)-(a.s||0))})}
@@ -64,7 +81,7 @@ function render(){var R=C.map(function(c){var r=score(c);r.c=c;return r});
   for(var j=0;j<TAGS.length;j++){var seg=tr.querySelector('.nci-seg.s-'+BARS[j]);if(seg)seg.style.width=(r.av?100*(r.tg[TAGS[j][0]]||0)/r.av:0)+'%'}
   list.appendChild(tr)});
  reorder();view();columns();R.forEach(tips);
- G.forEach(function(g){var box=document.querySelector('.nci-sl[data-g="'+g.k+'"]');if(!box)return;box.querySelector('input').value=W[g.k];box.querySelector('output').textContent=String(Math.round(W[g.k]*10)/10)});
+ wpanel();
  var gb=document.getElementById('nci-gate');if(gb)gb.checked=GATE;
  Array.prototype.forEach.call(document.querySelectorAll('.nci-view'),function(b){var on=b.getAttribute('data-v')===VIEW;b.classList.toggle('is-on',on);b.setAttribute('aria-pressed',on?'true':'false')});
  var vn=document.getElementById('nci-vnote');if(vn)vn.textContent=VN[VIEW]+(CUSTOM?' You have changed the weights.':'');
@@ -128,5 +145,16 @@ tbl.addEventListener('focusin',function(ev){var el=tipTarget(ev.target);if(el)sh
 tbl.addEventListener('focusout',function(ev){if(tipFor&&!(ev.relatedTarget&&TIP.contains(ev.relatedTarget)))hideTip(true)});
 document.addEventListener('keydown',function(ev){if(ev.key==='Escape')hideTip(true)});
 window.addEventListener('scroll',function(){if(tipFor)hideTip(true)},{passive:true});
+
+
+var wpn=document.getElementById('nci-wpanel');
+function slBox(t){return t&&t.closest?t.closest('.nci-sl'):null}
+if(wpn){wpn.addEventListener('mouseover',function(ev){var b=slBox(ev.target);if(b&&b!==tipFor)showTip(b,sliderTip(b))});
+ wpn.addEventListener('mouseout',function(ev){var b=slBox(ev.target);if(b&&!(ev.relatedTarget&&(b.contains(ev.relatedTarget)||TIP.contains(ev.relatedTarget))))hideTip()});
+ wpn.addEventListener('focusin',function(ev){var b=slBox(ev.target);if(b)showTip(b,sliderTip(b))});
+ wpn.addEventListener('focusout',function(ev){if(tipFor&&!(ev.relatedTarget&&TIP.contains(ev.relatedTarget)))hideTip(true)});
+ wpn.addEventListener('input',function(){if(tipFor&&tipFor.classList&&tipFor.classList.contains('nci-sl'))TIP.innerHTML=sliderTip(tipFor)})}
+var rst=document.getElementById('nci-reset');
+if(rst)rst.addEventListener('click',function(){setView(VIEW);GATE=true;render();hash()});
 
 })();
