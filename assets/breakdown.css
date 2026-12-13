@@ -1,5 +1,5 @@
 /* rev85d + rev88: country page data breakdown. Read-only meter bars, compact rows (Lily, 13 Dec 2026, 8:05 AM) */
-.cb{--cb-side:13rem;--cb-lab:6.2rem;--cb-val:13.5rem;--cb-bar:8.75rem;--cb-rk:7.5rem}
+.cb{--cb-side:13rem;--cb-lab:12rem;--cb-val:13.5rem;--cb-bar:8.75rem;--cb-rk:7.5rem}
 .cb h2{margin-bottom:var(--space-2)}
 .cb-lede{max-width:42rem;margin:0 0 var(--space-4);color:var(--text)}
 .cb-cl{display:grid;grid-template-columns:var(--cb-side) max-content;gap:var(--space-5);padding:var(--space-3) 0 var(--space-4);border-top:3px solid var(--ink)}
