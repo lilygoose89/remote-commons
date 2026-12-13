@@ -1,6 +1,6 @@
 (function(){
 var D=window.NCI;if(!D)return;
-var G=D.g,C=D.c,TH=D.th,FL=D.fl,VW=D.vw,VN=D.vn,VIEW='visit',SORT='',REV=false,CUSTOM=false,STASH=null,TAGS=D.tg;
+var CO=D.co||[],BO=D.bo||{},G=D.g,C=D.c,TH=D.th,FL=D.fl,VW=D.vw,VN=D.vn,VIEW='visit',SORT='',REV=false,CUSTOM=false,STASH=null,TAGS=D.tg;
 var POL=G.filter(function(g){return g.t==='Policy Lever'}).map(function(g){return g.k});
 var GR={};G.forEach(function(g){GR[g.k]=g});
 var SD=D.sd||{},SL=D.sl||{},MP=D.mp||{};var PM=D.pm||{},GM=D.gm||{},GK=TAGS.map(function(t){return t[1]}),BASEW=null;var SB=D.sb||{},SK=['c','e'],SW={},SDEF={};SK.forEach(function(t){if(SB[t])SB[t].p.forEach(function(p){SDEF[p.k]=p.w})});SD.country=-1;SL.country='Country';var NC=null;function ncmp(a,b){NC=NC||new Intl.Collator(undefined,{sensitivity:'base'});return NC.compare(a.c.n,b.c.n)}
@@ -25,7 +25,7 @@ function parse(){var h=location.hash.replace(/^#/,'');if(!h)return false;var ok=
  if(CUSTOM)BASEW=clone(W);return ok}
 function clone(o){var r={};for(var k in o)r[k]=o[k];return r}
 function clusterVal(c,t){var ps=SB[t].p,sh=subShare(t),n=0,sw=0,acc=0;ps.forEach(function(p){var v=c.v[p.k];if(v==null)return;n++;sw+=sh[p.k];acc+=sh[p.k]*v});if(!n||n<(t==='e'?2:1))return null;return sw>0?acc/sw:null}
-function score(c){var got=0,av=0,al=0,tg={};G.forEach(function(g){var w=W[g.k];if(!w)return;if(g.k==='flights'&&!g.f.some(function(k){return c.v[k]!=null}))return;al+=w;var n=0,t=0;if((g.k==='community'||g.k==='entre')&&!subsDefault()){var cv=clusterVal(c,g.k==='community'?'c':'e');if(cv==null)return;av+=w;got+=w*cv;tg[g.t]=(tg[g.t]||0)+w*cv;return}g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});if(!n||n<(MP[g.k]||1))return;av+=w;got+=w*t/n;tg[g.t]=(tg[g.t]||0)+w*t/n});var s=av?Math.round(100*got/av):null,bon=0;if(VIEW==='visit'&&s!=null){var wk=c.v.walk;bon=wk!=null?3*Math.max(0,wk-0.5)/0.5:0;var s2=Math.min(100,Math.round(s+bon));bon=s2-s;s=s2;if(bon&&av)tg.Given=(tg.Given||0)+bon/100*av}return {s:s,cov:al?Math.round(100*av/al):0,av:av,tg:tg}}
+function score(c){var got=0,av=0,al=0,tg={};G.forEach(function(g){var w=W[g.k];if(!w)return;if(CO.indexOf(g.k)>=0&&!g.f.some(function(k){return c.v[k]!=null}))return;al+=w;var n=0,t=0;if((g.k==='community'||g.k==='entre')&&!subsDefault()){var cv=clusterVal(c,g.k==='community'?'c':'e');if(cv==null)return;av+=w;got+=w*cv;tg[g.t]=(tg[g.t]||0)+w*cv;return}g.f.forEach(function(k){var v=c.v[k];if(v==null)return;n++;t+=v});if(!n||n<(MP[g.k]||1))return;av+=w;got+=w*t/n;tg[g.t]=(tg[g.t]||0)+w*t/n});var s=av?Math.round(100*got/av):null,bon=0;if(BO.view&&VIEW===BO.view&&s!=null){var wk=c.v[BO.fact];bon=wk!=null?BO.max*Math.max(0,wk-BO.from)/(1-BO.from):0;var s2=Math.min(100,Math.round(s+bon));bon=s2-s;s=s2;if(bon&&av)tg.Given=(tg.Given||0)+bon/100*av}return {s:s,cov:al?Math.round(100*av/al):0,av:av,tg:tg}}
 var tbl=document.getElementById('nci-tbl');var list=document.getElementById('nci-list');var rows={};Array.prototype.forEach.call(list.children,function(tr){rows[tr.getAttribute('data-c')]=tr});
 var cols=Array.prototype.slice.call(tbl.querySelectorAll('.f'));
 var HEAD={};Array.prototype.forEach.call(tbl.querySelectorAll('thead th.f'),function(th){HEAD[th.getAttribute('data-k')]={full:th.getAttribute('data-full'),def:th.getAttribute('data-def'),g:th.getAttribute('data-g')}});
