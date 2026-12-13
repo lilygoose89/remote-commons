@@ -9,7 +9,7 @@ _CB_CL=[
 # key: (one-word label, plain full name, what it measures, kind) ; kind: s = scored, n = shown only
 _CB_F={
  'cost':('Cost of Living','Cost of Living Index','Numbeo’s Cost of Living Index, where New York City is 100. Lower is cheaper, so a cheaper country sits further right.'),
- 'climate':('Climate Comfort Score','Climate Comfort Score','The average of the 12 monthly Holiday Climate Index values, 0 to 100, in the city named. Higher is more comfortable.'),
+ 'climate':('Climate Comfort Score','Climate Comfort Score','The plain average of the yearly comfort scores The Nomad HQ Comfort Index gives the country’s cities, 0 to 100. Higher is more comfortable.'),
  'internet':('Median Broadband Speed','Median Fixed Broadband Speed','Median download speed on home and office broadband (Speedtest Global Index). Slow internet lowers the Internet score; it never moves a country below the rest.'),
  'safety':('Safety Score','Safety Score','The plain average of up to three public safety rankings, each converted to 0 to 100. Higher is safer.'),
  'healthcare':('Health Care Index','Health Care Index','Numbeo’s rating of a country’s health care system. Higher is better.'),

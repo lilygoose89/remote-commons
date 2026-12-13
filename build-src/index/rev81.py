@@ -154,6 +154,7 @@ ROWSPEC=[('Given',['cost','climate']),
 ROWNAME['safety']='Safety'
 TILEFMT['safety']=(lambda x:'%.1f'%x['val'],'of 100')
 SRCNAME['worldpopulationreview.com']='World Population Review (TravelSafe Abroad)'
+SRCNAME['thenomadhq.com']='The Nomad HQ Comfort Index'
 ROWNAME.update(visa_wp='Nomad Visa Score (My 2023 System)',settle_step='Path to Indefinite Residence',mipex_pr='Access to Permanent Residence (MIPEX)',mipex_nat='Access to Nationality (MIPEX)',rw_tourist='Remote Work on a Tourist Stay',short_tax='Short-Stay Tax Clarity',stay_visa='Remote Work Visa',stay_months='Longest Stay With Renewals',
  visa_income='Visa Income Floor',visa_fee='Visa Fees',set_renew='Renew Without Leaving',set_family='Family Can Join',set_pr='Counts Toward Permanent Residence',set_tax='Tax Position Stated',
  tax_cat='Tax on Foreign Income',bank_account='Bank Account for Non-Residents',sb_quantity='StartupBlink Startup Activity',founder_visa='Startup or Founder Visa',
@@ -218,7 +219,7 @@ COLDEF={
  'cost':('Resident Cost of Living','Numbeo Cost of Living Index, excluding rent, New York = 100. Lower is cheaper.'),
  'internet':('Internet Speed','Median fixed broadband download speed in Mbps (Speedtest Global Index).'),
  'safety':('Safety','Plain average of the 0 to 100 safety scores I have for the country. Higher is safer.'),
- 'climate':('Climate Comfort Score','Average monthly comfort score for the highest-ranked Nomad List city, or the capital where Nomad List has no city, 0 to 100, from the Holiday Climate Index for cities. Higher is more comfortable.'),
+ 'climate':('Climate Comfort Score','The plain average of the yearly comfort scores The Nomad HQ Comfort Index gives the country’s cities, 0 to 100. Higher is more comfortable. The Nomad HQ scores each month 55% on temperature (full marks for a day-night average of 18 to 25°C) and 45% on rain, and averages the twelve months. Countries with no Nomad HQ city show —.'),
  'healthcare':('Health Care','Numbeo Health Care Index. Higher is better.'),
  'nonstop_destinations':('Flight Access','Nonstop destinations from the main airport.'),
  'visitor_access':('Visitor Access','The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival, or with an e-visa or ETA.'),
@@ -296,8 +297,8 @@ HSRC85={
  'nomad_event':('Event pages found by web search','methodology/#sources'),
  'internet':('Speedtest Global Index','https://www.speedtest.net/global-index'),
  'cost':('Numbeo','https://www.numbeo.com/cost-of-living/rankings_by_country.jsp'),
- 'nature':('Open-Meteo (ERA5)','https://open-meteo.com/en/docs/historical-weather-api'),
- 'climate':('Open-Meteo (ERA5)','https://open-meteo.com/en/docs/historical-weather-api'),
+  'nature':('The Nomad HQ Comfort Index','https://thenomadhq.com/comfort-index'),
+  'climate':('The Nomad HQ Comfort Index','https://thenomadhq.com/comfort-index'),
  'sb_quantity':('StartupBlink','https://www.startupblink.com/'),
  'biz_entry':('World Bank B-READY 2025','https://data.worldbank.org/indicator/IC.BRE.BE.OS'),
  'foreign_ownership':('US State Dept, Investment Climate 2025','https://www.state.gov/reports/2025-investment-climate-statements/'),
@@ -442,7 +443,7 @@ def how_html(groups_li,order):
       '<h3>Internet Speed</h3>'
       '<p class="measure">Internet counts as a weight only. Full Marks at %d Mbps. A slower speed, or no measured speed, lowers or leaves out the Internet score, but never moves a country below the rest: in every view, countries are ordered by Provisional status, then by score.</p>'%(fu,)+
       '<h3>How Scores Work</h3>'
-      '<p class="measure">Each fact is scored from 0 to 1 and then weighted. Internet is scored on a straight line from %d Mbps or less, which scores 0, to %d Mbps or more, which scores 100. Safety is scored directly on its 0 to 100 value. Cost of living, health care and flight access are scaled across the countries in the index, flipped where lower is better. Climate is the average of the 12 monthly Holiday Climate Index values for the highest-ranked Nomad List city, or the capital where Nomad List has no city, from 0 to 100, divided by 100. A country\u2019s score is the weighted average of the facts it has data for, times 100. Missing data is missing, not zero. A country is Provisional when less than 80%% of the view\u2019s weight has data, and is listed after the others.</p>'%(INTERNET_ZERO,fu)
+      '<p class="measure">Each fact is scored from 0 to 1 and then weighted. Internet is scored on a straight line from %d Mbps or less, which scores 0, to %d Mbps or more, which scores 100. Safety is scored directly on its 0 to 100 value. Cost of living, health care and flight access are scaled across the countries in the index, flipped where lower is better. Climate is the average of the country’s Nomad HQ Comfort Index city scores, from 0 to 100, divided by 100. A country\u2019s score is the weighted average of the facts it has data for, times 100. Missing data is missing, not zero. A country is Provisional when less than 80%% of the view\u2019s weight has data, and is listed after the others.</p>'%(INTERNET_ZERO,fu)
       +keep+
       CLUSTSEC85+
       '<h3>Use the Data</h3><p class="measure">The full dataset, with every value, source and check date and the score and rank in each view, is open at <a href="../data.json">data.json</a>, for researchers, journalists and AI agents. I built the first version with a team at the Grok Bot Hackathon Chiang Mai on 12 December 2026.</p>'

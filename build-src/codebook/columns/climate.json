@@ -4,7 +4,7 @@
  "full": "Climate Comfort Score",
  "tag": "Given",
  "group": "nature",
- "measures": "Average monthly comfort score for the highest-ranked Nomad List city, or the capital where Nomad List has no city, 0 to 100, from the Holiday Climate Index for cities. Higher is more comfortable.",
+ "measures": "The plain average of the yearly comfort scores The Nomad HQ Comfort Index gives the country’s cities, 0 to 100. Higher is more comfortable. The Nomad HQ scores each month 55% on temperature (full marks for a day-night average of 18 to 25°C) and 45% on rain, and averages the twelve months. Countries with no Nomad HQ city show —.",
  "raw": {
   "type": "number"
  },
@@ -23,13 +23,15 @@
  },
  "rank": null,
  "source": {
-  "name": "Open-Meteo (ERA5)",
-  "url": "https://open-meteo.com/en/docs/historical-weather-api"
+  "name": "The Nomad HQ Comfort Index",
+  "url": "https://thenomadhq.com/comfort-index"
  },
  "text": {
-  "header_hover": "Average monthly comfort score for the highest-ranked Nomad List city, or the capital where Nomad List has no city, 0 to 100, from the Holiday Climate Index for cities. Higher is more comfortable.",
-  "cell_hover": "{country} · {full}: {show}.",
-  "methodology": ""
+  "header_hover": "The plain average of the yearly comfort scores The Nomad HQ Comfort Index gives the country’s cities, 0 to 100. Higher is more comfortable. The Nomad HQ scores each month 55% on temperature (full marks for a day-night average of 18 to 25°C) and 45% on rain, and averages the twelve months. Countries with no Nomad HQ city show —.",
+  "cell_hover": "{country} · {full}: {show}, average of {nhq_n} cities.",
+  "methodology": "Climate is The Nomad HQ Comfort Index (https://thenomadhq.com/comfort-index), checked 13 Dec 2026, which scores 1,017 cities from 0 to 100. The Nomad HQ describes its method this way: “Each month scores 0 to 100: 55% for temperature, where a day-night average of 18 to 25°C gets full marks, and 45% for rain, where up to 50 mm a month is free. The yearly score is the plain average of the twelve months.” It adds its own caveat: “The 18 to 25°C band, the penalties and the 55/45 split are our judgement about what makes a month easy to live and work in. They are not an international standard.” For each country, I average the published yearly scores of all the cities The Nomad HQ lists for it, and round to one decimal. Climate counts that average divided by 100. The 22 countries with no city on The Nomad HQ show —, and like any missing fact, Climate is left out of their score, not counted as zero."
  },
- "calls": []
+ "calls": [
+  "2026-12-13: Climate switched to the plain average of each country’s published Nomad HQ Comfort Index city scores (Lily: use someone else’s published scores, not a dataset we build). 172 countries covered, 22 show a dash. Permission from Nomad HQ is a to-do before launch."
+ ]
 }

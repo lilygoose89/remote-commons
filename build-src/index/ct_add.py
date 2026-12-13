@@ -19,7 +19,7 @@ def _ct_val(k,x):
     s=x.get('show') or ''
     if k=='cost': return '%.1f'%x['num'],'cost of living index, excluding rent, New York = 100',_ct_rk(x,'cheapest')
     if k=='climate':
-        m=re.search(r'\((.+)\)\s*$',s); return '%.1f'%x['val'],'out of 100, average monthly comfort'+((' in '+m.group(1)) if m else ''),''
+        n_=x.get('nhq_n'); return '%.1f'%x['val'],'out of 100, average Nomad HQ comfort score'+((' across %d %s'%(n_,'city' if n_==1 else 'cities')) if n_ else ''),''
     if k=='internet': return '%d'%round(x['num']),'Mbps median fixed broadband download',_ct_rk(x,'fastest')
     if k=='safety': return '%.1f'%x['val'],'out of 100, higher is safer',_ct_rk(x,'safest')
     if k=='healthcare': return '%.1f'%x['num'],'health care index, higher is better',_ct_rk(x,'best')

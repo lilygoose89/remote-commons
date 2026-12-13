@@ -71,6 +71,7 @@ def dense_row(c,r,names,slugs,C,raw,prov):
         sx=_cellsrc99(X,k)
         p=x.get('norm') if (x is not None and v is not None) else None
         a='class="f t-%s%s%s%s%s" data-g="%s" data-k="%s"%s%s'%(t,' nd' if v is None else '',off,' part' if role=='part' else '',_pcls(p) if p is not None else '',g,k,(' data-cl="%s"'%cl) if cl else '',(' data-src="%s" data-surl="%s" data-ck="%s"'%(e(sx[0]),e(sx[1]),e(sx[2]))) if sx else '')
+        if k=='climate' and v is not None and x.get('nhq_n'): a+=' data-mean="average of %d %s"'%(x['nhq_n'],'city' if x['nhq_n']==1 else 'cities')  # 13 Dec 2026 Nomad HQ climate
         if k=='tax_cat' and v is not None: a+=' data-mean="%s"'%e(_TAXSTEP[_TAX.get(x['show'],x['show'])][1])  # ROR-143
         tds+=('<td %s><i>\u2014</i></td>'%a if k=='visitor_access' else '<td %s><i role="img" aria-label="No Data">\u2014</i></td>'%a) if v is None else ('<td %s><b>%s</b></td>'%(a,v))
     bp=_bar(X)  # row bars use Python round (half to even), as regenerated in 54f42f0f
