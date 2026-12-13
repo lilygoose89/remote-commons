@@ -15,7 +15,8 @@ def saveview_invite():
 
 def saveview_page(page, js, OUT):
     import json as _j
-    g=[dict(k=x['k'],n=x['n'],t=x['t']) for x in js['g']]
+    _order=[t[0] for t in js['tg']]
+    g=sorted([dict(k=x['k'],n=x['n'],t=x['t']) for x in js['g']],key=lambda x:_order.index(x['t']))  # grouped in the table's order: Given, Infrastructure, Community, Entrepreneurship, Policy Lever
     sl={c['n']:c['s'] for c in js['c']}
     body=('<section class="nci-how sv-page"><p class="small"><a href="../">Nomad Countries Index</a></p>'
       '<h1 id="sv-title">Your View</h1><p class="sv-sub" id="sv-sub"></p>'
