@@ -149,6 +149,8 @@ Array.prototype.forEach.call(document.querySelectorAll('.nci-sl input'),function
 Array.prototype.forEach.call(document.querySelectorAll('.nci-pre'),function(b){b.addEventListener('click',function(){
  if(isPolicy()){setView(VIEW)}else{var base=VW[VIEW];G.forEach(function(g){W[g.k]=POL.indexOf(g.k)>=0?+(base[g.k]||0):0});if(!POL.some(function(k){return W[k]})){POL.forEach(function(k){W[k]=+(VW.stay[k]||0)})}CUSTOM=true}
  BASEW=null;render();hash()})});
+function ranked(n){var R=[];C.forEach(function(c){var r=score(c);if(r.s!=null)R.push({n:c.n,s:r.s,pv:r.cov<TH})});R.sort(function(a,b){return (a.pv|0)-(b.pv|0)||b.s-a.s});return R.slice(0,n).map(function(r){return {n:r.n,s:r.s}})}
+window.NCIAPI={state:function(){return {view:VIEW,custom:CUSTOM,w:clone(W)}},mine:ranked,base:function(n){var sw=clone(W),ss=clone(SW),sp=PSHARE,d=VW[VIEW];G.forEach(function(g){W[g.k]=+(d[g.k]||0)});W.walk=0;resetSubs();PSHARE=null;var r=ranked(n);var k;for(k in sw)W[k]=sw[k];for(k in ss)SW[k]=ss[k];PSHARE=sp;return r}};
 var msg=document.getElementById('nci-msg');
 document.getElementById('nci-copy').addEventListener('click',function(){hash();var u=location.href;
  function done(){msg.textContent='Link copied. It opens the ranking with your priorities.'}
