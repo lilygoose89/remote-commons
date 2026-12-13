@@ -514,7 +514,7 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 @media(min-width:1024px){
  .nci-lead .ng-wrap{overflow-x:visible}
  .nci-tbl thead th{position:sticky;top:var(--header-h,4rem);z-index:5;background-color:var(--parchment,#f8f5f0)}
- .nci-tbl thead th.f{background-image:linear-gradient(rgba(var(--h),.16),rgba(var(--h),.16))}
+ .nci-tbl thead th.f{background-color:var(--parchment,#f8f5f0);background-image:linear-gradient(rgba(var(--h),.16),rgba(var(--h),.16))}
 }
 
 /* rev105: Country fits typical names (United Kingdom) and long names break at chosen word boundaries; the expand arrow on Nomads and Startups takes 0.75rem instead of 1rem, so those columns shrink to their header. Desktop only. */
