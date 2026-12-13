@@ -368,21 +368,17 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .sv-tbl td,.sv-tbl td:first-child,.sv-tbl td:last-child{background:transparent;border:0;border-bottom:var(--hair) solid var(--rule);border-radius:0}
 .sv-tbl .grp td,.sv-tbl .grp td:first-child,.sv-tbl .grp td:last-child{border-bottom:var(--hair) solid var(--ink)}
 .sv-tbl .n:nth-child(2){width:11rem}
-/* asset v155, fix forward: grid tracks sized so whole words fit (Difference, Default, Average), no mid-word breaks; group labels span the row. Previous: Save Your View results table fits a 375px phone without sideways scrolling. Phones only (up to 30em); the desktop look is unchanged. Each row becomes a six-column grid whose tracks follow the content (factor names widest, Difference a little wider than the other number columns), so headers and factor names wrap inside their column, cell padding tightens, and the weight bar moves under its number. */
+/* asset v156, fix forward: Save Your View results on phones (up to 30em). Six columns cannot fit 375px with whole words (the longest header word, Difference, the longest factor word, Entrepreneurship, and the others need about 480px), so each factor becomes a small block: its name, then one line per column with the column name on the left and the value on the right, labelled from data-l in myview.js. No sideways scrolling, nothing clipped, no broken words. Desktop unchanged. */
 @media (max-width:30em){
-.sv-page{padding-inline:var(--space-2)}
 .sv-scroll{overflow-x:visible}
-.sv-tbl,.sv-tbl thead,.sv-tbl tbody{display:block;width:100%}
-.sv-tbl tr{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.6fr) minmax(0,.85fr) minmax(0,1.3fr) minmax(0,.95fr) minmax(0,1.3fr);align-items:end}
-.sv-tbl tbody tr:not(.grp){align-items:center}
-.sv-tbl{font-size:.8125rem}
-.sv-tbl th,.sv-tbl td{padding:var(--space-2) .15rem;min-width:0}
-.sv-tbl th:first-child,.sv-tbl td:first-child{padding-left:0}
-.sv-tbl th:last-child,.sv-tbl td:last-child{padding-right:0}
-.sv-tbl thead th,.sv-tbl thead th.n{white-space:normal;hyphens:auto}
-.sv-tbl tbody th[scope=row]{white-space:normal;hyphens:auto}
+.sv-tbl,.sv-tbl tbody{display:block;width:100%}
+.sv-tbl thead{display:none}
+.sv-tbl .grp{display:block}
+.sv-tbl .grp td,.sv-tbl .grp td:first-child,.sv-tbl .grp td:last-child{display:block;padding:var(--space-4) 0 var(--space-1)}
+.sv-tbl tbody tr:not(.grp){display:block;padding:var(--space-2) 0;border-bottom:var(--hair) solid var(--rule)}
+.sv-tbl tbody tr:not(.grp)>th,.sv-tbl tbody tr:not(.grp)>td{display:flex;justify-content:space-between;align-items:baseline;gap:var(--space-3);padding:var(--space-1) 0;border:0;text-align:right}
+.sv-tbl tbody th[scope=row]{display:block;font-weight:600;text-align:left;padding-bottom:var(--space-1)}
+.sv-tbl tbody td.n::before{content:attr(data-l);font-weight:400;color:var(--meta);text-align:left}
 .sv-tbl .n:nth-child(2){width:auto}
-.sv-w{flex-direction:column;align-items:flex-end;gap:var(--space-1)}
-.sv-bar{width:calc(var(--v) * .025rem);max-width:100%}
-.sv-tbl .grp td{grid-column:1 / -1}
+.sv-w{justify-content:flex-end}
 }
