@@ -170,7 +170,7 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 /* Desktop (1024px and up) */
 @media(min-width:1024px){
  main>.hero.nci-hero{padding-block:1.1rem .9rem;margin-bottom:var(--space-3)}
- .nci-lead .nci-rank{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem;align-items:start}
+ .nci-lead .nci-rank{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem;align-items:start}
  .nci-rank>*{grid-column:1/-1}
  .nci-rank>.nci-primary,.nci-rank>.ng-wrap{width:calc(100% + 3.25rem);margin-inline:-1.625rem}
  .nci-rank>.nci-primary{flex-wrap:nowrap}
@@ -181,7 +181,7 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
     The rail overlays the right side of the table inside that container, starting on the table header row. It is positioned absolutely in the table's grid
     area, so it takes no grid cell and never pushes the table down. The table keeps its column widths and the wrapper scrolls sideways past a
     trailing spacer as wide as the rail, with Country pinned (so the covered columns can be brought into view). */
- .nci-app.w-open .nci-rank>.nci-rail{grid-column:1/-1;grid-row:3/span 3;justify-self:end;position:absolute;align-self:start;z-index:8;width:14.5rem;box-sizing:border-box;margin:0 -1.625rem 0 0;padding:.9rem 1rem 1rem;max-height:calc(100vh - var(--header-h) - 2rem);overflow-y:auto}
+ .nci-app.w-open .nci-rank>.nci-rail{grid-column:1/-1;grid-row:3/span 3;justify-self:end;position:absolute;align-self:start;top:0;z-index:8;width:14.5rem;box-sizing:border-box;margin:0 -1.625rem 0 0;padding:.9rem 1rem 1rem;max-height:calc(100vh - var(--header-h) - 2rem);overflow-y:auto}
  .nci-app.w-open .ng-wrap>.nci-tbl{flex:0 0 100%;width:100%}
  .nci-app.w-open .ng-wrap::after{content:"";flex:0 0 15.75rem}
  .nci-app.w-open .ng-wrap .nci-tbl thead th{top:0}
