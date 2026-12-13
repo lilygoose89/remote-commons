@@ -38,7 +38,7 @@ function columns(){cols.forEach(function(el){var g=el.getAttribute('data-g'),par
  chevrons()}
 function tips(r){var c=r.c,tr=rows[c.c],av=r.av,ng={};
  G.forEach(function(g){var w=W[g.k];if(!w)return;var n=g.f.filter(function(k){return c.v[k]!=null}).length;if(n&&n>=(MP[g.k]||1))ng[g.k]=n});
- Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k],val=td.classList.contains('nd')?'No Data':td.textContent.trim(),t=td.getAttribute('data-tip')||(c.n+' \u00b7 '+h.full+': '+(val==='No Data'?'\u2014':val)+'.');
+ Array.prototype.forEach.call(tr.querySelectorAll('td.f'),function(td){if(td.classList.contains('off'))return;var k=td.getAttribute('data-k'),g=td.getAttribute('data-g'),h=HEAD[k];if(!h)return;var val=td.classList.contains('nd')?'No Data':td.textContent.trim(),t=td.getAttribute('data-tip')||(c.n+' \u00b7 '+h.full+': '+(val==='No Data'?'\u2014':val)+'.');
   if(val==='No Data'){var wm=W[g]||0,md=gmed(g);if(g==='walk'||!wm)t+=' Not scored.';else if(td.classList.contains('part'))t+=' Left out of this input; the other inputs share its weight.';else if(ng[g])t+=' Left out; the other facts in this column share its weight.';else if(md!=null)t+=' The score uses the median for this column, '+round1(md*100)+' out of 100. Adds '+round1(wm*md*100/av)+' points. Weight '+round1(wm)+'.';else t+=' Left out of the score.'}
   else{var w=W[g]||0,pts=null,wt=null;
    if(k==='comm_score'){if(ng[g]){pts=w*c.v[k]*100/av;wt=w}}
