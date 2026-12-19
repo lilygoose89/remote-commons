@@ -158,6 +158,24 @@ def how_html(groups_li,order):
         if 'column' in sec:
             t=_COLS[sec['column']]['text']; b=t['methodology']
             h+=('<h3>%s</h3>'%t['methodology_title'] if t.get('methodology_title') else '')+(b if b.lstrip().startswith('<') else '<p class="measure">%s</p>'%b)
+        elif 'source_groups' in sec:
+            sid=sec.get('id') or 'sources'
+            h+='<h3 id="%s">%s</h3>'%(sid,sec['title'])+sec.get('intro','')
+            h+='<div class="nci-src-wrap">'
+            for grp in sec['source_groups']:
+                h+='<section class="nci-src-grp"><h4>%s</h4><div class="nci-src-list">'%grp['title']
+                for it in grp['items']:
+                    nm=('<a href="%s" rel="noopener">%s</a>'%(it['url'],it['name'])) if it.get('url') else it['name']
+                    meta=[]
+                    if it.get('feeds'): meta.append('<span><b>Feeds:</b> %s</span>'%it['feeds'])
+                    if it.get('cadence'): meta.append('<span><b>Updates:</b> %s</span>'%it['cadence'])
+                    if it.get('checked'): meta.append('<span><b>Checked:</b> %s</span>'%it['checked'])
+                    h+='<article class="nci-src-item"><div class="nci-src-head"><div class="nci-src-name">%s</div><div class="nci-src-meta">%s</div></div><p class="nci-src-desc">%s</p></article>'%(nm,''.join(meta),it['desc'])
+                h+='</div></section>'
+            if sec.get('credits'):
+                cr=sec['credits']
+                h+='<aside class="nci-credits"><h4>%s</h4>%s</aside>'%(cr['title'],cr['html'])
+            h+='</div>'+sec.get('after','')
         elif 'sources' in sec:
             h+='<h3>%s</h3><ul class="measure nci-src">'%sec['title']+''.join('<li>%s</li>'%s['html'] for s in sec['sources'])+'</ul>'+sec.get('after','')
         elif sec.get('generated')=='views':

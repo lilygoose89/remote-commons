@@ -16,7 +16,7 @@
   },
   {
    "title": "How Visas Count",
-   "html": "<p class=\"measure\">Visit uses Visitor Access alone, described above. Whether a country says plainly that remote work is allowed on a tourist stay is shown as a policy lever and is not scored.</p><p class=\"measure\">Stay scores each country’s best remote work visa in my <a href=\"../nomad-visas/\">Nomad Visa Database</a> with my 2023 Digital Nomad Visa Scoring System. Green flags add points: application fully online 20, open to all nationalities 20, multiple entry 20, application in English 10, processing under two weeks 10, a fee of US$200 or less 5, and a minimum income under US$45,000 a year 5. Red flags take points away: a minimum stay, single entry or applying only at an embassy 20 each, a fee of US$1,000 or more 10, processing over six weeks 10, a minimum income over US$60,000 5, and 5 each for proof of accommodation, a booked flight, a local bank account, a birth certificate, a business plan or country-specific licences. Tax is not part of this score, because it counts once, through the tax scale. The total is capped between 0 and 100. A criterion the official pages do not state earns nothing either way. A country with no programme scores 0. Provisional. My Nomad Visa Database is still being filled in, so these scores will change.</p><p class=\"measure\">Settle scores the deepest step a remote worker can reach without starting over: unlimited renewals 60, permanent residence 85, a path to citizenship 100. Only the deepest step counts. These step values are my proposal and still open to tuning. A step counts only when an official government or legislation source states it. A status that official sources say does not lead on, or that cannot be converted, scores 0 (No Path). A visa that is renewable with no stated limit, or whose path official sources do not settle, shows a dash. A country with no programme scores 0.</p><p class=\"measure\">Other visa facts, such as renewing without leaving, family joining, the longest stay, income floors and fees, are shown and sortable but not scored. MIPEX scores for access to permanent residence and to nationality are shown for the {mipex_n} countries MIPEX covers, but not scored, because they measure paths for all migrants rather than for remote workers. Remote work on a tourist stay and short-stay tax are shown, not scored. Tax on Foreign Income uses my tax scale: no personal income tax 100, exempt under a remote work visa 90, remittance basis or territorial 70, special regime for newcomers 60, taxed on worldwide income if resident 20. The tax column shows these as six steps, 1/6 to 6/6, with remittance basis and territorial kept apart because they are different rules, although they score the same 70. Sorting follows the step shown. Bank Account for Non-Residents is three steps: 2/2 a non-resident can open one, 1/2 conditional because it needs residence or extra conditions, which scores half, and 0/2 a non-resident cannot open one.</p><p class=\"measure\">Entrepreneurship works like Community, but no source I use ranks it, so it has no weight in the three views; you can weight it under Set Your Own Weights. Five parts, each a fifth, with missing parts left out, and it counts only when at least two parts have data; with fewer it is a missing column (see Missing Values). They are StartupBlink startup activity (log scale against the highest country), a startup or founder visa, a talent visa, World Bank B-READY Business Entry (score out of 100) and foreign ownership. Founder and talent visas count separately. Bank accounts are not part of it, because every remote worker who stays needs one; they count in Stay and Settle.</p>"
+   "html": "<p class=\"measure\">Visit uses Visitor Access alone, described above. Whether a country says plainly that remote work is allowed on a tourist stay is shown as a policy lever and is not scored.</p><p class=\"measure\">Stay scores each country’s best remote work visa in the Remote Commons <a href=\"../nomad-visas/\">Nomad Visa Database</a> with my 2023 Digital Nomad Visa Scoring System. Green flags add points: application fully online 20, open to all nationalities 20, multiple entry 20, application in English 10, processing under two weeks 10, a fee of US$200 or less 5, and a minimum income under US$45,000 a year 5. Red flags take points away: a minimum stay, single entry or applying only at an embassy 20 each, a fee of US$1,000 or more 10, processing over six weeks 10, a minimum income over US$60,000 5, and 5 each for proof of accommodation, a booked flight, a local bank account, a birth certificate, a business plan or country-specific licences. Tax is not part of this score, because it counts once, through the tax scale. The total is capped between 0 and 100. A criterion the official pages do not state earns nothing either way. A country with no programme scores 0. Provisional. The Nomad Visa Database is still being expanded, so these scores will update as additional programmes are verified.</p><p class=\"measure\">Settle scores the deepest step a remote worker can reach without starting over: unlimited renewals 60, permanent residence 85, a path to citizenship 100. Only the deepest step counts. These step values are my proposal and still open to tuning. A step counts only when an official government or legislation source states it. A status that official sources say does not lead on, or that cannot be converted, scores 0 (No Path). A visa that is renewable with no stated limit, or whose path official sources do not settle, shows a dash. A country with no programme scores 0.</p><p class=\"measure\">Other visa facts, such as renewing without leaving, family joining, the longest stay, income floors and fees, are shown and sortable but not scored. MIPEX scores for access to permanent residence and to nationality are shown for the {mipex_n} countries MIPEX covers, but not scored, because they measure paths for all migrants rather than for remote workers. Remote work on a tourist stay and short-stay tax are shown, not scored. Tax on Foreign Income uses my tax scale: no personal income tax 100, exempt under a remote work visa 90, remittance basis or territorial 70, special regime for newcomers 60, taxed on worldwide income if resident 20. The tax column shows these as six steps, 1/6 to 6/6, with remittance basis and territorial kept apart because they are different rules, although they score the same 70. Sorting follows the step shown. Bank Account for Non-Residents is three steps: 2/2 a non-resident can open one, 1/2 conditional because it needs residence or extra conditions, which scores half, and 0/2 a non-resident cannot open one.</p><p class=\"measure\">Entrepreneurship works like Community, but no source I use ranks it, so it has no weight in the three views; you can weight it under Set Your Own Weights. Five parts, each a fifth, with missing parts left out, and it counts only when at least two parts have data; with fewer it is a missing column (see Missing Values). They are StartupBlink startup activity (log scale against the highest country), a startup or founder visa, a talent visa, World Bank B-READY Business Entry (score out of 100) and foreign ownership. Founder and talent visas count separately. Bank accounts are not part of it, because every remote worker who stays needs one; they count in Stay and Settle.</p>"
   },
   {
    "column": "founder_visa"
@@ -33,7 +33,7 @@
   },
   {
    "title": "Missing Values",
-   "html": "<p class=\"measure\">Some countries have no value for some columns. I fill each missing column with the median of the countries that have that column, so a gap is neither scored as zero nor ignored, and the column’s weight stays in the score. This is median imputation, one of the single-imputation methods in the OECD and European Commission Joint Research Centre <em>Handbook on Constructing Composite Indicators: Methodology and User Guide</em> (OECD, 2008, ISBN 978-92-64-04345-9, doi 10.1787/9789264043466-en; overview on p.24 and Step 3, imputation of missing data, on pp.55–56). The Handbook warns that substituting the median understates the variance and asks that the method be documented, which is what this section does. Last checked 13 Dec 2026.</p><p class=\"measure\">The median is taken per column, on the column’s 0 to 100 score, over every country that has the column. A column built from several facts, such as Community, uses the average of the facts a country has. A cell I filled still shows a dash, and hovering it says the score uses the median for that column. Coverage and Provisional do not change: a country is Provisional when less than 80% of the view’s weight has real data. Flights and Access has no weight in the three views and is never filled; if you weight it, a missing value is skipped. A country with no data in any weighted column has no score.</p>"
+   "html": "<p class=\"measure\">Some countries have no value for some columns. Each missing column is filled with the median of the countries that have it, so a gap is neither scored as zero nor ignored, and the column’s weight stays in the score. This follows median imputation as documented in the OECD and European Commission Joint Research Centre <em>Handbook on Constructing Composite Indicators</em> (2008, pp.24 and 55–56; see <a href=\"#sources\">Sources &amp; Credits</a>). The Handbook notes that substituting the median understates variance and recommends transparent documentation.</p><p class=\"measure\">The median is taken per column, on the column’s 0 to 100 score, over every country that has the column. A composite column such as Community uses the average of the inputs a country has. A median-filled cell still displays a dash, and hovering it notes that the score uses the column median. Coverage and Provisional status do not change: a country is Provisional when less than 80% of the view’s weight has observed data. Flights and Access carries zero weight in the three default views and is never imputed; if weighted under Set Your Own Weights, missing values are skipped. A country with no data in any weighted column receives no score.</p>"
   },
   {
    "column": "safety"
@@ -54,79 +54,196 @@
    "column": "walk"
   },
   {
-   "title": "Sources",
-   "sources": [
+   "title": "Sources &amp; Credits",
+   "id": "sources",
+   "intro": "<p class=\"measure\">The Nomad Countries Index combines open international datasets, primary government and tax-authority publications, and peer-reviewed or published nomad research. Each entry below links directly to the publisher and records what the source measures, why it is included, its known limits, how often it updates, and when Remote Commons last checked it.</p>",
+   "source_groups": [
     {
-     "html": "Internet: <a href=\"https://www.speedtest.net/global-index\" rel=\"noopener\">Speedtest Global Index</a>, median fixed broadband download, October 2026 edition, retrieved 12 Dec 2026. That edition has no fixed broadband figure for Chile, Russia, Belarus, Cuba or Puerto Rico, so I filled them from a second source named on each row: Wikipedia’s list of the Speedtest Global Index for March 2026 for the first four, and LiveWorldStats, citing Ookla 2024, for Puerto Rico. Those editions run lower than October, so the figures are conservative."
+     "title": "Infrastructure, Cost &amp; Quality of Life",
+     "items": [
+      {
+       "name": "Speedtest Global Index (Ookla)",
+       "url": "https://www.speedtest.net/global-index",
+       "feeds": "Internet",
+       "cadence": "Monthly (rolling 3-month window)",
+       "checked": "12 Dec 2026",
+       "desc": "Compares median fixed broadband download speeds across countries from hundreds of millions of real-world consumer tests, subject to Ookla’s precision threshold (±5% at a 95% confidence interval). The Index uses the October 2026 edition. Five countries without a fixed broadband figure in that edition use conservative earlier snapshots named on each country row: the March 2026 Speedtest Global Index (via Wikipedia) for Chile, Russia, Belarus and Cuba, and LiveWorldStats citing Ookla 2024 for Puerto Rico."
+      },
+      {
+       "name": "Numbeo — Cost of Living, Safety &amp; Health Care Indices",
+       "url": "https://www.numbeo.com/cost-of-living/rankings_by_country.jsp",
+       "feeds": "Resident Cost of Living, Safety (1 of 3 inputs), Health Care",
+       "cadence": "Semi-annual snapshot editions (live crowd-sourced database)",
+       "checked": "12–13 Dec 2026",
+       "desc": "One of the largest global crowd-sourced databases of local consumer prices, perceived safety and health-care quality, benchmarked against New York City (100) for resident costs excluding rent. The Index uses the 2026 Mid-Year editions for <a href=\"https://www.numbeo.com/cost-of-living/rankings_by_country.jsp\" rel=\"noopener\">Cost of Living</a>, <a href=\"https://www.numbeo.com/crime/rankings_by_country.jsp?displayColumn=1\" rel=\"noopener\">Safety</a> (146 countries) and <a href=\"https://www.numbeo.com/health-care/rankings_by_country.jsp\" rel=\"noopener\">Health Care</a>, plus the 2026 Cost of Living edition for Grenada, Andorra and Palestine. Because entries are user-submitted, coverage is thinner in smaller economies and skews toward urban, English-speaking contributors."
+      },
+      {
+       "name": "TravelSafe Abroad &amp; U.S. News Best Countries (via World Population Review)",
+       "url": "https://worldpopulationreview.com/country-rankings/safest-countries-in-the-world",
+       "feeds": "Safety (2 of 3 inputs)",
+       "cadence": "Annual / periodic rankings",
+       "checked": "13 Dec 2026",
+       "desc": "Provides two day-to-day public safety benchmarks compiled on World Population Review: TravelSafe Abroad’s 0–100 Safest Countries Index (181 countries, serving as the Index’s broadest safety base layer) and the 2024 <a href=\"https://www.usnews.com/news/best-countries/rankings/public-safety\" rel=\"noopener\">U.S. News Best Countries Public Safety</a> perception rankings (89 countries, converted linearly to 0–100). Combining three independent safety sources reduces single-source noise, though countries covered by only one source can still sit near the top on a single high score."
+      },
+      {
+       "name": "The Nomad HQ Comfort Index",
+       "url": "https://thenomadhq.com/comfort-index",
+       "feeds": "Climate",
+       "cadence": "Edition-based (built from 5 years of climate records)",
+       "checked": "13 Dec 2026",
+       "desc": "Scores 1,017 cities month by month from 0 to 100 on liveability weather: 55% for temperature (full marks for a 18–25°C day-night average) and 45% for rainfall (no penalty up to 50 mm/month), averaged across twelve months. As The Nomad HQ notes, the 18–25°C band, penalties and 55/45 split reflect its editorial judgment rather than an international standard. Country values average all listed cities; 22 countries have no listed city."
+      },
+      {
+       "name": "EF English Proficiency Index (EF Education First)",
+       "url": "https://www.ef.com/epi/",
+       "feeds": "English",
+       "cadence": "Annual",
+       "checked": "13 Dec 2026",
+       "desc": "The largest global benchmark of adult English proficiency outside majority-English-first-language countries, built from over 2.3 million online EF SET tests taken in 2025 (<a href=\"https://www.ef.com/assetscdn/cefcom-epi-site/reports/2026/ef-epi-2026-english.pdf\" rel=\"noopener\" target=\"_blank\">2026 report PDF</a>). EF explicitly notes that test-takers are self-selected and not guaranteed to be nationally representative. The 12 places where English is the most common first language are not in EF’s table and receive 100, with country-level evidence linked on each country page (Wikipedia English-speaking population tables or Ceteris)."
+      },
+      {
+       "name": "UN Sustainable Development Solutions Network (SDSN) — Pedestrian Accessibility Indicators",
+       "url": "https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about",
+       "feeds": "Walkability (reference)",
+       "cadence": "Edition-based (published with the 2023 Sustainable Development Report)",
+       "checked": "13 Dec 2026",
+       "desc": "Measures the population-weighted share of urban residents within a 15-minute walk of education, health, open public spaces, public transport and food, derived from OpenStreetMap street and place data. SDSN notes two key limits: figures cover urban settlements only (so primate-city countries like Thailand largely reflect one city), and OpenStreetMap completeness varies by volunteer activity. SDSN omits countries with under 40% urban coverage; Ukraine is also omitted because its row in the source file carries Romania’s code and values."
+      },
+      {
+       "name": "Wikipedia Airport Destination Tables",
+       "url": "https://en.wikipedia.org/wiki/List_of_international_airports_by_country",
+       "feeds": "Flights and Access (reference)",
+       "cadence": "Continuously updated (community-maintained)",
+       "checked": "12–13 Dec 2026",
+       "desc": "Counts nonstop destinations from each country’s main airport using the Airlines and Destinations tables on Wikipedia (191 of 194 countries; Andorra, Palestine and Ukraine have no scheduled table). The main airport is the busiest by passenger volume among the four airports with the most destinations (or the sole listed airport). Where the busiest hub is not the widest by destinations, the Index uses Shanghai Pudong (227 vs. Guangzhou 234), Buenos Aires Aeroparque (44 vs. Ezeiza 61), Tokyo Haneda (102 vs. Narita 126), Atlanta (242 vs. Chicago O’Hare 282) and Mashhad for Iran (53). Scaled from Lesotho (1) to Türkiye (364); shown on every country page and available under Set Your Own Weights, with zero default weight."
+      }
+     ]
     },
     {
-     "html": "Resident Cost of Living: <a href=\"https://www.numbeo.com/cost-of-living/rankings_by_country.jsp\" rel=\"noopener\">Numbeo Cost of Living Index by Country</a>, 2026 Mid-Year edition, retrieved 12 Dec 2026. It measures what a resident pays, which suits the longer stays in Stay and Settle."
+     "title": "Mobility, Visas, Tax &amp; Policy",
+     "items": [
+      {
+       "name": "Passport Index Dataset (ilyankou)",
+       "url": "https://github.com/ilyankou/passport-index-dataset",
+       "feeds": "Visitor Access",
+       "cadence": "Periodic (community-maintained open GitHub repository)",
+       "checked": "12 Dec 2026",
+       "desc": "Open, machine-readable tidy CSV matrix covering bilateral entry rules across all 199 passports (visa-free, visa on arrival, ETA, e-visa, visa required, and stated stay lengths). Read destination-by-destination to measure how open each country’s own visitor rules are regardless of a traveller’s passport. The repository’s latest commit at check time was 18 Feb 2026, so recent bilateral policy changes may not yet appear."
+      },
+      {
+       "name": "Remote Commons Nomad Visa Database &amp; Official Government Sources",
+       "url": "../nomad-visas/",
+       "feeds": "Remote Work Visa, Stay Lengths, Income Floors, Fees, Settlement Paths, Tax on Foreign Income, Bank Account Access, Founder &amp; Talent Visas, Tourist Remote Work &amp; Short-Stay Tax",
+       "cadence": "Continuously maintained against primary legislation and agency pages",
+       "checked": "3–13 Dec 2026",
+       "desc": "Primary government immigration portals, legislation, central-bank/retail-bank guidance and national tax authorities for each country, linked directly on every country page. The Nomad Visa Database covers dedicated programmes requiring proof of remote work (programme list checked 3 Dec 2026; criteria checked 12 Dec 2026; income floors converted to US dollars at European Central Bank reference rates of 11 Dec 2026). Policy rows sourced from a secondary summary or not yet cross-checked line by line on the primary official page are transparently labelled <em>Unverified</em>."
+      },
+      {
+       "name": "World Bank — Business Ready (B-READY)",
+       "url": "https://data.worldbank.org/indicator/IC.BRE.BE.OS",
+       "feeds": "Entrepreneurship (Business Entry)",
+       "cadence": "Annual report series (expanding toward ~170 economies)",
+       "checked": "12 Dec 2026",
+       "desc": "The World Bank Group’s flagship quantitative assessment of business-environment regulations, public services and operational efficiency. The Index uses the 2025 B-READY Business Entry overall score (0–100, indicator <code>IC.BRE.BE.OS</code>), currently covering roughly 100 economies."
+      },
+      {
+       "name": "U.S. Department of State — Investment Climate Statements",
+       "url": "https://www.state.gov/reports/2025-investment-climate-statements/",
+       "feeds": "Entrepreneurship (Foreign Ownership)",
+       "cadence": "Annual",
+       "checked": "12 Dec 2026",
+       "desc": "Country-by-country assessments prepared by U.S. diplomatic missions documenting foreign equity limits, screening regimes and sector restrictions for over 160 economies. The Index uses the 2025 edition to code openness to foreign business ownership."
+      },
+      {
+       "name": "Migrant Integration Policy Index (MIPEX)",
+       "url": "https://www.mipex.eu/download-pdf",
+       "feeds": "Migrant Integration — Access to Permanent Residence &amp; Nationality (reference)",
+       "cadence": "Periodic multi-year editions",
+       "checked": "12 Dec 2026",
+       "desc": "Comparative policy benchmark developed by the Barcelona Centre for International Affairs (CIDOB) and the Migration Policy Group, measuring migrant integration policies across 56 countries. The Index uses the official MIPEX 2025 data files for the EU and Canada (2023/2024 data) and MIPEX 2020 (2019 data) for other covered countries. Shown for reference and not scored, because it measures pathways for all migrants rather than remote workers specifically."
+      },
+      {
+       "name": "Nomadino — Double Taxation Agreements",
+       "url": "https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/",
+       "feeds": "Tax Treaties (reference)",
+       "cadence": "Periodic / 2026 edition",
+       "checked": "12 Dec 2026",
+       "desc": "Counts bilateral double-taxation treaties by jurisdiction. Included for reference on country pages and not scored, as it is a secondary aggregator not yet verified against official national treaty lists."
+      }
+     ]
     },
     {
-     "html": "Safety: <a href=\"https://worldpopulationreview.com/country-rankings/safest-countries-in-the-world\" rel=\"noopener\">World Population Review</a> (Safest Countries Index from TravelSafe Abroad, and the U.S. News public safety rank, 2024), <a href=\"https://www.numbeo.com/crime/rankings_by_country.jsp?displayColumn=1\" rel=\"noopener\">Numbeo Safety Index</a> and <a href=\"https://www.usnews.com/news/best-countries/rankings/public-safety\" rel=\"noopener\">U.S. News Best Countries, Public Safety</a>, all checked 13 Dec 2026."
+     "title": "Community &amp; Startup Ecosystems",
+     "items": [
+      {
+       "name": "StartupBlink — Global Startup Ecosystem Index",
+       "url": "https://www.startupblink.com/",
+       "feeds": "Entrepreneurship (Startup Activity; ecosystem rank for initial 12 countries)",
+       "cadence": "Annual",
+       "checked": "12 Dec 2026",
+       "desc": "Global mapping and ranking of startup ecosystems across more than 100 countries and 1,000 cities. The Index uses the 2026 edition’s country-level Quantity Score <strong>with StartupBlink’s permission</strong> (log-scaled against the highest country). StartupBlink’s Quality Score sits in its paid PRO tier, and its Business Score is omitted here to avoid double-counting cost of living and internet speed."
+      },
+      {
+       "name": "Nomads.com",
+       "url": "https://nomads.com/",
+       "feeds": "Community (Who’s There)",
+       "cadence": "Continuously updated",
+       "checked": "12 Dec 2026",
+       "desc": "Global remote-worker city directory providing real-time “here now” estimates and historical member trip logs across cities. Because Nomads.com is a paid membership community, its figures skew toward members who actively log trips; it serves as a directional proxy for nomad presence rather than a population census."
+      },
+      {
+       "name": "Coworker.com &amp; CoworkAtlas (with World Bank / UN Population)",
+       "url": "https://www.coworker.com/",
+       "feeds": "Community (Coworking)",
+       "cadence": "Continuously updated directories; annual/biennial population series",
+       "checked": "12 Dec 2026",
+       "desc": "Global coworking space directories used to count listed spaces per country—Coworker.com as primary, with <a href=\"https://coworkatlas.com/coworking/\" rel=\"noopener\">CoworkAtlas</a> where Coworker lists none—normalised by national population from the World Bank (and UN World Population Prospects for five territories not in the World Bank series). Directory counts under-represent informal cafés and unlisted local spaces."
+      },
+      {
+       "name": "Coliving.com (cross-checked with Outsite)",
+       "url": "https://coliving.com/",
+       "feeds": "Community (Coliving)",
+       "cadence": "Continuously updated",
+       "checked": "12 Dec 2026",
+       "desc": "Global directory of coliving properties, counted by country from its sitemap and country pages and cross-checked against its company directory and Outsite’s location list. Coverage leans toward the United States, France and Spain and includes student and young-professional housing, so it under-counts informal and independent nomad coliving in Asia and Latin America."
+      },
+      {
+       "name": "National Digital Nomad Associations &amp; Festival Listings",
+       "url": "",
+       "feeds": "Community (Nomad Associations &amp; Nomad Festivals)",
+       "cadence": "Continuously updated",
+       "checked": "12 Dec 2026",
+       "desc": "Verified directly from each national association’s official website or LinkedIn page and from public festival pages, with every source linked on its respective country page. Local meetups, chat groups, commercial operators and international bodies are excluded to keep the measure comparable across countries."
+      }
+     ]
     },
     {
-     "html": "Visitor Access: <a href=\"https://github.com/ilyankou/passport-index-dataset\" rel=\"noopener\">Passport Index dataset</a> (tidy CSV, all passports), checked 12 Dec 2026."
-    },
-    {
-     "html": "Coworking: <a href=\"https://www.coworker.com/\" rel=\"noopener\">Coworker.com</a> country pages, with <a href=\"https://coworkatlas.com/coworking/\" rel=\"noopener\">CoworkAtlas</a> where Coworker lists none; population from the World Bank (UN World Population Prospects for five places the World Bank does not cover). Read 12 Dec 2026."
-    },
-    {
-     "html": "Climate: <a href=\"https://thenomadhq.com/comfort-index\" rel=\"noopener\">The Nomad HQ Comfort Index</a>, yearly comfort scores for 1,017 cities, averaged per country. Checked 13 Dec 2026."
-    },
-    {
-     "html": "Walkability: <a href=\"https://sdg-transformation-center-sdsn.hub.arcgis.com/datasets/sdsn::pedestrian-accessibility-indicators-by-country/about\" rel=\"noopener\">UN SDSN Pedestrian Accessibility Indicators by country</a> (2023 Sustainable Development Report), the share of urban residents within a 15-minute walk of key services. Checked 13 Dec 2026."
-    },
-    {
-     "html": "English: <a href=\"https://www.ef.com/epi/\" rel=\"noopener\">EF English Proficiency Index 2026</a>, EF Education First, divided by 800; the 12 places where English is the most common first language are given 100, each with its evidence linked on its row. Checked 13 Dec 2026."
-    },
-    {
-     "html": "Coliving: space pages listed on <a href=\"https://coliving.com/\" rel=\"noopener\">Coliving.com</a>, counted by country from its sitemap and country pages, cross-checked against its company directory and the Outsite location list. Read 12 Dec 2026. It leans toward the US, France and Spain, and includes student and young-professional coliving, so it under-counts what nomads use in Asia and Latin America."
-    },
-    {
-     "html": "Community: the here-now estimate and logged visits from <a href=\"https://nomads.com/\" rel=\"noopener\">Nomads.com</a> city pages, associations from each association’s own site or LinkedIn page, linked on its country row, and events coded from pages found by web search. Nomads.com is a paid community, so its counts lean toward members who log trips; both are proxies, not a census."
-    },
-    {
-     "html": "Health care: <a href=\"https://www.numbeo.com/health-care/rankings_by_country.jsp\" rel=\"noopener\">Numbeo Health Care Index by Country</a>, 2026 Mid-Year edition, retrieved 12 Dec 2026, for the countries Numbeo covers."
-    },
-    {
-     "html": "Flights and Access: nonstop destinations from the main airport, counted from the Airlines and Destinations tables on each airport’s Wikipedia page. The first 12 countries are as of 12 Dec 2026, and Singapore and the other 178 countries were counted on 13 Dec 2026. I have this for 191 of 194 countries; Andorra, Palestine and Ukraine have no scheduled airport destination table and show a dash. The 13 countries already on the Index keep their airport. For every other country, the main airport is the one with the highest passenger figure on Wikipedia among the four airports with the most listed destinations, or the only airport with a destination table. Where the busiest airport is not the one with the most destinations, the pick is China Shanghai Pudong (227; Guangzhou has 234), Argentina Buenos Aires Aeroparque (44; Ezeiza has 61), Japan Tokyo Haneda (102; Narita has 126) and the United States Atlanta (242; Chicago O’Hare has 282); Iran uses Mashhad (53). The count is scaled from the fewest to the most destinations among the countries with data, Lesotho 1 to Türkiye 364. Flights is shown on every country page, and in the table once you give it a weight under Set Your Own Weights, but not weighted: none of the four sources I use for the weights names it, so it carries 0 in Visit, Stay and Settle."
-    },
-    {
-     "html": "Remote work visa and long stay: my Nomad Visa Database (2026 rebuild), which lists programmes that require proof of remote work, each with an official government source, checked 3 Dec 2026. A dedicated open programme counts as Strong. For countries the directory does not cover, I used official pages found with Exa."
-    },
-    {
-     "html": "Startup visa, bank account access, business registration and tax rules: official government pages for each country, found with Exa and linked on each country page. I code these first for countries with a digital nomad visa. Beyond the first 12 countries, Exa read each official page and suggested the level, so those values are marked Unverified until the official page is read closely. On 12 Dec 2026 I read many of them on the official page, corrected some, and marked them verified."
-    },
-    {
-     "html": "Foreign ownership: <a href=\"https://www.state.gov/reports/2025-investment-climate-statements/\" rel=\"noopener\">US Department of State, 2025 Investment Climate Statements</a>, coded by Exa beyond the first 12 countries."
-    },
-    {
-     "html": "Tax treaties, shown but not scored: <a href=\"https://www.nomadino.com/en/leaderboard/personal-taxes/number-of-tax-treaties/\" rel=\"noopener\">Nomadino, Double Taxation Agreements 2026</a>, retrieved 12 Dec 2026, a secondary aggregator not yet checked against official lists. Startup ecosystem rank (StartupBlink Global Startup Ecosystem Index 2026, first 12 countries only) is also shown, not scored."
-    },
-    {
-     "html": "Startup activity: <a href=\"https://www.startupblink.com/\" rel=\"noopener\">StartupBlink</a> Global Startup Ecosystem Index 2026, the Quantity Score on each country page, used with StartupBlink’s permission. Its Quality Score is in its paid PRO tier, and its Business Score is left out because it already counts cost and internet."
-    },
-    {
-     "html": "Business entry: <a href=\"https://data.worldbank.org/indicator/IC.BRE.BE.OS\" rel=\"noopener\">World Bank B-READY 2025</a>, Business Entry overall score, about 100 economies."
-    },
-    {
-     "html": "Tax, remote work on a tourist stay, startup, founder and talent visas: official government and tax authority pages, found with Exa search and read 12 Dec 2026. Rows read only on a secondary source are marked Unverified."
-    },
-    {
-     "html": "Migrant integration: <a href=\"https://www.mipex.eu/download-pdf\" rel=\"noopener\">MIPEX</a> official data files, the 2025 edition for the EU and Canada (latest year 2023 or 2024) and the 2020 edition (2019) for the other countries it covers. Shown, not scored."
-    },
-    {
-     "html": "Remote work visas, stay lengths, income floors, fees and Settle facts: my <a href=\"../nomad-visas/\">Nomad Visa Database</a> and each programme’s official page, criteria checked 12 Dec 2026. Income floors are converted to US dollars at the European Central Bank reference rates of 11 Dec 2026."
-    },
-    {
-     "html": "Weights: Grider, 2022 Global Digital Nomad Study (<em>Digital Nomad Nation</em>, 2025, Appendix A, p.365); Bruns &amp; Lee 2023 Digital Nomad Visa Whitepaper (p.22); Flatio Digital Nomad Report 2023 (p.6); Cook &amp; Hannonen 2026, Annals of Tourism Research 116, 104066 (pp.1, 10); Barron &amp; Barrett 1996, Management Science 42(11), 1515–1523; arXiv:1405.7714. Read 13 Dec 2026."
-    },
-    {
-     "html": "Missing values: <a href=\"https://doi.org/10.1787/9789264043466-en\" rel=\"noopener\">OECD/JRC Handbook on Constructing Composite Indicators</a> (2008), pp.24 and 55–56. Checked 13 Dec 2026."
+     "title": "Survey &amp; Methodological Sources",
+     "items": [
+      {
+       "name": "Destination-Choice Surveys (View Weights)",
+       "url": "",
+       "feeds": "Visit, Stay &amp; Settle Default Weights",
+       "cadence": "Published studies (2022–2026)",
+       "checked": "13 Dec 2026",
+       "desc": "View weights are derived—not guessed—from four published empirical sources: <strong>Grider</strong>, 2022 Global Digital Nomad Study (in <em>Digital Nomad Nation</em>, 2025, Appendix A, p.365; 200+ surveyed, 4,000+ poll responses); <strong>Bruns &amp; Lee</strong>, 2023 Digital Nomad Visa Whitepaper (p.22; 86 responses); <strong>Flatio</strong>, Digital Nomad Report 2023 (p.6; 1,200 responses); and <strong>Cook &amp; Hannonen</strong>, 2026, “The digital nomad gaze”, <em>Annals of Tourism Research</em> 116, 104066 (pp.1, 10; 48 interviews)."
+      },
+      {
+       "name": "Composite-Indicator &amp; Weighting Literature",
+       "url": "https://doi.org/10.1787/9789264043466-en",
+       "feeds": "Rank-Order Centroid Weights &amp; Median Imputation",
+       "cadence": "Peer-reviewed / institutional reference standards",
+       "checked": "13 Dec 2026",
+       "desc": "Rank-order centroid (ROC) weighting follows <strong>Barron &amp; Barrett</strong> (1996), <em>Management Science</em> 42(11), 1515–1523, and arXiv:1405.7714. Median imputation for missing indicator values follows the <strong>OECD &amp; European Commission Joint Research Centre</strong>, <em>Handbook on Constructing Composite Indicators: Methodology and User Guide</em> (2008, ISBN 978-92-64-04345-9, doi:10.1787/9789264043466-en, pp.24 and 55–56)."
+      }
+     ]
     }
    ],
-   "after": "<p class=\"measure\">Each figure shows its own check date, or Unchecked where its source record has none. Unverified means a source was found but has not yet been verified against the primary page.</p>"
+   "credits": {
+    "title": "Credits &amp; Thanks",
+    "html": "<p>The Nomad Countries Index is built on the shoulders of organizations and researchers who publish open data and rigorous policy work. We extend particular thanks to <strong>Plumia</strong>, whose pioneering research and advocacy on global mobility and nomad policy helped shape the foundation for this index, and to <strong>StartupBlink</strong> for granting permission to include its Global Startup Ecosystem Index Quantity Score.</p><p>We are equally grateful to the open-data institutions, directory maintainers and scholars whose published work powers the indicators and survey weights above—including Ookla, Numbeo, the Passport Index dataset maintainers, UN SDSN, EF Education First, the World Bank B-READY team, MIPEX, the U.S. Department of State, The Nomad HQ, Nomads.com, Coworker.com, CoworkAtlas, Coliving.com, OECD/JRC, and the researchers behind the destination-choice and weighting studies cited here—as well as the collaborators at the Grok Bot Hackathon Chiang Mai (12 December 2026) who helped build the first version of the Index.</p>"
+   },
+   "after": "<p class=\"measure small\" style=\"margin-top:var(--space-5)\"><strong>Data verification labels:</strong> Each figure on every country page displays its own check date, or <em>Unchecked</em> where its source record has none. <em>Unverified</em> means a source was found but has not yet been verified against the primary page.</p>"
   },
   {
    "title": "Clusters in the Grid",

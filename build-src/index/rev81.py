@@ -33,12 +33,12 @@ VIEWS={  # points out of 100. DECIDED marks weights Lily set (Visit core, 12 Dec
 }
 DECIDED={'visit':{'community','cost','internet','safety','nature','flights','visafree'}}
 # Cache-busting versions for the Index page's own assets; bump the number when that file changes.
-INDEX_ASSET_V={'index.css':'157','nci.js':'159'}
+INDEX_ASSET_V={'index.css':'161','nci.js':'159'}
 VORDER=['visit','stay','settle']
 VNAME={'visit':'Visit','stay':'Stay','settle':'Settle'}
 VNOTE={
  'visit':'Visit ranks where you can land on a tourist entry and work for up to about three months. It values community, cost, internet, safety, climate, flights and how open its visitor rules are. Its bias: popular hubs and easy entry do well, and visas and residency do not count.',
- 'stay':'Stay ranks where you can live and work on a remote work visa. I score each country’s best programme with my 2023 Digital Nomad Visa Scoring System, which rewards visas that are easy to get, open to everyone and multiple entry, alongside daily life, tax and banking. A country with no programme scores 0 for the visa. Its bias: countries without a programme fall, however good daily life is. Provisional. My Nomad Visa Database is still being filled in, so these scores will change.',
+ 'stay':'Stay ranks where you can live and work on a remote work visa. I score each country’s best programme with my 2023 Digital Nomad Visa Scoring System, which rewards visas that are easy to get, open to everyone and multiple entry, alongside daily life, tax and banking. A country with no programme scores 0 for the visa. Its bias: countries without a programme fall, however good daily life is. Provisional. The Remote Commons Nomad Visa Database is still being expanded, so these scores will update as additional programmes are verified.',
  'settle':'Settle ranks where a remote worker can stay indefinitely. Its visa factor is the deepest step you can reach without starting over: unlimited renewals, permanent residence or a path to citizenship. Health care and safety weigh more here. Its bias: it rewards formal paths and stability over a lively scene.'}
 VSHORT={'visit':'Where you can land on a tourist entry and work for up to three months.','stay':'Where you can live and work on a remote work visa, with daily life, tax and banking.','settle':'Where a remote worker can stay indefinitely, on a path to residence or citizenship.'}
 VBIAS={'visit':'Its bias: popular hubs and easy entry do well, and visas and residency do not count.','stay':'Its bias: countries without a programme fall, however good daily life is.','settle':'Its bias: it rewards formal paths and stability over a lively scene.'}
