@@ -1,7 +1,7 @@
 {
  "name": "Nomad Countries Index",
  "publisher": "Remote Commons",
- "built": "2026-12-13",
+ "built": "2026-12-19",
  "disclaimer": "Research, not legal, tax or immigration advice. Check official sources before acting.",
  "codebook": "https://github.com/lilygoose89/remote-commons/tree/build-src/build-src/codebook",
  "weights": {
@@ -235,7 +235,7 @@
    },
    "stay": {
     "name": "Stay",
-    "note": "Stay ranks where you can live and work on a remote work visa. I score each country’s best programme with my 2023 Digital Nomad Visa Scoring System, which rewards visas that are easy to get, open to everyone and multiple entry, alongside daily life, tax and banking. A country with no programme scores 0 for the visa. Its bias: daily life decides it, because the visa itself carries 5 of 100 points, so a country with no programme loses only those points. Provisional. My Nomad Visa Database is still being filled in, so these scores will change.",
+    "note": "Stay ranks where you can live and work on a remote work visa. I score each country’s best programme with my 2023 Digital Nomad Visa Scoring System, which rewards visas that are easy to get, open to everyone and multiple entry, alongside daily life, tax and banking. A country with no programme scores 0 for the visa. Its bias: daily life decides it, because the visa itself carries 5 of 100 points, so a country with no programme loses only those points. Provisional. The Remote Commons Nomad Visa Database is still being filled in, so these scores will change.",
     "weights": {
      "community": 7,
      "cost": 31,

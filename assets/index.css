@@ -382,3 +382,28 @@ tr.gr:focus-within>*{background-image:linear-gradient(var(--hover-tint),var(--ho
 .sv-tbl .n:nth-child(2){width:auto}
 .sv-w{justify-content:flex-end}
 }
+
+/* Sources & Credits section under Methodology (rev161) */
+.nci-src-wrap{max-width:56rem;margin-top:var(--space-5)}
+.nci-src-grp{margin-top:var(--space-6)}
+.nci-src-grp:first-child{margin-top:0}
+.nci-src-grp h4{font-family:var(--font-body);font-size:var(--t-small);font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--ink);margin:0 0 var(--space-2);padding-bottom:var(--space-2);border-bottom:2px solid var(--ink)}
+.nci-src-list{display:block}
+.nci-src-item{padding:var(--space-4) 0;border-bottom:var(--hair) solid var(--rule)}
+.nci-src-item:last-child{border-bottom:0}
+.nci-src-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:var(--space-2) var(--space-5);margin-bottom:var(--space-2)}
+.nci-src-name{font-family:var(--font-display);font-size:1.12rem;font-weight:600;line-height:1.3;color:var(--ink)}
+.nci-src-name a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:.18em}
+.nci-src-name a:hover{text-decoration-color:var(--coral);color:var(--ink)}
+.nci-src-meta{display:flex;flex-wrap:wrap;gap:.2rem var(--space-4);font-size:var(--t-small);color:var(--meta);line-height:1.45}
+.nci-src-meta b{font-weight:600;color:var(--ink)}
+.nci-src-desc{margin:0;font-size:var(--t-body);line-height:1.58;color:var(--ink);max-width:54rem}
+.nci-credits{margin-top:var(--space-7);padding:var(--space-5) var(--space-5);border-top:2px solid var(--ink);border-left:3px solid var(--coral);background:rgba(0,39,43,.025)}
+.nci-credits h4{font-family:var(--font-display);font-size:1.25rem;font-weight:600;margin:0 0 var(--space-3);color:var(--ink)}
+.nci-credits p{margin:0 0 var(--space-3);max-width:52rem;line-height:1.6}
+.nci-credits p:last-child{margin-bottom:0}
+@media (max-width:40rem){
+  .nci-src-head{flex-direction:column;gap:var(--space-1)}
+  .nci-src-meta{flex-direction:column;gap:.15rem}
+  .nci-credits{padding:var(--space-4)}
+}
