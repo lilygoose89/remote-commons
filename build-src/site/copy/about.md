@@ -28,12 +28,12 @@ Earlier in my career, I worked with startups on brand messaging and content stra
 
 ## From Visas to a Wider Question
 
-I started with digital nomad visas because countries were launching them without a clear idea of who they were for, or why. The work led me to a wider question: exploring the second and third order effects of remote work and global mobility in the 21st century. Visas still matter, but they may matter least; what I want to understand is what happens to place, family and belonging when people can choose where to live.
+I started with digital nomad visas because countries were launching them without a clear idea of who they were for, or why. The work led me to a wider question: exploring the second- and third-order effects of remote work and global mobility in the 21st century. Visas still matter, but they may matter least; what I want to understand is what happens to place, family and belonging when people can choose where to live.
 
 [Why Remote Commons](../editorials/why-remote-commons/)
 
 ## Work with Me
 
-I advise on digital nomad visa design and the second and third order effects of remote work and global mobility. If you're designing a visa, building a place for remote workers, or looking for a speaker on remote work and mobility, get in touch.
+I advise on digital nomad visa design and the second- and third-order effects of remote work and global mobility. If you're designing a visa, building a place for remote workers, or looking for a speaker on remote work and mobility, get in touch.
 
 [Get in Touch](../contribute/?type=speaking) · [LinkedIn](https://www.linkedin.com/in/itslilyszabo)

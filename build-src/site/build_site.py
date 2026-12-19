@@ -191,7 +191,7 @@ page('whitepaper/','The Digital Nomad Visa Whitepaper (2023) · Lily Szabo and L
 <h2>Get the Whitepaper</h2>
 <p>The whitepaper is free. For now the download is on the current Remote Commons site, where you enter your name and email and the link is sent to you.</p>
 <h2>Cite</h2>
-{cite_block("Szabo, L., &amp; Lee, L. (2023, December). <i>The Digital Nomad Visa Whitepaper: An analysis of digital nomads and remote work visa programs for policymakers and advocates</i>. Remote Commons.")}
+{cite_block("Bruns, L., &amp; Lee, L. (2023, December). <i>The Digital Nomad Visa Whitepaper: An analysis of digital nomads and remote work visa programs for policymakers and advocates</i>. Remote Commons.")}
 <p class="small">Related: <a href="../library/">Research Library</a> · <a href="../about/">About the Authors' Work</a></p>''','whitepaper/')
 # ABOUT (copy from copy/about.md)
 def shelf_card(href, cover, size, title, sub, alt, rel=None):
@@ -452,7 +452,7 @@ def byline(d):
 WP_COV=('../assets/whitepaper-cover.jpg', (735,951))
 MUST=[
     shelf_card('../whitepaper/', WP_COV[0], WP_COV[1],
-               'The Digital Nomad Visa Whitepaper', 'Szabo &amp; Lee · 2023',
+               'The Digital Nomad Visa Whitepaper', 'Bruns &amp; Lee · 2023',
                'Cover of The Digital Nomad Visa Whitepaper'),
 ]
 _shelf_meta={
@@ -477,7 +477,7 @@ lib_must=''.join(MUST)
 # Home uses the same must-read covers, with paths from the site root.
 _home_must=shelf_card(
     'whitepaper/', 'assets/whitepaper-cover.jpg', WP_COV[1],
-    'The Digital Nomad Visa Whitepaper', 'Szabo &amp; Lee · 2023',
+    'The Digital Nomad Visa Whitepaper', 'Bruns &amp; Lee · 2023',
     'Cover of The Digital Nomad Visa Whitepaper')
 # Three covers fill the Home span-6 cell on desktop without clipping or scroll.
 for _id in START[:2]:
@@ -496,7 +496,7 @@ page('library/','Digital Nomad and Remote Work Research Library · Remote Common
 <p class="lede">Find the evidence behind the debate on digital nomads, remote work and the policy around them. Start with the must reads to get up to speed fast.</p>''')+
  f'''<section class="must-reads" id="start" aria-labelledby="mr"><h2 id="mr">Must Reads</h2><ul class="shelf">{lib_must}</ul></section>
 <div class="bar" id="bar"></div>
-<div id="out"><h2 class="allh">All Other Works <span>{len(other)} more · {len(D)} works</span></h2>{static}</div>
+<div id="out"><h2 class="allh">All Other Works <span>{len(other)} more · {len(D)+1} works</span></h2>{static}</div>
 <section class="lib-invite" aria-labelledby="join-conversation">
 <h2 id="join-conversation">Join the Conversation</h2>
 <p class="measure">For new papers, calls for papers and discussion as they happen, I recommend Researchers and Scholars of Digital Nomadism, a LinkedIn group run by Kaisu Koskela.</p>

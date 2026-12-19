@@ -534,7 +534,7 @@ def country_body(c,codes,res,names,slugs,C,MOD,M,raw):
         h=h[:i]+('<section class="nci-how" id="how"><h2>How the Points Work</h2>'
           '<p class="measure">These points use the Visit view, the default. The same facts are weighted differently in Stay and Settle, and the ranks above show where %s stands in each. Weights: %s. Internet scores 0 at %d Mbps or less and full marks at %d Mbps or more; it is a weight only. Policy Score uses policy levers alone. Sourced is the share of weight with data; missing data is missing, not zero.</p>'
           '<p class="measure">Stay scores the visa with my 2023 Digital Nomad Visa Scoring System, and Settle scores the deepest step toward indefinite residence. Every value has a source and a check date. Income floors, fees and the longest stay are shown, not scored. Unverified means a source was found but not yet read on an official page. The full method is in <a href="../methodology/">Methodology</a>, and the data is open at <a href="../data.json">data.json</a>.</p>'
-          '<p class="measure"><strong>This is research, not legal, tax or immigration advice.</strong> Check official sources before acting.</p></section>')%(e(names[c]),e(wlist('visit')),globals().get('INTERNET_ZERO',0),INTERNET_FULL)
+          '</section>')%(e(names[c]),e(wlist('visit')),globals().get('INTERNET_ZERO',0),INTERNET_FULL)
     return h
 def build(page, e_unused, OUT):
     C,MOD,M,codes,raw=load()

@@ -1,10 +1,10 @@
 ---
-title: Remote Commons: the second and third order effects of remote work and global mobility
+title: Remote Commons: the second- and third-order effects of remote work and global mobility
 description: An open, sourced research commons on nomad policy and the wider effects of remote work and global mobility.
 note: rev36, 4 Dec 2026
 ---
 
-# Exploring the second and third order effects of remote work and global mobility in the 21st century
+# Exploring the second- and third-order effects of remote work and global mobility in the 21st century
 
 Remote Commons is an open, sourced research commons on nomad policy. It brings people together to explore the effects of remote work and global mobility on countries, communities and the people who move between them.
 
