@@ -7,7 +7,7 @@ rows=list(csv.DictReader(open(R+'/library-public-seed.csv',encoding='utf-8')))
 def stype(i):
     if i.startswith(('mbo-','owl-labs','flatio','remote-','airbnb','statista','atta','lee-hennigan')): return 'Industry report'
     if i.startswith(('kpmg','ey-','fragomen','dowling')): return 'Advisory / law firm'
-    if i.startswith(('oecd','hooper','koskela','razavi-plumia','andino')): return 'Policy institute'
+    if i.startswith(('oecd','hooper','koskela','plumia-global-standard','andino')): return 'Policy institute'
     if i.startswith(('heydarov','floerke')): return 'Thesis'
     if 'dataset' in i: return 'Dataset'
     if i.startswith(('celik','toivanen','rainoldi-digital-nomads-making','grider-digital-nomad-nation','razavi-global-natives')): return 'Book / chapter'
@@ -19,7 +19,7 @@ def series(i):
 D=[]
 for r in rows:
     u=r['free_url'] or r['official_url']
-    D.append(dict(id=r['id'],title=r['title'],authors='' if r['id'].startswith('razavi-plumia') else r['authors'],
+    D.append(dict(id=r['id'],title=r['title'],authors='' if r['id'].startswith('plumia-global-standard') else r['authors'],
       org=r['organization'],year=r['year'],pub=r['pub_date'],official=r['official_url'],free=r['free_url'],access=r['access'],
       topics=[t for t in r['topics'].split(';') if t],checked=r['last_checked'],type=r['type'],places=[p.strip() for p in r['places'].split(';') if p.strip()],series=series(r['id']),
       go=u if r['access']!='not_found' else '',where=urlparse(u).netloc.replace('www.','') if u else ''))
@@ -27,7 +27,7 @@ for r in rows:
 HOME_PEEK=['oecd-should-oecd-countries-develop-digital-nomad-visas-2022','hooper-benton-future-of-remote-work-mpi-2022',
  'koskela-szabo-digital-nomad-visas-runomi-2024','kc-triandafyllidou-digital-nomad-visas-policy-objectives-2025']
 # Catalogue works in the library Must reads shelf (whitepaper is separate and not counted in D).
-START=['razavi-plumia-global-standard-nomad-visas-2025','koskela-szabo-digital-nomad-visas-runomi-2024',
+START=['plumia-global-standard-nomad-visas-2024','koskela-szabo-digital-nomad-visas-runomi-2024',
  'grider-digital-nomad-nation-2025','razavi-global-natives-2023']
 assert len(D)==149 and all(any(d['id']==s for d in D) for s in START+HOME_PEEK)
 e=lambda s:html.escape(str(s or ''),quote=True)
@@ -456,7 +456,7 @@ MUST=[
                'Cover of The Digital Nomad Visa Whitepaper'),
 ]
 _shelf_meta={
-    'razavi-plumia-global-standard-nomad-visas-2025':
+    'plumia-global-standard-nomad-visas-2024':
         ('../assets/covers/plumia-global-standard-2025.jpg', (800,1131),
          'Cover of Shaping a Global Standard for Digital Nomad Visas'),
     'koskela-szabo-digital-nomad-visas-runomi-2024':

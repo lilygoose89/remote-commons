@@ -525,6 +525,20 @@ def frow(k,X,pts,fw,av):
             '<span class="nci-fv">%s</span><span class="nci-fx" aria-hidden="true"></span></summary><div class="nci-fd">%s</div></details>')%(
             ' is-weak' if wk else '',part,e(name),'is-weak' if wk else '',round(100*x['norm']),figh,''.join(det))
 
+def _ahead_intro(k):
+    # rev162: the scoring explanation, printed once above the Countries Ahead list instead of on every row.
+    if k=='visitor_access':
+        return 'I score Visitor Access in two equal halves. Method in the Index\u2019s Methodology section.'
+    return 'Method in the Index\u2019s Methodology section.'
+
+def _model_ok(k,x):
+    # rev162: True only if this country has full data for indicator k, so it can serve as a Model.
+    if not isinstance(x,dict) or x.get('nc') or x.get('norm') is None: return False
+    txt=' '.join(str(x.get(f) or '') for f in ('show','val'))
+    if not str(x.get('show') or '').strip() or 'No Data' in txt: return False
+    if k=='visitor_access' and 'med' in x and x.get('med') is None: return False
+    return True
+
 def country_body(c,codes,res,names,slugs,C,MOD,M,raw):
     nm=names[c]; r=res[c]; X=raw[c]; n=len(codes); prov=r['cov']<THRESH_
     GW={g['k']:g['w'] for g in GROUPS}
@@ -557,8 +571,12 @@ def country_body(c,codes,res,names,slugs,C,MOD,M,raw):
             if x is None: need.append(k); continue
             peers=[p for p in codes if p!=c and k in raw[p] and raw[p][k]['norm']>x['norm']]
             if not peers: continue
-            best=max(raw[p][k]['norm'] for p in peers)
-            bp=sorted([p for p in peers if raw[p][k]['norm']==best],key=lambda p:(not raw[p][k]['ok'],not M['dates'].get(p+'.'+k)))[0]
+            # Model guard (rev162): a Model must have full data for this indicator: never missing, null or No Data.
+            models=[p for p in peers if _model_ok(k,raw[p][k])]
+            best=max(raw[p][k]['norm'] for p in peers)  # priority is unchanged: measured against the best peer, as before
+            mp=models or []
+            mb=max(raw[p][k]['norm'] for p in mp) if mp else None
+            bp=sorted([p for p in mp if raw[p][k]['norm']==mb],key=lambda p:(not raw[p][k]['ok'],not M['dates'].get(p+'.'+k)))[0] if mp else None
             pr=round((best-x['norm'])*fw[k]*len(peers),1)
             if pr>0: out.append(dict(k=k,pr=pr,peers=peers,model=bp))
     out.sort(key=lambda o:-o['pr'])
@@ -566,17 +584,19 @@ def country_body(c,codes,res,names,slugs,C,MOD,M,raw):
     tmx=max([o['pr'] for o in out]+[1])
     tbars=''.join('<a class="nci-bar nci-tbar" href="#plan-%s"><span class="nci-bn"><span class="nci-tk">%d</span>%s</span><span class="nci-track"><span class="nci-fill" style="width:%d%%"></span></span><span class="nci-bp">%s</span></a>'%(o['k'],i+1,e(fname(o['k'])),round(100*o['pr']/tmx),o['pr']) for i,o in enumerate(out))
     def plan(i,o):
-        k=o['k']; x=X[k]; mdl=raw[o['model']][k]; lev=MOD['levers'].get(k,{})
+        k=o['k']; x=X[k]; mdl=raw[o['model']][k] if o['model'] else None; lev=MOD['levers'].get(k,{})
         opts=''.join('<li>%s</li>'%e(t) for t in lev.get('options',[]))
-        tl=M['dates'].get(o['model']+'.'+k)
-        ev=''.join('<li><a href="../%s/">%s</a>: %s. %s <span class="small">%s</span></li>'%(slugs[p],e(names[p]),e(raw[p][k]['show']),e(raw[p][k]['note']),src_line(raw[p][k])) for p in sorted(o['peers'],key=lambda p:-raw[p][k]['norm']))
+        tl=M['dates'].get(o['model']+'.'+k) if o['model'] else None
+        # Countries Ahead (rev162): each row keeps the country and its value; the per-country scoring note stays on that country's own page.
+        ev=''.join('<li><a href="../%s/">%s</a>: %s. <span class="small">%s</span></li>'%(slugs[p],e(names[p]),e(raw[p][k]['show']),src_line(raw[p][k])) for p in sorted(o['peers'],key=lambda p:-raw[p][k]['norm']))
         return ('<details class="nci-plan" id="plan-%s"><summary><span class="nci-tk">%d</span>%s<span class="nci-pp">Priority %s</span></summary><dl>'
           '<dt>Today in %s</dt><dd>%s. %s <span class="small">%s</span></dd>'
-          '<dt>Model</dt><dd><a href="../%s/">%s</a>: %s. %s <span class="small">%s</span></dd>%s%s'
-          '<dt>Countries Ahead (%d)</dt><dd><ul>%s</ul></dd></dl></details>')%(
-          k,i+1,e(fname(k)),o['pr'],e(nm),e(x['show']),e(x['note']),src_line(x),slugs[o['model']],e(names[o['model']]),e(mdl['show']),e(mdl['note']),src_line(mdl),
+          '%s%s%s'
+          '<dt>Countries Ahead (%d)</dt><dd><p class="small">%s</p><ul>%s</ul></dd></dl></details>')%(
+          k,i+1,e(fname(k)),o['pr'],e(nm),e(x['show']),e(x['note']),src_line(x),
+          ('<dt>Model</dt><dd><a href="../%s/">%s</a>: %s. %s <span class="small">%s</span></dd>'%(slugs[o['model']],e(names[o['model']]),e(mdl['show']),e(mdl['note']),src_line(mdl))) if o['model'] else '',
           ('<dt>Timeline</dt><dd>%s: %s.</dd>'%(e(names[o['model']]),e(tl))) if tl else '',
-          ('<dt>Options</dt><dd><ul>%s</ul></dd>'%opts) if opts else '',len(o['peers']),ev)
+          ('<dt>Options</dt><dd><ul>%s</ul></dd>'%opts) if opts else '',len(o['peers']),e(_ahead_intro(k)),ev)
     plans=''.join(plan(i,o) for i,o in enumerate(out))
     top=('<section class="nci-sec"><h2>Top Changes, Ranked</h2>'+(('<div class="nci-bars">%s</div>'%tbars) if out else '<p>No policy lever where another country in the index is ahead.</p>')+
          ('<h3>Action Plans</h3><div class="nci-plans">%s</div>'%plans if out else '')+'</section>')
