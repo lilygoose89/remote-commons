@@ -1,7 +1,7 @@
 {
  "name": "Nomad Countries Index",
  "publisher": "Remote Commons",
- "built": "2026-12-19",
+ "built": "2026-12-21",
  "disclaimer": "Research, not legal, tax or immigration advice. Check official sources before acting.",
  "codebook": "https://github.com/lilygoose89/remote-commons/tree/build-src/build-src/codebook",
  "weights": {
