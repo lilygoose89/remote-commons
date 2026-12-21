@@ -34,7 +34,7 @@ def _ct_val(k,x):
     if k=='visitor_access':
         sh=x.get('share'); md=x.get('med')
         if sh is None: return None
-        return '%d%%'%round(sh),'of passports enter visa-free, on arrival or with an ETA',('median stay %d days'%round(md) if md else '')
+        return '%d%%'%round(sh),'of passports enter visa-free, on arrival or e-visa',('median stay %d days'%round(md) if md else '')
     return None
 def ct_tile(k,lab,g,tg,X):
     x=X.get(k)

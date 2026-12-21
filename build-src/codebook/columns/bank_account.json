@@ -4,32 +4,32 @@
  "full": "Bank Account for Non-Residents",
  "tag": "Policy Lever",
  "group": "bank",
- "measures": "Whether a non-resident can open one: 2/2 yes, 1/2 conditional, 0/2 no.",
+ "measures": "Whether a non-resident can open one.",
  "raw": {
   "type": "category"
  },
  "codes": {
   "Yes": {
-   "show": "2/2",
+   "show": "Yes",
    "meaning": "a non-resident can open one",
    "points": 1.0,
-   "step": 2,
+   "step": null,
    "gloss": "",
    "num": 1.0
   },
   "No, Needs Residence or Extra Conditions": {
-   "show": "1/2",
-   "meaning": "conditional: it needs residence or extra conditions",
-   "points": 0.5,
-   "step": 1,
+   "show": "No",
+   "meaning": "needs residence or extra conditions",
+   "points": 0.0,
+   "step": null,
    "gloss": "",
-   "num": 0.5
+   "num": 0.0
   },
   "No": {
-   "show": "0/2",
+   "show": "No",
    "meaning": "a non-resident cannot open one",
    "points": 0.0,
-   "step": 0,
+   "step": null,
    "gloss": "",
    "num": 0.0
   }
@@ -53,10 +53,10 @@
   "url": "#sources"
  },
  "text": {
-  "header_hover": "Whether a non-resident can open one: 2/2 yes, 1/2 conditional, 0/2 no.",
+  "header_hover": "Whether a non-resident can open one.",
   "cell_hover": "{country} · {full}: {show}, {meaning}.",
   "methodology": "",
-  "header_after": "Steps, lowest to highest: {steps}. Conditional scores half.",
+  "header_after": "",
   "weight_line": true,
   "missing_reason": "not yet researched",
   "country": {

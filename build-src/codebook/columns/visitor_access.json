@@ -4,7 +4,7 @@
  "full": "Visitor Access",
  "tag": "Policy Lever",
  "group": "visafree",
- "measures": "The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival or with an ETA. An e-visa that needs approval does not count.",
+ "measures": "The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival, or with an e-visa or ETA.",
  "raw": {
   "type": "number"
  },
@@ -47,9 +47,9 @@
   "url": "https://github.com/ilyankou/passport-index-dataset"
  },
  "text": {
-  "header_hover": "The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival or with an ETA. An e-visa that needs approval does not count.",
+  "header_hover": "The cell shows the median stay in days allowed for the passports that get a stated number of days. A dash means fewer than three passports have a stated number of days, or there is no data. The score also counts the share of passports that can enter visa-free, on arrival, or with an e-visa or ETA.",
   "cell_hover": "{country} · {full}: {show}{detail}.",
-  "methodology": "<p class=\"measure\">Visitor Access measures how open a country’s own visitor rules are, independent of any single passport, combining two equal halves:</p><p class=\"measure\"><strong>Openness (50%)</strong> is the share of all 199 passports that can enter visa-free, on arrival or with an ETA. An e-visa requiring approval does not count.</p><p class=\"measure\"><strong>Default Stay (50%)</strong> is the median stay allowed among passports with a stated number of days, scored piecewise linearly: 30 days = 50, 90 days = 80, and 180 days or more = 100. If fewer than three passports have a stated day limit, this half is left blank and Openness counts alone.</p><p class=\"measure\">Computed from the open Passport Index dataset; see <a href=\"#sources\">Sources &amp; Credits</a> for repository details, commit date and caveats.</p>",
+  "methodology": "<p class=\"measure\">Visitor Access measures how open a country’s own visitor rules are, independent of any single passport, combining two equal halves:</p><p class=\"measure\"><strong>Openness (50%)</strong> is the share of all 199 passports that can enter visa-free, on arrival, or with an e-visa or ETA.</p><p class=\"measure\"><strong>Default Stay (50%)</strong> is the median stay allowed among passports with a stated number of days, scored piecewise linearly: 30 days = 50, 90 days = 80, and 180 days or more = 100. If fewer than three passports have a stated day limit, this half is left blank and Openness counts alone.</p><p class=\"measure\">Computed from the open Passport Index dataset; see <a href=\"#sources\">Sources &amp; Credits</a> for repository details, commit date and caveats.</p>",
   "header_after": "",
   "weight_line": true,
   "missing_reason": "fewer than three passports have a stated number of days, or no data",
@@ -57,7 +57,7 @@
   "country": {
    "label": "Visitor Access",
    "full": "Visitor Access",
-   "measures": "How open the country’s own entry rules are: the share of passports that can enter visa-free, on arrival or with an ETA (an e-visa that needs approval does not count), and the median stay (Passport Index dataset)."
+   "measures": "How open the country’s own entry rules are: the share of passports that can enter visa-free, on arrival or with an e-visa, and the median stay (Passport Index dataset)."
   }
  },
  "calls": [],
