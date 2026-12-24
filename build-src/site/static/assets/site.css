@@ -29,6 +29,7 @@ h1 i,h1 em,h2 i,h2 em,h3 i,h3 em,.pt i,.pt em,.brand i,.ttl i,td .t i,td .t em{f
 .draft-edit,.draft-save,.draft-cancel,.draft-go{font:inherit;font-size:var(--t-small);line-height:1.2;cursor:pointer;border-radius:var(--radius);border:var(--hair) solid var(--ink);background:var(--parchment);color:var(--ink);padding:.25em .7em}
 .draft-save,.draft-go{background:var(--coral);border-color:transparent}
 .draft-form{display:inline-flex;flex-wrap:wrap;gap:var(--s2);align-items:center}
+.draft-form label{display:inline-flex;align-items:center;gap:var(--s2);white-space:nowrap}
 .draft-form[hidden],.draft [hidden]{display:none!important}
 .draft-form input{font:inherit;font-size:var(--t-small);padding:.2em .45em;border:var(--hair) solid var(--ink);background:var(--parchment);color:var(--ink);min-width:10em}
 .draft-status{color:var(--ink)}
