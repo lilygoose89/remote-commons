@@ -127,7 +127,7 @@ def page(path,title,desc,body,cur,extra='',canonical=None,head='',refresh=None):
 <footer><div class="inner">{foot}</div></footer>{extra}
 <script src="{up}assets/header.js" defer></script>
 <script src="{up}assets/cite.js" defer></script>
-<script src="{up}assets/copy-edit.js" defer></script>
+<script src="{up}assets/copy-edit.js?v=2" defer></script>
 </body></html>'''
     outp=os.path.join(OUT,path,'index.html') if path else os.path.join(OUT,'index.html')
     os.makedirs(os.path.dirname(outp),exist_ok=True)

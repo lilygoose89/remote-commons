@@ -14,6 +14,7 @@
   if (!editBtn || !saveBtn || !cancelBtn || !statusEl || !form || !nameInput) return;
 
   var editing = false;
+  var touched = false;
   var beforeHtml = '';
   var beforeText = '';
   var locked = [];
@@ -39,6 +40,23 @@
     return (main.innerText || '').replace(/\u00a0/g, ' ').trim();
   }
 
+  var LOCK = '.nci-app, table, form, button, input, select, textarea, svg, .cite-copy, .share, .nci-list, .grid.experts, .shelf, script, .cb, .ct-tiles, .ct-stages, dl.kv, .cite-wrap';
+  var BLOCK = 'h1, h2, h3, h4, h5, h6, p, li, blockquote, figcaption, dt, dd, summary';
+
+  // Copy that the build does not mark gets a stable key from its position among
+  // the page's text blocks, so a saved edit can be put back on the next visit.
+  function tagPlainCopy() {
+    var blocks = main.querySelectorAll(BLOCK);
+    for (var i = 0; i < blocks.length; i++) {
+      var el = blocks[i];
+      if (el.hasAttribute('data-copy') || el.closest('[data-copy]')) continue;
+      if (el.closest(LOCK) || el.querySelector(LOCK)) continue;
+      if (el.parentElement && el.parentElement.closest(BLOCK) && !el.parentElement.closest(LOCK)) continue;
+      if (!(el.textContent || '').trim()) continue;
+      el.setAttribute('data-copy', 'block:' + i);
+    }
+  }
+
   function collectUnits() {
     var units = [];
     main.querySelectorAll('[data-copy]').forEach(function (el) {
@@ -62,7 +80,7 @@
   }
 
   function lockChrome(on) {
-    var sel = '.nci-app, table, form, button, input, select, textarea, svg, .cite-copy, .share, .nci-list, .grid.experts, .shelf, script, .cb, .ct-tiles, .ct-stages, dl.kv, .cite-wrap';
+    var sel = LOCK;
     if (on) {
       locked = [];
       main.querySelectorAll(sel).forEach(function (el) {
@@ -110,6 +128,8 @@
   }
 
   editBtn.addEventListener('click', function () {
+    touched = true;
+    tagPlainCopy();
     setEditing(true);
   });
 
@@ -162,6 +182,46 @@
       setStatus('Save failed. The version was not stored. The server could not be reached.', true);
     });
   });
+
+  // Show the latest saved version of this page's copy, so a save changes what
+  // the page shows without a rebuild. Only marked copy is replaced; data stays as built.
+  function applySaved(units) {
+    if (!units || !units.length) return;
+    var byKey = {};
+    main.querySelectorAll('[data-copy]').forEach(function (el) {
+      byKey[el.getAttribute('data-copy')] = el;
+    });
+    units.forEach(function (u) {
+      if (!u || !u.key || typeof u.html !== 'string') return;
+      var el = byKey[u.key];
+      if (el) {
+        if (el.innerHTML !== u.html) el.innerHTML = u.html;
+        return;
+      }
+      if (/<(script|link|style)\b/i.test(u.html)) return;
+      var html = main.innerHTML;
+      var open = '<!--copy:' + u.key + '-->';
+      var close = '<!--/copy-->';
+      var a = html.indexOf(open);
+      if (a < 0) return;
+      var b = html.indexOf(close, a + open.length);
+      if (b < 0) return;
+      var cur = html.slice(a + open.length, b);
+      if (cur === u.html || /<(script|link|style)\b/i.test(cur)) return;
+      main.innerHTML = html.slice(0, a + open.length) + u.html + html.slice(b);
+    });
+  }
+
+  function loadSaved() {
+    tagPlainCopy();
+    convex('query', 'copy:latest', { page: pagePath() }).then(function (res) {
+      var j = res.body || {};
+      if (touched || editing) return;
+      if (j.status === 'success' && j.value && j.value.unitsAfter) applySaved(j.value.unitsAfter);
+    }).catch(function () {});
+  }
+
+  loadSaved();
 
   main.addEventListener('click', function (ev) {
     if (!editing) return;
