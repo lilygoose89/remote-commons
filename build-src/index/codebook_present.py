@@ -152,37 +152,43 @@ def _mtokens():
             'walk_n':str(sum(1 for r in CBK['values']['walk'] if r['show'])),'mipex_n':str(sum(1 for r in CBK['values']['mipex_pr'] if r['show']))}
 def _mfill(s):
     tk=_mtokens(); return _rep.sub(r'\{(\w+)\}',lambda q:tk.get(q.group(1),q.group(0)),s)
+def _copy_mark(key, html):
+    return '<!--copy:%s-->%s<!--/copy-->'%(key, html)
 def how_html(groups_li,order):
     h=''
-    for sec in _MCOPY['sections']:
+    for i,sec in enumerate(_MCOPY['sections']):
         if 'column' in sec:
             t=_COLS[sec['column']]['text']; b=t['methodology']
-            h+=('<h3>%s</h3>'%t['methodology_title'] if t.get('methodology_title') else '')+(b if b.lstrip().startswith('<') else '<p class="measure">%s</p>'%b)
+            title=t.get('methodology_title') or ''
+            block=(('<h3>%s</h3>'%title) if title else '')+(b if b.lstrip().startswith('<') else '<p class="measure">%s</p>'%b)
+            h+=_copy_mark('codebook/columns/%s.json#text.methodology'%sec['column'], block)
         elif 'source_groups' in sec:
             sid=sec.get('id') or 'sources'
-            h+='<h3 id="%s">%s</h3>'%(sid,sec['title'])+sec.get('intro','')
-            h+='<div class="nci-src-wrap">'
+            block='<h3 id="%s">%s</h3>'%(sid,sec['title'])+sec.get('intro','')
+            block+='<div class="nci-src-wrap">'
             for grp in sec['source_groups']:
-                h+='<section class="nci-src-grp"><h4>%s</h4><div class="nci-src-list">'%grp['title']
+                block+='<section class="nci-src-grp"><h4>%s</h4><div class="nci-src-list">'%grp['title']
                 for it in grp['items']:
                     nm=('<a href="%s" rel="noopener">%s</a>'%(it['url'],it['name'])) if it.get('url') else it['name']
                     meta=[]
                     if it.get('feeds'): meta.append('<span><b>Feeds:</b> %s</span>'%it['feeds'])
                     if it.get('cadence'): meta.append('<span><b>Updates:</b> %s</span>'%it['cadence'])
                     if it.get('checked'): meta.append('<span><b>Checked:</b> %s</span>'%it['checked'])
-                    h+='<article class="nci-src-item"><div class="nci-src-head"><div class="nci-src-name">%s</div><div class="nci-src-meta">%s</div></div><p class="nci-src-desc">%s</p></article>'%(nm,''.join(meta),it['desc'])
-                h+='</div></section>'
+                    block+='<article class="nci-src-item"><div class="nci-src-head"><div class="nci-src-name">%s</div><div class="nci-src-meta">%s</div></div><p class="nci-src-desc">%s</p></article>'%(nm,''.join(meta),it['desc'])
+                block+='</div></section>'
             if sec.get('credits'):
                 cr=sec['credits']
-                h+='<aside class="nci-credits"><h4>%s</h4>%s</aside>'%(cr['title'],cr['html'])
-            h+='</div>'+sec.get('after','')
+                block+='<aside class="nci-credits"><h4>%s</h4>%s</aside>'%(cr['title'],cr['html'])
+            block+='</div>'+sec.get('after','')
+            h+=_copy_mark('codebook/copy/methodology.json#sections.%d'%i, block)
         elif 'sources' in sec:
-            h+='<h3>%s</h3><ul class="measure nci-src">'%sec['title']+''.join('<li>%s</li>'%s['html'] for s in sec['sources'])+'</ul>'+sec.get('after','')
+            block='<h3>%s</h3><ul class="measure nci-src">'%sec['title']+''.join('<li>%s</li>'%s['html'] for s in sec['sources'])+'</ul>'+sec.get('after','')
+            h+=_copy_mark('codebook/copy/methodology.json#sections.%d'%i, block)
         elif sec.get('generated')=='views':
-            h+='<h2>%s</h2>'%sec['title']+sec['html']
+            h+='<h2>%s</h2>'%sec['title']+_copy_mark('codebook/copy/methodology.json#sections.%d.html'%i, sec['html'])
             for v in VORDER:
                 h+='<h3>%s</h3><p class="measure">%s</p><p class="measure small"><strong>Weights:</strong> %s.</p>'%(VNAME[v],e(VNOTE[v]),e(wlist(v)))+_MCOPY.get('views_after',{}).get(v,'')
         else:
-            h+='<h3>%s</h3>'%sec['title']+sec['html'].replace('{weights_table}',_wtable126())
+            h+='<h3>%s</h3>'%sec['title']+_copy_mark('codebook/copy/methodology.json#sections.%d.html'%i, sec['html'].replace('{weights_table}',_wtable126()))
     return _ids('<section class="nci-how" id="how">'+_mfill(h)+'</section>')
 
