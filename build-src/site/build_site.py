@@ -111,7 +111,7 @@ def page(path,title,desc,body,cur,extra='',canonical=None,head='',refresh=None):
 <link rel="stylesheet" href="{up}assets/tokens.css{ASSET_V if path.startswith('index/') else ''}">
 <link rel="stylesheet" href="{up}assets/site.css">{FAVICONS.format(up=up)}</head><body>
 <a class="skip" href="#main">Skip to Content</a>
-<div class="draft"><span><b>DRAFT PREVIEW</b> · Not the live site · Not approved · All wording is draft</span></div>
+<div class="draft"><span><b>DRAFT PREVIEW</b> · Not the live site · Not approved · All wording is draft</span><button type="button" class="draft-edit" data-copy-edit>Edit</button><button type="button" class="draft-save" data-copy-save hidden>Save</button><button type="button" class="draft-cancel" data-copy-cancel hidden>Cancel</button><form class="draft-form" data-copy-form hidden><label>Who wrote this? <input type="text" data-copy-writer name="writer" maxlength="120" autocomplete="name"></label><button type="submit" class="draft-go">Save version</button></form><span class="draft-status" data-copy-status role="status" aria-live="polite"></span></div>
 <header class="top"><div class="inner">
 <a class="brand" href="{up or "./"}">{MARK}Remote Commons</a>
 <div class="tools">
@@ -127,6 +127,7 @@ def page(path,title,desc,body,cur,extra='',canonical=None,head='',refresh=None):
 <footer><div class="inner">{foot}</div></footer>{extra}
 <script src="{up}assets/header.js" defer></script>
 <script src="{up}assets/cite.js" defer></script>
+<script src="{up}assets/copy-edit.js" defer></script>
 </body></html>'''
     outp=os.path.join(OUT,path,'index.html') if path else os.path.join(OUT,'index.html')
     os.makedirs(os.path.dirname(outp),exist_ok=True)
@@ -312,12 +313,12 @@ def coming_soon_body(md_name, sketch_name, related=None):
     leads=list(doc['lead'])
     hero_lead=leads[0] if leads else ''
     below=leads[1:]
-    paras=''.join(f'<p class="measure">{copymd.inline(p)}</p>' for p in below)
+    paras=''.join(f'<p class="measure"{copymd.copy_attr(md_name, f"lead.{n}")}>{copymd.inline(p)}</p>' for n,p in enumerate(below, start=1))
     svg=open(os.path.join(here,'sketches',sketch_name),encoding='utf-8').read().strip()
     related_html=f'<p class="small">{related}</p>' if related else ''
     body=(copymd.hero(
-          f'<h1>{html.escape(doc["h1"])}</h1>'
-          f'<p class="lede">{copymd.inline(hero_lead)}</p>')
+          f'<h1{copymd.copy_attr(md_name, "h1")}>{html.escape(doc["h1"])}</h1>'
+          f'<p class="lede"{copymd.copy_attr(md_name, "lead.0")}>{copymd.inline(hero_lead)}</p>')
           +'<article>'
           f'{paras}'
           f'<figure class="sketch">{svg}</figure>'
@@ -428,12 +429,12 @@ _ex_meta,_ex_raw=copymd.load('experts.md')
 _ex_doc=copymd.parse(_ex_raw)
 _ex_leads=list(_ex_doc['lead'])
 _ex_hero=copymd.hero(
- f'<h1>{html.escape(_ex_doc["h1"])}</h1>\n'
- +(f'<p class="lede">{copymd.inline(_ex_leads[0])}</p>\n' if _ex_leads else '')
+ f'<h1{copymd.copy_attr("experts.md", "h1")}>{html.escape(_ex_doc["h1"])}</h1>\n'
+ +(f'<p class="lede"{copymd.copy_attr("experts.md", "lead.0")}>{copymd.inline(_ex_leads[0])}</p>\n' if _ex_leads else '')
 )
 _ex_below=''
-for _ex_rest in _ex_leads[1:]:
-    _ex_below+=f'<p class="small">{copymd.inline(_ex_rest)}</p>\n'
+for _ex_i,_ex_rest in enumerate(_ex_leads[1:], start=1):
+    _ex_below+=f'<p class="small"{copymd.copy_attr("experts.md", f"lead.{_ex_i}")}>{copymd.inline(_ex_rest)}</p>\n'
 page('experts/',_ex_meta.get('title','Experts · Remote Commons'),
  _ex_meta.get('description','A directory of researchers, policy practitioners and consultants in remote work, listed so you can find and hire them.'),
  _ex_hero+_ex_below+'<div class="grid experts">'+_ex_cards+'</div>\n'
@@ -651,4 +652,5 @@ _PX=json.load(open(os.path.join(_H,'copy','page-extras.json'),encoding='utf-8'))
 for _x in _PX['edits']:
     _p=os.path.join(OUT,_x['page']); _s=open(_p,encoding='utf-8').read()
     if _s.count(_x['find'])!=1: raise SystemExit('page-extras.json: find text matches %d times in %s'%(_s.count(_x['find']),_x['page']))
-    open(_p,'w',encoding='utf-8').write(_s.replace(_x['find'],_x['replace'],1))
+    _marked='<!--copy:site/copy/page-extras.json#edits.%d.replace-->'%_PX['edits'].index(_x)+_x['replace']+'<!--/copy-->'
+    open(_p,'w',encoding='utf-8').write(_s.replace(_x['find'],_marked,1))

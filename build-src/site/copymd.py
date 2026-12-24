@@ -29,6 +29,11 @@ def load(name: str):
     return meta, text
 
 
+def copy_attr(filename: str, key: str) -> str:
+    """Mark a rendered copy node so a later pull can write edits back. Visible wording is unchanged."""
+    return ' data-copy="%s"' % html.escape(f'{filename}#{key}', quote=True)
+
+
 def slug(s: str) -> str:
     s = s.lower()
     s = re.sub(r'[^a-z0-9]+', '-', s).strip('-')
@@ -166,10 +171,10 @@ def hero(inner: str) -> str:
 def render_home(start_items: list[str] | None = None, nworks: int = 0, peek: list[dict] | None = None, count_label: str = '', shelf_html: str = '') -> tuple[str, str, str]:
     meta, text = load('home.md')
     doc = take_cues(parse(text))
-    opener = [f'<h1>{html.escape(doc["h1"])}</h1>']
+    opener = [f'<h1{copy_attr("home.md", "h1")}>{html.escape(doc["h1"])}</h1>']
     for n, para in enumerate(doc['lead']):
         cls = ' class="lede"' if n == 0 else ''
-        opener.append(f'<p{cls}>{inline(para)}</p>')
+        opener.append(f'<p{cls}{copy_attr("home.md", f"lead.{n}")}>{inline(para)}</p>')
 
     sketches = {
         'index/': (
@@ -200,23 +205,29 @@ def render_home(start_items: list[str] | None = None, nworks: int = 0, peek: lis
 
     for sec in doc['sections']:
         key = sec['heading'].lower()
-        paras = list(sec['paras'])
+        indexed = list(enumerate(sec['paras']))
+        paras = [p for _, p in indexed]
         status = ''
         if paras and _COMING_SOON.match(paras[0]):
             status = '<p class="cell-label label">Under Construction</p>'
+            indexed = indexed[1:]
             paras = paras[1:]
         elif paras and _draft.match(paras[0]):
             status = '<p class="cell-label label">Draft</p>'
+            indexed = indexed[1:]
             paras = paras[1:]
-        body = ''.join(f'<p>{inline(p)}</p>' for p in paras)
+        body = ''.join(
+            f'<p{copy_attr("home.md", f"sec.{sec["id"]}.p.{n}")}>{inline(p)}</p>'
+            for n, p in indexed
+        )
         cue, href, label = '', '#', ''
         if sec['cue']:
             label, href = sec['cue']
-            cue = f'<span class="go">{html.escape(label)} →</span>'
+            cue = f'<span class="go"{copy_attr("home.md", f"sec.{sec["id"]}.cue")}>{html.escape(label)} →</span>'
         heading = html.escape(sec['heading'])
         sid = html.escape(sec['id'])
         href_e = html.escape(href, quote=True)
-        title = f'<h2 id="{sid}">{heading}</h2>'
+        title = f'<h2 id="{sid}"{copy_attr("home.md", f"sec.{sec["id"]}.h")}>{heading}</h2>'
 
         if key in ('contribute', 'add to the commons'):
             invite = (
@@ -225,7 +236,7 @@ def render_home(start_items: list[str] | None = None, nworks: int = 0, peek: lis
                 f'<div class="span-6 invite-copy">'
                 f'<h2 id="{sid}">{heading}</h2>{body}</div>'
                 f'<div class="span-6 invite-action">'
-                f'<a class="btn" href="{href_e}">{html.escape(label or "Get in Touch")}</a>'
+                f'<a class="btn" href="{href_e}"{copy_attr("home.md", f"sec.{sec["id"]}.cue")}>{html.escape(label or "Get in Touch")}</a>'
                 f'</div></div></section>'
             )
             continue
@@ -237,7 +248,7 @@ def render_home(start_items: list[str] | None = None, nworks: int = 0, peek: lis
 
         if key in ('research library', 'library'):
             # rev51: the library cell's CTA is a coral solid button (no arrow); same label.
-            go = (f'<p class="lib-cta"><a class="btn" href="{href_e}">{html.escape(label or "Browse the Library")}</a></p>'
+            go = (f'<p class="lib-cta"><a class="btn" href="{href_e}"{copy_attr("home.md", f"sec.{sec["id"]}.cue")}>{html.escape(label or "Browse the Library")}</a></p>'
                   if sec['cue'] else '')
             lib_feat = (
                 f'<div class="home-cell span-12 home-library">'
@@ -288,12 +299,15 @@ def render_home(start_items: list[str] | None = None, nworks: int = 0, peek: lis
 def render_about(works_html: str = '') -> tuple[str, str, str]:
     meta, text = load('about.md')
     doc = take_cues(parse(text))
-    lead = ''.join(f'<p class="lede">{inline(p)}</p>' for p in doc['lead'])
+    lead = ''.join(
+        f'<p class="lede"{copy_attr("about.md", f"lead.{n}")}>{inline(p)}</p>'
+        for n, p in enumerate(doc['lead'])
+    )
     profile = hero(
         # rev51: hero-scale version of the Experts portrait treatment (make-about-portrait.py).
         '<div class="profile about-hero">'
         '<div class="portrait-frame"><img src="../assets/lily-about.jpg" alt="Lily Szabo" width="1200" height="1500"></div>'
-        f'<div class="profile-copy"><h1>{html.escape(doc["h1"])}</h1>{lead}'
+        f'<div class="profile-copy"><h1{copy_attr("about.md", "h1")}>{html.escape(doc["h1"])}</h1>{lead}'
         '<p class="profile-cta"><a class="btn" href="../contribute/?type=speaking">Get in Touch</a></p></div>'
         '</div>'
     )
@@ -306,13 +320,13 @@ def render_about(works_html: str = '') -> tuple[str, str, str]:
             inserted_works = True
         hid = 'work-with-me' if sec['heading'].lower() == 'work with me' else sec['id']
         heading = html.escape(sec['heading'])
-        html_sec = [f'<h2 id="{html.escape(hid)}">{heading}</h2>']
-        for para in sec['paras']:
+        html_sec = [f'<h2 id="{html.escape(hid)}"{copy_attr("about.md", f"sec.{sec["id"]}.h")}>{heading}</h2>']
+        for n, para in enumerate(sec['paras']):
             cls = '' if _LINK_ONLY.match(para) else ' class="measure"'
-            html_sec.append(f'<p{cls}>{inline(para)}</p>')
+            html_sec.append(f'<p{cls}{copy_attr("about.md", f"sec.{sec["id"]}.p.{n}")}>{inline(para)}</p>')
         if sec['cue']:
             label, href = sec['cue']
-            html_sec.append(f'<p><a href="{html.escape(href, quote=True)}">{html.escape(label)}</a></p>')
+            html_sec.append(f'<p{copy_attr("about.md", f"sec.{sec["id"]}.cue")}>{inline(f"[{label}]({href})")}</p>')
         for items in sec['lists']:
             lis = ''.join(_parse_list_item(it, False) for it in items)
             html_sec.append(f'<ul>{lis}</ul>')
@@ -329,18 +343,21 @@ def render_contribute() -> tuple[str, str, str]:
     hero_line = paras[0] if paras else 'Remote Commons is an open invitation to contribute to research on nomad policy.'
     below = paras[1:]
     head = hero(
-        f'<h1>{html.escape(doc["h1"])}</h1>'
-        f'<p class="lede">{inline(hero_line)}</p>'
+        f'<h1{copy_attr("contribute.md", "h1")}>{html.escape(doc["h1"])}</h1>'
+        f'<p class="lede"{copy_attr("contribute.md", "lead.0")}>{inline(hero_line)}</p>'
     )
-    blocks = [''.join(f'<p class="measure">{inline(p)}</p>' for p in below)]
+    blocks = [''.join(
+        f'<p class="measure"{copy_attr("contribute.md", f"lead.{n}")}>{inline(p)}</p>'
+        for n, p in enumerate(below, start=1)
+    )]
     for sec in doc['sections']:
         hid = sec['id']
-        html_sec = [f'<h2 id="{html.escape(hid)}">{html.escape(sec["heading"])}</h2>']
-        for para in sec['paras']:
-            html_sec.append(f'<p class="measure">{inline(para)}</p>')
+        html_sec = [f'<h2 id="{html.escape(hid)}"{copy_attr("contribute.md", f"sec.{sec["id"]}.h")}>{html.escape(sec["heading"])}</h2>']
+        for n, para in enumerate(sec['paras']):
+            html_sec.append(f'<p class="measure"{copy_attr("contribute.md", f"sec.{sec["id"]}.p.{n}")}>{inline(para)}</p>')
         if sec['cue']:
             label, href = sec['cue']
-            html_sec.append(f'<p><a href="{html.escape(href, quote=True)}">{html.escape(label)}</a></p>')
+            html_sec.append(f'<p{copy_attr("contribute.md", f"sec.{sec["id"]}.cue")}>{inline(f"[{label}]({href})")}</p>')
         blocks.append(''.join(html_sec))
     return meta.get('title', doc['h1']), meta.get('description', ''), head+'<article>'+''.join(blocks)+'</article>'
 
@@ -378,14 +395,14 @@ def render_why(up: str = '../../', byline: str = 'Lily Szabo',
     for i, p in enumerate(rest):
         # A trailing markdown-only link is a next-step cue, not a citation.
         fn = inlin if (i == len(rest)-1 and p.startswith('[')) else cite_inlin
-        paras += f'<p class="measure">{fn(p)}</p>'
+        paras += f'<p class="measure"{copy_attr("why-remote-commons.md", f"lead.{i+1}")}>{fn(p)}</p>'
     for sec in doc['sections']:
         if sec['heading']:
-            paras += f'<h2 id="{html.escape(sec["id"])}">{html.escape(sec["heading"])}</h2>'
+            paras += f'<h2 id="{html.escape(sec["id"])}"{copy_attr("why-remote-commons.md", f"sec.{sec["id"]}.h")}>{html.escape(sec["heading"])}</h2>'
         for i, para in enumerate(sec['paras']):
             # A closing cue that is only a markdown link is a next-step, not a citation.
             fn = inlin if (i == len(sec['paras'])-1 and para.startswith('[')) else cite_inlin
-            paras += f'<p class="measure">{fn(para)}</p>'
+            paras += f'<p class="measure"{copy_attr("why-remote-commons.md", f"sec.{sec["id"]}.p.{i}")}>{fn(para)}</p>'
     by = (
         f'<p class="by"><a href="{html.escape(author_href, quote=True)}">{html.escape(byline)}</a>'
         f' · <time datetime="{html.escape(date_iso, quote=True)}">{html.escape(date_display)}</time></p>'
@@ -393,9 +410,9 @@ def render_why(up: str = '../../', byline: str = 'Lily Szabo',
     body = (
         '<article>'
         + hero(
-            '<h1>Why Remote Commons</h1>'
+            f'<h1{copy_attr("why-remote-commons.md", "h1")}>Why Remote Commons</h1>'
             + by
-            + f'<p class="lede">{inlin(lead)}</p>'
+            + f'<p class="lede"{copy_attr("why-remote-commons.md", "lead.0")}>{inlin(lead)}</p>'
         )
         + f'<div class="wrap">{paras}</div>'
         + '</article>'
